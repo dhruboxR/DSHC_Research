@@ -1,0 +1,182 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "08",
+  "created_at": "2026-12-12T03:00:23.679767",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "primary_records": 1726,
+  "parent_dimensions": 9,
+  "child_dimensions": 40,
+  "registered_metric_count": 47,
+  "classification_error_definition_count": 6,
+  "primary_classification_metric": "child_micro_f1",
+  "primary_error_target": "child_exact_set_error",
+  "primary_error_detection_metric": "average_precision",
+  "primary_error_estimator_comparison": [
+    "E03",
+    "E04"
+  ],
+  "selective_comparator_count": 6,
+  "hierarchical_loss_tests": 11,
+  "standard_and_selective_sanity_checks": 35,
+  "all_metric_tests_passed": true,
+  "hierarchical_loss_policy": {
+    "name": "Omission-aware hierarchical decision loss",
+    "status": "PROVISIONAL_CUSTOM_METRIC",
+    "exact_child_match_cost": 0.0,
+    "correct_parent_backoff_cost": 0.5,
+    "unmatched_gold_child_cost": 1.0,
+    "unmatched_prediction_cost": 1.0,
+    "matching_policy": "Match exact child labels first, then assign each nonredundant parent prediction to at most one unmatched gold child under that parent.",
+    "normalization": "Number of gold children plus nonredundant predicted labels minus matched pairs.",
+    "redundant_ancestor_policy": "Remove parent predictions when a predicted child already belongs to that parent.",
+    "empty_prediction_loss": 1.0,
+    "root_prediction_allowed": false,
+    "loss_range": [
+      0.0,
+      1.0
+    ],
+    "backoff_cost_sensitivity": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "formal_metric_properties_established": false,
+    "standard_hierarchical_f1_reported_separately": true
+  },
+  "selective_prediction_policy": {
+    "available_actions": [
+      "FINE_GRAINED_PREDICTION",
+      "PARENT_BACKOFF",
+      "MIXED_HIERARCHICAL_PREDICTION",
+      "DEFER_FOR_REVIEW"
+    ],
+    "coverage_definition": "Automated nonempty decisions divided by all evaluation requirements.",
+    "specificity_definition": "Emitted child labels divided by all nonredundant emitted labels.",
+    "correct_child_recall_denominator": "All gold child labels, including those on deferred requirements.",
+    "risk_definition": "Mean omission-aware hierarchical loss among retained requirements.",
+    "review_cost": 0.5,
+    "review_cost_sensitivity": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "backoff_cost": 0.5,
+    "backoff_cost_sensitivity": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "matched_coverage_targets": [
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "illustrative_risk_targets": [
+      0.05,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "root_prediction_allowed": false,
+    "empty_automated_predictions_allowed": false,
+    "full_deferral_risk": "UNDEFINED",
+    "fixed_budget_ranking_evaluation": "Rank test predictions by frozen risk score without using test annotations; retain a prespecified number of records.",
+    "calibration_threshold_evaluation": "Select thresholds on reserved calibration predictions, freeze them and report actual achieved coverage and risk on test data.",
+    "formal_risk_guarantees": false,
+    "policy_selection_uses_test_labels": false,
+    "action_selection_algorithm_finalized": false
+  },
+  "model_selection_policy": {
+    "classification_selection_metric": "Mean inner-validation child micro-F1",
+    "classification_threshold": 0.5,
+    "defect_selection_metric": "Mean inner-validation average precision",
+    "defect_decision_threshold": 0.5,
+    "threshold_policy_status": "PROVISIONAL",
+    "classification_hyperparameter_tie_break": "Use first configuration in prespecified grid.",
+    "defect_hyperparameter_tie_break": "Use first configuration in prespecified grid.",
+    "undefined_selection_metric_policy": "Report infeasible configuration if required validation metric is undefined.",
+    "error_estimator_tuning": false,
+    "primary_classifier_for_rq1_rq2": "B03 candidate, subject to computational feasibility; B02 as prespecified traditional comparator.",
+    "calibration_for_base_model_selection": false,
+    "outer_test_for_model_selection": false
+  },
+  "evaluation_implementation_created": true,
+  "evaluation_metrics_specified": true,
+  "classification_errors_specified": true,
+  "hierarchical_loss_specified": true,
+  "evaluation_metrics_finalized": false,
+  "hierarchical_loss_finalized": false,
+  "selective_action_algorithm_finalized": false,
+  "calibration_policy_finalized": false,
+  "statistical_inference_finalized": false,
+  "formal_risk_guarantee_established": false,
+  "binary_polarities_approved": false,
+  "experimental_protocol_finalized": false,
+  "dataset_frozen": false,
+  "modeling_approved": false,
+  "actual_model_predictions_evaluated": false,
+  "model_training_performed": false,
+  "records_removed": 0,
+  "labels_modified": 0,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/scripts/dshc_evaluation_metrics.py",
+      "sha256": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/08_evaluation_metric_register.csv",
+      "sha256": "ee3b9aa0d0d15987482e03ace18f9cb00bfc33f61271a9f0af3c0c7aa1601e34"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/08_classification_error_definitions.csv",
+      "sha256": "316739a7c61e1c9d915309ce4f043cf74889a2c2c552bd7cfa8a3901488961d8"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/08_hierarchical_loss_synthetic_tests.csv",
+      "sha256": "d957c8fd3f9bd21b350a0ac6e5a7b24d33908c23aed181396242b4329399ae41"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/08_evaluation_metric_sanity_checks.csv",
+      "sha256": "f074f831cb0e92d9c89840b36258d4ed038d91162025f23c7e275aa9880e27ec"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/08_backoff_cost_sensitivity.csv",
+      "sha256": "bb3f544e09fd6a9c1934c306d0160ae3ed757926798999e43548e5f4bc9230e1"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/08_selective_comparator_register.csv",
+      "sha256": "358dbd3eb08bd71f660336bcdb7e9216c4336d0386371f97c4996cd54b1ea00e"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/08_evaluation_output_contract.csv",
+      "sha256": "a7a23d625e606ca77dc1bde6ba50bfa9b0a5fedf347ac82a034707e848926dc6"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/08_hierarchical_loss_policy.json",
+      "sha256": "1c500a8fb02ed42e28a32a3205f5cc7930d08a8931d695984ad256904b689bb7"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/08_selective_prediction_policy.json",
+      "sha256": "36891b5f9481a0af48ebd46629997119ab1938fb2f0505e978a01ea3946e97d1"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/08_selective_comparison_policy.json",
+      "sha256": "09413f832ef08238e053ad6b47d9cbbba6b87aa632e068fa859306ab8e67e2a4"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/08_metric_aggregation_policy.json",
+      "sha256": "18252d9c08b2cabe051b13ce9dc5785fd1b1b3c5bf728ea484b91c5c01c50cda"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/08_model_selection_metric_policy.json",
+      "sha256": "550da474c25f3f7be64a2e5e1a7afa0061e17e917717257e8f0933ec34117b82"
+    },
+    {
+      "path": "documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md",
+      "sha256": "4c66d3984d71f247b0203aa9043fbd3f9ad639e788edee5c37cb28ba2ca48ccb"
+    }
+  ]
+}

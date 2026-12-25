@@ -1,0 +1,231 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "09",
+  "created_at": "2026-12-12T03:05:16.481579",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "primary_records": 1726,
+  "primary_projects": 82,
+  "primary_leakage_components": 75,
+  "outer_folds": 3,
+  "statistical_estimands": 10,
+  "association_model_candidates": 3,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "confidence_level": 0.95,
+  "validation_tests": 26,
+  "all_statistical_tests_passed": true,
+  "empirical_grouping_resampling_validated": true,
+  "hierarchical_micro_f1_implemented": true,
+  "paired_bootstrap_implemented": true,
+  "fixed_budget_risk_comparison_implemented": true,
+  "holm_adjustment_implemented": true,
+  "adjusted_association_estimator_implemented": false,
+  "statistical_protocol_constructed": true,
+  "statistical_protocol_finalized": false,
+  "bootstrap_policy": {
+    "method": "Paired fold-stratified cluster bootstrap",
+    "resampling_unit": "leakage_group",
+    "stratification_variable": "outer_fold",
+    "replicates": 10000,
+    "seed": 2026,
+    "confidence_level": 0.95,
+    "interval_method": "Percentile",
+    "minimum_valid_replicate_fraction": 0.95,
+    "resample_components_with_replacement": true,
+    "retain_all_records_within_sampled_component": true,
+    "same_resample_for_both_methods": true,
+    "recompute_nonlinear_metrics_per_replicate": true,
+    "undefined_replicates": "Record and exclude undefined statistics; report their frequency",
+    "primary_weighting": "Requirement weighted",
+    "secondary_weighting": "Equal leakage-component weight",
+    "models_refitted_per_bootstrap": false,
+    "association_regression_refitted_per_bootstrap": true,
+    "interpretation": "Conditional uncertainty for held-out predictions under the observed fold-specific fitted models",
+    "limitations": "Shared cross-validation training data creates dependence across fitted models; prediction-only bootstrap intervals do not capture complete retraining or model-selection variability",
+    "formal_population_coverage_guaranteed": false
+  },
+  "association_policy": {
+    "outcome": "child_exact_set_error",
+    "primary_exposure": "gold_non_conformance",
+    "secondary_exposure": "gold_non_singularity",
+    "exploratory_exposure": "gold_ambiguity_cue_present",
+    "primary_adjustment_model": "A02",
+    "model_family": "Logistic regression",
+    "primary_effect_size": "Standardized marginal risk difference",
+    "secondary_effect_sizes": [
+      "Unadjusted risk difference",
+      "Odds ratio",
+      "Risk ratio"
+    ],
+    "standardization_population": "Pooled held-out evaluation requirements",
+    "cluster_resampling_unit": "leakage_group",
+    "training_prevalence_source": "Corresponding outer development partition only",
+    "gold_covariates_allowed_for_diagnostic_analysis": true,
+    "gold_covariates_allowed_for_operational_prediction": false,
+    "linguistic_adjustment_interpretation": "Sensitivity analysis because some linguistic features may form part of the annotation definition",
+    "separation_policy": "Report nonconvergence or separation; do not silently replace the primary model",
+    "penalized_regression_sensitivity": "Permitted only as a separately reported analysis",
+    "sparse_error_support_policy": "Report descriptive associations if adjusted estimation is not adequately supported",
+    "causal_interpretation_allowed": false,
+    "association_estimator_implementation": "PENDING"
+  },
+  "multiplicity_policy": {
+    "nominal_alpha": 0.05,
+    "primary_candidate_estimands": [
+      "ST01",
+      "ST04",
+      "ST07"
+    ],
+    "primary_family_size": 3,
+    "ordinary_confidence_level": 0.95,
+    "simultaneous_interval_method": "Bonferroni-adjusted marginal bootstrap intervals",
+    "adjusted_confidence_level": 0.9833333333333333,
+    "holm_adjustment_available": true,
+    "holm_usage": "Apply only to valid prespecified inferential p-values",
+    "bootstrap_tail_fraction_used_as_p_value": false,
+    "exploratory_comparison_policy": "Clearly label exploratory effects and intervals; do not promote favorable secondary results to primary findings",
+    "unavailable_primary_estimand_policy": "Keep the original planned family size; report the unavailable estimand explicitly",
+    "formal_hypothesis_tests_finalized": false
+  },
+  "selective_inference_policy": {
+    "primary_comparison": [
+      "S04",
+      "S05"
+    ],
+    "primary_coverage_candidate": 0.8,
+    "secondary_coverage_targets": [
+      0.6,
+      0.7,
+      0.9,
+      1.0
+    ],
+    "primary_effect": "S04 hierarchical risk minus S05 hierarchical risk",
+    "coverage_matching_scope": "Within each outer fold",
+    "coverage_rounding": "Ceiling of requested retained count",
+    "fold_aggregation": "Weight fold risk by retained record count",
+    "bootstrap_policy": "Recompute matched-budget ranking within each resampled outer fold",
+    "eligible_predictions": "Nonempty automated predictions permitted by the frozen decision policy",
+    "infeasible_coverage_policy": "Report unavailable result; do not count empty automated predictions as valid coverage",
+    "specificity_reported": true,
+    "correct_child_recall_reported": true,
+    "review_rate_reported": true,
+    "overall_decision_cost_reported": true,
+    "aurc_comparison_policy": "Use a common feasible coverage range and prespecified aggregation; report the range",
+    "calibration_threshold_evaluation": "Freeze thresholds using reserved calibration; evaluate achieved coverage on test separately",
+    "backoff_action_specific_risk": "Must be separately defined; exact-set error probability is not an estimate of back-off loss",
+    "formal_risk_guarantee": false
+  },
+  "calibration_policy": {
+    "calibration_population": "Reserved calibration groups from Script 05",
+    "base_model_fitting_allowed": false,
+    "underlying_error_estimator_fitting_allowed": false,
+    "candidate_probability_calibration": [
+      "Uncalibrated reference",
+      "Prespecified sigmoid recalibration"
+    ],
+    "calibration_metrics": [
+      "Brier score",
+      "Binary log loss",
+      "Reliability diagram",
+      "Calibration intercept",
+      "Calibration slope"
+    ],
+    "reliability_diagram_bins": 5,
+    "binning_policy": "Fixed equal-width probability bins; report bin support and empty bins",
+    "small_calibration_population_policy": "Prefer low-complexity calibration mappings",
+    "single_class_calibration_policy": "Report infeasible recalibration and retain the prespecified uncalibrated reference",
+    "threshold_selection_data": "Reserved calibration only",
+    "threshold_selection_and_recalibration": "Using the same calibration data may overfit threshold selection; calibration performance must not be presented as independent evidence",
+    "risk_targets": [
+      0.05,
+      0.1,
+      0.15,
+      0.2
+    ],
+    "risk_targets_are_guarantees": false,
+    "calibration_mapping_finalized": false,
+    "formal_risk_control_established": false
+  },
+  "sensitivity_analyses": 12,
+  "empirical_classification_errors_available": false,
+  "empirical_effect_sizes_estimated": false,
+  "statistical_significance_established": false,
+  "formal_statistical_power_established": false,
+  "formal_risk_guarantee_established": false,
+  "binary_polarities_approved": false,
+  "experimental_hypotheses_finalized": false,
+  "selective_action_algorithm_finalized": false,
+  "experimental_protocol_finalized": false,
+  "dataset_frozen": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "records_removed": 0,
+  "labels_modified": 0,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/scripts/dshc_statistical_inference.py",
+      "sha256": "134545e84bccb948b73afeb9efcbee89fbd4d255a6fc87326ace29a3134295ae"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_test_component_profiles.csv",
+      "sha256": "ba22a7e1780529e46b63f8e4852ba44c0d545cef063587989ada9ffc1170d54e"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_statistical_population_summary.csv",
+      "sha256": "ac08edb69d32d7d61aab52b854483c8115e4548c08dbf117b6600f17d9328a4e"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_statistical_estimand_register.csv",
+      "sha256": "afe1e6c4a4c6ce0f6cfc4f357fd761ef509aaee30352bbd364cd830be390b8c6"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_association_model_register.csv",
+      "sha256": "c8f12a91c6b5e03cc09ff7274019c0b1049e6d6457713942e5b1d98ca13ecb29"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_statistical_validation_tests.csv",
+      "sha256": "5384c7e65784d91e8e25d4198dfc497a9cde479d816ea2aa9884e112519e0314"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_bootstrap_design_profiles.csv",
+      "sha256": "1f9cbf0e5104ae3084d582467c84faddd8180144f22cb0076da866c179cfeab3"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_defect_exposure_support.csv",
+      "sha256": "0a924e3de74d9553675084e0574e4863e241629a6f6f306ea0e6e9448e0d71a2"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv",
+      "sha256": "99e26d180b68253714a1a8abb4bdf0aeb1e1d86b4773d27ee23f837752d80208"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/09_statistical_limitation_register.csv",
+      "sha256": "ad266f5780217db715ad54001aae4d9c0a96e5ad47f76bd4d079cab5f485c46e"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/09_bootstrap_inference_policy.json",
+      "sha256": "7f9de6db4f2f038ac83ae44c517ef7f42c6e21ef01e9b76777e4b6f774f34fa3"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/09_association_analysis_policy.json",
+      "sha256": "9416bb1591c7b1cd7e5d73b6141ce8cf168e97d6b672b85723b79f44c05cf2eb"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/09_multiple_comparison_policy.json",
+      "sha256": "85086340a7c068a6c1f35a0eb20356fd9bdb890c00b278694bbf3d835685ff72"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/09_selective_inference_policy.json",
+      "sha256": "0cc79dbab6a6942829aaf7a3ffe0e01b92b17988d6775c96b7bbb426ed53d9ab"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/09_calibration_evaluation_policy.json",
+      "sha256": "fe4d5a9a30fd258252f2a9d6622332f60080febed92c67ed4af9b025e80bd627"
+    },
+    {
+      "path": "documentation/experimental_protocol/09_statistical_evaluation_protocol.md",
+      "sha256": "100254a10b9e504e031f3481a471a63834443f4b0a6a88d8137ec089b5a292f6"
+    }
+  ]
+}

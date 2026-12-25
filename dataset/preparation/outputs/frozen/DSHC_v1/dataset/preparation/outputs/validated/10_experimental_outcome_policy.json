@@ -1,0 +1,28 @@
+{
+  "primary_hypothesis_family": [
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "primary_family_size": 3,
+  "adjusted_confidence_level": 0.9833333333333333,
+  "positive_direction_evidence": "Multiplicity-adjusted interval entirely above zero",
+  "practical_point_estimate": "Point estimate reaches prespecified minimum practical effect",
+  "strong_practical_effect_evidence": "Adjusted lower interval bound reaches minimum practical effect",
+  "primary_selective_success_requires": [
+    "Feasible 80% matched coverage in every outer fold",
+    "Positive hierarchical risk reduction",
+    "Risk reduction reaches practical target",
+    "Multiplicity-adjusted risk interval above zero",
+    "Specificity point-estimate loss no greater than 0.05",
+    "Correct child recall point-estimate loss no greater than 0.02"
+  ],
+  "specificity_and_recall_inference": "Report paired uncertainty intervals separately; passing point-estimate tolerances does not establish formal statistical noninferiority",
+  "null_results": "Report transparently; do not replace primary comparisons with favorable exploratory results",
+  "inconclusive_results": "Distinguish lack of evidence from evidence that the effect is practically negligible",
+  "negative_results": "Retain as valid empirical findings",
+  "architecture_revision_policy": "Document any post-evaluation changes as exploratory; independent validation is required for renewed confirmatory claims",
+  "joint_learning_policy": "Optional extension after independent-learning pipeline validation",
+  "external_validation_required_for_cross_corpus_claims": true,
+  "publication_requires_positive_results": false
+}

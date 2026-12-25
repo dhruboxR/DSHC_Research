@@ -1,0 +1,24 @@
+{
+  "name": "Omission-aware hierarchical decision loss",
+  "status": "PROVISIONAL_CUSTOM_METRIC",
+  "exact_child_match_cost": 0.0,
+  "correct_parent_backoff_cost": 0.5,
+  "unmatched_gold_child_cost": 1.0,
+  "unmatched_prediction_cost": 1.0,
+  "matching_policy": "Match exact child labels first, then assign each nonredundant parent prediction to at most one unmatched gold child under that parent.",
+  "normalization": "Number of gold children plus nonredundant predicted labels minus matched pairs.",
+  "redundant_ancestor_policy": "Remove parent predictions when a predicted child already belongs to that parent.",
+  "empty_prediction_loss": 1.0,
+  "root_prediction_allowed": false,
+  "loss_range": [
+    0.0,
+    1.0
+  ],
+  "backoff_cost_sensitivity": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "formal_metric_properties_established": false,
+  "standard_hierarchical_f1_reported_separately": true
+}

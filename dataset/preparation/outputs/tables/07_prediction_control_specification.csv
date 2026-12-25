@@ -1,0 +1,11 @@
+feature,level,definition,source,role
+parent_predicted_cardinality,parent,Number of predicted positive labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+parent_empty_prediction,parent,Indicator that no positive label was predicted,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+parent_minimum_predicted_label_frequency,parent,Minimum training prevalence of predicted labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+parent_mean_predicted_label_frequency,parent,Mean training prevalence of predicted labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+parent_maximum_predicted_label_frequency,parent,Maximum training prevalence of predicted labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+child_predicted_cardinality,child,Number of predicted positive labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+child_empty_prediction,child,Indicator that no positive label was predicted,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+child_minimum_predicted_label_frequency,child,Minimum training prevalence of predicted labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+child_mean_predicted_label_frequency,child,Mean training prevalence of predicted labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL
+child_maximum_predicted_label_frequency,child,Maximum training prevalence of predicted labels,Current model predictions and training-only label frequencies,CLASSIFICATION_CONTROL

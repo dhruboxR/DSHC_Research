@@ -1,0 +1,31 @@
+{
+  "calibration_population": "Reserved calibration groups from Script 05",
+  "base_model_fitting_allowed": false,
+  "underlying_error_estimator_fitting_allowed": false,
+  "candidate_probability_calibration": [
+    "Uncalibrated reference",
+    "Prespecified sigmoid recalibration"
+  ],
+  "calibration_metrics": [
+    "Brier score",
+    "Binary log loss",
+    "Reliability diagram",
+    "Calibration intercept",
+    "Calibration slope"
+  ],
+  "reliability_diagram_bins": 5,
+  "binning_policy": "Fixed equal-width probability bins; report bin support and empty bins",
+  "small_calibration_population_policy": "Prefer low-complexity calibration mappings",
+  "single_class_calibration_policy": "Report infeasible recalibration and retain the prespecified uncalibrated reference",
+  "threshold_selection_data": "Reserved calibration only",
+  "threshold_selection_and_recalibration": "Using the same calibration data may overfit threshold selection; calibration performance must not be presented as independent evidence",
+  "risk_targets": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "risk_targets_are_guarantees": false,
+  "calibration_mapping_finalized": false,
+  "formal_risk_control_established": false
+}

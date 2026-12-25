@@ -1,0 +1,144 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | CORRECTIVE VALIDATION
+11A | STATISTICAL AND SELECTIVE INTEGRATION CORRECTION
+================================================================================
+Execution time: 2026-12-12T03:16:39.199046
+
+1. INHERITED SNAPSHOT VERIFICATION
+--------------------------------------------------------------------------------
+Verified snapshot artifacts: 373
+Snapshot integrity: PASS
+Script 11 exported artifact integrity: PASS
+
+2. REPRODUCE ORIGINAL INTEGRATION ISSUES
+--------------------------------------------------------------------------------
+FB01 reproduced                                               : PASS
+FB02 reproduced                                               : PASS
+
+3. CORRECT STATISTICAL MISSING-VALUE CONTRACT
+--------------------------------------------------------------------------------
+Created: dshc_statistical_inference_v2.py
+
+4. CORRECT FINE-ACTION ELIGIBILITY
+--------------------------------------------------------------------------------
+Created: dshc_selective_policy_v2.py
+
+5. STATISTICAL CORRECTION TESTS
+--------------------------------------------------------------------------------
+Ineligible NaN values accepted                                : PASS
+Correct risk with ineligible NaN values                       : PASS
+Ineligible records remain in coverage denominator             : PASS
+Eligible NaN loss rejected                                    : PASS
+Eligible NaN score rejected                                   : PASS
+Infinite ineligible score rejected                            : PASS
+Invalid eligibility indicator rejected                        : PASS
+Infeasible coverage remains explicitly undefined              : PASS
+All-ineligible population handled correctly                   : PASS
+Original fully eligible behavior preserved                    : PASS
+
+6. PAIRED BOOTSTRAP INTEGRATION TESTS
+--------------------------------------------------------------------------------
+Paired bootstrap accepts ineligible NaN values                : PASS
+Paired bootstrap point estimate correct                       : PASS
+Paired bootstrap interval correct                             : PASS
+Bootstrap repeated identifiers handled                        : PASS
+Infeasible bootstrap comparison remains undefined             : PASS
+
+7. SELECTIVE ACTION CORRECTION TESTS
+--------------------------------------------------------------------------------
+Parent-only prediction cannot be FINE                         : PASS
+Parent-only prediction remains available                      : PASS
+Parent-only prediction selects PARENT action                  : PASS
+Fine-only policy defers parent-only prediction                : PASS
+Child-only prediction supports FINE action                    : PASS
+Child-only prediction supports parent back-off                : PASS
+Fine action retains nonredundant additional parents           : PASS
+Multiple child branches preserved                             : PASS
+Multiple parent branches preserved                            : PASS
+Empty classifier prediction has no automated action           : PASS
+Unavailable FINE action has undefined loss                    : PASS
+Available PARENT action retains valid loss                    : PASS
+Unknown parent labels rejected                                : PASS
+Unknown child labels rejected                                 : PASS
+
+8. COMPLETE INTEGRATION VALIDATION
+--------------------------------------------------------------------------------
+Integrated policy achieves feasible coverage                  : PASS
+Integrated policy retains exactly three requirements          : PASS
+Integrated statistical risk is correct                        : PASS
+Integrated policy preserves mandatory deferral                : PASS
+Selective and statistical risk calculations agree             : PASS
+
+Synthetic integration results:
+requirementID action  eligible  risk_score  observed_loss emitted_labels  retained
+            1   FINE      True         0.1            0.0          C.CEX      True
+            2 PARENT      True         0.4            0.5              C      True
+            3 REVIEW     False         NaN            NaN                    False
+            4   FINE      True         0.2            0.0         FL.ADA      True
+
+9. PROTOCOL AMENDMENTS
+--------------------------------------------------------------------------------
+
+10. HISTORICAL ARTIFACT PRESERVATION
+--------------------------------------------------------------------------------
+Original candidate snapshot preserved                         : PASS
+Original final readiness artifacts preserved                  : PASS
+
+11. UPDATED BLOCKER REGISTER
+--------------------------------------------------------------------------------
+blocker_id                                        issue    corrective_status
+      FB01 Selective/statistical missing-value contract TECHNICALLY_RESOLVED
+      FB02 Fine-action naming and eligibility semantics TECHNICALLY_RESOLVED
+      FB03                   Binary annotation polarity                 OPEN
+      FB04               Annotation-version suitability                 OPEN
+      FB05           Final scientific protocol approval                 OPEN
+Three unresolved approval blockers retained                   : PASS
+
+12. SAVE CORRECTIVE VALIDATION ARTIFACTS
+--------------------------------------------------------------------------------
+
+================================================================================
+11A | FINAL CORRECTIVE INTEGRATION SUMMARY
+================================================================================
+Historical snapshot artifacts : 373
+Validation tests              : 39
+Passed tests                  : 39
+Failed tests                  : 0
+
+BLOCKER STATUS
+FB01 | Missing-value contract : TECHNICALLY_RESOLVED
+FB02 | Fine-action eligibility: TECHNICALLY_RESOLVED
+FB03 | Annotation polarity    : OPEN
+FB04 | Annotation versions    : OPEN
+FB05 | Scientific approval    : OPEN
+
+RESEARCH STATUS
+Original artifact preservation : PASS
+Corrected statistical module    : VALIDATED
+Corrected selective module      : VALIDATED
+Integration correction          : COMPLETED
+Remaining blockers              : 3
+Final annotation approval       : PENDING
+Final dataset freeze            : PENDING
+Final protocol approval         : PENDING
+Modeling approval               : PENDING
+Model training                  : NO
+Source records removed          : 0
+Labels modified                 : 0
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/scripts/dshc_statistical_inference_v2.py
+dataset/preparation/scripts/dshc_selective_policy_v2.py
+dataset/preparation/outputs/validated/11A_integration_protocol_amendments.json
+dataset/preparation/outputs/tables/11A_corrective_validation_tests.csv
+dataset/preparation/outputs/tables/11A_synthetic_integration_results.csv
+dataset/preparation/outputs/tables/11A_updated_blocker_register.csv
+documentation/experimental_protocol/11A_corrective_integration_amendment.md
+dataset/preparation/outputs/validated/11A_corrective_integration_manifest.json
+dataset/preparation/outputs/reports/11A_corrective_integration_validation_report.txt
+
+================================================================================
+11A | CORRECTIVE INTEGRATION VALIDATION COMPLETED
+================================================================================

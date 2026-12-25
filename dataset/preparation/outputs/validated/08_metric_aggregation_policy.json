@@ -1,0 +1,19 @@
+{
+  "outer_fold_results": true,
+  "pooled_out_of_fold_test_results": true,
+  "pooled_test_records": 1726,
+  "each_record_one_outer_test_prediction": true,
+  "aggregate_by_project": true,
+  "aggregate_by_leakage_component": true,
+  "record_weighted_results": true,
+  "component_weighted_sensitivity": true,
+  "fold_macro_average": "Secondary descriptive summary.",
+  "macro_f1_fixed_taxonomy_zero_division": 0,
+  "unsupported_labels_reported": true,
+  "observed_label_macro_f1": "Secondary descriptive metric using positive evaluation support; not model selection.",
+  "training_supported_label_metrics": "Diagnostic only; cannot replace full-taxonomy results.",
+  "undefined_binary_ranking_metrics": "Report NaN when either binary class is absent.",
+  "single_class_metrics_silently_replaced": false,
+  "primary_statistical_inference": "Define paired cluster-aware inference in Script 09.",
+  "independent_record_assumption": false
+}

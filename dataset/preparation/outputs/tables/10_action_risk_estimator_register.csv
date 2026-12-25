@@ -1,0 +1,5 @@
+estimator_id,action,feature_set,feature_count,target,method
+AR01,FINE,E03,155,fine_hierarchical_loss,CONTROL
+AR02,PARENT,E03,155,parent_hierarchical_loss,CONTROL
+AR03,FINE,E04,156,fine_hierarchical_loss,DEFECT_INFORMED
+AR04,PARENT,E04,156,parent_hierarchical_loss,DEFECT_INFORMED

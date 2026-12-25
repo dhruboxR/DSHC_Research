@@ -1,0 +1,15 @@
+id,component,required_before,status
+IR01,Environment and hardware validation,Transformer training,PENDING
+IR02,Checkpoint revision verification,Transformer training,PENDING
+IR03,Traditional classification baseline,Empirical classification evaluation,PENDING
+IR04,Actual cross-fitted predictions,Error-estimator fitting,PENDING
+IR05,Operational uncertainty feature computation,Error-estimator fitting,PENDING
+IR06,Adjusted association regression,RQ1 statistical evaluation,PENDING
+IR07,Error-estimator fitting,RQ2 evaluation,PENDING
+IR08,Action-risk regression fitting,RQ3 evaluation,PENDING
+IR09,Common-range selective AURC,Selective AURC reporting,PENDING
+IR10,Nonlinear equal-component weighting,Component-weighted sensitivity,PENDING
+IR11,Probability recalibration,Calibrated probability evaluation,PENDING
+IR12,Complete transformer resource budget,Full transformer experiment,PENDING
+IR13,Near-duplicate semantic review,Claims of semantic equivalence,PENDING
+IR14,Cross-fitted versus refitted score shift,Error-estimation interpretation,PENDING

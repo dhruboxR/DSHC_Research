@@ -1,0 +1,18 @@
+{
+  "B03": {
+    "parent_decision": "Threshold parent probabilities independently",
+    "child_decision": "Threshold child probabilities independently",
+    "consistency_enforced": false
+  },
+  "B04": {
+    "prediction_source": "B03",
+    "parent_decision": "Union of thresholded parent predictions and ancestors of thresholded child predictions",
+    "child_decision": "Reuse B03 thresholded child predictions",
+    "consistency_enforced": true,
+    "gold_parent_labels_used": false,
+    "retraining_required": false
+  },
+  "probability_policy": "Parent closure changes label decisions only; do not claim probability calibration or probability consistency after closure",
+  "root_prediction_allowed": false,
+  "selective_backoff": "Define separate omission-aware hierarchical decision policy in Script 08"
+}

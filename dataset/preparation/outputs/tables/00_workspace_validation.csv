@@ -1,0 +1,10 @@
+directory,status
+dataset/preparation/scripts,PASS
+dataset/preparation/outputs/reports,PASS
+dataset/preparation/outputs/tables,PASS
+dataset/preparation/outputs/figures,PASS
+dataset/preparation/outputs/validated,PASS
+dataset/preparation/outputs/splits,PASS
+documentation/experimental_protocol,PASS
+dataset/raw,PASS
+replication,PASS

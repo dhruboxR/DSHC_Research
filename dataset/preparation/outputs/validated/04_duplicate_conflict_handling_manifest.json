@@ -1,0 +1,183 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "04",
+  "created_at": "2026-12-12T02:47:25.106759",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "primary_records": 1726,
+  "primary_projects": 82,
+  "normalized_duplicate_groups": 87,
+  "normalized_duplicate_records": 174,
+  "global_annotation_conflict_groups": 47,
+  "near_duplicate_similarity_threshold": 0.85,
+  "cross_project_near_duplicate_candidates": 20,
+  "phase2_component_count": 78,
+  "combined_component_count": 78,
+  "reference_group_constraints_included": true,
+  "leakage_group_validation": {
+    "project_group_violations": 0,
+    "normalized_duplicate_violations": 0,
+    "near_duplicate_candidate_violations": 0,
+    "reference_group_violations": 0
+  },
+  "population_support": [
+    {
+      "population": "full_corpus",
+      "records": 3650,
+      "projects": 88,
+      "components": 78,
+      "largest_component_records": 241,
+      "largest_component_pct": 6.602739726027397,
+      "effective_components_by_size": 32.726178486329815
+    },
+    {
+      "population": "primary",
+      "records": 1726,
+      "projects": 82,
+      "components": 75,
+      "largest_component_records": 117,
+      "largest_component_pct": 6.778679026651218,
+      "effective_components_by_size": 30.285627147591647
+    },
+    {
+      "population": "alternative_defect",
+      "records": 3281,
+      "projects": 85,
+      "components": 77,
+      "largest_component_records": 203,
+      "largest_component_pct": 6.187138067662298,
+      "effective_components_by_size": 32.411597161378126
+    },
+    {
+      "population": "pilot_inclusive",
+      "records": 1861,
+      "projects": 85,
+      "components": 76,
+      "largest_component_records": 154,
+      "largest_component_pct": 8.275120902740463,
+      "effective_components_by_size": 29.06714282117349
+    }
+  ],
+  "primary_policy": "Retain all released primary candidate records",
+  "conflict_handling_policy": [
+    {
+      "component": "Primary population",
+      "decision": "RETAIN_ALL_RELEASED_RECORDS",
+      "rationale": "Preserve released annotations and avoid unjustified deletion of rare categories."
+    },
+    {
+      "component": "Normalized duplicates",
+      "decision": "KEEP_IN_SAME_LEAKAGE_COMPONENT",
+      "rationale": "Prevent identical normalized text from crossing experimental partitions."
+    },
+    {
+      "component": "Near duplicates",
+      "decision": "CONSERVATIVE_GROUPING",
+      "rationale": "Control detected lexical overlap without assuming semantic equivalence."
+    },
+    {
+      "component": "Conflicting annotations",
+      "decision": "PRESERVE_RELEASED_VALUES",
+      "rationale": "Different project contexts may justify different annotations."
+    },
+    {
+      "component": "Classification conflicts",
+      "decision": "TASK_SPECIFIC_SENSITIVITY",
+      "rationale": "Evaluate sensitivity to conflicting parent and child annotations."
+    },
+    {
+      "component": "Defect conflicts",
+      "decision": "VARIABLE_SPECIFIC_SENSITIVITY",
+      "rationale": "Distinguish disagreements in each specification defect annotation."
+    },
+    {
+      "component": "Duplicate removal",
+      "decision": "SENSITIVITY_ONLY",
+      "rationale": "Compare results on reduced populations without changing primary annotations."
+    },
+    {
+      "component": "Auxiliary defect training",
+      "decision": "SHARED_LEAKAGE_GROUP_BOUNDARIES",
+      "rationale": "Prevent auxiliary training on records related to held-out projects."
+    },
+    {
+      "component": "Audit metadata",
+      "decision": "NOT_OPERATIONAL_INPUT",
+      "rationale": "Gold-derived conflict flags and leakage groups must not become predictive features."
+    }
+  ],
+  "near_duplicate_semantic_equivalence_verified": false,
+  "duplicate_handling_policy_finalized": false,
+  "leakage_group_candidates_constructed": true,
+  "partitions_finalized": false,
+  "binary_polarities_approved": false,
+  "source_records_removed": 0,
+  "primary_records_removed": 0,
+  "labels_modified": 0,
+  "rare_labels_removed": 0,
+  "dataset_frozen": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/outputs/tables/04_task_specific_conflict_events.csv",
+      "sha256": "242c3a3ee2e2504ddc8eaa4bc35f456cbc8809d38878e13f45a8ff2dc908c6d8"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_duplicate_group_profiles.csv",
+      "sha256": "610f898a1f2f2b12664d8c6b2a8ab637f35b1c9db9011633f2ea375142750d6a"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_population_conflict_summary.csv",
+      "sha256": "e260a6dcb35632282731467d43b16fedd3ca549423d7529b362f73f4b0717a52"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_requirement_duplicate_conflict_flags.csv",
+      "sha256": "427dd36a7aebd41a4c9fe6d8a71c010a49d3c32e1f1edbfeacc955813865f165"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_near_duplicate_review_candidates.csv",
+      "sha256": "5ae78f536f5f5166e4a0955408d37fffb1094459f2c69fd7ac58acbbd9cb5ea8"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_leakage_connection_evidence.csv",
+      "sha256": "0864e402a07b73ec5955bf0cbe8a7d237de8b77289c10478660f0c837602774d"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_leakage_component_profiles.csv",
+      "sha256": "a2ce96a18475dbd661dffb376b3601ba4ba88661ea43779d481313a35a1a8e45"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_leakage_population_summary.csv",
+      "sha256": "dad984eac9a39943439d684fa4e5a1ed297c9ef0979730102aea1594dbea237b"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_duplicate_sensitivity_summary.csv",
+      "sha256": "7f3f99dc835f5798dfb9ca2e8dc24d4abe4eff2644fd0f2615832b716dc73bba"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_duplicate_sensitivity_label_support.csv",
+      "sha256": "f9e29bed097405ff8799a6473ed7d57e739d94ef58572fdab0cb737bb4ebce84"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_duplicate_handling_policy.csv",
+      "sha256": "e77864df0c67d24ecd959111e8326462803b7d9166e3a8b3fcb421427d16b659"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/04_project_leakage_groups.csv",
+      "sha256": "bb0445fd756f1869078479697389c0a6cd45e02e1252eb55ecd794025ad3f2e0"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/04_requirement_leakage_groups.csv",
+      "sha256": "a0a1d376bcc27bb71a91d4885eae0997e2e6f02e3dfe000f861e0214a4d2390d"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/04_duplicate_sensitivity_membership.csv",
+      "sha256": "5a8c14be440d665c0a8422021585bf117af15c2db35653da692b404403b1d99f"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/04_primary_population_retained.csv",
+      "sha256": "8454f5a1b70a4d057f130f54593bc459c1aef88dcde97fbae1d5ff7511601c5e"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+02 | RESEARCH POPULATION CONSTRUCTION
+================================================================================
+Execution time: 2026-12-12T02:42:33.388905
+
+1. SOURCE INTEGRITY VERIFICATION
+--------------------------------------------------------------------------------
+Records : 3650
+Projects: 88
+Inherited artifact integrity: PASS
+Dataset checksum: PASS
+
+2. POPULATION ELIGIBILITY
+--------------------------------------------------------------------------------
+
+3. RESEARCH POPULATION CONSTRUCTION
+--------------------------------------------------------------------------------
+all_entries                            | N=3650 | Projects=88
+all_software_requirements              | N=3479 | Projects=88
+quality_assessed                       | N=3479 | Projects=88
+quality_assessed_nonpilot              | N=3281 | Projects=85
+quality_bearing                        | N=1868 | Projects=85
+quality_bearing_nonpilot               | N=1732 | Projects=82
+product_quality                        | N=1861 | Projects=85
+product_quality_nonpilot               | N=1726 | Projects=82
+product_quality_pilot                  | N= 135 | Projects= 4
+quality_in_use_only                    | N=   7 | Projects= 4
+non_requirement_entries                | N= 171 | Projects=35
+
+4. PRIMARY POPULATION EXCLUSION ACCOUNTING
+--------------------------------------------------------------------------------
+                     status  records  projects  source_dataset_pct
+                   INCLUDED     1726        82             47.2877
+            NON_REQUIREMENT      171        35              4.6849
+NO_PRODUCT_QUALITY_PROPERTY     1549        76             42.4384
+               PILOT_RECORD      198         4              5.4247
+        QUALITY_IN_USE_ONLY        6         3              0.1644
+
+Included in primary candidate: 1726
+Outside primary candidate: 1924
+Records deleted from source dataset: 0
+
+5. ANNOTATION PROVENANCE INTEGRATION
+--------------------------------------------------------------------------------
+Matched provenance records: 3650
+Historical text differences: 385
+Provenance fields are audit metadata, not operational prediction features.
+
+6. DUPLICATE AND CONFLICT FLAGS
+--------------------------------------------------------------------------------
+Normalized duplicate groups: 87
+Duplicate-affected source records: 174
+Duplicate groups with substantive conflicts: 47
+Primary candidate duplicate records: 86
+Primary candidate conflict-affected records: 50
+Duplicate removal: NOT PERFORMED
+Conflict resolution: PENDING
+
+7. ANNOTATION SENSITIVITY POPULATIONS
+--------------------------------------------------------------------------------
+
+Variable: isConforming
+  all_candidate                      | N=1726 | Projects=82
+  unchanged_text                     | N=1501 | Projects=81
+  consensus_preserved                | N=1685 | Projects=82
+  unchanged_consensus_preserved      | N=1468 | Projects=81
+  consensus_revised                  | N=  28 | Projects=16
+
+Variable: isAtomic
+  all_candidate                      | N=1726 | Projects=82
+  unchanged_text                     | N=1501 | Projects=81
+  consensus_preserved                | N=1179 | Projects=80
+  unchanged_consensus_preserved      | N=1043 | Projects=80
+  consensus_revised                  | N= 525 | Projects=71
+
+Variable: isAmbiguous
+  all_candidate                      | N=1726 | Projects=82
+  unchanged_text                     | N=1501 | Projects=81
+  consensus_preserved                | N=1136 | Projects=79
+  unchanged_consensus_preserved      | N= 979 | Projects=77
+  consensus_revised                  | N=  25 | Projects=18
+
+Sensitivity membership reconciliation: PASS
+Consensus-preserved subsets are sensitivity populations, not independently verified ground truth.
+
+8. ADDITIONAL SENSITIVITY FLAGS
+--------------------------------------------------------------------------------
+no_detected_normalized_duplicate              | N=1640 | Projects=82
+no_detected_duplicate_annotation_conflict     | N=1676 | Projects=82
+single_child_label                            | N=1541 | Projects=81
+multiple_child_labels                         | N= 185 | Projects=53
+all_three_original_consensus_preserved        | N= 753 | Projects=74
+
+9. LABEL SUPPORT RECONCILIATION
+--------------------------------------------------------------------------------
+Active parent labels: 9
+Active child labels : 39
+Child labels below 30 records: 25
+Single-project child labels: 2
+Rare labels removed: 0
+
+10. FIELD AVAILABILITY POLICY
+--------------------------------------------------------------------------------
+role
+AUDIT_METADATA                 7
+GOLD_CLASSIFICATION_TARGET     2
+GOLD_OR_SOURCE_METADATA        4
+GROUPING_METADATA              1
+HISTORICAL_ANNOTATION_AUDIT    9
+IDENTIFIER                     1
+POPULATION_ELIGIBILITY         1
+RAW_DEFECT_ANNOTATION          3
+RAW_MODEL_INPUT                1
+TEXT_DERIVED_CONTROL           2
+
+11. EXPORT CANDIDATE RESEARCH DATA
+--------------------------------------------------------------------------------
+
+12. EXPORT ROUND-TRIP VALIDATION
+--------------------------------------------------------------------------------
+PASS | 02_primary_population_candidate.csv | Records=1726
+PASS | 02_defect_population_candidate.csv | Records=3281
+PASS | 02_pilot_inclusive_population_candidate.csv | Records=1861
+Separated text and annotation reconstruction: PASS
+Original validated source unchanged: PASS
+
+================================================================================
+02 | FINAL RESEARCH POPULATION SUMMARY
+================================================================================
+               population  records  projects  active_parent_labels  active_child_labels  multilabel_child_records
+              all_entries     3650        88                    10                   39                       195
+all_software_requirements     3479        88                    10                   39                       195
+         quality_assessed     3479        88                    10                   39                       195
+quality_assessed_nonpilot     3281        85                    10                   39                       185
+          quality_bearing     1868        85                    10                   39                       195
+ quality_bearing_nonpilot     1732        82                    10                   39                       185
+          product_quality     1861        85                     9                   39                       195
+ product_quality_nonpilot     1726        82                     9                   39                       185
+    product_quality_pilot      135         4                     7                   21                        10
+      quality_in_use_only        7         4                     1                    0                         0
+  non_requirement_entries      171        35                     0                    0                         0
+
+PRIMARY CANDIDATE PROFILE
+Records                  : 1726
+Projects                 : 82
+Parent labels            : 9
+Child labels             : 39
+Multilabel child records : 185
+Duplicate-affected rows  : 86
+Conflict-affected rows   : 50
+
+RESEARCH STATUS
+Population construction       : COMPLETED
+Final population approval     : PENDING
+Raw annotation preservation   : PASS
+Binary polarity approval      : PENDING
+Annotation version policy     : PROPOSED
+Hierarchy target encoding     : PENDING
+Duplicate handling            : PENDING
+Partition freeze              : PENDING
+Dataset freeze                : PENDING
+Source records removed        : 0
+Labels modified               : 0
+Model training                : NO
+Modeling approval             : PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/validated/02_primary_population_candidate.csv
+dataset/preparation/outputs/validated/02_defect_population_candidate.csv
+dataset/preparation/outputs/validated/02_pilot_inclusive_population_candidate.csv
+dataset/preparation/outputs/validated/02_primary_candidate_text_inputs.csv
+dataset/preparation/outputs/validated/02_primary_candidate_raw_annotations.csv
+dataset/preparation/outputs/tables/02_population_summary.csv
+dataset/preparation/outputs/tables/02_population_membership.csv
+dataset/preparation/outputs/tables/02_population_exclusion_accounting.csv
+dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv
+dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv
+dataset/preparation/outputs/tables/02_additional_sensitivity_summary.csv
+dataset/preparation/outputs/tables/02_population_label_support.csv
+dataset/preparation/outputs/tables/02_field_availability_policy.csv
+dataset/preparation/outputs/tables/02_requirement_audit_metadata.csv
+dataset/preparation/outputs/tables/02_export_validation.csv
+dataset/preparation/outputs/validated/02_research_population_manifest.json
+dataset/preparation/outputs/reports/02_research_population_construction_report.txt
+
+================================================================================
+02 | RESEARCH POPULATION CONSTRUCTION COMPLETED
+================================================================================

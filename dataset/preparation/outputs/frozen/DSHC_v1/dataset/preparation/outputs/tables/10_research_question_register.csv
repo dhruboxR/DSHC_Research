@@ -1,0 +1,5 @@
+rq,question,role
+RQ1,How are specification quality defects associated with hierarchical requirements classification errors across unseen projects?,PRIMARY
+RQ2,Do predicted specification defect signals improve classification error detection beyond conventional uncertainty measures?,PRIMARY
+RQ3,Can defect-informed selective hierarchical prediction reduce classification risk while preserving coverage and specificity?,PRIMARY_CONDITIONAL
+RQ4,Does joint learning of requirement classification and quality assessment improve performance compared with independent learning?,EXPLORATORY

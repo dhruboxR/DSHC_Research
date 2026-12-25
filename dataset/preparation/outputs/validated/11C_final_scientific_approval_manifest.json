@@ -1,0 +1,82 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "11C",
+  "created_at": "2026-12-12T03:25:04.097313",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "verified_inherited_artifacts": 408,
+  "validation_checks": 91,
+  "all_validation_checks_passed": true,
+  "primary_records": 1726,
+  "primary_projects": 82,
+  "primary_leakage_components": 75,
+  "planned_scripts_completed": 12,
+  "corrective_scripts_executed": 3,
+  "annotation_polarity_evidence_verified": true,
+  "binary_polarities_approved": true,
+  "annotation_version_policy_finalized": true,
+  "codebook_release_identity_established": false,
+  "scientific_protocol_approved": true,
+  "experimental_protocol_finalized": true,
+  "researcher_explicit_approval": true,
+  "dataset_frozen": true,
+  "frozen_release": "dataset/preparation/outputs/frozen/DSHC_v1",
+  "frozen_artifact_count": 422,
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "baseline_implementation_authorized": true,
+  "development_only_baseline_validation_authorized": true,
+  "modeling_approved": false,
+  "outer_test_execution_authorized": false,
+  "full_transformer_budget_authorized": false,
+  "empirical_model_evaluation_authorized": false,
+  "model_training_performed": false,
+  "actual_oof_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "formal_statistical_power_established": false,
+  "formal_risk_guarantees_established": false,
+  "source_records_removed": 0,
+  "labels_modified": 0,
+  "remaining_implementation_requirements": 14,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/outputs/tables/11C_accepted_annotation_evidence.csv",
+      "sha256": "a585b502f8473b20c2f04fbfb2485dee9920a8a1ad7b634d92ab44286743b892"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11C_annotation_polarity_decisions.csv",
+      "sha256": "3d31e601cb9f816980e73f9d7fcdda6e5f24bc3001a2262e19223f045e7d2f8e"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11C_final_blocker_register.csv",
+      "sha256": "a8bf5dcdda330fdf6cd5ca487dab877d4ca2442bd55871d09fab23a3ebb3d1d4"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11C_final_validation_checks.csv",
+      "sha256": "1fc7f0fdf0f47645876701711540de71a03479c68eda09cff4cd06fa174d83d7"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11C_remaining_implementation_requirements.csv",
+      "sha256": "a1dcf07484f79c1172bc990c1684bb7f9d9beee140948030eb68738fc54d70a0"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11C_scientific_approval_matrix.csv",
+      "sha256": "a3e17b13067dac45cf8163c1a35361645637e4c06c5f7a5062a7daf07a179a47"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11C_target_encoding_reconciliation.csv",
+      "sha256": "4cf0420cf7b25777deed6b4050cf3455a61d1912c28332510a042da7d9e68291"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/11C_annotation_version_policy.json",
+      "sha256": "4a3e8406504f165458ef7080211704e9be479c58a66f88514d3ec8fe2510b877"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/11C_final_experimental_specification.json",
+      "sha256": "5169b36c58c3e36c6c440df8ecf93ab63f24b5fd80d7f85a3ea1073bf5776e1a"
+    },
+    {
+      "path": "documentation/experimental_protocol/11C_final_scientific_protocol.md",
+      "sha256": "3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26"
+    }
+  ]
+}

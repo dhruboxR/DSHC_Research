@@ -1,0 +1,140 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "03",
+  "created_at": "2026-12-12T02:44:42.013187",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "primary_records": 1726,
+  "primary_projects": 82,
+  "classification_target_type": "MULTI_HOT",
+  "parent_dimensions": 9,
+  "child_dimensions": 40,
+  "total_classification_dimensions": 49,
+  "active_primary_child_labels": 39,
+  "zero_support_primary_children": [
+    "SF.SIN"
+  ],
+  "defect_target_definitions": {
+    "non_conformance": {
+      "source": "isConforming",
+      "defect_value": "0",
+      "role": "PRIMARY_CANDIDATE"
+    },
+    "non_singularity": {
+      "source": "isAtomic",
+      "defect_value": "0",
+      "role": "SECONDARY_CONDITIONAL"
+    },
+    "ambiguity_cue_present": {
+      "source": "isAmbiguous",
+      "defect_value": "1",
+      "role": "EXPLORATORY"
+    }
+  },
+  "classification_encoding_validated": true,
+  "defect_encoding_reversible": true,
+  "binary_polarities_approved": false,
+  "annotation_version_policy_finalized": false,
+  "target_encoding_candidates_constructed": true,
+  "target_encoding_finalized": false,
+  "research_population_finalized": false,
+  "duplicates_removed": 0,
+  "labels_modified": 0,
+  "rare_labels_removed": 0,
+  "gold_annotations_operational_inputs": false,
+  "partition_specific_support_verified": false,
+  "partitions_finalized": false,
+  "dataset_frozen": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/outputs/tables/03_parent_child_incidence_matrix.csv",
+      "sha256": "a0f94d5a2dfa91af61f682b210beeca85207caf82113365c38e4a2ead48680d7"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_primary_parent_targets.csv",
+      "sha256": "a24cc80f27dc84ecd2f49232ec09e4aca7aec8c301d006e6ef4b5553c7b1a7c7"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_primary_child_targets.csv",
+      "sha256": "5e1046061d0fadbace4103db91b7a9675fcd4fe91e51b57e26a8a87d7f6da764"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_primary_hierarchical_targets.csv",
+      "sha256": "d602248c180d92167470c1b796f1572dd3ce31e7ea1cbf0d9b405f7189212766"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_pilot_inclusive_parent_targets.csv",
+      "sha256": "226de9dbdce4c21d1087dd05f8d9d0ee57ba2e87346f7d702f52080c20092103"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_pilot_inclusive_child_targets.csv",
+      "sha256": "66e510393a57c8bb14015668e4ba399b5324e931ecf0ee528a3078dcf9b6384c"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_pilot_inclusive_hierarchical_targets.csv",
+      "sha256": "8464a6ba60ed0d3161b2c47ae24f4ba8b03132a50590e41633dd35b7c19814da"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_primary_provisional_defect_targets.csv",
+      "sha256": "d7923ad0286e8483ebc6d4d2687bef51a236ac4a467a1b3647e192646e8f243b"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_alternative_defect_provisional_defect_targets.csv",
+      "sha256": "2bfd119398e5f9ac00f325a8c39f8393e1d0a7532b21b59f6bac80c88cd83f9c"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_pilot_inclusive_provisional_defect_targets.csv",
+      "sha256": "5bb4f546d42dce58927ceabd04b8ec71b9b6a6319ea5f523756024e6177d3c6d"
+    },
+    {
+      "path": "dataset/preparation/outputs/figures/03_hierarchical_taxonomy_incidence.png",
+      "sha256": "4202b16246437faac1ffa427862e96e37aa033734a6c6dc662ba773fa9bb5523"
+    },
+    {
+      "path": "dataset/preparation/outputs/figures/03_primary_parent_target_support.png",
+      "sha256": "24f2b19cc5a47e7c99a513385451f9c9bed22a5bad4d1c3cc6c5b79e1704832d"
+    },
+    {
+      "path": "dataset/preparation/outputs/figures/03_primary_child_target_support.png",
+      "sha256": "9ac6ebd42d4144802d7413947f74db73d11955485a54a17c1ae66054b9f36885"
+    },
+    {
+      "path": "dataset/preparation/outputs/figures/03_primary_provisional_defect_support.png",
+      "sha256": "ea20f40e6965780893c7fbaa51b3ea27e20a8ddec5501e221e64cf1810340f01"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/03_hierarchy_validation.csv",
+      "sha256": "279f166f3129b2ab38a0b32e9c4d871dd4faf62988f01eb5a6dd4f71dea94a40"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/03_label_index_register.csv",
+      "sha256": "38d9f937235534658913e4ae41b1e9fd7dabe943a427852b6d06467879c8b0d8"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/03_target_encoding_summary.csv",
+      "sha256": "bed3ad5beb86d13674f378776902eee1e622ea04cba611d1ff97da799d49305a"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/03_target_label_support.csv",
+      "sha256": "ca54f67117e45922fe6993bf0462475bf58aa34a570b86bc004d46a1cf94e73d"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/03_provisional_defect_target_summary.csv",
+      "sha256": "34990d9021d84a9915cf3887f9274ccbd4b6dae028f908cef7bd52966bc1fe27"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/03_target_reconstruction_validation.csv",
+      "sha256": "ddae502286ba3052795af79f327861a2f7f30d304e728d4840920ec5ba4d9fcd"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/03_target_availability_policy.csv",
+      "sha256": "82681befd44ab16678ecda2c99b31ddea05e41287680ff08d1a1f1fb39f4eec6"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json",
+      "sha256": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd"
+    }
+  ]
+}

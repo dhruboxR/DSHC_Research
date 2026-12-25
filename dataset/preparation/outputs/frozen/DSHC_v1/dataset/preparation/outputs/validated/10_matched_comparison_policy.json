@@ -1,0 +1,31 @@
+{
+  "primary_error_detection_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_selective_estimators": {
+    "S04": [
+      "AR01",
+      "AR02"
+    ],
+    "S05": [
+      "AR03",
+      "AR04"
+    ]
+  },
+  "primary_changed_information": "Predicted non-conformance probability",
+  "action_candidates_matched": true,
+  "available_action_sets_matched": true,
+  "estimator_family_matched": true,
+  "regularization_matched": true,
+  "coverage_matched_within_fold": true,
+  "cost_assumptions_matched": true,
+  "child_only_comparators": "Use the same thresholded child set without additional parent-only predictions",
+  "nonselective_empty_predictions": "Count as classification errors with unit loss; do not misreport them as valid automated coverage",
+  "backoff_comparisons": "S03 versus S05 and S02 versus S04 compare complete policies rather than isolating a pure back-off effect because ranking models also differ",
+  "additional_backoff_ablation": "Use AR01 or AR03 alone with FINE action and compare with the corresponding two-action policy"
+}

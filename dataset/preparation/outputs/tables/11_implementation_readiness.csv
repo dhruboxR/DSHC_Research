@@ -1,0 +1,20 @@
+component,status
+Dataset validation,IMPLEMENTED
+Classification target encoding,IMPLEMENTED
+Provisional defect encoding,IMPLEMENTED_PROVISIONAL
+Outer and nested partitions,IMPLEMENTED
+Text control features,IMPLEMENTED
+Classification evaluation utilities,IMPLEMENTED
+Hierarchical decision loss,IMPLEMENTED_PROVISIONAL
+Paired cluster bootstrap,IMPLEMENTED
+Selective decision utilities,IMPLEMENTED_WITH_INTEGRATION_ISSUES
+Baseline classifier training,NOT_IMPLEMENTED
+Defect model training,NOT_IMPLEMENTED
+Actual OOF prediction generation,NOT_IMPLEMENTED
+Uncertainty feature computation,SPECIFIED_NOT_IMPLEMENTED
+Adjusted association regression,SPECIFIED_NOT_IMPLEMENTED
+Error-estimator training,SPECIFIED_NOT_IMPLEMENTED
+Action-risk estimator fitting,SPECIFIED_NOT_IMPLEMENTED
+Probability recalibration,SPECIFIED_NOT_IMPLEMENTED
+Equal-component nonlinear metric weighting,PARTIALLY_IMPLEMENTED
+Common-range selective AURC,SPECIFIED_NOT_IMPLEMENTED

@@ -1,0 +1,112 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "01",
+  "created_at": "2026-12-12T02:40:04.644700",
+  "dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "annotation_definitions": {
+    "isConforming": {
+      "positive_property_value": "1",
+      "defect_value": "0",
+      "derived_target": "non_conformance",
+      "interpretation": "Failure to satisfy the authors' syntactic conformance criteria",
+      "candidate_role": "PRIMARY"
+    },
+    "isAtomic": {
+      "positive_property_value": "1",
+      "defect_value": "0",
+      "derived_target": "non_singularity",
+      "interpretation": "Multiple independently implementable or verifiable obligations",
+      "candidate_role": "SECONDARY_CONDITIONAL"
+    },
+    "isAmbiguous": {
+      "positive_property_value": "0",
+      "defect_value": "1",
+      "derived_target": "ambiguity_cue_present",
+      "interpretation": "Presence of an ambiguity indicator under the authors' annotation protocol",
+      "candidate_role": "EXPLORATORY"
+    }
+  },
+  "codebook_source_checksum": "2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c",
+  "codebook_checksum_matches": 0,
+  "text_version_differences": 385,
+  "ambiguity_reference_conflicts": 26,
+  "source_policy": [
+    {
+      "component": "Primary text",
+      "source": "Validated current released dataset",
+      "status": "PROPOSED",
+      "restriction": "Preserve original source text."
+    },
+    {
+      "component": "Primary classification labels",
+      "source": "Current released dataset",
+      "status": "PROPOSED",
+      "restriction": "No silent relabeling."
+    },
+    {
+      "component": "Non-conformance",
+      "source": "Released isConforming",
+      "status": "PRIMARY_CANDIDATE",
+      "restriction": "Explicit numerical polarity verification."
+    },
+    {
+      "component": "Non-singularity",
+      "source": "Released isAtomic",
+      "status": "SECONDARY_CONDITIONAL",
+      "restriction": "Annotation-version sensitivity required."
+    },
+    {
+      "component": "Ambiguity cue",
+      "source": "Released isAmbiguous",
+      "status": "EXPLORATORY",
+      "restriction": "Do not interpret cue presence as independently verified semantic ambiguity."
+    },
+    {
+      "component": "Historical rater labels",
+      "source": "Original annotation archive",
+      "status": "SENSITIVITY_ONLY",
+      "restriction": "Not operational model inputs."
+    },
+    {
+      "component": "Expert ambiguity annotations",
+      "source": "350-record audit sample",
+      "status": "AUDIT_ONLY",
+      "restriction": "Do not substitute alternative reference labels without a documented protocol."
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "issue_id": "V01",
+      "description": "Codebook source checksum remains unmatched.",
+      "status": "UNRESOLVED_DOCUMENTED",
+      "required_action": "Preserve provenance and restrict claims about complete dataset-version equivalence."
+    },
+    {
+      "issue_id": "V02",
+      "description": "Original and released requirement text versions differ.",
+      "status": "DOCUMENTED",
+      "required_action": "Use released text as the main source and unchanged-text sensitivity populations."
+    },
+    {
+      "issue_id": "V03",
+      "description": "Substantial singularity consensus revisions.",
+      "status": "UNRESOLVED_RATIONALE",
+      "required_action": "Keep released labels; evaluate original-consensus preserved and unchanged-text sensitivity populations."
+    },
+    {
+      "issue_id": "V04",
+      "description": "Ambiguity reference labels differ between artifacts.",
+      "status": "DOCUMENTED_UNRESOLVED_RATIONALE",
+      "required_action": "Use current released labels and report their own expert agreement separately."
+    }
+  ],
+  "semantic_evidence_collected": true,
+  "all_binary_polarities_approved": false,
+  "annotation_version_policy_finalized": false,
+  "research_population_finalized": false,
+  "labels_modified": 0,
+  "records_removed": 0,
+  "model_training_performed": false,
+  "modeling_approved": false
+}

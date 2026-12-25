@@ -1,0 +1,4 @@
+variable,target,proposed_defect_value,research_role,matched_codebook_rows,approval
+isConforming,non_conformance,0,PRIMARY,2,EVIDENCE_REVIEW_REQUIRED
+isAtomic,non_singularity,0,SECONDARY_CONDITIONAL,3,EVIDENCE_REVIEW_REQUIRED
+isAmbiguous,ambiguity_cue_present,1,EXPLORATORY,2,EVIDENCE_REVIEW_REQUIRED

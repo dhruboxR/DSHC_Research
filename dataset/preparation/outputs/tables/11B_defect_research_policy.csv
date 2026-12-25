@@ -1,0 +1,4 @@
+target,role,mandatory_sensitivity,restriction
+non_conformance,PRIMARY_CANDIDATE,Unchanged text and preserved original consensus,Primary use requires explicit polarity approval.
+non_singularity,SECONDARY_CONDITIONAL,Released versus consensus-preserved populations,Extensive consensus revisions prevent direct transfer of original reliability estimates.
+ambiguity_cue_present,EXPLORATORY,Reference-version and preserved-consensus analysis,Use ambiguity cue terminology and report annotation uncertainty.

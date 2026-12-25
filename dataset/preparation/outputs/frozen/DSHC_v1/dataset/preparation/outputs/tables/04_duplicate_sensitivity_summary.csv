@@ -1,0 +1,11 @@
+scope,records,excluded_primary_records,projects,components
+all_primary,1726,0,82,75
+exclude_global_duplicate_records,1640,86,82,75
+exclude_global_annotation_conflicts,1676,50,82,75
+exclude_internal_classification_conflicts,1708,18,82,75
+exclude_internal_defect_conflicts,1702,24,82,75
+exclude_global_classification_conflicts,1708,18,82,75
+exclude_global_isConforming_conflicts,1724,2,82,75
+exclude_global_isAtomic_conflicts,1718,8,82,75
+exclude_global_isAmbiguous_conflicts,1707,19,82,75
+one_record_per_normalized_text,1689,37,82,75

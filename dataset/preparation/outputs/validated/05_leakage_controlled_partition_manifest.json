@@ -1,0 +1,706 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "05",
+  "created_at": "2026-12-12T02:50:00.096042",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "partition_scenario": "normalized_plus_near_085",
+  "outer_folds": 3,
+  "partition_origin": "Previously investigated Phase 2 candidate assignments",
+  "new_split_seed_search_performed": false,
+  "full_corpus_records": 3650,
+  "primary_records": 1726,
+  "primary_projects": 82,
+  "full_corpus_leakage_components": 78,
+  "partition_roles": {
+    "train": "Development population for future inner validation and cross-fitting",
+    "calibration": "Reserved population for final calibration and selective decision policy",
+    "test": "Held-out outer evaluation population"
+  },
+  "population_support": [
+    {
+      "fold": 1,
+      "population": "full_corpus",
+      "partition": "train",
+      "records": 1971,
+      "projects": 47,
+      "components": 41,
+      "pilot_records": 199
+    },
+    {
+      "fold": 1,
+      "population": "full_corpus",
+      "partition": "calibration",
+      "records": 462,
+      "projects": 11,
+      "components": 11,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "full_corpus",
+      "partition": "test",
+      "records": 1217,
+      "projects": 30,
+      "components": 26,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "primary",
+      "partition": "train",
+      "records": 860,
+      "projects": 41,
+      "components": 38,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "primary",
+      "partition": "calibration",
+      "records": 304,
+      "projects": 11,
+      "components": 11,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "primary",
+      "partition": "test",
+      "records": 562,
+      "projects": 30,
+      "components": 26,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "alternative_defect",
+      "partition": "train",
+      "records": 1696,
+      "projects": 44,
+      "components": 40,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "alternative_defect",
+      "partition": "calibration",
+      "records": 446,
+      "projects": 11,
+      "components": 11,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "alternative_defect",
+      "partition": "test",
+      "records": 1139,
+      "projects": 30,
+      "components": 26,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "pilot_inclusive",
+      "partition": "train",
+      "records": 995,
+      "projects": 44,
+      "components": 39,
+      "pilot_records": 135
+    },
+    {
+      "fold": 1,
+      "population": "pilot_inclusive",
+      "partition": "calibration",
+      "records": 304,
+      "projects": 11,
+      "components": 11,
+      "pilot_records": 0
+    },
+    {
+      "fold": 1,
+      "population": "pilot_inclusive",
+      "partition": "test",
+      "records": 562,
+      "projects": 30,
+      "components": 26,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "full_corpus",
+      "partition": "train",
+      "records": 1703,
+      "projects": 47,
+      "components": 41,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "full_corpus",
+      "partition": "calibration",
+      "records": 730,
+      "projects": 11,
+      "components": 11,
+      "pilot_records": 28
+    },
+    {
+      "fold": 2,
+      "population": "full_corpus",
+      "partition": "test",
+      "records": 1217,
+      "projects": 30,
+      "components": 26,
+      "pilot_records": 171
+    },
+    {
+      "fold": 2,
+      "population": "primary",
+      "partition": "train",
+      "records": 934,
+      "projects": 46,
+      "components": 40,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "primary",
+      "partition": "calibration",
+      "records": 285,
+      "projects": 10,
+      "components": 10,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "primary",
+      "partition": "test",
+      "records": 507,
+      "projects": 26,
+      "components": 25,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "alternative_defect",
+      "partition": "train",
+      "records": 1648,
+      "projects": 47,
+      "components": 41,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "alternative_defect",
+      "partition": "calibration",
+      "records": 636,
+      "projects": 10,
+      "components": 10,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "alternative_defect",
+      "partition": "test",
+      "records": 997,
+      "projects": 28,
+      "components": 26,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "pilot_inclusive",
+      "partition": "train",
+      "records": 934,
+      "projects": 46,
+      "components": 40,
+      "pilot_records": 0
+    },
+    {
+      "fold": 2,
+      "population": "pilot_inclusive",
+      "partition": "calibration",
+      "records": 299,
+      "projects": 11,
+      "components": 11,
+      "pilot_records": 14
+    },
+    {
+      "fold": 2,
+      "population": "pilot_inclusive",
+      "partition": "test",
+      "records": 628,
+      "projects": 28,
+      "components": 25,
+      "pilot_records": 121
+    },
+    {
+      "fold": 3,
+      "population": "full_corpus",
+      "partition": "train",
+      "records": 1827,
+      "projects": 45,
+      "components": 41,
+      "pilot_records": 52
+    },
+    {
+      "fold": 3,
+      "population": "full_corpus",
+      "partition": "calibration",
+      "records": 607,
+      "projects": 15,
+      "components": 11,
+      "pilot_records": 119
+    },
+    {
+      "fold": 3,
+      "population": "full_corpus",
+      "partition": "test",
+      "records": 1216,
+      "projects": 28,
+      "components": 26,
+      "pilot_records": 28
+    },
+    {
+      "fold": 3,
+      "population": "primary",
+      "partition": "train",
+      "records": 779,
+      "projects": 44,
+      "components": 41,
+      "pilot_records": 0
+    },
+    {
+      "fold": 3,
+      "population": "primary",
+      "partition": "calibration",
+      "records": 290,
+      "projects": 12,
+      "components": 10,
+      "pilot_records": 0
+    },
+    {
+      "fold": 3,
+      "population": "primary",
+      "partition": "test",
+      "records": 657,
+      "projects": 26,
+      "components": 24,
+      "pilot_records": 0
+    },
+    {
+      "fold": 3,
+      "population": "alternative_defect",
+      "partition": "train",
+      "records": 1684,
+      "projects": 45,
+      "components": 41,
+      "pilot_records": 0
+    },
+    {
+      "fold": 3,
+      "population": "alternative_defect",
+      "partition": "calibration",
+      "records": 452,
+      "projects": 13,
+      "components": 11,
+      "pilot_records": 0
+    },
+    {
+      "fold": 3,
+      "population": "alternative_defect",
+      "partition": "test",
+      "records": 1145,
+      "projects": 27,
+      "components": 25,
+      "pilot_records": 0
+    },
+    {
+      "fold": 3,
+      "population": "pilot_inclusive",
+      "partition": "train",
+      "records": 813,
+      "projects": 44,
+      "components": 41,
+      "pilot_records": 34
+    },
+    {
+      "fold": 3,
+      "population": "pilot_inclusive",
+      "partition": "calibration",
+      "records": 377,
+      "projects": 14,
+      "components": 10,
+      "pilot_records": 87
+    },
+    {
+      "fold": 3,
+      "population": "pilot_inclusive",
+      "partition": "test",
+      "records": 671,
+      "projects": 27,
+      "components": 25,
+      "pilot_records": 14
+    }
+  ],
+  "leakage_checks": [
+    {
+      "fold": 1,
+      "project_overlap_violations": 0,
+      "component_overlap_violations": 0,
+      "normalized_duplicate_violations": 0,
+      "near_duplicate_violations": 0,
+      "reference_group_violations": 0
+    },
+    {
+      "fold": 2,
+      "project_overlap_violations": 0,
+      "component_overlap_violations": 0,
+      "normalized_duplicate_violations": 0,
+      "near_duplicate_violations": 0,
+      "reference_group_violations": 0
+    },
+    {
+      "fold": 3,
+      "project_overlap_violations": 0,
+      "component_overlap_violations": 0,
+      "normalized_duplicate_violations": 0,
+      "near_duplicate_violations": 0,
+      "reference_group_violations": 0
+    }
+  ],
+  "cross_population_leakage_checks": [
+    {
+      "fold": 1,
+      "auxiliary_population": "alternative_defect",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "calibration",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 1,
+      "auxiliary_population": "alternative_defect",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "test",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 1,
+      "auxiliary_population": "pilot_inclusive",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "calibration",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 1,
+      "auxiliary_population": "pilot_inclusive",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "test",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 2,
+      "auxiliary_population": "alternative_defect",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "calibration",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 2,
+      "auxiliary_population": "alternative_defect",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "test",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 2,
+      "auxiliary_population": "pilot_inclusive",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "calibration",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 2,
+      "auxiliary_population": "pilot_inclusive",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "test",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 3,
+      "auxiliary_population": "alternative_defect",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "calibration",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 3,
+      "auxiliary_population": "alternative_defect",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "test",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 3,
+      "auxiliary_population": "pilot_inclusive",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "calibration",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    },
+    {
+      "fold": 3,
+      "auxiliary_population": "pilot_inclusive",
+      "auxiliary_partition": "train",
+      "primary_heldout_partition": "test",
+      "requirement_overlap": 0,
+      "project_overlap": 0,
+      "component_overlap": 0
+    }
+  ],
+  "outer_test_coverage_verified": true,
+  "project_disjoint_verified": true,
+  "detected_duplicate_leakage_controlled": true,
+  "author_reference_groups_controlled": true,
+  "training_only_support_metadata_constructed": true,
+  "unseen_child_label_fold_events": 5,
+  "unseen_parent_label_fold_events": 1,
+  "rare_labels_removed": 0,
+  "test_annotations_removed": 0,
+  "primary_records_removed": 0,
+  "labels_modified": 0,
+  "binary_polarities_approved": false,
+  "candidate_outer_partitions_constructed": true,
+  "candidate_outer_partitions_validated": true,
+  "outer_partitions_finalized": false,
+  "inner_validation_constructed": false,
+  "cross_fitting_constructed": false,
+  "calibration_policy_finalized": false,
+  "experimental_protocol_finalized": false,
+  "dataset_frozen": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/full_corpus/train_ids.csv",
+      "sha256": "271f42485ea46cc56ccac46cb8777b60a93c27bef351ea762c788ee64a6a121b"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/full_corpus/calibration_ids.csv",
+      "sha256": "e1771bf4eda808dfe457ec6f8cfe5d419ef0c4294122adae504a8f4f61e023a4"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/full_corpus/test_ids.csv",
+      "sha256": "bd5fc622b267764751e0b16a441c59e3c2329057eb86bcfa2bafe1a2a5cc2909"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/primary/train_ids.csv",
+      "sha256": "1c835d09c7928a49a76c45d2bcbd19b8eba9591a97854989708cec60b95dcd0c"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/primary/calibration_ids.csv",
+      "sha256": "36cc109a282bd8c8eeb6f68f627ee53bebb1aa0517457d501a72cd73302c2120"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/primary/test_ids.csv",
+      "sha256": "f213f554a6d34168174ea99a918988b953a72fdc1bfd8272f3c1a233e1efd162"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/alternative_defect/train_ids.csv",
+      "sha256": "4a6cd7ba6a5ee1812e9a675a5fe68a4fdbe8b5e33941d28e2ff07d16f4e2456c"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/alternative_defect/calibration_ids.csv",
+      "sha256": "9cdb9259b0de983b7e64058bae34b30f4645231d582992b8d0ebe38735f58bb0"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/alternative_defect/test_ids.csv",
+      "sha256": "cc14f93dbcffa721dd2f9c65a628ab3adbdfef017a4dddc4083a0cf9b38d0e33"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/pilot_inclusive/train_ids.csv",
+      "sha256": "599a89aea15626da8a1673896031c721fd09b4db85c84b6eafe1dbf5327e3fe1"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/pilot_inclusive/calibration_ids.csv",
+      "sha256": "36cc109a282bd8c8eeb6f68f627ee53bebb1aa0517457d501a72cd73302c2120"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_01/pilot_inclusive/test_ids.csv",
+      "sha256": "f213f554a6d34168174ea99a918988b953a72fdc1bfd8272f3c1a233e1efd162"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/full_corpus/train_ids.csv",
+      "sha256": "340176b62490912fdf7912a8cb1dcb39c581a3ade01aaaf00b53b24d82371d70"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/full_corpus/calibration_ids.csv",
+      "sha256": "1365bc1ba41a6aef36a3c9c945c1e0d9004ab2d5d15e985003846f0eecfe050e"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/full_corpus/test_ids.csv",
+      "sha256": "5ce047987a4eb8d73331030790764c9ba8b7c809775553a7b40d0b3d22ea00b4"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/primary/train_ids.csv",
+      "sha256": "ef0be0344aad0de37f4b0e238f61da1048c9821c7645ff11bc0d751ccefa271a"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/primary/calibration_ids.csv",
+      "sha256": "e80562e196ed2d0e5be4244c5886c6f5d678c092058f562bf9f373accb373bb7"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/primary/test_ids.csv",
+      "sha256": "8a639fc8bd1d2d47c05b0bfa984e3257b5674cea00907ef2e7f3237255862917"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/alternative_defect/train_ids.csv",
+      "sha256": "2b1a86267969b14a93351961deb34ab4db97875aaaad708df18a2aade1417268"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/alternative_defect/calibration_ids.csv",
+      "sha256": "58474c250b26fa9cb68628055155783179259a35c47d51a4bb5b1dee0000fc48"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/alternative_defect/test_ids.csv",
+      "sha256": "2dbba2d52f1bfd2af52db16c3eb76648c4534f9ae1b8242f33fa286c50a2e62f"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/pilot_inclusive/train_ids.csv",
+      "sha256": "ef0be0344aad0de37f4b0e238f61da1048c9821c7645ff11bc0d751ccefa271a"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/pilot_inclusive/calibration_ids.csv",
+      "sha256": "7e2ad7f0e5c7954fb5b949d0c566cb4625a585343d0565f3e9c958fba74760ef"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_02/pilot_inclusive/test_ids.csv",
+      "sha256": "6ff366f266dc1060f64c098607275afa20ecf73ebd279b9f303e6d2f392ea0f8"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/full_corpus/train_ids.csv",
+      "sha256": "50fa01ad5b3668de1e0210648d688e8de7b2443144d3ba30174d852c007988f5"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/full_corpus/calibration_ids.csv",
+      "sha256": "97c460f9594a0d379e1f8474a7f1cb141a9b54831dbd89ae8f7c2c2f3b1e0817"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/full_corpus/test_ids.csv",
+      "sha256": "7e51ede518be52722ac0652751d749fce0db739aa02bbe81801b6ad3b14298f3"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/primary/train_ids.csv",
+      "sha256": "057fd798395383867616101a1e2a1055d2c787710ae92e8fd7dbf52bdc628980"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/primary/calibration_ids.csv",
+      "sha256": "9b9a5bd203481bd02dc35069fe6b10ed6daaa7f0e7e4c608c5de175ece29dbb4"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/primary/test_ids.csv",
+      "sha256": "5dda32ec513f30210245b00b28a34f6010a9b00025aa9502abb3b7bb9c4c45c7"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/alternative_defect/train_ids.csv",
+      "sha256": "103df1f2576d7a229f2ca55f4abc5c377324738741fd617a6409745e538c7be6"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/alternative_defect/calibration_ids.csv",
+      "sha256": "c9bb3361943f895792f9d62a3ac1d6cfa697f69475e38d87ca2b8e5cebc31fe4"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/alternative_defect/test_ids.csv",
+      "sha256": "1d0f4153def15bcbb805a0880414ef6304176b92c27d0f87916bae689a224f70"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/pilot_inclusive/train_ids.csv",
+      "sha256": "d9b8f594e92b57abbd2760f761442504de0736f194edce02302e8d0f83de6671"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/pilot_inclusive/calibration_ids.csv",
+      "sha256": "279b74eb73c7cc117f44438d98136ab7ed3f9991608ccc00c0132e8e07330ee7"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/fold_03/pilot_inclusive/test_ids.csv",
+      "sha256": "dac91ca824f87e00a21fbf48acbfd7de2069fcbe8f68c3612a3e076be7f4d065"
+    },
+    {
+      "path": "dataset/preparation/outputs/figures/05_primary_partition_sizes.png",
+      "sha256": "e227b4c16720b9115e9234d5a52c10ac34a21adb705dca80650b910f5b048f1a"
+    },
+    {
+      "path": "dataset/preparation/outputs/figures/05_primary_partition_components.png",
+      "sha256": "91080e966be5b02dd8087dc1eb4cdffdaf8c9dfa1bc5ab5a716b68dc72add24e"
+    },
+    {
+      "path": "dataset/preparation/outputs/figures/05_child_label_test_support.png",
+      "sha256": "8c4f4baba789608c16aa8d9507dceec9bd87313504666e6a066c9e0da5b41b36"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/05_outer_partition_assignments.csv",
+      "sha256": "ee9ed1bed146a1335dbecf62c9d91a687d7a2a4f6f55a7c16a52daef64a28532"
+    },
+    {
+      "path": "dataset/preparation/outputs/splits/05_outer_group_assignments.csv",
+      "sha256": "3f600d7c84ca42faf02d2ab7483a941f792dc9755f0266db050ed438a4235e5a"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_partition_population_support.csv",
+      "sha256": "a3c9d1e0c683ca7163175db4278166272450d930963145f5104a1fec1c92cf4f"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_partition_classification_support.csv",
+      "sha256": "ced77a8ee4c20474f3242a286708b176cdbc7b3a167ae3f7ae2c128b619957c8"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_partition_defect_support.csv",
+      "sha256": "b02f51d5478ab5145d3dee8a05139652637784e207d64b4ee99f0ed3523fe945"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_training_only_class_support.csv",
+      "sha256": "1f30c4b6f62cc0a840d700c0df918b7bbd06ab9314a4dedb043880a03ad8f0d8"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_unseen_test_labels.csv",
+      "sha256": "8c638c1bcaa20363fe3ec6caca3e7397ee38aaf47bcce900a14379e73fa7b52e"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_classification_coverage_summary.csv",
+      "sha256": "d24edd1237e3c454e8c58c7a8ac944b3a582a27a9d6cbb941b5d8eb07070f892"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_partition_leakage_checks.csv",
+      "sha256": "5faaa0687aca1da8e9d3f9e97afd539c9e47b1ce26c345762371aa185c521c8c"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_cross_population_leakage_checks.csv",
+      "sha256": "b7dd99e12258ef2576e71dae4b86d8a14e6ed90f70e5857690e9cb0e646fac43"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv",
+      "sha256": "90d99f8a68ad514eb119b74f35d77c137b8d2686f34b892898eace97b255e9d7"
+    }
+  ]
+}

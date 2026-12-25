@@ -1,0 +1,4 @@
+variable,defect_target,proposed_defect_value,evidence_candidates,priority_evidence_candidates,accepted_evidence_ids,approved_defect_value,approval_rationale,status
+isConforming,non_conformance,0,83,12,,,,PENDING_EXPLICIT_REVIEW
+isAtomic,non_singularity,0,154,16,,,,PENDING_EXPLICIT_REVIEW
+isAmbiguous,ambiguity_cue_present,1,111,23,,,,PENDING_EXPLICIT_REVIEW

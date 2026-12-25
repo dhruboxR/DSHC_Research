@@ -1,0 +1,13 @@
+outer_fold,population,expected_oof_records,actual_oof_records,duplicate_oof_records,missing_oof_records,coverage_status
+1,full_corpus,1971,1971,0,0,PASS
+1,primary,860,860,0,0,PASS
+1,alternative_defect,1696,1696,0,0,PASS
+1,pilot_inclusive,995,995,0,0,PASS
+2,full_corpus,1703,1703,0,0,PASS
+2,primary,934,934,0,0,PASS
+2,alternative_defect,1648,1648,0,0,PASS
+2,pilot_inclusive,934,934,0,0,PASS
+3,full_corpus,1827,1827,0,0,PASS
+3,primary,779,779,0,0,PASS
+3,alternative_defect,1684,1684,0,0,PASS
+3,pilot_inclusive,813,813,0,0,PASS

@@ -1,0 +1,25 @@
+test,status
+Original source checksum,PASS
+Annotation audit source checksum,PASS
+Corrective validation passed,PASS
+FB01 and FB02 technically resolved,PASS
+Codebook contains original decision rules,PASS
+isConforming: relevant codebook evidence available,PASS
+isAtomic: relevant codebook evidence available,PASS
+isAmbiguous: relevant codebook evidence available,PASS
+Archive.zip: archive integrity,PASS
+replication_package.zip: archive integrity,PASS
+Primary provenance alignment,PASS
+isConforming: raw values are binary,PASS
+isConforming: consensus flags mutually exclusive,PASS
+isAtomic: raw values are binary,PASS
+isAtomic: consensus flags mutually exclusive,PASS
+isAmbiguous: raw values are binary,PASS
+isAmbiguous: consensus flags mutually exclusive,PASS
+Conformance consensus revision reconciliation,PASS
+Singularity consensus revision reconciliation,PASS
+Ambiguity consensus revision reconciliation,PASS
+At least one original codebook manifest recovered,PASS
+All blocker identifiers reconciled,PASS
+Historical artifacts unchanged,PASS
+Source dataset unchanged,PASS

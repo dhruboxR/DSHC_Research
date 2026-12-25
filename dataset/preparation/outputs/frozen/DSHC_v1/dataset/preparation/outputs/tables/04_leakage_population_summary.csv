@@ -1,0 +1,5 @@
+population,records,projects,components,largest_component_records,largest_component_pct,effective_components_by_size
+full_corpus,3650,88,78,241,6.602739726027397,32.726178486329815
+primary,1726,82,75,117,6.778679026651218,30.285627147591647
+alternative_defect,3281,85,77,203,6.187138067662298,32.411597161378126
+pilot_inclusive,1861,85,76,154,8.275120902740463,29.06714282117349

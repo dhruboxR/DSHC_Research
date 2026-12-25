@@ -1,0 +1,11 @@
+feature_family,development_source,heldout_source,role
+Classification probabilities,Cross-fitted base models,Final development-fitted models,UNCERTAINTY_BASELINE
+Confidence and entropy,OOF classification probabilities,Held-out classification probabilities,UNCERTAINTY_BASELINE
+Predicted label multiplicity,OOF classification decisions,Held-out classification decisions,CLASSIFICATION_CONTROL
+Predicted label frequency,Crossfit-fit label frequencies,Outer development label frequencies,CLASSIFICATION_CONTROL
+Text length and linguistic cues,Requirement text,Requirement text,TEXT_ONLY_CONTROL
+Predicted non-conformance,Cross-fitted defect model,Final defect model,PRIMARY_DEFECT_CANDIDATE
+Predicted non-singularity,Cross-fitted defect model,Final defect model,SECONDARY_DEFECT_CANDIDATE
+Predicted ambiguity cue,Cross-fitted defect model,Final defect model,EXPLORATORY_DEFECT_CANDIDATE
+Gold specification defects,Released annotations,Released annotations,ORACLE_ANALYSIS_ONLY
+Gold classification errors,OOF prediction errors,Held-out prediction errors,ERROR_ESTIMATOR_TARGET_ONLY

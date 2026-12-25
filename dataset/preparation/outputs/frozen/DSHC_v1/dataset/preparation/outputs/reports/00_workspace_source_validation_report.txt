@@ -1,0 +1,180 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+00 | WORKSPACE AND SOURCE INTEGRITY VALIDATION
+================================================================================
+Execution time: 2026-12-12T02:37:38.093161
+
+1. WORKSPACE VALIDATION
+--------------------------------------------------------------------------------
+PASS     | dataset/preparation/scripts
+PASS     | dataset/preparation/outputs/reports
+PASS     | dataset/preparation/outputs/tables
+PASS     | dataset/preparation/outputs/figures
+PASS     | dataset/preparation/outputs/validated
+PASS     | dataset/preparation/outputs/splits
+PASS     | documentation/experimental_protocol
+PASS     | dataset/raw
+PASS     | replication
+
+2. REQUIRED SOURCE ARTIFACTS
+--------------------------------------------------------------------------------
+PASS     | Promise++_utf8_candidate.csv
+PASS     | 01C_dataset_provenance_manifest.json
+PASS     | 14_final_dataset_suitability_manifest.json
+PASS     | Promise++_full.csv
+PASS     | Archive.zip
+PASS     | replication_package.zip
+PASS     | 05_original_annotation_codebook.csv
+PASS     | 05_original_coding_examples.csv
+PASS     | 07_corrected_taxonomy_edges.csv
+PASS     | 07B_recomputed_reliability.csv
+PASS     | 07B_ambiguity_annotation_versions.csv
+PASS     | 08_requirement_provenance_profile.csv
+PASS     | 09_duplicate_groups.csv
+PASS     | 09_duplicate_records.csv
+PASS     | 09_near_duplicate_candidates.csv
+PASS     | 09_leakage_group_assignments.csv
+PASS     | 11_requirement_shortcut_profile.csv
+PASS     | 12_candidate_partition_assignments.csv
+PASS     | 12_reference_leakage_groups.csv
+PASS     | 13_reference_group_compatibility.csv
+PASS     | 14_final_taxonomy_support.csv
+PASS     | 14_quality_annotation_suitability.csv
+PASS     | 14_methodological_risk_register.csv
+PASS     | 14_dataset_suitability_gates.csv
+
+Available artifacts: 24/24
+
+3. DATASET CHECKSUM VERIFICATION
+--------------------------------------------------------------------------------
+Actual SHA-256: 898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70
+phase2_expected_checksum           : PASS
+provenance_manifest_checksum       : PASS
+suitability_manifest_checksum      : PASS
+
+4. DATASET STRUCTURAL VALIDATION
+--------------------------------------------------------------------------------
+expected_row_count                 : PASS
+expected_column_count              : PASS
+expected_schema                    : PASS
+unique_requirement_ids             : PASS
+expected_project_count             : PASS
+nonblank_requirement_ids           : PASS
+nonblank_project_ids               : PASS
+nonblank_requirement_texts         : PASS
+valid_pilot_flags                  : PASS
+
+5. RESEARCH POPULATION RECONCILIATION
+--------------------------------------------------------------------------------
+total_records                 : 3650
+total_projects                : 88
+quality_assessed              : 3479
+pilot_records                 : 199
+product_quality               : 1861
+candidate_records             : 1726
+candidate_projects            : 82
+
+Population reconciliation: PASS
+Final population selection: PENDING
+
+6. PHASE 2 AUDIT REPORTS
+--------------------------------------------------------------------------------
+00   | PASS
+01A  | PASS
+01B  | PASS
+01C  | PASS
+02   | PASS
+03   | PASS
+04   | PASS
+05   | PASS
+06   | PASS
+07   | PASS
+07B  | PASS
+08   | PASS
+09   | PASS
+10   | PASS
+11   | PASS
+12   | PASS
+13   | PASS
+14   | PASS
+
+Phase 2 reports: 18/18
+
+7. ENVIRONMENT INVENTORY
+--------------------------------------------------------------------------------
+python_version                : 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+python_executable             : /home/dhrubo_roy/Unofficial Thesis/.venv-transformers/bin/python
+virtual_environment_active    : True
+platform                      : Linux-7.0.0-48-generic-x86_64-with-glibc2.43
+architecture                  : x86_64
+pandas               | 3.1.1
+numpy                | 2.5.4
+scipy                | 1.18.1
+scikit-learn         | 1.9.1
+matplotlib           | 3.11.2
+torch                | 2.14.1+cu130
+transformers         | 5.22.1
+datasets             | 5.1.0
+accelerate           | 1.15.0
+statsmodels          | NOT_INSTALLED
+
+8. INHERITED RESEARCH GATES
+--------------------------------------------------------------------------------
+gate                                criterion           status blocking_for_modeling
+G01A             Dataset structural integrity             PASS                  True
+G01B          Documented taxonomy consistency             PASS                  True
+G01C                 Detected leakage control CONDITIONAL_PASS                  True
+G01D        Descriptive defect sample support             PASS                 False
+G01E Quality annotation semantic verification          PENDING                  True
+G01F           Annotation-version suitability      CONDITIONAL                  True
+G01G          Full fine-grained label support          LIMITED                 False
+G01H            Formal risk-control guarantee  NOT_ESTABLISHED                 False
+G01I                  External generalization       NOT_TESTED                 False
+G01J              Final experimental protocol          PENDING                  True
+Annotation semantics                    : REVIEW_REQUIRED
+Source-version discrepancies            : UNRESOLVED
+Final research population               : PROVISIONAL
+Hierarchy and target encoding           : PENDING
+Final leakage-controlled partitions     : PENDING
+Experimental protocol                   : PENDING
+Modeling approval                       : PENDING
+
+================================================================================
+00 | FINAL WORKSPACE VALIDATION SUMMARY
+================================================================================
+Research name          : DSHC
+Research phase         : 3
+Source artifacts       : 24
+Phase 2 reports        : 18/18
+Dataset records        : 3650
+Dataset projects       : 88
+Candidate requirements : 1726
+Candidate projects     : 82
+
+Workspace validation    : PASS
+Source integrity        : PASS
+Dataset reconciliation  : PASS
+Dataset suitability     : CONDITIONAL
+Annotation verification : PENDING
+Dataset freeze          : PENDING
+Modeling approval       : PENDING
+Model training          : NO
+Records removed         : 0
+Labels modified         : 0
+Exploration modified    : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+tables/00_source_artifact_inventory.csv
+tables/00_workspace_validation.csv
+tables/00_phase2_report_inventory.csv
+tables/00_environment_packages.csv
+tables/00_inherited_suitability_gates.csv
+tables/00_pending_requirements.csv
+validated/00_phase3_initialization_manifest.json
+reports/00_workspace_source_validation_report.txt
+
+================================================================================
+00 | WORKSPACE AND SOURCE VALIDATION COMPLETED
+================================================================================

@@ -1,0 +1,7 @@
+fold,population,level,label,target_column,train_positive,train_negative,train_positive_projects,train_positive_components,calibration_positive,calibration_negative,calibration_positive_projects,calibration_positive_components,test_positive,test_negative,test_positive_projects,test_positive_components,train_has_both_classes,test_label_unseen_in_train,calibration_has_both_classes
+1,primary,child,FL.REP,child__FL.REP,0,860,0,0,0,304,0,0,3,559,3,2,False,True,False
+3,primary,parent,SF,parent__SF,0,779,0,0,1,289,1,1,18,639,2,2,False,True,True
+3,primary,child,SF.FSA,child__SF.FSA,0,779,0,0,0,290,0,0,7,650,1,1,False,True,False
+3,primary,child,SF.HAW,child__SF.HAW,0,779,0,0,0,290,0,0,3,654,2,2,False,True,False
+3,primary,child,SF.OPC,child__SF.OPC,0,779,0,0,1,289,1,1,8,649,1,1,False,True,True
+3,primary,child,SF.RID,child__SF.RID,0,779,0,0,0,290,0,0,2,655,1,1,False,True,False

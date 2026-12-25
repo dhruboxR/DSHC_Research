@@ -1,0 +1,6 @@
+blocker_id,issue,status,evidence
+FB01,Statistical missing-value contract,RESOLVED,11A corrective validation
+FB02,Fine-action eligibility,RESOLVED,11A corrective validation
+FB03,Binary annotation polarity,EVIDENCE_VERIFIED,Explicit original manuscript and supplementary numerical definitions
+FB04,Annotation-version suitability,RESOLVED_BY_POLICY_ACCEPTANCE,Version-specific policy with documented unresolved provenance limitations
+FB05,Scientific protocol approval,APPROVED,Explicit researcher approval required

@@ -1,0 +1,7 @@
+stage,models,objective,status
+1,"B01, B02, D00, D01, D02",Validate complete traditional baseline pipeline,PLANNED
+2,"B03, B04",Evaluate contextual and hierarchy-consistent classification,PLANNED
+3,D03,Evaluate semantic defect prediction; begin with non-conformance,CONDITIONAL
+4,"E00-E04, E08, E09",Evaluate incremental error-detection value,CONDITIONAL
+5,E05-E07,Secondary defect and oracle comparisons,CONDITIONAL
+6,DSHC selective decision policy,"Risk, coverage and hierarchical specificity",CONDITIONAL

@@ -1,0 +1,251 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+04 | DUPLICATE AND ANNOTATION CONFLICT HANDLING
+================================================================================
+Execution time: 2026-12-12T02:47:22.977584
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Inherited artifact integrity: PASS
+Source checksum: PASS
+
+2. NORMALIZED DUPLICATE GROUP VERIFICATION
+--------------------------------------------------------------------------------
+Normalized duplicate groups: 87
+Affected records: 174
+Duplicate reconstruction: PASS
+
+3. TASK-SPECIFIC ANNOTATION CONFLICT ANALYSIS
+--------------------------------------------------------------------------------
+
+Population: full_corpus
+  population_records                        : 3650
+  globally_duplicate_affected_records       : 174
+  internal_duplicate_groups                 : 87
+  internal_duplicate_records                : 174
+  classification_conflict_groups            : 9
+  defect_conflict_groups                    : 30
+  any_annotation_conflict_groups            : 47
+  applicability_difference_groups           : 14
+  characteristic_conflict_groups            : 1
+  subCharacteristic_conflict_groups         : 9
+  isConforming_conflict_groups              : 2
+  isAtomic_conflict_groups                  : 7
+  isAmbiguous_conflict_groups               : 23
+  _OriginalClass__conflict_groups           : 4
+  requirementType_conflict_groups           : 6
+  constraintCategory_conflict_groups        : 0
+  hasQualityProperty_conflict_groups        : 11
+
+Population: primary
+  population_records                        : 1726
+  globally_duplicate_affected_records       : 86
+  internal_duplicate_groups                 : 37
+  internal_duplicate_records                : 74
+  classification_conflict_groups            : 9
+  defect_conflict_groups                    : 12
+  any_annotation_conflict_groups            : 19
+  applicability_difference_groups           : 2
+  characteristic_conflict_groups            : 1
+  subCharacteristic_conflict_groups         : 9
+  isConforming_conflict_groups              : 1
+  isAtomic_conflict_groups                  : 4
+  isAmbiguous_conflict_groups               : 8
+  _OriginalClass__conflict_groups           : 0
+  requirementType_conflict_groups           : 3
+  constraintCategory_conflict_groups        : 0
+  hasQualityProperty_conflict_groups        : 0
+
+Population: alternative_defect
+  population_records                        : 3281
+  globally_duplicate_affected_records       : 173
+  internal_duplicate_groups                 : 86
+  internal_duplicate_records                : 172
+  classification_conflict_groups            : 9
+  defect_conflict_groups                    : 30
+  any_annotation_conflict_groups            : 46
+  applicability_difference_groups           : 13
+  characteristic_conflict_groups            : 1
+  subCharacteristic_conflict_groups         : 9
+  isConforming_conflict_groups              : 2
+  isAtomic_conflict_groups                  : 7
+  isAmbiguous_conflict_groups               : 23
+  _OriginalClass__conflict_groups           : 4
+  requirementType_conflict_groups           : 5
+  constraintCategory_conflict_groups        : 0
+  hasQualityProperty_conflict_groups        : 11
+
+Population: pilot_inclusive
+  population_records                        : 1861
+  globally_duplicate_affected_records       : 86
+  internal_duplicate_groups                 : 37
+  internal_duplicate_records                : 74
+  classification_conflict_groups            : 9
+  defect_conflict_groups                    : 12
+  any_annotation_conflict_groups            : 19
+  applicability_difference_groups           : 2
+  characteristic_conflict_groups            : 1
+  subCharacteristic_conflict_groups         : 9
+  isConforming_conflict_groups              : 1
+  isAtomic_conflict_groups                  : 4
+  isAmbiguous_conflict_groups               : 8
+  _OriginalClass__conflict_groups           : 0
+  requirementType_conflict_groups           : 3
+  constraintCategory_conflict_groups        : 0
+  hasQualityProperty_conflict_groups        : 0
+
+4. REQUIREMENT-LEVEL CONFLICT FLAGS
+--------------------------------------------------------------------------------
+Primary records affected by global duplicates: 86
+Primary records affected by global conflicts: 50
+Primary internal classification conflict records: 18
+Primary internal defect conflict records: 24
+
+5. NEAR-DUPLICATE CANDIDATES
+--------------------------------------------------------------------------------
+All near-duplicate candidates: 90
+Cross-project candidates at 0.85: 20
+Cross-project pairs entirely within primary population: 11
+
+6. CONSERVATIVE LEAKAGE GROUP CONSTRUCTION
+--------------------------------------------------------------------------------
+Normalized plus near-duplicate components: 78
+Phase 2 grouping reconstruction: PASS
+Author reference groups: 82
+Combined conservative components: 78
+Additional component merges from reference groups: 0
+
+7. LEAKAGE GROUP VALIDATION
+--------------------------------------------------------------------------------
+project_group_violations                  : 0
+normalized_duplicate_violations           : 0
+near_duplicate_candidate_violations       : 0
+reference_group_violations                : 0
+Combined leakage group validation: PASS
+
+8. COMPONENT POPULATION SUPPORT
+--------------------------------------------------------------------------------
+leakage_group  projects  records  primary_records  alternative_defect_records  pilot_inclusive_records projectIDs
+    DSHC_G070         1      241               56                         203                       56         82
+    DSHC_G001         3      211               67                          92                      154    2; 3; 8
+    DSHC_G002         3      198               91                         195                       91 34; 46; 67
+    DSHC_G056         1      195              117                         193                      117         68
+    DSHC_G052         1      187               73                         179                       73         63
+    DSHC_G007         2      153              103                         142                      103     58; 59
+    DSHC_G059         1      148              113                         148                      113         70
+    DSHC_G051         1      121               42                         119                       42         62
+    DSHC_G040         1      118               80                         117                       80         49
+    DSHC_G062         1      117               64                         103                       64         73
+        population  records  projects  components  largest_component_records  largest_component_pct  effective_components_by_size
+       full_corpus     3650        88          78                        241                 6.6027                       32.7262
+           primary     1726        82          75                        117                 6.7787                       30.2856
+alternative_defect     3281        85          77                        203                 6.1871                       32.4116
+   pilot_inclusive     1861        85          76                        154                 8.2751                       29.0671
+
+9. DUPLICATE SENSITIVITY POPULATIONS
+--------------------------------------------------------------------------------
+all_primary                                   | N=1726 | Projects=82
+exclude_global_duplicate_records              | N=1640 | Projects=82
+exclude_global_annotation_conflicts           | N=1676 | Projects=82
+exclude_internal_classification_conflicts     | N=1708 | Projects=82
+exclude_internal_defect_conflicts             | N=1702 | Projects=82
+exclude_global_classification_conflicts       | N=1708 | Projects=82
+exclude_global_isConforming_conflicts         | N=1724 | Projects=82
+exclude_global_isAtomic_conflicts             | N=1718 | Projects=82
+exclude_global_isAmbiguous_conflicts          | N=1707 | Projects=82
+one_record_per_normalized_text                | N=1689 | Projects=82
+
+10. PROPOSED CONFLICT HANDLING POLICY
+--------------------------------------------------------------------------------
+Primary population            : RETAIN_ALL_RELEASED_RECORDS
+Normalized duplicates         : KEEP_IN_SAME_LEAKAGE_COMPONENT
+Near duplicates               : CONSERVATIVE_GROUPING
+Conflicting annotations       : PRESERVE_RELEASED_VALUES
+Classification conflicts      : TASK_SPECIFIC_SENSITIVITY
+Defect conflicts              : VARIABLE_SPECIFIC_SENSITIVITY
+Duplicate removal             : SENSITIVITY_ONLY
+Auxiliary defect training     : SHARED_LEAKAGE_GROUP_BOUNDARIES
+Audit metadata                : NOT_OPERATIONAL_INPUT
+
+11. SAVE PREPARATION ARTIFACTS
+--------------------------------------------------------------------------------
+Primary population preservation: PASS
+Source checksum preservation: PASS
+
+================================================================================
+04 | FINAL DUPLICATE AND CONFLICT HANDLING SUMMARY
+================================================================================
+Source requirements          : 3650
+Primary retained records     : 1726
+Normalized duplicate groups  : 87
+Global conflict groups       : 47
+Near-duplicate threshold     : 0.85
+Phase 2 leakage components   : 78
+Combined leakage components  : 78
+
+TASK-SPECIFIC CONFLICT SUMMARY
+        population  internal_duplicate_groups  classification_conflict_groups  defect_conflict_groups  any_annotation_conflict_groups
+       full_corpus                         87                               9                      30                              47
+           primary                         37                               9                      12                              19
+alternative_defect                         86                               9                      30                              46
+   pilot_inclusive                         37                               9                      12                              19
+
+SENSITIVITY POPULATION SUMMARY
+                                    scope  records  excluded_primary_records  projects  components
+                              all_primary     1726                         0        82          75
+         exclude_global_duplicate_records     1640                        86        82          75
+      exclude_global_annotation_conflicts     1676                        50        82          75
+exclude_internal_classification_conflicts     1708                        18        82          75
+        exclude_internal_defect_conflicts     1702                        24        82          75
+  exclude_global_classification_conflicts     1708                        18        82          75
+    exclude_global_isConforming_conflicts     1724                         2        82          75
+        exclude_global_isAtomic_conflicts     1718                         8        82          75
+     exclude_global_isAmbiguous_conflicts     1707                        19        82          75
+           one_record_per_normalized_text     1689                        37        82          75
+
+LEAKAGE VALIDATION
+project_group_violations                  : 0
+normalized_duplicate_violations           : 0
+near_duplicate_candidate_violations       : 0
+reference_group_violations                : 0
+
+RESEARCH STATUS
+Duplicate reconstruction          : PASS
+Task-specific conflict assessment : COMPLETED
+Combined leakage grouping         : PASS
+Duplicate handling policy         : PROPOSED
+Near-duplicate semantic review    : PENDING
+Primary population preservation   : PASS
+Final partition construction      : PENDING
+Binary polarity approval          : PENDING
+Dataset freeze                    : PENDING
+Modeling approval                 : PENDING
+Model training                    : NO
+Source records removed            : 0
+Primary records removed           : 0
+Labels modified                   : 0
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/tables/04_task_specific_conflict_events.csv
+dataset/preparation/outputs/tables/04_duplicate_group_profiles.csv
+dataset/preparation/outputs/tables/04_population_conflict_summary.csv
+dataset/preparation/outputs/tables/04_requirement_duplicate_conflict_flags.csv
+dataset/preparation/outputs/tables/04_near_duplicate_review_candidates.csv
+dataset/preparation/outputs/tables/04_leakage_connection_evidence.csv
+dataset/preparation/outputs/tables/04_leakage_component_profiles.csv
+dataset/preparation/outputs/tables/04_leakage_population_summary.csv
+dataset/preparation/outputs/tables/04_duplicate_sensitivity_summary.csv
+dataset/preparation/outputs/tables/04_duplicate_sensitivity_label_support.csv
+dataset/preparation/outputs/tables/04_duplicate_handling_policy.csv
+dataset/preparation/outputs/validated/04_project_leakage_groups.csv
+dataset/preparation/outputs/validated/04_requirement_leakage_groups.csv
+dataset/preparation/outputs/tables/04_duplicate_sensitivity_membership.csv
+dataset/preparation/outputs/validated/04_primary_population_retained.csv
+dataset/preparation/outputs/validated/04_duplicate_conflict_handling_manifest.json
+dataset/preparation/outputs/reports/04_duplicate_conflict_handling_report.txt
+
+================================================================================
+04 | DUPLICATE AND CONFLICT HANDLING COMPLETED
+================================================================================

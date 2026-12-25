@@ -1,0 +1,240 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "07",
+  "created_at": "2026-12-12T02:56:38.383860",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "classification_baseline_count": 4,
+  "defect_baseline_count": 4,
+  "error_estimator_variant_count": 10,
+  "text_control_feature_count": 29,
+  "binary_linguistic_feature_count": 27,
+  "historical_feature_reconciliation": true,
+  "classification_target_dimensions": 49,
+  "primary_defect_candidate": "non_conformance",
+  "primary_incremental_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_defect_training_population": "primary",
+  "expanded_defect_population_status": "SENSITIVITY_ONLY_CANDIDATE",
+  "base_model_configurations": {
+    "tfidf": {
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "lowercase": true,
+      "min_df": 2,
+      "max_features": 20000,
+      "sublinear_tf": true,
+      "norm": "l2",
+      "stop_words": null,
+      "fit_scope": "CURRENT_TRAINING_PARTITION_ONLY"
+    },
+    "logistic_regression": {
+      "penalty": "l2",
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "class_weight": null,
+      "C_candidates": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "random_state": 42,
+      "classification_strategy": "ONE_VS_REST"
+    },
+    "transformer": {
+      "checkpoint_candidate": "distilbert-base-uncased",
+      "checkpoint_revision": "RESOLVE_BEFORE_TRAINING",
+      "maximum_sequence_length": 256,
+      "train_batch_size": 8,
+      "gradient_accumulation_steps": 2,
+      "effective_batch_size": 16,
+      "evaluation_batch_size": 16,
+      "epochs": 5,
+      "learning_rate_candidates": [
+        1e-05,
+        2e-05,
+        5e-05
+      ],
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "optimizer": "AdamW",
+      "scheduler": "linear",
+      "classification_head": "49 sigmoid outputs",
+      "classification_loss": "Masked BCEWithLogitsLoss",
+      "defect_head": "One binary output per independent model",
+      "defect_loss": "BCEWithLogitsLoss",
+      "seed_candidates": [
+        42,
+        123,
+        2026
+      ],
+      "initial_seed": 42,
+      "precision_policy": "VERIFY_HARDWARE_BEFORE_TRAINING",
+      "training_duration_selection": "Fixed five epochs",
+      "early_stopping": false
+    },
+    "initial_classification_threshold": 0.5,
+    "threshold_status": "PROVISIONAL",
+    "hyperparameter_selection_scope": "Prespecified nested tuning partitions",
+    "calibration_used_for_base_model_selection": false,
+    "outer_test_used_for_model_selection": false,
+    "class_weighting_primary_baseline": "UNWEIGHTED",
+    "class_weighting_extension": "Training-only weights in controlled ablation",
+    "configuration_finalized": false
+  },
+  "error_estimator_configuration": {
+    "model": "LogisticRegression",
+    "penalty": "l2",
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "class_weight": null,
+    "random_state": 42,
+    "scaling": "StandardScaler",
+    "scaler_fit_scope": "Current outer development OOF features",
+    "training_scope": "Current outer development OOF features and prespecified classification error outcomes",
+    "hyperparameter_search": false,
+    "training_error_target": "DEFINE_IN_SCRIPT_08",
+    "single_class_error_target_policy": "Mark estimator infeasible; report event counts and use descriptive uncertainty-only evaluation",
+    "primary_comparison": [
+      "E03",
+      "E04"
+    ],
+    "matched_comparison_requirements": [
+      "Same classifier predictions",
+      "Same requirement identifiers",
+      "Same error targets",
+      "Same outer folds",
+      "Same estimator configuration",
+      "Same calibration protocol",
+      "Only the prespecified feature set changes"
+    ],
+    "gold_defect_oracle_separate": true,
+    "in_sample_performance_reportable": false,
+    "configuration_finalized": false
+  },
+  "single_seed_transformer_job_budget": 480,
+  "single_seed_total_pipeline_job_budget": 1368,
+  "baseline_specification_constructed": true,
+  "control_features_constructed": true,
+  "operational_feature_allowlist_validated": true,
+  "model_configurations_finalized": false,
+  "hardware_feasibility_verified": false,
+  "checkpoint_revision_verified": false,
+  "evaluation_metrics_finalized": false,
+  "hierarchical_loss_finalized": false,
+  "calibration_policy_finalized": false,
+  "binary_polarities_approved": false,
+  "annotation_version_policy_finalized": false,
+  "actual_oof_predictions_generated": false,
+  "experimental_protocol_finalized": false,
+  "dataset_frozen": false,
+  "models_downloaded": false,
+  "model_training_performed": false,
+  "modeling_approved": false,
+  "source_records_removed": 0,
+  "labels_modified": 0,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/outputs/validated/07_full_corpus_text_control_features.csv",
+      "sha256": "97da9f6f1135cd1727671bdc7664a06d4e6ddd72d56bb46a0c3e1861f5550638"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_primary_text_control_features.csv",
+      "sha256": "a68ca34227a12d21ace2e8762105b0689f4507fb3b6ada50e73242869459314f"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_alternative_defect_text_control_features.csv",
+      "sha256": "1bdc517381c3853fd1dcc8b2ecb528a3f0c1bfe9d5afa1db675a24c5deec23a5"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_pilot_inclusive_text_control_features.csv",
+      "sha256": "a1c44d5aff6c6a1efa93d911333d523d2cf0eac3cc82b46a1bb41c6c5c01cd67"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_classification_baseline_register.csv",
+      "sha256": "9bee70dc52485ab8d1dd448f1a83deead972ac98c117d13ef13c874809c102e6"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_defect_baseline_register.csv",
+      "sha256": "c119fbf32d8912d387d42efcff5f9bde6b6ede2a2c5efbd5820599b17da2ded0"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_defect_research_roles.csv",
+      "sha256": "4ca797c9972e7bc15876dac8840e6d28634bce667133e9b93ec1c958adf40db0"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_text_feature_reconciliation.csv",
+      "sha256": "1b2a0970c72567d505aa69389e41ea3d82506b527867058d9838d87e136932ee"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_text_feature_export_validation.csv",
+      "sha256": "e484b20d4f7bc72331d6950b6885b623823aafe5c9bdd04b10beada4c0fa11b5"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_training_only_target_policy.csv",
+      "sha256": "fbdf3f1ecce760f2e4b450546ab9bfc7c6e82be90632bd27e64f9171136321d3"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_training_support_summary.csv",
+      "sha256": "010bc42df9e9c807cbae0b1c898c9f6a9944e36cd7b30570edbc83756aebbb2e"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_uncertainty_feature_specification.csv",
+      "sha256": "14838471bb35f9000e5009dce705b88ca08661082ce4e9f79e05153e84d57588"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_prediction_control_specification.csv",
+      "sha256": "a18d119bbee30ee31f7d6258a4bb0c0131b373ffb8412033ff7bd4e12708edae"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_error_estimator_register.csv",
+      "sha256": "1a80571d432ab7d4b1726a20a11f81755b99fa5b4fefc76d12f5578afed784dd"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_feature_availability_register.csv",
+      "sha256": "d3f697ebdf3f13a6099ba66ed3e29b9fdcd1ddef300b3af3eea8f4f9b709783e"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_computational_budget.csv",
+      "sha256": "dd017a0e9626887ccecad6e093913da6fab72386b15087e5cd2d33dfa3f83276"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/07_prioritized_execution_plan.csv",
+      "sha256": "d62727c07f6aadf9e852e07a2e86f6334d8d4f58fc1137cfd9723535e64d5060"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_base_model_configurations.json",
+      "sha256": "58bea1d30c71c9d3cc8f379fd613cf3fcf1afb18c3442aafb136f3790247d65f"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_error_estimator_feature_sets.json",
+      "sha256": "7ba7e5a235ea4d6d4602bb7341e6328548086c92ea88a0f00a0e0f85d5061dd3"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_error_estimator_configuration.json",
+      "sha256": "a6751506905884f4a5f0ef6d1b3c2b89c21a4ef19af4b3d8b5d9b9e8f7fec30a"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_hierarchical_baseline_policy.json",
+      "sha256": "afd9fa93c645afd80fd80a9ecb16e98300377b0c769140ce62909052f0524124"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_feature_numerical_policy.json",
+      "sha256": "ef09d8994ad305d620d0a6a29cbf92b581b81f6dfeac2d53d120e32bbc5394b9"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/07_text_feature_definition.json",
+      "sha256": "71990dfcc4a1c8330cda7171627a3ccf7f2baef487f1e2c1f095e3463caefec7"
+    },
+    {
+      "path": "documentation/experimental_protocol/07_baseline_and_control_specification.md",
+      "sha256": "2ff148bace1c4884b0fdf03b4716add8a2c28c51ad4aa80efa4c495168e945fd"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "entropy_log_base": 2,
+  "entropy_range": [
+    0.0,
+    1.0
+  ],
+  "entropy_at_zero_or_one": 0.0,
+  "no_trainable_dimensions": "Use zero for aggregate uncertainty and retain the trainable-label fraction",
+  "empty_prediction_frequency_value": 0.0,
+  "empty_prediction_indicator_required": true,
+  "label_frequency_definition": "Positive training records divided by applicable training records",
+  "frequency_scope_oof": "Corresponding crossfit-fit population",
+  "frequency_scope_calibration_test": "Complete outer development population",
+  "missing_model_probability_policy": "Raise validation error; do not silently impute",
+  "all_features_finite_required": true
+}

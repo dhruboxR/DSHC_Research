@@ -1,0 +1,29 @@
+{
+  "research_name": "DSHC",
+  "amendment_id": "11A",
+  "amendment_scope": [
+    "FB01",
+    "FB02"
+  ],
+  "original_modules_preserved": true,
+  "active_statistical_module": "dshc_statistical_inference_v2.py",
+  "active_selective_module": "dshc_selective_policy_v2.py",
+  "fine_action_definition": "Nonredundant hierarchical prediction containing at least one child label",
+  "additional_parent_predictions_allowed": true,
+  "parent_only_predictions": "Eligible only under the PARENT action",
+  "missing_value_policy": "NaN permitted for unavailable or ineligible action scores and losses only",
+  "coverage_denominator": "All evaluation requirements",
+  "infeasible_coverage_policy": "Return undefined risk and report infeasibility",
+  "bootstrap_policy": "Preserve repeated component occurrences and recompute within-fold coverage budgets",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_unchanged": 0.8,
+  "hierarchical_loss_unchanged": true,
+  "review_cost_unchanged": true,
+  "research_hypotheses_unchanged": true,
+  "empirical_predictions_used": false,
+  "model_training_performed": false,
+  "scientific_approval_granted": false
+}

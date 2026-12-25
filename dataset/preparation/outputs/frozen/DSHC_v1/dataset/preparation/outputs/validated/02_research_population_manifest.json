@@ -1,0 +1,251 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "02",
+  "created_at": "2026-12-12T02:42:33.813878",
+  "source_dataset": "dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "primary_population": {
+    "name": "product_quality_nonpilot",
+    "records": 1726,
+    "projects": 82,
+    "active_parent_labels": 9,
+    "active_child_labels": 39,
+    "multilabel_child_records": 185,
+    "task_scope": "Conditional hierarchical classification of known product-quality requirements",
+    "eligibility": [
+      "Quality-assessed record",
+      "At least one released sub-characteristic",
+      "Non-pilot record"
+    ]
+  },
+  "alternative_defect_population": {
+    "records": 3281,
+    "status": "CANDIDATE_ONLY",
+    "restriction": "Any future auxiliary training must respect outer test and calibration group boundaries."
+  },
+  "populations": [
+    {
+      "population": "all_entries",
+      "role": "SOURCE_REFERENCE",
+      "records": 3650,
+      "projects": 88,
+      "source_dataset_pct": 100.0,
+      "pilot_records": 199,
+      "active_parent_labels": 10,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 48,
+      "multilabel_child_records": 195,
+      "mean_words": 22.713150684931506
+    },
+    {
+      "population": "all_software_requirements",
+      "role": "SOURCE_REFERENCE",
+      "records": 3479,
+      "projects": 88,
+      "source_dataset_pct": 95.31506849315069,
+      "pilot_records": 198,
+      "active_parent_labels": 10,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 48,
+      "multilabel_child_records": 195,
+      "mean_words": 22.438919229663696
+    },
+    {
+      "population": "quality_assessed",
+      "role": "DEFECT_ANALYSIS_REFERENCE",
+      "records": 3479,
+      "projects": 88,
+      "source_dataset_pct": 95.31506849315069,
+      "pilot_records": 198,
+      "active_parent_labels": 10,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 48,
+      "multilabel_child_records": 195,
+      "mean_words": 22.438919229663696
+    },
+    {
+      "population": "quality_assessed_nonpilot",
+      "role": "ALTERNATIVE_DEFECT_TRAINING_POPULATION",
+      "records": 3281,
+      "projects": 85,
+      "source_dataset_pct": 89.89041095890411,
+      "pilot_records": 0,
+      "active_parent_labels": 10,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 45,
+      "multilabel_child_records": 185,
+      "mean_words": 22.523316062176164
+    },
+    {
+      "population": "quality_bearing",
+      "role": "ALTERNATIVE_CLASSIFICATION_POPULATION",
+      "records": 1868,
+      "projects": 85,
+      "source_dataset_pct": 51.178082191780824,
+      "pilot_records": 136,
+      "active_parent_labels": 10,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 48,
+      "multilabel_child_records": 195,
+      "mean_words": 23.964132762312634
+    },
+    {
+      "population": "quality_bearing_nonpilot",
+      "role": "ALTERNATIVE_CLASSIFICATION_POPULATION",
+      "records": 1732,
+      "projects": 82,
+      "source_dataset_pct": 47.45205479452055,
+      "pilot_records": 0,
+      "active_parent_labels": 10,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 45,
+      "multilabel_child_records": 185,
+      "mean_words": 24.233833718244803
+    },
+    {
+      "population": "product_quality",
+      "role": "PILOT_INCLUSIVE_SENSITIVITY",
+      "records": 1861,
+      "projects": 85,
+      "source_dataset_pct": 50.986301369863014,
+      "pilot_records": 135,
+      "active_parent_labels": 9,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 48,
+      "multilabel_child_records": 195,
+      "mean_words": 23.972595378828586
+    },
+    {
+      "population": "product_quality_nonpilot",
+      "role": "PROPOSED_PRIMARY_POPULATION",
+      "records": 1726,
+      "projects": 82,
+      "source_dataset_pct": 47.28767123287671,
+      "pilot_records": 0,
+      "active_parent_labels": 9,
+      "active_child_labels": 39,
+      "multilabel_parent_records": 45,
+      "multilabel_child_records": 185,
+      "mean_words": 24.239860950173814
+    },
+    {
+      "population": "product_quality_pilot",
+      "role": "PILOT_SENSITIVITY_ONLY",
+      "records": 135,
+      "projects": 4,
+      "source_dataset_pct": 3.6986301369863015,
+      "pilot_records": 135,
+      "active_parent_labels": 7,
+      "active_child_labels": 21,
+      "multilabel_parent_records": 3,
+      "multilabel_child_records": 10,
+      "mean_words": 20.555555555555557
+    },
+    {
+      "population": "quality_in_use_only",
+      "role": "OUTSIDE_PRIMARY_PRODUCT_TAXONOMY",
+      "records": 7,
+      "projects": 4,
+      "source_dataset_pct": 0.1917808219178082,
+      "pilot_records": 1,
+      "active_parent_labels": 1,
+      "active_child_labels": 0,
+      "multilabel_parent_records": 0,
+      "multilabel_child_records": 0,
+      "mean_words": 21.714285714285715
+    },
+    {
+      "population": "non_requirement_entries",
+      "role": "OUTSIDE_PRIMARY_TASK",
+      "records": 171,
+      "projects": 35,
+      "source_dataset_pct": 4.684931506849315,
+      "pilot_records": 1,
+      "active_parent_labels": 0,
+      "active_child_labels": 0,
+      "multilabel_parent_records": 0,
+      "multilabel_child_records": 0,
+      "mean_words": 28.292397660818715
+    }
+  ],
+  "source_annotation_policy": "Preserve current released raw values",
+  "binary_polarities_approved": false,
+  "annotation_version_policy_finalized": false,
+  "gold_annotations_operational_inputs": false,
+  "raw_annotation_values_preserved": true,
+  "population_candidates_constructed": true,
+  "research_population_finalized": false,
+  "target_encoding_finalized": false,
+  "duplicates_removed": 0,
+  "rare_labels_removed": 0,
+  "source_records_removed": 0,
+  "labels_modified": 0,
+  "partitions_finalized": false,
+  "experimental_protocol_finalized": false,
+  "dataset_frozen": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/outputs/validated/02_primary_population_candidate.csv",
+      "sha256": "8454f5a1b70a4d057f130f54593bc459c1aef88dcde97fbae1d5ff7511601c5e"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/02_defect_population_candidate.csv",
+      "sha256": "6a49efd265b4281c7469d4123d5402781d3f740d6aeeee7e0aed781c04c23d09"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/02_pilot_inclusive_population_candidate.csv",
+      "sha256": "00ca663a2a64aa73afcdf551434715cee112b8554830b094431a1ade7018398a"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/02_primary_candidate_text_inputs.csv",
+      "sha256": "990ee088f7e04fabfeec414fb4a49aeb48da56f630527520b1d2d0c2b5d64f2b"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/02_primary_candidate_raw_annotations.csv",
+      "sha256": "93492dd95aa63cf2af71e6b4b3789324c147be861c4dd46a80bf157d26582ee2"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_population_summary.csv",
+      "sha256": "7dbb4733711571d3047241e010a185ee511406bdfd97317ba2284b2d841f09bc"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_population_membership.csv",
+      "sha256": "9a79c3df5900811dffa4d29c574b8c35f2db64b97104df11e9d18b7f2ace0e2d"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_population_exclusion_accounting.csv",
+      "sha256": "648a109a997c001d28f67b36bacb6b162b0b02e96a3f8dd06c2d79e3ce6327c7"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv",
+      "sha256": "2527a0daa35c73e26c2fb56cc3955e5472a993b90a862bcc0439b9fd86ce1354"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv",
+      "sha256": "73f399dae0c8d908e7854d549301e49479727553e5de08f3df389c30fa46a249"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_additional_sensitivity_summary.csv",
+      "sha256": "5562896bef628a0ad6b81b8c026904113d6593cc44aeeb0a81369b7ba7d60873"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_population_label_support.csv",
+      "sha256": "2ad55e009618d59fad5f2229a89e58e5b9db8f8fdc27fee3988ba52709432fab"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_field_availability_policy.csv",
+      "sha256": "65f4d746f56449ef69c0e7bb88b0ce5269530bb7bb9d1359ca2897062aaebe11"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_requirement_audit_metadata.csv",
+      "sha256": "cc6a28aa783c86acb4d8e20051bee7f6a3af897e57ed263732767c9272049a9b"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/02_export_validation.csv",
+      "sha256": "7cab9f2030fce646d6c4fc050a205a0aa3dbdae5846fd5d9826a8a9df17f0148"
+    }
+  ]
+}

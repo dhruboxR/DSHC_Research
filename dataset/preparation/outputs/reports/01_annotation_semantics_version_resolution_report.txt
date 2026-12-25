@@ -1,0 +1,249 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+01 | ANNOTATION SEMANTICS AND SOURCE-VERSION RESOLUTION
+================================================================================
+Execution time: 2026-12-12T02:40:03.406330
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Inherited artifacts verified: 24
+Dataset checksum: PASS
+
+2. RESEARCH POPULATIONS
+--------------------------------------------------------------------------------
+Full dataset: 3650
+Quality assessed: 3479
+Candidate population: 1726
+
+3. ANNOTATION SEMANTIC EVIDENCE
+--------------------------------------------------------------------------------
+
+Variable: isConforming
+Rule: isConforming
+Definition: The statement has an explicit subject, mandatory modal and action verb, active construction, and none of the protocol's excluded weak or malformed forms.
+Example: Any required syntactic condition fails; no partial credit is assigned.
+Proposed defect value: 0
+Semantic evidence status: RULE_DEFINITION_VERIFIED_POLARITY_REVIEW
+
+Variable: isAtomic
+Rule: isAtomic
+Definition: The statement expresses one capability, constraint, or quality factor; multiple conditions on that one obligation are allowed.
+Example: It combines independently implementable or independently verifiable obligations.
+Proposed defect value: 0
+Semantic evidence status: RULE_DEFINITION_VERIFIED_POLARITY_REVIEW
+
+Variable: isAmbiguous
+Rule: Vague or subjective wording
+Definition: Assign label 1 when a vague or subjective expression such as "easy" is identified. Identifying the indicator is sufficient; a second test of competing interpretations is not required.
+Example: 56 / 2; label 1. "The product shall be easy for a realtor to learn." The indicator is "easy".
+Rule: Ambiguous logical wording
+Definition: Assign label 1 when ambiguous logical wording or coordination is identified, including "and/or" with an unresolved combination.
+Example: 1009 / 49; label 1. "It should be made evident to the user when individualization and/or adaptation are used." The wording includes "and/or".
+Rule: Open-ended or non-verifiable wording
+Definition: Assign label 1 when the statement contains open-ended or non-verifiable wording, such as an enumeration ending in "etc.".
+Example: 1190 / 52; label 1. "All IOC subsystems must respond to additional common commands for such activities as start, stop, initialize, reset parameters, etc." The enumeration is open-ended.
+Rule: Relative or comparative wording
+Definition: Assign label 1 when relative or comparative wording is identified without a specified comparison criterion.
+Example: 2100 / 66; label 1. "Loading speed: The data system shall load as quickly as comparable productivity tools on whatever environment it is running in." The comparison tools and criterion are unspecified.
+Rule: Loophole wording
+Definition: Assign label 1 when an unspecified qualification such as "as appropriate" leaves discretion over the required behaviour.
+Example: 2273 / 68; label 1. "Transitions which occur while the train is stationary, shall be initiated automatically or manually as appropriate." The indicator is "as appropriate".
+Rule: Universal quantification implying totality
+Definition: Assign label 1 when a universal quantifier is identified as a totality claim under the protocol. This is a study-specific coding choice, not a claim that ISO prohibits every use of "all" or "every".
+Example: 34 / 2; label 1. "Every user of the system shall be authenticated and authorized." "Every user" expresses totality.
+Rule: Indicator alongside a quantified criterion
+Definition: Retain label 1 when an identified indicator is present elsewhere in a statement, even if another clause supplies a numerical target.
+Example: 319 / 6; label 1. "The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use." "Easy" remains present alongside the target.
+Rule: No identified indicator
+Definition: Assign label 0 when no cue is identified and the statement admits only one interpretation. A specified recurrence interval is not an unrestricted totality claim.
+Example: 1 / 1; label 0. "The system shall refresh the display every 60 seconds." The display action and interval are explicit.
+Proposed defect value: 1
+Semantic evidence status: EXPLICIT_POLARITY_EVIDENCE
+
+Proposed target definitions:
+source_variable        derived_target defect_value  defect_records  defect_pct        candidate_role                          semantic_status
+   isConforming       non_conformance            0            1138     65.9328               PRIMARY RULE_DEFINITION_VERIFIED_POLARITY_REVIEW
+       isAtomic       non_singularity            0             687     39.8030 SECONDARY_CONDITIONAL RULE_DEFINITION_VERIFIED_POLARITY_REVIEW
+    isAmbiguous ambiguity_cue_present            1            1171     67.8447           EXPLORATORY               EXPLICIT_POLARITY_EVIDENCE
+
+4. ORIGINAL CODING EXAMPLE INSPECTION
+--------------------------------------------------------------------------------
+Coding examples: 18
+Columns: ['RequirementID', 'ProjectID', 'RequirementText', 'released_subcharacteristics', 'released_characteristics', 'focus_label', 'focus_support', 'explanatory_note']
+
+Example 11
+1103 | 50 | The system shall be easily updatable for fixes and patches. | MN.MDF | MN | MN.MDF | 19 | Updating fixes and patches concerns modification of the product. The vague ease qualifier is a separate ambiguity issue.
+
+Matched quality coding examples: 1
+
+5. CODEBOOK SOURCE CHECKSUM INVESTIGATION
+--------------------------------------------------------------------------------
+Codebook dataset SHA-256: 2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c
+Candidate files checked: 86
+Exact checksum matches: 0
+Codebook source identity: UNVERIFIED
+
+6. ORIGINAL RATER VERSION RECONCILIATION
+--------------------------------------------------------------------------------
+Matched requirements: 3650
+Original-only IDs: ['2808']
+Exact text differences: 385
+Normalized text differences: 385
+
+7. BINARY ANNOTATION TRANSITIONS
+--------------------------------------------------------------------------------
+
+Variable: isConforming
+  all_quality_assessed           | Revisions=  57 | 0->1=  31 | 1->0=  26 | Rate=1.65%
+  nonpilot_product_quality       | Revisions=  28 | 0->1=  18 | 1->0=  10 | Rate=1.63%
+  unchanged_quality_assessed     | Revisions=  47 | 0->1=  28 | 1->0=  19 | Rate=1.52%
+
+Variable: isAtomic
+  all_quality_assessed           | Revisions= 916 | 0->1=  43 | 1->0= 873 | Rate=26.63%
+  nonpilot_product_quality       | Revisions= 525 | 0->1=  33 | 1->0= 492 | Rate=30.81%
+  unchanged_quality_assessed     | Revisions= 790 | 0->1=  38 | 1->0= 752 | Rate=25.57%
+
+Variable: isAmbiguous
+  all_quality_assessed           | Revisions=  50 | 0->1=  30 | 1->0=  20 | Rate=2.11%
+  nonpilot_product_quality       | Revisions=  25 | 0->1=  17 | 1->0=   8 | Rate=2.15%
+  unchanged_quality_assessed     | Revisions=  47 | 0->1=  30 | 1->0=  17 | Rate=2.21%
+
+Variable: hasQualityProperty
+  all_quality_assessed           | Revisions= 669 | 0->1= 230 | 1->0= 439 | Rate=22.12%
+  nonpilot_product_quality       | Revisions= 230 | 0->1= 230 | 1->0=   0 | Rate=15.24%
+  unchanged_quality_assessed     | Revisions= 622 | 0->1= 208 | 1->0= 414 | Rate=22.92%
+
+8. AMBIGUITY REFERENCE-VERSION INVESTIGATION
+--------------------------------------------------------------------------------
+                reference  records  positive_labels  differences_from_current  expert_agreement  expert_kappa
+      benchmark_reference      350              240                        26          0.911429      0.809080
+expert_artifact_reference      350              240                        26          0.911429      0.809080
+     sample_key_reference      350              230                         0          0.837143      0.653104
+ current_zenodo_reference      350              230                         0          0.837143      0.653104
+
+Reference-version disagreements: 26
+
+9. ANNOTATION REVISION RATIONALE SEARCH
+--------------------------------------------------------------------------------
+Candidate evidence passages: 9
+topic
+ambiguity_revision      5
+singularity_revision    2
+text_version            2
+
+Topic: singularity_revision
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+nnotation layer added on top of the original texts: an ISO 29148 requirement-type label with compound-type support, a constraint-category label, three text assessable quality dimensions (conformance, atomicity, ambiguity), a quality-property indicator, and ISO 25010 SQuaRE characteristic and subcharacteristic labels under the 2023 revision. The corpus is also cleaned by removing 27 within-project duplicates, and the new labels are supported by a documented two-phase protocol, inter-rater reliability statistics, and blind external ad
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+ays," "never," "every"}). Table~\ref{tab:isodimensions} defines the ISO 29148 key dimensions for assessing individual requirement statements that are necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct, and conforming. Together, these dimensions and syntax rules ensure that requirements are precise, interpretable, and suitable for engineering, implementation, and compliance assessment. \begin{t
+
+Topic: ambiguity_revision
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+ayer added on top of the original texts: an ISO 29148 requirement-type label with compound-type support, a constraint-category label, three text assessable quality dimensions (conformance, atomicity, ambiguity), a quality-property indicator, and ISO 25010 SQuaRE characteristic and subcharacteristic labels under the 2023 revision. The corpus is also cleaned by removing 27 within-project duplicates, and the new labels are supported by a documented two-phase protocol, inter-rater reliability statistics, and blind external ad
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+, \textit{"all," "always," "never," "every"}). Table~\ref{tab:isodimensions} defines the ISO 29148 key dimensions for assessing individual requirement statements that are necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct, and conforming. Together, these dimensions and syntax rules ensure that requirements are precise, interpretable, and suitable for engineering, implementation, and compliance assessment. \begin{t
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+oss all eight annotation variables, $\kappa$ values computed on the 3{,}450 non-pilot entries remained within $\pm$0.011 of the full-dataset estimates. The Landis and Koch interpretation band did not change for any variable. For \textit{isAmbiguous}, the variable with the lowest baseline agreement, $\kappa$ shifted from 0.365 to 0.376 ($\Delta\kappa$ = +0.011), remaining within the fair-agreement range. For the two SQuaRE variables where Kri
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+}105 \hl{conflicts, so the final labels reflect a single, standard-consistent reading rather than an average of two divergent ones. Third, the difficulty is a property of the construct itself: binary ambiguity judgments over isolated requirement statements are known to hinge on individual background knowledge. We therefore retain the adjudicated labels but designate} \texttt{isAmbiguous} \hl{as an exploratory benchmark target rather than a primary one (see Section}~\ref{sec:threats}); \hl{users who need a reliable ambiguity signal should i
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+s requires more precise judgment than selecting the parent characteristic alone. \subsection{Adjudication Outcomes} Table~\ref{tab:adjudication} summarizes adjudication patterns across variables. Adjudication revealed systematic differences in rater alignment with the standards: Rater1's interpretations were more consistent with the standard for ambiguity detection (73\% agreement, 1,105 conflicts), while Rater2's interpretations were more consistent with the standard for atomicity assessment (82\%, 39 conflicts) and quality property identification
+
+Topic: text_version
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+SO 29148 and ISO 25010 SQuaRE. \hl{(R2.1) PROMISE++ retains the original PROMISE+ label for traceability, but its novel content is the partially standards-aligned annotation layer added on top of the original texts: an ISO 29148 requirement-type label with compound-type support, a constraint-category label, three text assessable quality dimensions (conformance, atomicity, ambiguity), a quality-property indicat
+Source: PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+zed the entries, including trimming whitespace, standardizing UTF-8 encoding, and eliminating formatting artifacts. To prevent biasing annotation, the dataset was screened for duplicate entries using normalized text matching (lowercase, punctuation-removed, whitespace-normalized). We identified and removed 27 within-project exact duplicates, reducing the dataset from 3,677 to 3,650 entries. Cross-project duplica
+
+10. ANNOTATION SOURCE POLICY
+--------------------------------------------------------------------------------
+                    component                             source                status
+                 Primary text Validated current released dataset              PROPOSED
+Primary classification labels           Current released dataset              PROPOSED
+              Non-conformance              Released isConforming     PRIMARY_CANDIDATE
+              Non-singularity                  Released isAtomic SECONDARY_CONDITIONAL
+                Ambiguity cue               Released isAmbiguous           EXPLORATORY
+      Historical rater labels        Original annotation archive      SENSITIVITY_ONLY
+ Expert ambiguity annotations            350-record audit sample            AUDIT_ONLY
+
+11. SENSITIVITY POPULATION SUPPORT
+--------------------------------------------------------------------------------
+    variable                         scope  records  projects  defect_positive  defect_negative  defect_pct
+isConforming                 all_candidate     1726        82             1138              588     65.9328
+isConforming                unchanged_text     1501        81              991              510     66.0227
+isConforming           consensus_preserved     1685        82             1126              559     66.8249
+isConforming unchanged_consensus_preserved     1468        81              981              487     66.8256
+isConforming             consensus_revised       28        16               10               18     35.7143
+    isAtomic                 all_candidate     1726        82              687             1039     39.8030
+    isAtomic                unchanged_text     1501        81              572              929     38.1079
+    isAtomic           consensus_preserved     1179        80              180              999     15.2672
+    isAtomic unchanged_consensus_preserved     1043        80              151              892     14.4775
+    isAtomic             consensus_revised      525        71              492               33     93.7143
+ isAmbiguous                 all_candidate     1726        82             1171              555     67.8447
+ isAmbiguous                unchanged_text     1501        81              996              505     66.3558
+ isAmbiguous           consensus_preserved     1136        79              724              412     63.7324
+ isAmbiguous unchanged_consensus_preserved      979        77              601              378     61.3892
+ isAmbiguous             consensus_revised       25        18               17                8     68.0000
+
+================================================================================
+01 | FINAL ANNOTATION SEMANTICS AND VERSION SUMMARY
+================================================================================
+Dataset records: 3650
+Candidate records: 1726
+Candidate projects: 82
+Semantic definitions: 3
+Codebook checksum candidates: 86
+Codebook checksum matches: 0
+Text version differences: 385
+Ambiguity reference conflicts: 26
+Revision rationale passages: 9
+Registered version issues: 4
+
+ANNOTATION VERSION SUMMARY
+          variable                    scope  records  original_consensus  consensus_revised  consensus_revision_pct  revision_0_to_1  revision_1_to_0  original_interrater_kappa  rater1_released_kappa  rater2_released_kappa
+      isConforming nonpilot_product_quality     1726                1713                 28                  1.6346               18               10                     0.9831                 0.9612                 0.9493
+          isAtomic nonpilot_product_quality     1726                1704                525                 30.8099               33              492                     0.9436                 0.2561                 0.2808
+       isAmbiguous nonpilot_product_quality     1726                1161                 25                  2.1533               17                8                     0.3456                 0.7959                 0.4660
+hasQualityProperty nonpilot_product_quality     1726                1509                230                 15.2419              230                0                     0.6013                 0.0000                 0.0000
+
+PROPOSED DEFECT ROLES
+       derived_target defect_value  defect_records        candidate_role                          semantic_status
+      non_conformance            0            1138               PRIMARY RULE_DEFINITION_VERIFIED_POLARITY_REVIEW
+      non_singularity            0             687 SECONDARY_CONDITIONAL RULE_DEFINITION_VERIFIED_POLARITY_REVIEW
+ambiguity_cue_present            1            1171           EXPLORATORY               EXPLICIT_POLARITY_EVIDENCE
+
+RESEARCH STATUS
+Semantic evidence collection: COMPLETED
+Manual polarity approval: PENDING
+Annotation-version policy: PROPOSED
+Research population: PROVISIONAL
+Dataset freeze: PENDING
+Modeling approval: PENDING
+Model training: NO
+Records removed: 0
+Labels modified: 0
+Exploration modified: NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/tables/01_annotation_semantic_definitions.csv
+dataset/preparation/outputs/tables/01_annotation_semantic_evidence.csv
+dataset/preparation/outputs/tables/01_original_coding_example_evidence.csv
+dataset/preparation/outputs/tables/01_codebook_source_checksum_inventory.csv
+dataset/preparation/outputs/tables/01_annotation_transition_counts.csv
+dataset/preparation/outputs/tables/01_annotation_version_summary.csv
+dataset/preparation/outputs/tables/01_consensus_revision_records.csv
+dataset/preparation/outputs/tables/01_ambiguity_reference_comparison.csv
+dataset/preparation/outputs/tables/01_ambiguity_reference_conflicts.csv
+dataset/preparation/outputs/tables/01_revision_rationale_evidence.csv
+dataset/preparation/outputs/tables/01_annotation_source_policy.csv
+dataset/preparation/outputs/tables/01_sensitivity_population_support.csv
+dataset/preparation/outputs/tables/01_sensitivity_population_membership.csv
+dataset/preparation/outputs/tables/01_annotation_issue_register.csv
+dataset/preparation/outputs/validated/01_annotation_semantics_version_manifest.json
+dataset/preparation/outputs/reports/01_annotation_semantics_version_resolution_report.txt
+
+================================================================================
+01 | ANNOTATION SEMANTICS AND VERSION AUDIT COMPLETED
+================================================================================

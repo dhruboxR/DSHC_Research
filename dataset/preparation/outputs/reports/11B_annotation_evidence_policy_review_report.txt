@@ -1,0 +1,561 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | CORRECTIVE VALIDATION
+11B | ANNOTATION EVIDENCE AND VERSION-POLICY REVIEW
+================================================================================
+Execution time: 2026-12-12T03:18:59.153059
+
+1. INHERITED ARTIFACT VERIFICATION
+--------------------------------------------------------------------------------
+Original source checksum                                  : PASS
+Annotation audit source checksum                          : PASS
+Corrective validation passed                              : PASS
+FB01 and FB02 technically resolved                        : PASS
+Verified inherited artifacts: 396
+Inherited artifact integrity: PASS
+
+2. ORIGINAL ANNOTATION DOCUMENTATION
+--------------------------------------------------------------------------------
+Codebook rules: 89
+Coding examples: 18
+
+Codebook columns: ['family', 'label_or_rule', 'decision_rule', 'exclusion_or_example', 'example', 'full_corpus_support', 'source_table_label', 'status']
+Example columns: ['RequirementID', 'ProjectID', 'RequirementText', 'released_subcharacteristics', 'released_characteristics', 'focus_label', 'focus_support', 'explanatory_note']
+Codebook contains original decision rules                 : PASS
+
+3. ANNOTATION CONSTRUCT DEFINITIONS
+--------------------------------------------------------------------------------
+
+VARIABLE: isConforming
+
+Rule: Text-assessable ISO 29148 quality dimensions
+Definition: isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement.
+Example: Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension.
+
+Rule: isConforming
+Definition: The statement has an explicit subject, mandatory modal and action verb, active construction, and none of the protocol's excluded weak or malformed forms.
+Example: Any required syntactic condition fails; no partial credit is assigned.
+isConforming: relevant codebook evidence available        : PASS
+
+VARIABLE: isAtomic
+
+Rule: Text-assessable ISO 29148 quality dimensions
+Definition: isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement.
+Example: Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension.
+
+Rule: Compound requirement type
+Definition: Two or more distinct roles are explicitly expressed in the same statement; each supported atomic label is retained.
+Example: A secondary role would have to be inferred, or the wording merely elaborates one role.
+
+Rule: isAtomic
+Definition: The statement expresses one capability, constraint, or quality factor; multiple conditions on that one obligation are allowed.
+Example: It combines independently implementable or independently verifiable obligations.
+isAtomic: relevant codebook evidence available            : PASS
+
+VARIABLE: isAmbiguous
+
+Rule: Text-assessable ISO 29148 quality dimensions
+Definition: isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement.
+Example: Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension.
+
+Rule: Ambiguous logical wording
+Definition: Assign label 1 when ambiguous logical wording or coordination is identified, including "and/or" with an unresolved combination.
+Example: 1009 / 49; label 1. "It should be made evident to the user when individualization and/or adaptation are used." The wording includes "and/or".
+isAmbiguous: relevant codebook evidence available         : PASS
+
+4. ORIGINAL CODING EXAMPLES
+--------------------------------------------------------------------------------
+
+isConforming: 0 related examples
+
+isAtomic: 0 related examples
+
+isAmbiguous: 1 related examples
+{"RequirementID": "1103", "ProjectID": "50", "RequirementText": "The system shall be easily updatable for fixes and patches.", "released_subcharacteristics": "MN.MDF", "released_characteristics": "MN", "focus_label": "MN.MDF", "focus_support": "19", "explanatory_note": "Updating fixes and patches concerns modification of the product. The vague ease qualifier is a separate ambiguity issue."}
+
+5. ORIGINAL ARCHIVE DOCUMENTATION SEARCH
+--------------------------------------------------------------------------------
+
+Archive: Archive.zip
+Archive.zip: archive integrity                            : PASS
+
+Archive: replication_package.zip
+replication_package.zip: archive integrity                : PASS
+
+Archive text files inspected: 170
+Archive evidence candidates: 450
+
+6. EXISTING SEMANTIC EVIDENCE
+--------------------------------------------------------------------------------
+
+01_annotation_semantic_definitions.csv | Rows=3
+Columns: ['source_variable', 'positive_property_value', 'defect_value', 'derived_target', 'interpretation', 'candidate_role', 'candidate_records', 'defect_records', 'nondefect_records', 'defect_pct', 'positive_projects', 'negative_projects', 'semantic_status']
+
+01_annotation_semantic_evidence.csv | Rows=10
+Columns: ['variable', 'codebook_row', 'family', 'label_or_rule', 'decision_rule', 'exclusion_or_example']
+
+01_original_coding_example_evidence.csv | Rows=1
+Columns: ['example_row', 'matched_topics', 'source_evidence']
+
+01_codebook_source_checksum_inventory.csv | Rows=86
+Columns: ['source', 'sha256', 'matches_codebook']
+
+01_revision_rationale_evidence.csv | Rows=9
+Columns: ['topic', 'archive', 'member_path', 'character_offset', 'evidence_excerpt', 'status']
+
+7. ANNOTATION VERSION AND RELIABILITY REVIEW
+--------------------------------------------------------------------------------
+
+Original inter-rater reliability:
+    variable         cohen_kappa
+isConforming  0.9830568371453814
+    isAtomic   0.943577505891583
+ isAmbiguous 0.34557419205903317
+
+Original inter-rater reliability must not be attributed directly to revised released labels.
+Primary provenance alignment                              : PASS
+isConforming: raw values are binary                       : PASS
+isConforming: consensus flags mutually exclusive          : PASS
+isAtomic: raw values are binary                           : PASS
+isAtomic: consensus flags mutually exclusive              : PASS
+isAmbiguous: raw values are binary                        : PASS
+isAmbiguous: consensus flags mutually exclusive           : PASS
+    variable  records proposed_defect_value  provisional_positive_records  provisional_negative_records  original_consensus_records  consensus_preserved  consensus_revised  consensus_revision_pct  unchanged_consensus_preserved  revised_unchanged_text  projects_with_consensus_revision
+isConforming     1726                     0                          1138                           588                        1713                 1685                 28                  1.6346                           1468                      24                                16
+    isAtomic     1726                     0                           687                          1039                        1704                 1179                525                 30.8099                           1043                     443                                71
+ isAmbiguous     1726                     1                          1171                           555                        1161                 1136                 25                  2.1533                            979                      22                                18
+Conformance consensus revision reconciliation             : PASS
+Singularity consensus revision reconciliation             : PASS
+Ambiguity consensus revision reconciliation               : PASS
+
+8. AMBIGUITY REFERENCE-VERSION REVIEW
+--------------------------------------------------------------------------------
+Ambiguity audit records: 350
+
+Available ambiguity reference comparisons:
+                reference records positive_labels differences_from_zenodo
+      benchmark_reference     350             240                      26
+expert_artifact_reference     350             240                      26
+     sample_key_reference     350             230                       0
+ current_zenodo_reference     350             230                       0
+
+Ambiguity cue annotations are not equivalent to independently established semantic ambiguity.
+
+9. CODEBOOK SOURCE IDENTITY REVIEW
+--------------------------------------------------------------------------------
+Previously inspected checksum candidates: 86
+Previously recorded exact codebook checksum matches: 0
+
+Manifest: Archive.zip::annotation_codebook/manifest.json
+Recorded dataset SHA-256: 2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c
+Validated source SHA-256: 898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70
+Exact match: False
+
+Manifest: Archive.zip::annotation_codebook/manifest.json
+Recorded dataset SHA-256: 2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c
+Validated source SHA-256: 898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70
+Exact match: False
+At least one original codebook manifest recovered         : PASS
+
+A codebook hash mismatch does not establish that its annotation definitions are incorrect.
+However, exact codebook-to-release identity cannot be claimed without matching evidence.
+
+10. CONSOLIDATE EVIDENCE REGISTER
+--------------------------------------------------------------------------------
+variable      evidence_type             
+isAmbiguous   ARCHIVE_POLARITY_CANDIDATE     92
+              CODEBOOK_RULE                   2
+              CODING_EXAMPLE                  1
+              PRIOR_AUDIT_EVIDENCE           16
+isAtomic      ARCHIVE_POLARITY_CANDIDATE    143
+              CODEBOOK_RULE                   3
+              PRIOR_AUDIT_EVIDENCE            8
+isConforming  ARCHIVE_POLARITY_CANDIDATE     74
+              CODEBOOK_RULE                   2
+              PRIOR_AUDIT_EVIDENCE            7
+
+Unique evidence candidates: 348
+
+11. NUMERICAL POLARITY EVIDENCE CANDIDATES
+--------------------------------------------------------------------------------
+
+PRIORITY EVIDENCE: isConforming
+--------------------------------------------------------------------------------
+
+AE00001 | Priority=3
+Source: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+Location: CSV row 4
+{"family": "gatekeeping", "label_or_rule": "Text-assessable ISO 29148 quality dimensions", "decision_rule": "isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement.", "exclusion_or_example": "Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension.", "example": "", "full_corpus_support": "", "source_table_label": "tab:gatekeeping_rules", "status": "Transcription of current source; not independent validation or original item rationale"}
+
+AE00002 | Priority=2
+Source: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+Location: CSV row 16
+{"family": "requirementType_and_binary", "label_or_rule": "isConforming", "decision_rule": "The statement has an explicit subject, mandatory modal and action verb, active construction, and none of the protocol's excluded weak or malformed forms.", "exclusion_or_example": "Any required syntactic condition fails; no partial credit is assigned.", "example": "=1, \"The system shall encrypt stored credentials.\" =0, \"The top 1/4 of the table will hold events that are to occur sequentially.\"", "full_corpus_support": "", "source_table_label": "tab:remaining_annotation_rules", "status": "Transcription of current source; not independent validation or original item rationale"}
+
+AE00137 | Priority=2
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 667-671
+
+\begin{itemize}
+\item \texttt{isConforming} : A requirement is conforming  (\texttt{isConforming=1}) when it: (1) has an explicit subject, (2) uses a mandatory modal followed by an action verb ("shall encrypt" or "must calculate"), and (3) avoids linguistic constructs such as passive voice, weak modals, and multi-clause structures. Those requirements that failed to meet any of these criteria were classified as non-conforming (\texttt{isConforming=0}). The annotation strictly followed ISO 29148 syntactic rules. Thus, expressions like "shall be able to",  "shall be capable of", or any variants were classified as non-conforming.
+
+
+
+AE00154 | Priority=2
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1436-1440
+
+
+\noindent\textbf{Internal validity.} The strict interpretation of \texttt{isConforming}  treats weak modal constructs (``shall be able to" and variants) as non-conforming, affecting \replace{(A2) 469 requirements (13.48\% of annotated requirements, or 20.89\% of non-conforming cases)}; under a more permissive interpretation, the conformance rate rises from 35.47\% to \replace{(A2) 48.95\%}. Researchers may apply alternative thresholds using the raw annotations. For \texttt{isAmbiguous}, the fair inter-rater agreement \hl{(A9) ($\kappa=0.365$)} reflects systematic threshold divergence between raters, which prior work attributes to the role of tacit knowledge in ambiguity interpretation \cite{ferrari2017ambiguity} rather than protocol inconsistency. \hl{(R5.2) Given this, \texttt{isAmbiguous} should be used as an exploratory benchmark target; conclusions drawn from it inherit the uncertainty of the underlying construct.} \replace{(R5.3) A further internal threat is that both raters are authors of this study. The protocol contains several bias controls: annotation was fully independent with no item-level communication, disagreements were detected programmatically rather than negotiated, and all conflicts were resolved by an external adjudicator with no prior collaboration with the author team, blind to rater identity. These controls limit, but cannot eliminate, the risk that the raters share an interpretation of the standards that annotators outside the team would not; an annotation round with independent, non-author raters is the natural next validation step.} \hl{(R1.9) We also did not assess intra-rater reliability. Whether each rater would reproduce their own judgments after a washout period, particularly for the ambiguity dimension, remains unmeasured; re-annotating a stratified subset several weeks after the main pass would quantify drift and fatigue effects and is planned for a future release.} \hl{(R1.10) Requirement length is strongly right-skewed and includes a small number of genuine long, multi-sentence statements, as reported in the dataset characterization. Although such linguistic complexity may make annotation more difficult, we did not test whether length outliers were associated with higher inter-rater disagreement; therefore, no causal relationship is claimed.}
+
+
+
+AE00136 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 661-665
+not formally define compound requirement types, we adopted a dataset-specific extension: such entries were assigned a semicolon-separated compound label (e.g., \texttt{FR;NFR}, \texttt{FR;CON}) rather than forcing a single-type assignment that would have discarded semantically valid secondary labels and misrepresented the entry's actual content. 
+
+We subsequently assessed all entries identified as requirements (excluding \texttt{NRQ}) against three ISO~29148 quality dimensions: singular, unambiguous, and conforming. These three dimensions can be
+evaluated from the requirement text alone. The other six dimensions presented in Table~\ref{tab:isodimensions} (\textit{Complete, Appropriate, Correct, Necessary, Verifiable, and Feasible}) require external information such as the scope and the intent of the system stakeholders, project limitations, and acceptance criteria. Assessment of context-dependent dimensions is not supported by the available data \hl{(R3.6) ; without it,} subjectivity would be introduced and inter-rater reliability compromised.
+
+
+AE00143 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 879-883
+
+
+Inter-rater reliability for \texttt{isConforming}  ($\kappa$ = 0.980, 95\% CI [0.973, 0.987]; 99.12\% agreement) and \texttt{isAtomic}  ($\kappa$ = 0.947, 95\% CI [0.931, 0.964]; 98.93\% agreement) was almost perfect, indicating that these annotations are well-defined and consistently applied. The negligible bias indices (\(BI \leq 0.009\)) confirm minimal systematic disagreement between raters. For \texttt{isAtomic} , the high prevalence index (\(PI=0.770\)) reflects that the majority of the requirements fall under one category (atomic); PABAK (0.979) confirms that reliability remains excellent after adjusting for this distributional skew. For \texttt{isConforming} , the moderate prevalence index (\(PI = 0.330\)) indicates a more balanced category distribution, and the near-identical $\kappa$ (0.980) and PABAK (0.982) demonstrate that agreement is independent of prevalence effects.
+
+
+
+AE00145 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1018-1022
+\textbf{Dimension} & \textbf{Count*} & \textbf{Share}\\
+\midrule
+\texttt{isConforming=1} & 1234 & 35.47\%\\
+\texttt{isAtomic=1} & 2243 & 64.47\%\\
+\texttt{isAmbiguous=0} & 1214 & 34.90\%\\
+
+AE00152 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1428-1432
+We identify the following threats to the validity of PROMISE++ dataset and its annotations.
+
+\noindent\textbf{Construct validity.} \hl{(R1.6) The protocol evaluates only three of the nine ISO 29148 dimensions (singular, unambiguous, and conforming) as the remaining six require external project context unavailable in the dataset. Reported alignment should therefore be interpreted as partial ISO 29148 compliance, scoped to text-assessable dimensions only, rather than full standards conformance.} Furthermore, the binary encoding of \texttt{isAmbiguous}  collapses what prior work characterizes as a graded, multi-dimensional variable \cite{gervasi2019}, into a single yes/no decision, limiting its utility for fine-grained ambiguity research. 
+
+\hl{(R1.4) The label families are also not independent of one another. Requirement types, constraint categories, and SQuaRE characteristics overlap by construction: a compound FR;NFR statement expresses both behaviour and quality, the FS characteristic is defined precisely over quality-bearing functional requirements, and every subcharacteristic is nested within its parent characteristic. Our benchmark evaluates each annotation as an independent task, which avoids error propagation but discards these dependencies; it also means the eight reported tasks are correlated rather than eight fully distinct problems. We quantify this overlap directly. At the instance level, 66.6}\% \hl{of entries carry labels from two or more high-level families, and 48.8}\% \hl{of functional requirements also carry a quality property, so the reviewer's example is the common case rather than an exception. Within a single family, compound annotations are modest for requirement type (2.9}\% \hl{of entries), constraint category (3.5}\% \hl{of constraint-labelled entries), and characteristic (2.6}\% \hl{of quality-bearing entries), but more pronounced for subcharacteristics (10.5}\% \hl{of quality-bearing entries, up to four labels). Whether this overlap amounts to redundancy is a separate question, which we assess with pairwise Cram\'er's V associations across the label families. The strongest association is structural: characteristic and subcharacteristic are perfectly coupled ($V=1.00$) because every subcharacteristic is nested under a parent characteristic, so this should not be read as empirical redundancy. Among non-structural relationships, requirement type is substantially associated with the quality-property indicator ($V=0.63$) and with SQuaRE characteristic ($V=0.61$), reflecting the protocol link between functional behaviour and Functional Suitability; however, the relationship is asymmetric, so one label family cannot substitute for the other. Other associations are weaker, including constraint category with ambiguity ($V=0.31$), constraint category with atomicity ($V=0.28$), and requirement type with constraint category ($V=0.20$), while conformance and quality-property presence are effectively independent ($V=0.01$, raw $p=0.496$). The tasks are therefore interdependent but not generally redundant: each annotates a distinct axis of the same statement.} \hl{(R3.4) Real requirements analysis further demands hierarchical reasoning that the independent-task design cannot capture---for example, that a subcharacteristic prediction remain consistent with its parent characteristic. Hierarchy-aware evaluation, together with the characteristic-first hierarchical classification strategy recommended earlier, is left to future work on the released data.}
+
+AE00153 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1430-1434
+\noindent\textbf{Construct validity.} \hl{(R1.6) The protocol evaluates only three of the nine ISO 29148 dimensions (singular, unambiguous, and conforming) as the remaining six require external project context unavailable in the dataset. Reported alignment should therefore be interpreted as partial ISO 29148 compliance, scoped to text-assessable dimensions only, rather than full standards conformance.} Furthermore, the binary encoding of \texttt{isAmbiguous}  collapses what prior work characterizes as a graded, multi-dimensional variable \cite{gervasi2019}, into a single yes/no decision, limiting its utility for fine-grained ambiguity research. 
+
+\hl{(R1.4) The label families are also not independent of one another. Requirement types, constraint categories, and SQuaRE characteristics overlap by construction: a compound FR;NFR statement expresses both behaviour and quality, the FS characteristic is defined precisely over quality-bearing functional requirements, and every subcharacteristic is nested within its parent characteristic. Our benchmark evaluates each annotation as an independent task, which avoids error propagation but discards these dependencies; it also means the eight reported tasks are correlated rather than eight fully distinct problems. We quantify this overlap directly. At the instance level, 66.6}\% \hl{of entries carry labels from two or more high-level families, and 48.8}\% \hl{of functional requirements also carry a quality property, so the reviewer's example is the common case rather than an exception. Within a single family, compound annotations are modest for requirement type (2.9}\% \hl{of entries), constraint category (3.5}\% \hl{of constraint-labelled entries), and characteristic (2.6}\% \hl{of quality-bearing entries), but more pronounced for subcharacteristics (10.5}\% \hl{of quality-bearing entries, up to four labels). Whether this overlap amounts to redundancy is a separate question, which we assess with pairwise Cram\'er's V associations across the label families. The strongest association is structural: characteristic and subcharacteristic are perfectly coupled ($V=1.00$) because every subcharacteristic is nested under a parent characteristic, so this should not be read as empirical redundancy. Among non-structural relationships, requirement type is substantially associated with the quality-property indicator ($V=0.63$) and with SQuaRE characteristic ($V=0.61$), reflecting the protocol link between functional behaviour and Functional Suitability; however, the relationship is asymmetric, so one label family cannot substitute for the other. Other associations are weaker, including constraint category with ambiguity ($V=0.31$), constraint category with atomicity ($V=0.28$), and requirement type with constraint category ($V=0.20$), while conformance and quality-property presence are effectively independent ($V=0.01$, raw $p=0.496$). The tasks are therefore interdependent but not generally redundant: each annotates a distinct axis of the same statement.} \hl{(R3.4) Real requirements analysis further demands hierarchical reasoning that the independent-task design cannot capture---for example, that a subcharacteristic prediction remain consistent with its parent characteristic. Hierarchy-aware evaluation, together with the characteristic-first hierarchical classification strategy recommended earlier, is left to future work on the released data.}
+
+
+
+AE00155 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1463-1467
+statistical precision of the reported metrics, particularly for small-support classes. Classes with \hl{(R3.6) minimal test  support}, specifically \textit{BR} ($n=1$), \textit{SF} ($n=3$), \textit{MN} ($n=6$), \textit{IR} ($n=11$), and \remove{twenty}\replace{(A8) 28} of the 39 
+\textit{subCharacteristic} labels\replace{(A8) ($n<10$)}, yield macro-F1 
+estimates with unbounded variance under a single split;  \hl{(R1.3, R5.4) results for these labels should be treated as indicative rather than definitive.} Future studies using PROMISE++ as a benchmark are encouraged to apply repeated stratified splits ($\geq 5$) or nested cross-validation for rare-class labels, and to exclude classes with $n < 10$  test instances from primary benchmark comparisons, reporting them separately as low-support cases. \hl{(R1.1, R1.3, R1.7) To address inferential reliability, we now report paired reference-split significance tests between the top two models for each task. Exact McNemar tests are used for binary tasks, and paired bootstrap tests over macro-F1 are used for multi-label tasks. These tests preserve paired comparability because all six models are evaluated on the same held-out RequirementID instances. The evidence is intentionally interpreted conservatively: only \texttt{constraintCategory} (RoBERTa over BERT, $p=0.0462$), \texttt{isConforming} (RoBERTa over SVM, $p=0.0293$), and \texttt{subCharacteristic} (GPT-4o over RoBERTa, $p=0.0148$) show statistically supported top-two differences; the remaining task-level gaps are treated as descriptive. We also report repeated-stratified ML/PLM results across 25 folds in the supplementary material. LLM repeated-split evaluation is left to future work because it would require substantially more inference calls and cost, and because sparse tasks such as \texttt{subCharacteristic} remain exploratory.} \replace{(R1.12) Apart from the pilot-exclusion sensitivity analysis of Table~\ref{tab:sensitivity}, which provides an ablation-like check of calibration-item effects on agreement, we ran no model-component or prompt-design ablations; the marginal contribution of individual prompt choices to LLM performance therefore remains unquantified.} MCC is reported only for binary tasks; for multi-label tasks, the per-label binary relevance decomposition makes scalar correlation coefficients ill-defined. The LLM baselines (GPT-4o, Llama-3.1-8B-Instruct) were evaluated at temperature zero with three training-set demonstrations per task; alternative prompting strategies (zero-shot, chain-of-thought, more examples) may yield different performance profiles.  \hl{(R4.6) In particular, the underperformance 
+of \texttt{Llama-3.1-8B-Instruct} may reflect the 
+insufficiency of three demonstrations for a 39-label 
+
+AE00333 | Priority=1
+Source: dataset/preparation/outputs/tables/01_revision_rationale_evidence.csv
+Location: CSV row 3
+{"topic": "singularity_revision", "archive": "replication_package.zip", "member_path": "PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex", "character_offset": "22581", "evidence_excerpt": "ays,\" \"never,\" \"every\"}). Table~\\ref{tab:isodimensions} defines the ISO 29148 key dimensions for assessing individual requirement statements that are necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct, and conforming. Together, these dimensions and syntax rules ensure that requirements are precise, interpretable, and suitable for engineering, implementation, and compliance assessment. \\begin{t", "status": "MANUAL_REVIEW_REQUIRED"}
+
+AE00335 | Priority=1
+Source: dataset/preparation/outputs/tables/01_revision_rationale_evidence.csv
+Location: CSV row 5
+{"topic": "ambiguity_revision", "archive": "replication_package.zip", "member_path": "PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex", "character_offset": "22560", "evidence_excerpt": ", \\textit{\"all,\" \"always,\" \"never,\" \"every\"}). Table~\\ref{tab:isodimensions} defines the ISO 29148 key dimensions for assessing individual requirement statements that are necessary, appropriate, unambiguous, complete, singular, feasible, verifiable, correct, and conforming. Together, these dimensions and syntax rules ensure that requirements are precise, interpretable, and suitable for engineering, implementation, and compliance assessment. \\begin{t", "status": "MANUAL_REVIEW_REQUIRED"}
+
+PRIORITY EVIDENCE: isAtomic
+--------------------------------------------------------------------------------
+
+AE00003 | Priority=3
+Source: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+Location: CSV row 4
+{"family": "gatekeeping", "label_or_rule": "Text-assessable ISO 29148 quality dimensions", "decision_rule": "isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement.", "exclusion_or_example": "Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension.", "example": "", "full_corpus_support": "", "source_table_label": "tab:gatekeeping_rules", "status": "Transcription of current source; not independent validation or original item rationale"}
+
+AE00004 | Priority=2
+Source: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+Location: CSV row 15
+{"family": "requirementType_and_binary", "label_or_rule": "Compound requirement type", "decision_rule": "Two or more distinct roles are explicitly expressed in the same statement; each supported atomic label is retained.", "exclusion_or_example": "A secondary role would have to be inferred, or the wording merely elaborates one role.", "example": "\"The system shall export reports in PDF format.\" is coded FR;CON: export is the capability and PDF is the imposed format.", "full_corpus_support": "", "source_table_label": "tab:remaining_annotation_rules", "status": "Transcription of current source; not independent validation or original item rationale"}
+
+AE00005 | Priority=2
+Source: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+Location: CSV row 17
+{"family": "requirementType_and_binary", "label_or_rule": "isAtomic", "decision_rule": "The statement expresses one capability, constraint, or quality factor; multiple conditions on that one obligation are allowed.", "exclusion_or_example": "It combines independently implementable or independently verifiable obligations.", "example": "=1, \"The system shall display the account balance after successful authentication.\" \\newline =0, \"The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds.\"", "full_corpus_support": "", "source_table_label": "tab:remaining_annotation_rules", "status": "Transcription of current source; not independent validation or original item rationale"}
+
+AE00164 | Priority=2
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 670-674
+
+
+\item \texttt{isAtomic} : This annotation variable captures adherence to the \textit{“Singular”} dimension and supports prior research \cite{stand1998,kienzle2005,Honig2024}. A requirement describing a single capability or quality factor was labeled atomic (\texttt{isAtomic=1}), while non-atomic requirements expressing multiple distinct capabilities or quality properties were marked as \texttt{isAtomic=0} and later considered for multi-label mapping during the second phase of the annotation protocol, in case they expressed quality properties.  
+
+\item \texttt{isAmbiguous} : A requirement including vague language, subjective terms, ambiguous logical statements, open-ended, non-verifiable terms, relative or comparative wording, loopholes,  or universal quantifiers
+
+AE00124 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/supplementary_material_final.tex
+Location: Lines 208-212
+
+Valid labels:
+  - 0: Not singular -- multiple capabilities or quality factors combined.
+  - 1: Singular -- exactly one capability or quality factor.
+
+
+AE00125 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/supplementary_material_final.tex
+Location: Lines 209-213
+Valid labels:
+  - 0: Not singular -- multiple capabilities or quality factors combined.
+  - 1: Singular -- exactly one capability or quality factor.
+
+Examples:
+
+AE00126 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/supplementary_material_final.tex
+Location: Lines 395-399
+\subsection{Few-Shot Example Selection and Response Parsing}
+
+\paragraph{Example selection.} Three training-set examples were selected per task using a deterministic strategy (seed~42) implemented in \texttt{fewshot.py}. For binary tasks, the demonstrations include one positive and one negative example plus one additional example from the less-frequent class. For multi-label tasks, the demonstrations include one majority-label example, one compound-label example (multiple atomic labels), and one minority-label example. Compound examples are included to teach the model that multi-label answers are expected. All examples are drawn exclusively from the training split; the test set is never exposed.
+
+\paragraph{Response parsing.} Model responses are parsed by the \texttt{parse\_label\_set} function in \texttt{prompts.py}. The parser strips leading prefixes (``Label:'', ``Answer:''), outer punctuation and quotes, then splits on semicolons, commas, newlines, and the word ``and''. Each token is matched case-insensitively against the atomic label vocabulary. For binary tasks, ``yes/true/y'' map to \texttt{1} and ``no/false/n'' map to \texttt{0}. \hl{(R1.7) Final parser normalization maps unambiguous valid surface forms to the canonical label strings before aggregation. The final prediction files contain no missing or \texttt{\_\_INVALID\_\_} LLM outputs, so no instances are excluded from the reported benchmark metrics; the final invalid-count audit is reported in Table}~\ref{main-tab:llm_invalid} \hl{of the main article.}
+
+AE00127 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/supplementary_material_final.tex
+Location: Lines 397-401
+\paragraph{Example selection.} Three training-set examples were selected per task using a deterministic strategy (seed~42) implemented in \texttt{fewshot.py}. For binary tasks, the demonstrations include one positive and one negative example plus one additional example from the less-frequent class. For multi-label tasks, the demonstrations include one majority-label example, one compound-label example (multiple atomic labels), and one minority-label example. Compound examples are included to teach the model that multi-label answers are expected. All examples are drawn exclusively from the training split; the test set is never exposed.
+
+\paragraph{Response parsing.} Model responses are parsed by the \texttt{parse\_label\_set} function in \texttt{prompts.py}. The parser strips leading prefixes (``Label:'', ``Answer:''), outer punctuation and quotes, then splits on semicolons, commas, newlines, and the word ``and''. Each token is matched case-insensitively against the atomic label vocabulary. For binary tasks, ``yes/true/y'' map to \texttt{1} and ``no/false/n'' map to \texttt{0}. \hl{(R1.7) Final parser normalization maps unambiguous valid surface forms to the canonical label strings before aggregation. The final prediction files contain no missing or \texttt{\_\_INVALID\_\_} LLM outputs, so no instances are excluded from the reported benchmark metrics; the final invalid-count audit is reported in Table}~\ref{main-tab:llm_invalid} \hl{of the main article.}
+
+
+
+AE00163 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 661-665
+not formally define compound requirement types, we adopted a dataset-specific extension: such entries were assigned a semicolon-separated compound label (e.g., \texttt{FR;NFR}, \texttt{FR;CON}) rather than forcing a single-type assignment that would have discarded semantically valid secondary labels and misrepresented the entry's actual content. 
+
+We subsequently assessed all entries identified as requirements (excluding \texttt{NRQ}) against three ISO~29148 quality dimensions: singular, unambiguous, and conforming. These three dimensions can be
+evaluated from the requirement text alone. The other six dimensions presented in Table~\ref{tab:isodimensions} (\textit{Complete, Appropriate, Correct, Necessary, Verifiable, and Feasible}) require external information such as the scope and the intent of the system stakeholders, project limitations, and acceptance criteria. Assessment of context-dependent dimensions is not supported by the available data \hl{(R3.6) ; without it,} subjectivity would be introduced and inter-rater reliability compromised.
+
+
+AE00169 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 879-883
+
+
+Inter-rater reliability for \texttt{isConforming}  ($\kappa$ = 0.980, 95\% CI [0.973, 0.987]; 99.12\% agreement) and \texttt{isAtomic}  ($\kappa$ = 0.947, 95\% CI [0.931, 0.964]; 98.93\% agreement) was almost perfect, indicating that these annotations are well-defined and consistently applied. The negligible bias indices (\(BI \leq 0.009\)) confirm minimal systematic disagreement between raters. For \texttt{isAtomic} , the high prevalence index (\(PI=0.770\)) reflects that the majority of the requirements fall under one category (atomic); PABAK (0.979) confirms that reliability remains excellent after adjusting for this distributional skew. For \texttt{isConforming} , the moderate prevalence index (\(PI = 0.330\)) indicates a more balanced category distribution, and the near-identical $\kappa$ (0.980) and PABAK (0.982) demonstrate that agreement is independent of prevalence effects.
+
+
+
+AE00172 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1019-1023
+\midrule
+\texttt{isConforming=1} & 1234 & 35.47\%\\
+\texttt{isAtomic=1} & 2243 & 64.47\%\\
+\texttt{isAmbiguous=0} & 1214 & 34.90\%\\
+
+
+AE00182 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1428-1432
+We identify the following threats to the validity of PROMISE++ dataset and its annotations.
+
+\noindent\textbf{Construct validity.} \hl{(R1.6) The protocol evaluates only three of the nine ISO 29148 dimensions (singular, unambiguous, and conforming) as the remaining six require external project context unavailable in the dataset. Reported alignment should therefore be interpreted as partial ISO 29148 compliance, scoped to text-assessable dimensions only, rather than full standards conformance.} Furthermore, the binary encoding of \texttt{isAmbiguous}  collapses what prior work characterizes as a graded, multi-dimensional variable \cite{gervasi2019}, into a single yes/no decision, limiting its utility for fine-grained ambiguity research. 
+
+\hl{(R1.4) The label families are also not independent of one another. Requirement types, constraint categories, and SQuaRE characteristics overlap by construction: a compound FR;NFR statement expresses both behaviour and quality, the FS characteristic is defined precisely over quality-bearing functional requirements, and every subcharacteristic is nested within its parent characteristic. Our benchmark evaluates each annotation as an independent task, which avoids error propagation but discards these dependencies; it also means the eight reported tasks are correlated rather than eight fully distinct problems. We quantify this overlap directly. At the instance level, 66.6}\% \hl{of entries carry labels from two or more high-level families, and 48.8}\% \hl{of functional requirements also carry a quality property, so the reviewer's example is the common case rather than an exception. Within a single family, compound annotations are modest for requirement type (2.9}\% \hl{of entries), constraint category (3.5}\% \hl{of constraint-labelled entries), and characteristic (2.6}\% \hl{of quality-bearing entries), but more pronounced for subcharacteristics (10.5}\% \hl{of quality-bearing entries, up to four labels). Whether this overlap amounts to redundancy is a separate question, which we assess with pairwise Cram\'er's V associations across the label families. The strongest association is structural: characteristic and subcharacteristic are perfectly coupled ($V=1.00$) because every subcharacteristic is nested under a parent characteristic, so this should not be read as empirical redundancy. Among non-structural relationships, requirement type is substantially associated with the quality-property indicator ($V=0.63$) and with SQuaRE characteristic ($V=0.61$), reflecting the protocol link between functional behaviour and Functional Suitability; however, the relationship is asymmetric, so one label family cannot substitute for the other. Other associations are weaker, including constraint category with ambiguity ($V=0.31$), constraint category with atomicity ($V=0.28$), and requirement type with constraint category ($V=0.20$), while conformance and quality-property presence are effectively independent ($V=0.01$, raw $p=0.496$). The tasks are therefore interdependent but not generally redundant: each annotates a distinct axis of the same statement.} \hl{(R3.4) Real requirements analysis further demands hierarchical reasoning that the independent-task design cannot capture---for example, that a subcharacteristic prediction remain consistent with its parent characteristic. Hierarchy-aware evaluation, together with the characteristic-first hierarchical classification strategy recommended earlier, is left to future work on the released data.}
+
+PRIORITY EVIDENCE: isAmbiguous
+--------------------------------------------------------------------------------
+
+AE00006 | Priority=3
+Source: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+Location: CSV row 4
+{"family": "gatekeeping", "label_or_rule": "Text-assessable ISO 29148 quality dimensions", "decision_rule": "isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement.", "exclusion_or_example": "Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension.", "example": "", "full_corpus_support": "", "source_table_label": "tab:gatekeeping_rules", "status": "Transcription of current source; not independent validation or original item rationale"}
+
+AE00007 | Priority=3
+Source: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+Location: CSV row 44
+{"family": "ambiguity_cue", "label_or_rule": "Ambiguous logical wording", "decision_rule": "Assign label 1 when ambiguous logical wording or coordination is identified, including \"and/or\" with an unresolved combination.", "exclusion_or_example": "1009 / 49; label 1. \"It should be made evident to the user when individualization and/or adaptation are used.\" The wording includes \"and/or\".", "example": "", "full_corpus_support": "", "source_table_label": "tab:ambiguity_rules", "status": "Transcription of current source; not independent validation or original item rationale"}
+
+AE00008 | Priority=2
+Source: dataset/exploration/outputs/tables/05_original_coding_examples.csv
+Location: CSV row 12
+{"RequirementID": "1103", "ProjectID": "50", "RequirementText": "The system shall be easily updatable for fixes and patches.", "released_subcharacteristics": "MN.MDF", "released_characteristics": "MN", "focus_label": "MN.MDF", "focus_support": "19", "explanatory_note": "Updating fixes and patches concerns modification of the product. The vague ease qualifier is a separate ambiguity issue."}
+
+AE00130 | Priority=2
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/supplementary_material_final.tex
+Location: Lines 237-241
+Valid labels:
+  - 0: Unambiguous -- admits only one reasonable interpretation.
+  - 1: Ambiguous -- contains vague, subjective or non-verifiable language.
+
+Examples:
+
+AE00189 | Priority=2
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 672-676
+\item \texttt{isAtomic} : This annotation variable captures adherence to the \textit{“Singular”} dimension and supports prior research \cite{stand1998,kienzle2005,Honig2024}. A requirement describing a single capability or quality factor was labeled atomic (\texttt{isAtomic=1}), while non-atomic requirements expressing multiple distinct capabilities or quality properties were marked as \texttt{isAtomic=0} and later considered for multi-label mapping during the second phase of the annotation protocol, in case they expressed quality properties.  
+
+\item \texttt{isAmbiguous} : A requirement including vague language, subjective terms, ambiguous logical statements, open-ended, non-verifiable terms, relative or comparative wording, loopholes,  or universal quantifiers
+implying totality was labelled ambiguous (\texttt{isAmbiguous} =1).
+
+
+AE00207 | Priority=2
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1436-1440
+
+
+\noindent\textbf{Internal validity.} The strict interpretation of \texttt{isConforming}  treats weak modal constructs (``shall be able to" and variants) as non-conforming, affecting \replace{(A2) 469 requirements (13.48\% of annotated requirements, or 20.89\% of non-conforming cases)}; under a more permissive interpretation, the conformance rate rises from 35.47\% to \replace{(A2) 48.95\%}. Researchers may apply alternative thresholds using the raw annotations. For \texttt{isAmbiguous}, the fair inter-rater agreement \hl{(A9) ($\kappa=0.365$)} reflects systematic threshold divergence between raters, which prior work attributes to the role of tacit knowledge in ambiguity interpretation \cite{ferrari2017ambiguity} rather than protocol inconsistency. \hl{(R5.2) Given this, \texttt{isAmbiguous} should be used as an exploratory benchmark target; conclusions drawn from it inherit the uncertainty of the underlying construct.} \replace{(R5.3) A further internal threat is that both raters are authors of this study. The protocol contains several bias controls: annotation was fully independent with no item-level communication, disagreements were detected programmatically rather than negotiated, and all conflicts were resolved by an external adjudicator with no prior collaboration with the author team, blind to rater identity. These controls limit, but cannot eliminate, the risk that the raters share an interpretation of the standards that annotators outside the team would not; an annotation round with independent, non-author raters is the natural next validation step.} \hl{(R1.9) We also did not assess intra-rater reliability. Whether each rater would reproduce their own judgments after a washout period, particularly for the ambiguity dimension, remains unmeasured; re-annotating a stratified subset several weeks after the main pass would quantify drift and fatigue effects and is planned for a future release.} \hl{(R1.10) Requirement length is strongly right-skewed and includes a small number of genuine long, multi-sentence statements, as reported in the dataset characterization. Although such linguistic complexity may make annotation more difficult, we did not test whether length outliers were associated with higher inter-rater disagreement; therefore, no causal relationship is claimed.}
+
+
+
+AE00073 | Priority=1
+Source: Archive.zip::src/benchmarking/prompts.py
+Location: Lines 124-128
+        "0": "Not singular — multiple capabilities or quality factors combined.",
+    },
+    "isAmbiguous": {
+        "1": "Ambiguous — contains vague, subjective or non-verifiable language.",
+        "0": "Unambiguous — admits only one reasonable interpretation.",
+
+AE00074 | Priority=1
+Source: Archive.zip::src/benchmarking/prompts.py
+Location: Lines 125-129
+    },
+    "isAmbiguous": {
+        "1": "Ambiguous — contains vague, subjective or non-verifiable language.",
+        "0": "Unambiguous — admits only one reasonable interpretation.",
+    },
+
+AE00190 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 673-677
+
+\item \texttt{isAmbiguous} : A requirement including vague language, subjective terms, ambiguous logical statements, open-ended, non-verifiable terms, relative or comparative wording, loopholes,  or universal quantifiers
+implying totality was labelled ambiguous (\texttt{isAmbiguous} =1).
+
+\end{itemize}
+
+AE00196 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 882-886
+
+
+The \texttt{isAmbiguous}  variable ($\kappa$ = 0.365, 95\% CI [0.336, 0.394]; 68.68\% agreement) yielded fair agreement, the lowest reliability across all annotation variables. The near-identical $\kappa$ (0.365) and PABAK (0.374) with a low prevalence index (\(PI = 0.171\)) confirm that this disagreement arises from interpretive divergence rather than class imbalance. Qualitative review of the disagreements reveals systematic threshold divergence: Rater~1 more frequently flagged modal verbs (e.g., ``may,'' ``should'') and vague quantifiers (e.g., ``reasonable,'' ``adequate'') as ambiguous, while Rater~2 required explicit logical contradiction or unresolvable vagueness. This pattern is consistent with Ferrari et al.'s~\cite{ferrari2017ambiguity} finding that ambiguity detection is conditioned on tacit knowledge and cannot be resolved by syntactic rules alone. \hl{(R2.2) Three observations frame how the fair} $\kappa$ \hl{should be read. First, the near-identical PABAK rules out prevalence artifacts: raters genuinely disagreed on the threshold, not on a skewed label. Second, the disagreement was systematic rather than random, and the blind adjudicator sided with Rater~1's stricter interpretation in} 73\% of the 1{,}105 \hl{conflicts, so the final labels reflect a single, standard-consistent reading rather than an average of two divergent ones. Third, the difficulty is a property of the construct itself: binary ambiguity judgments over isolated requirement statements are known to hinge on individual background knowledge. We therefore retain the adjudicated labels but designate} \texttt{isAmbiguous} \hl{as an exploratory benchmark target rather than a primary one (see Section}~\ref{sec:threats}); \hl{users who need a reliable ambiguity signal should interpret the released disagreement statistics as part of the label documentation.}
+
+
+
+AE00199 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1020-1024
+\texttt{isConforming=1} & 1234 & 35.47\%\\
+\texttt{isAtomic=1} & 2243 & 64.47\%\\
+\texttt{isAmbiguous=0} & 1214 & 34.90\%\\
+
+
+
+AE00205 | Priority=1
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/documents/source_tex/main_full_revised_final_marked.tex
+Location: Lines 1428-1432
+We identify the following threats to the validity of PROMISE++ dataset and its annotations.
+
+\noindent\textbf{Construct validity.} \hl{(R1.6) The protocol evaluates only three of the nine ISO 29148 dimensions (singular, unambiguous, and conforming) as the remaining six require external project context unavailable in the dataset. Reported alignment should therefore be interpreted as partial ISO 29148 compliance, scoped to text-assessable dimensions only, rather than full standards conformance.} Furthermore, the binary encoding of \texttt{isAmbiguous}  collapses what prior work characterizes as a graded, multi-dimensional variable \cite{gervasi2019}, into a single yes/no decision, limiting its utility for fine-grained ambiguity research. 
+
+\hl{(R1.4) The label families are also not independent of one another. Requirement types, constraint categories, and SQuaRE characteristics overlap by construction: a compound FR;NFR statement expresses both behaviour and quality, the FS characteristic is defined precisely over quality-bearing functional requirements, and every subcharacteristic is nested within its parent characteristic. Our benchmark evaluates each annotation as an independent task, which avoids error propagation but discards these dependencies; it also means the eight reported tasks are correlated rather than eight fully distinct problems. We quantify this overlap directly. At the instance level, 66.6}\% \hl{of entries carry labels from two or more high-level families, and 48.8}\% \hl{of functional requirements also carry a quality property, so the reviewer's example is the common case rather than an exception. Within a single family, compound annotations are modest for requirement type (2.9}\% \hl{of entries), constraint category (3.5}\% \hl{of constraint-labelled entries), and characteristic (2.6}\% \hl{of quality-bearing entries), but more pronounced for subcharacteristics (10.5}\% \hl{of quality-bearing entries, up to four labels). Whether this overlap amounts to redundancy is a separate question, which we assess with pairwise Cram\'er's V associations across the label families. The strongest association is structural: characteristic and subcharacteristic are perfectly coupled ($V=1.00$) because every subcharacteristic is nested under a parent characteristic, so this should not be read as empirical redundancy. Among non-structural relationships, requirement type is substantially associated with the quality-property indicator ($V=0.63$) and with SQuaRE characteristic ($V=0.61$), reflecting the protocol link between functional behaviour and Functional Suitability; however, the relationship is asymmetric, so one label family cannot substitute for the other. Other associations are weaker, including constraint category with ambiguity ($V=0.31$), constraint category with atomicity ($V=0.28$), and requirement type with constraint category ($V=0.20$), while conformance and quality-property presence are effectively independent ($V=0.01$, raw $p=0.496$). The tasks are therefore interdependent but not generally redundant: each annotates a distinct axis of the same statement.} \hl{(R3.4) Real requirements analysis further demands hierarchical reasoning that the independent-task design cannot capture---for example, that a subcharacteristic prediction remain consistent with its parent characteristic. Hierarchy-aware evaluation, together with the characteristic-first hierarchical classification strategy recommended earlier, is left to future work on the released data.}
+
+12. PROPOSED ANNOTATION SOURCE POLICY
+--------------------------------------------------------------------------------
+Validated current released dataset            | PRESERVE
+Original rater annotations                    | RETAIN_SEPARATELY
+Original consensus-preserved subset           | RETAIN
+Unchanged text and preserved consensus        | RETAIN
+Expert ambiguity annotations                  | KEEP_SEPARATE
+Archived annotation codebook                  | CONDITIONAL_USE
+
+13. EVIDENCE APPROVAL REGISTER
+--------------------------------------------------------------------------------
+    variable proposed_defect_value  evidence_candidates                  status
+isConforming                     0                   83 PENDING_EXPLICIT_REVIEW
+    isAtomic                     0                  154 PENDING_EXPLICIT_REVIEW
+ isAmbiguous                     1                  111 PENDING_EXPLICIT_REVIEW
+
+Numerical encoding consistency does not establish semantic polarity.
+No annotation approval is granted automatically.
+
+14. REMAINING BLOCKER REGISTER
+--------------------------------------------------------------------------------
+All blocker identifiers reconciled                        : PASS
+blocker_id                                        issue                 review_status_11B
+      FB01 Selective/statistical missing-value contract              TECHNICALLY_RESOLVED
+      FB02 Fine-action naming and eligibility semantics              TECHNICALLY_RESOLVED
+      FB03                   Binary annotation polarity EVIDENCE_COLLECTED_REVIEW_PENDING
+      FB04               Annotation-version suitability           VERSION_POLICY_PROPOSED
+      FB05           Final scientific protocol approval                              OPEN
+
+15. HISTORICAL ARTIFACT PRESERVATION
+--------------------------------------------------------------------------------
+Historical artifacts unchanged                            : PASS
+Source dataset unchanged                                  : PASS
+
+16. SAVE ANNOTATION REVIEW ARTIFACTS
+--------------------------------------------------------------------------------
+
+================================================================================
+11B | FINAL ANNOTATION EVIDENCE REVIEW SUMMARY
+================================================================================
+Verified inherited artifacts : 396
+Annotation variables         : 3
+Evidence candidates          : 348
+Archive documents inspected  : 170
+Validation tests             : 24
+Passed validation tests      : 24
+
+ANNOTATION VERSION SUMMARY
+    variable  consensus_preserved  consensus_revised  consensus_revision_pct  unchanged_consensus_preserved
+isConforming                 1685                 28                  1.6346                           1468
+    isAtomic                 1179                525                 30.8099                           1043
+ isAmbiguous                 1136                 25                  2.1533                            979
+
+RESEARCH STATUS
+Annotation evidence collection : COMPLETED
+Historical version review      : COMPLETED
+Version-specific source policy : PROPOSED
+Original artifact preservation : PASS
+Binary polarity approval       : PENDING
+Annotation-version approval    : PENDING
+Scientific protocol approval   : PENDING
+Dataset freeze                 : PENDING
+Modeling approval              : PENDING
+Model training                 : NO
+Records removed                : 0
+Labels modified                : 0
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/tables/11B_annotation_evidence_register.csv
+dataset/preparation/outputs/tables/11B_annotation_semantic_summary.csv
+dataset/preparation/outputs/tables/11B_archive_document_inventory.csv
+dataset/preparation/outputs/tables/11B_annotation_version_summary.csv
+dataset/preparation/outputs/tables/11B_annotation_source_policy.csv
+dataset/preparation/outputs/tables/11B_defect_research_policy.csv
+dataset/preparation/outputs/tables/11B_annotation_approval_register.csv
+dataset/preparation/outputs/tables/11B_updated_blocker_register.csv
+dataset/preparation/outputs/tables/11B_validation_tests.csv
+dataset/preparation/outputs/validated/11B_codebook_manifest_evidence.json
+dataset/preparation/outputs/validated/11B_proposed_annotation_version_policy.json
+documentation/experimental_protocol/11B_annotation_evidence_and_version_review.md
+dataset/preparation/outputs/validated/11B_annotation_evidence_policy_manifest.json
+dataset/preparation/outputs/reports/11B_annotation_evidence_policy_review_report.txt
+
+================================================================================
+11B | ANNOTATION EVIDENCE REVIEW COMPLETED
+================================================================================

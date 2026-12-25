@@ -1,0 +1,58 @@
+[
+  {
+    "archive": "Archive.zip",
+    "member": "annotation_codebook/manifest.json",
+    "recorded_dataset_sha256": "2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c",
+    "matches_validated_source": false,
+    "manifest": {
+      "source_supplement": "documents/current/source/supplement26.tex",
+      "source_supplement_sha256": "a7fc85eeede7315c4bcc9385a26af52be9a63f8793fcb744ce5d007789b96df5",
+      "dataset": "data/Promise_Plus_Plus_Final.csv",
+      "dataset_sha256": "2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c",
+      "rules": 89,
+      "rule_counts": {
+        "gatekeeping": 6,
+        "requirementType_and_binary": 11,
+        "constraintCategory": 6,
+        "characteristic": 9,
+        "boundary": 9,
+        "ambiguity_cue": 8,
+        "subCharacteristic": 40
+      },
+      "corpus_examples": 18,
+      "document_announced_case_count": 18,
+      "case_count_matches_narrative": true,
+      "labels_modified": false,
+      "full_released_labels_retained_in_csv": true,
+      "supersedes": "annotation_codebook_R1_4/ for current document exports only"
+    }
+  },
+  {
+    "archive": "Archive.zip",
+    "member": "annotation_codebook/manifest.json",
+    "recorded_dataset_sha256": "2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c",
+    "matches_validated_source": false,
+    "manifest": {
+      "source_supplement": "documents/current/source/supplement26.tex",
+      "source_supplement_sha256": "a7fc85eeede7315c4bcc9385a26af52be9a63f8793fcb744ce5d007789b96df5",
+      "dataset": "data/Promise_Plus_Plus_Final.csv",
+      "dataset_sha256": "2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c",
+      "rules": 89,
+      "rule_counts": {
+        "gatekeeping": 6,
+        "requirementType_and_binary": 11,
+        "constraintCategory": 6,
+        "characteristic": 9,
+        "boundary": 9,
+        "ambiguity_cue": 8,
+        "subCharacteristic": 40
+      },
+      "corpus_examples": 18,
+      "document_announced_case_count": 18,
+      "case_count_matches_narrative": true,
+      "labels_modified": false,
+      "full_released_labels_retained_in_csv": true,
+      "supersedes": "annotation_codebook_R1_4/ for current document exports only"
+    }
+  }
+]

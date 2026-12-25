@@ -1,0 +1,12 @@
+test,gold,prediction,expected_loss,actual_loss,status
+perfect_child_prediction,C.CEX,C.CEX,0.0,0.0,PASS
+correct_parent_backoff,C.CEX,C,0.5,0.5,PASS
+wrong_sibling,C.CEX,C.IOP,1.0,1.0,PASS
+wrong_branch,C.CEX,FL.ADA,1.0,1.0,PASS
+empty_prediction,C.CEX,,1.0,1.0,PASS
+omitted_second_child,C.CEX; C.IOP,C.CEX,0.5,0.5,PASS
+single_parent_multiple_gold_children,C.CEX; C.IOP,C,0.75,0.75,PASS
+correct_child_plus_false_child,C.CEX,C.CEX; FL.ADA,0.5,0.5,PASS
+redundant_correct_parent,C.CEX,C; C.CEX,0.0,0.0,PASS
+mixed_exact_and_parent_backoff,C.CEX; FL.ADA,C.CEX; FL,0.25,0.25,PASS
+redundant_parent_cannot_hide_omission,C.CEX; C.IOP,C; C.CEX,0.5,0.5,PASS

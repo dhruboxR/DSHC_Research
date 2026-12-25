@@ -1,0 +1,10 @@
+component,decision,rationale
+Primary population,RETAIN_ALL_RELEASED_RECORDS,Preserve released annotations and avoid unjustified deletion of rare categories.
+Normalized duplicates,KEEP_IN_SAME_LEAKAGE_COMPONENT,Prevent identical normalized text from crossing experimental partitions.
+Near duplicates,CONSERVATIVE_GROUPING,Control detected lexical overlap without assuming semantic equivalence.
+Conflicting annotations,PRESERVE_RELEASED_VALUES,Different project contexts may justify different annotations.
+Classification conflicts,TASK_SPECIFIC_SENSITIVITY,Evaluate sensitivity to conflicting parent and child annotations.
+Defect conflicts,VARIABLE_SPECIFIC_SENSITIVITY,Distinguish disagreements in each specification defect annotation.
+Duplicate removal,SENSITIVITY_ONLY,Compare results on reduced populations without changing primary annotations.
+Auxiliary defect training,SHARED_LEAKAGE_GROUP_BOUNDARIES,Prevent auxiliary training on records related to held-out projects.
+Audit metadata,NOT_OPERATIONAL_INPUT,Gold-derived conflict flags and leakage groups must not become predictive features.

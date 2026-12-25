@@ -1,0 +1,25 @@
+{
+  "full_transformer_budget_per_seed": 480,
+  "execution_order": [
+    "Environment and hardware validation",
+    "Traditional baseline implementation",
+    "Traditional pipeline correctness tests",
+    "Development-only transformer pilot",
+    "Transformer resource feasibility assessment",
+    "Approve or revise computational budget",
+    "Complete grouped baseline evaluation",
+    "Generate development OOF predictions",
+    "Fit error and action-risk estimators",
+    "Reserved calibration evaluation",
+    "Frozen outer test evaluation"
+  ],
+  "pilot_data_scope": "Development partitions only",
+  "outer_test_performance_for_budget_selection": false,
+  "primary_classifier_candidate": "B03",
+  "resource_limited_fallback": "B02",
+  "fallback_decision_timing": "Before examining any outer test performance",
+  "additional_seed_policy": "Use prespecified seed list and report all completed seeds without selecting the best seed",
+  "model_downloaded": false,
+  "hardware_feasibility_verified": false,
+  "full_transformer_budget_approved": false
+}

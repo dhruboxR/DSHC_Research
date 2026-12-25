@@ -1,0 +1,14 @@
+approval_id,requirement,status,technical_status,final_approval,approval_evidence,review_decision,review_status
+AP01,Source dataset structural integrity,PASS,VALIDATED,APPROVED,Structural and checksum validation,Source and historical artifact checksums verified.,APPROVED
+AP02,Binary annotation polarity approval,PENDING,EVIDENCE_REVIEW_REQUIRED,PENDING,Explicit review and documented decision required,All three numerical annotation mappings supported by explicit documentary evidence.,APPROVED
+AP03,Annotation-version limitation acceptance,PENDING,LIMITATIONS_DOCUMENTED,PENDING,Explicit review and documented decision required,Version-specific limitations and mandatory sensitivity analyses documented.,APPROVED
+AP04,Primary population approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required,Primary conditional population of 1726 requirements retained.,APPROVED
+AP05,Taxonomy and target encoding approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required,Nine parents and forty child dimensions retained.,APPROVED
+AP06,Duplicate handling policy approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required,Retain duplicate records; preserve shared leakage groups and conflict sensitivity flags.,APPROVED
+AP07,Outer and nested partition approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required,Reuse three outer folds and 45 validated nested partition designs.,APPROVED
+AP08,Baseline configuration approval,PENDING,SPECIFIED,PENDING,Explicit review and documented decision required,Traditional baselines first; transformer budget remains conditional on development-only feasibility.,APPROVED
+AP09,Evaluation metric and loss approval,PENDING,IMPLEMENTED_PROVISIONAL,PENDING,Explicit review and documented decision required,Use standard metrics and documented custom omission-aware hierarchical loss.,APPROVED
+AP10,Statistical inference protocol approval,PENDING,PARTIALLY_IMPLEMENTED,PENDING,Explicit review and documented decision required,Use conditional paired component bootstrap inference; association fitting remains an implementation task.,APPROVED
+AP11,Hypotheses and practical effect approval,PENDING,SPECIFIED,PENDING,Explicit review and documented decision required,"Use proposed practical effect thresholds as planning criteria, not practitioner-validated costs.",APPROVED
+AP12,Selective action and calibration policy approval,PENDING,INTEGRATION_REVIEW_REQUIRED,PENDING,Explicit review and documented decision required,"Use action-specific loss models, corrected eligibility utilities and empirical calibration.",APPROVED
+AP13,Dataset and protocol freeze,PENDING,CANDIDATE_FREEZE_ONLY,PENDING,Explicit review and documented decision required,Create a versioned checksum-controlled snapshot following explicit approval.,APPROVED

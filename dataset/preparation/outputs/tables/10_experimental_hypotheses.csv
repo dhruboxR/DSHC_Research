@@ -1,0 +1,5 @@
+hypothesis,rq,estimand_id,null_hypothesis,alternative_hypothesis,expected_direction,effect_definition,minimum_practical_effect,priority
+H1,RQ1,ST01,The adjusted marginal risk difference associated with non-conformance equals zero.,The adjusted marginal risk difference associated with non-conformance differs from zero.,POSITIVE,Standardized error probability with non-conformance minus without non-conformance,0.03,PRIMARY
+H2,RQ2,ST04,The average precision difference between E04 and E03 equals zero.,The average precision difference between E04 and E03 differs from zero.,POSITIVE,AP(E04) - AP(E03),0.03,PRIMARY
+H3,RQ3,ST07,The hierarchical risk difference between S04 and S05 equals zero at matched 80% coverage.,The hierarchical risk difference between S04 and S05 differs from zero at matched 80% coverage.,POSITIVE,Risk(S04) - Risk(S05),0.02,PRIMARY_CONDITIONAL
+H4,RQ4,ST10,No classification performance difference between joint and independent learning.,Joint learning changes classification performance.,POSITIVE,Child micro-F1(joint) - Child micro-F1(independent),,EXPLORATORY

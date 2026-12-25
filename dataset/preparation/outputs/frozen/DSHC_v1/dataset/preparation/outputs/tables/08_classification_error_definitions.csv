@@ -1,0 +1,7 @@
+target,definition,role
+child_exact_set_error,1 if predicted child-label set differs from the complete gold child-label set.,PRIMARY
+parent_exact_set_error,1 if predicted parent-label set differs from the complete gold parent-label set.,SECONDARY
+hierarchical_exact_set_error,1 if the ancestor-closed prediction differs from the ancestor-closed gold set.,SECONDARY
+child_omission_error,1 if at least one gold child label is missing from the prediction.,DIAGNOSTIC
+child_commission_error,1 if at least one predicted child label is absent from the gold set.,DIAGNOSTIC
+child_jaccard_loss,1 minus sample-level child Jaccard similarity.,SECONDARY_CONTINUOUS

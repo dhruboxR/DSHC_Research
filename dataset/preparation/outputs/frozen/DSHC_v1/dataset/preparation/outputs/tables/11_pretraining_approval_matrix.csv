@@ -1,0 +1,14 @@
+approval_id,requirement,status,technical_status,final_approval,approval_evidence
+AP01,Source dataset structural integrity,PASS,VALIDATED,APPROVED,Structural and checksum validation
+AP02,Binary annotation polarity approval,PENDING,EVIDENCE_REVIEW_REQUIRED,PENDING,Explicit review and documented decision required
+AP03,Annotation-version limitation acceptance,PENDING,LIMITATIONS_DOCUMENTED,PENDING,Explicit review and documented decision required
+AP04,Primary population approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required
+AP05,Taxonomy and target encoding approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required
+AP06,Duplicate handling policy approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required
+AP07,Outer and nested partition approval,PENDING,CANDIDATE_VALIDATED,PENDING,Explicit review and documented decision required
+AP08,Baseline configuration approval,PENDING,SPECIFIED,PENDING,Explicit review and documented decision required
+AP09,Evaluation metric and loss approval,PENDING,IMPLEMENTED_PROVISIONAL,PENDING,Explicit review and documented decision required
+AP10,Statistical inference protocol approval,PENDING,PARTIALLY_IMPLEMENTED,PENDING,Explicit review and documented decision required
+AP11,Hypotheses and practical effect approval,PENDING,SPECIFIED,PENDING,Explicit review and documented decision required
+AP12,Selective action and calibration policy approval,PENDING,INTEGRATION_REVIEW_REQUIRED,PENDING,Explicit review and documented decision required
+AP13,Dataset and protocol freeze,PENDING,CANDIDATE_FREEZE_ONLY,PENDING,Explicit review and documented decision required

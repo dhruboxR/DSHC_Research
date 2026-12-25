@@ -1,0 +1,266 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+09 | STATISTICAL EVALUATION AND INFERENCE
+================================================================================
+Execution time: 2026-12-12T03:05:14.079209
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Verified inherited artifacts: 287
+Artifact integrity: PASS
+Dataset checksum: PASS
+
+2. STATISTICAL EVALUATION POPULATION
+--------------------------------------------------------------------------------
+Pooled test requirements: 1726
+Projects: 82
+Leakage components: 75
+Every requirement has one outer test assignment.
+
+3. COMPONENT SUPPORT AND CONCENTRATION
+--------------------------------------------------------------------------------
+ scope  records  projects  components  minimum_component_size  maximum_component_size  median_component_size  largest_component_pct  size_concentration_effective_components
+pooled     1726        82          75                       1                     117                   11.0                 6.7787                                  30.2856
+fold_1      562        30          26                       2                     103                   13.5                18.3274                                  11.7162
+fold_2      507        26          25                       1                      80                   10.0                15.7791                                   9.7378
+fold_3      657        26          24                       1                     117                   12.5                17.8082                                   9.5899
+
+Size-based effective components describe concentration.
+They do not establish statistical independence or formal effective sample size.
+
+4. STATISTICAL ESTIMAND REGISTER
+--------------------------------------------------------------------------------
+ST01 | RQ1 | Adjusted marginal risk difference | PRIMARY_CANDIDATE
+ST02 | RQ1 | Adjusted marginal risk difference | SECONDARY
+ST03 | RQ1 | Adjusted marginal risk difference | EXPLORATORY
+ST04 | RQ2 | Average precision difference | PRIMARY_CANDIDATE
+ST05 | RQ2 | AUROC difference | SECONDARY
+ST06 | RQ2 | Brier score reduction | SECONDARY
+ST07 | RQ3 | Hierarchical risk reduction at 80% coverage | PRIMARY_CANDIDATE
+ST08 | RQ3 | Risk reduction at 80% coverage without back-off | SECONDARY
+ST09 | RQ3 | AURC reduction over shared feasible coverage | SECONDARY
+ST10 | RQ4 | Child micro-F1 difference | EXPLORATORY
+
+5. DEFECT-ERROR ASSOCIATION ANALYSIS
+--------------------------------------------------------------------------------
+
+A01 | Unadjusted association
+  gold_non_conformance
+
+A02 | Primary adjusted association
+  gold_non_conformance
+  log1p_word_count
+  gold_child_cardinality
+  gold_child_mean_training_prevalence
+  gold_child_contains_training_absent_label
+  outer_fold_indicators
+
+A03 | Additional linguistic adjustment
+  gold_non_conformance
+  log1p_word_count
+  gold_child_cardinality
+  gold_child_mean_training_prevalence
+  gold_child_contains_training_absent_label
+  contains_mandatory_modal
+  contains_and
+  contains_weak_modal
+  outer_fold_indicators
+
+Gold classification and defect annotations may be used for RQ1 diagnostic association analysis.
+They remain prohibited as operational error-estimator inputs.
+
+6. BOOTSTRAP INFERENCE POLICY
+--------------------------------------------------------------------------------
+Replicates: 10000
+Confidence level: 95%
+Seed: 2026
+Resampling unit: Leakage component
+Stratification: Outer fold
+Paired resampling: REQUIRED
+
+7. CREATE REUSABLE STATISTICAL MODULE
+--------------------------------------------------------------------------------
+Created module: dshc_statistical_inference.py
+
+8. SYNTHETIC STATISTICAL VALIDATION
+--------------------------------------------------------------------------------
+Perfect average precision                              : PASS
+Constant score average precision                       : PASS
+Perfect AUROC                                          : PASS
+Perfect Brier score                                    : PASS
+Single-class AP is undefined                           : PASS
+Paired AP improvement                                  : PASS
+Paired AP bootstrap interval                           : PASS
+All synthetic bootstrap replicates valid               : PASS
+Identical methods have zero effect                     : PASS
+Identical methods have zero-width interval             : PASS
+Positive Brier reduction means improvement             : PASS
+Bootstrap seed reproducibility                         : PASS
+Complete component resampling                          : PASS
+Outer fold stratification preserved                    : PASS
+Cross-stratum leakage component rejected               : PASS
+Equal component weighting                              : PASS
+Unadjusted risk difference                             : PASS
+Holm multiple-comparison adjustment                    : PASS
+Fixed-budget coverage                                  : PASS
+Fixed-budget hierarchical risk                         : PASS
+Infeasible coverage detected                           : PASS
+Positive selective risk reduction                      : PASS
+Paired selective bootstrap interval                    : PASS
+Perfect hierarchical micro-F1                          : PASS
+Empty hierarchical prediction micro-F1                 : PASS
+Hierarchical ancestor closure                          : PASS
+
+Statistical validation tests: 26/26 PASS
+
+9. EMPIRICAL RESAMPLING DESIGN VALIDATION
+--------------------------------------------------------------------------------
+       sampled_records  unique_requirements  unique_components
+count          200.000              200.000            200.000
+mean          1719.625             1097.095             47.900
+std            259.364              141.603              2.997
+min           1003.000              701.000             40.000
+25%           1529.750             1004.500             46.000
+50%           1709.000             1100.500             48.000
+75%           1897.250             1203.500             50.000
+max           2610.000             1438.000             55.000
+Actual leakage-component resampling: PASS
+Bootstrap record counts vary because components have unequal sizes.
+
+10. DEFECT EXPOSURE SUPPORT
+--------------------------------------------------------------------------------
+ scope                defect  records  positive_records  negative_records  positive_components  negative_components  mixed_components
+pooled       non_conformance     1726              1138               588                   73                   57                55
+pooled       non_singularity     1726               687              1039                   65                   72                62
+pooled ambiguity_cue_present     1726              1171               555                   71                   63                59
+fold_1       non_conformance      562               350               212                   25                   22                21
+fold_1       non_singularity      562               248               314                   23                   25                22
+fold_1 ambiguity_cue_present      562               441               121                   24                   21                19
+fold_2       non_conformance      507               397               110                   24                   18                17
+fold_2       non_singularity      507               216               291                   20                   24                19
+fold_2 ambiguity_cue_present      507               320               187                   24                   20                19
+fold_3       non_conformance      657               391               266                   24                   17                17
+fold_3       non_singularity      657               223               434                   22                   23                21
+fold_3 ambiguity_cue_present      657               410               247                   23                   22                21
+
+Actual error-event support remains unknown until classifier predictions are available.
+
+11. MULTIPLE-COMPARISON POLICY
+--------------------------------------------------------------------------------
+Primary candidate comparisons: 3
+Proposed adjusted interval confidence: 98.3333%
+Holm implementation: AVAILABLE
+No p-values or significance claims generated.
+
+12. SELECTIVE PREDICTION STATISTICAL POLICY
+--------------------------------------------------------------------------------
+Primary coverage candidate: 80%
+Primary comparison: S04 vs S05
+Coverage matching: Within outer folds
+Infeasible coverage: Report explicitly
+Action-specific risk policy: PENDING
+
+13. CALIBRATION EVALUATION POLICY
+--------------------------------------------------------------------------------
+Reserved calibration only: REQUIRED
+Reliability diagram bins: 5
+Probability calibration: PROVISIONAL
+Formal risk control: NOT ESTABLISHED
+
+14. SENSITIVITY ANALYSIS REGISTER
+--------------------------------------------------------------------------------
+SA01 | Unchanged historical requirement text
+SA02 | Original consensus-preserved annotations
+SA03 | Exclude detected duplicate records
+SA04 | Exclude task-specific conflicts
+SA05 | Pilot-inclusive population
+SA06 | Equal component weighting
+SA07 | Leave-one-component-out evaluation
+SA08 | Training-supported label performance
+SA09 | Alternative defect training population
+SA10 | Back-off and review cost sensitivity
+SA11 | Additional model seeds
+SA12 | Alternative defect variables
+
+Sensitivity analyses must distinguish evaluation-only filtering from complete retraining.
+
+15. INFERENCE LIMITATION REGISTER
+--------------------------------------------------------------------------------
+SL01 | Cross-validation training dependence
+SL02 | Unequal leakage-component sizes
+SL03 | Only three outer folds
+SL04 | Unknown classification error prevalence
+SL05 | Rare fine-grained categories
+SL06 | Full-dataset exploratory analysis
+SL07 | Annotation-version discrepancies
+SL08 | Limited calibration components
+SL09 | No external dataset evaluation
+
+16. SAVE STATISTICAL ARTIFACTS
+--------------------------------------------------------------------------------
+Source dataset preservation: PASS
+
+================================================================================
+09 | FINAL STATISTICAL PROTOCOL SUMMARY
+================================================================================
+Primary requirements          : 1726
+Primary projects              : 82
+Primary leakage components    : 75
+Statistical estimands         : 10
+Association model candidates  : 3
+Bootstrap replicates proposed : 10000
+Sensitivity analyses          : 12
+Statistical validation tests  : 26
+
+PRIMARY STATISTICAL COMPARISONS
+RQ1: Adjusted defect-error risk difference
+RQ2: E04 minus E03 average precision
+RQ3: S04 minus S05 risk at 80% coverage
+
+RESEARCH STATUS
+Statistical protocol construction : COMPLETED
+Paired bootstrap implementation   : COMPLETED
+Bootstrap grouping validation     : PASS
+Hierarchical micro-F1 validation  : PASS
+Matched-budget risk validation    : PASS
+Multiple-comparison adjustment    : IMPLEMENTED
+Association regression fitting    : PENDING
+Experimental hypotheses           : PENDING
+Selective action algorithm        : PENDING
+Calibration policy approval       : PENDING
+Binary polarity approval          : PENDING
+Formal statistical power          : NOT ESTABLISHED
+Formal risk guarantees            : NOT ESTABLISHED
+Statistical significance          : NOT TESTED
+Dataset freeze                    : PENDING
+Modeling approval                 : PENDING
+Model training                    : NO
+Empirical predictions evaluated   : NO
+Records removed                   : 0
+Labels modified                   : 0
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/scripts/dshc_statistical_inference.py
+dataset/preparation/outputs/tables/09_test_component_profiles.csv
+dataset/preparation/outputs/tables/09_statistical_population_summary.csv
+dataset/preparation/outputs/tables/09_statistical_estimand_register.csv
+dataset/preparation/outputs/tables/09_association_model_register.csv
+dataset/preparation/outputs/tables/09_statistical_validation_tests.csv
+dataset/preparation/outputs/tables/09_bootstrap_design_profiles.csv
+dataset/preparation/outputs/tables/09_defect_exposure_support.csv
+dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv
+dataset/preparation/outputs/tables/09_statistical_limitation_register.csv
+dataset/preparation/outputs/validated/09_bootstrap_inference_policy.json
+dataset/preparation/outputs/validated/09_association_analysis_policy.json
+dataset/preparation/outputs/validated/09_multiple_comparison_policy.json
+dataset/preparation/outputs/validated/09_selective_inference_policy.json
+dataset/preparation/outputs/validated/09_calibration_evaluation_policy.json
+documentation/experimental_protocol/09_statistical_evaluation_protocol.md
+dataset/preparation/outputs/validated/09_statistical_evaluation_protocol_manifest.json
+dataset/preparation/outputs/reports/09_statistical_evaluation_protocol_report.txt
+
+================================================================================
+09 | STATISTICAL EVALUATION PROTOCOL COMPLETED
+================================================================================

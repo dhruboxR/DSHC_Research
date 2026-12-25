@@ -1,0 +1,63 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "11A",
+  "created_at": "2026-12-12T03:16:40.290455",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "inherited_snapshot_sha256": "3675077457a56ad1e56c9ae94e28aea3c310a6876790679d61575bf6f3c8ed02",
+  "historical_snapshot_preserved": true,
+  "verified_snapshot_artifacts": 373,
+  "validation_tests": 39,
+  "all_validation_tests_passed": true,
+  "technically_resolved_blockers": [
+    "FB01",
+    "FB02"
+  ],
+  "remaining_blockers": [
+    "FB03",
+    "FB04",
+    "FB05"
+  ],
+  "remaining_blocker_count": 3,
+  "active_statistical_module": "dataset/preparation/scripts/dshc_statistical_inference_v2.py",
+  "active_selective_module": "dataset/preparation/scripts/dshc_selective_policy_v2.py",
+  "original_modules_modified": false,
+  "source_records_removed": 0,
+  "labels_modified": 0,
+  "binary_polarities_approved": false,
+  "annotation_version_policy_finalized": false,
+  "dataset_frozen": false,
+  "experimental_protocol_finalized": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/scripts/dshc_statistical_inference_v2.py",
+      "sha256": "3419b1006eb54416e2da195ba9a5cb2f3e2603f86679ac68c5fdc15d6b255303"
+    },
+    {
+      "path": "dataset/preparation/scripts/dshc_selective_policy_v2.py",
+      "sha256": "3b91efb344f907ce15d900a9ecf47434298d2db631c79659aae9d475d2100b3b"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/11A_integration_protocol_amendments.json",
+      "sha256": "10221ff9703807b3e9c75cc781aac252922a81996461eaf6113c3d479890707c"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11A_corrective_validation_tests.csv",
+      "sha256": "1aa77d163cb69e1d5cbe67351f33cf0fbe9515eccac248630eb685c580648771"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11A_synthetic_integration_results.csv",
+      "sha256": "9b74555f4b2fd5ae13824fefd7351dc2ac002b0d06beff4d667ce00f166bdbff"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11A_updated_blocker_register.csv",
+      "sha256": "b284c8d99ff815a9c6c9b9d50e8563902a9e726b46700b1558774db74b5f1dfc"
+    },
+    {
+      "path": "documentation/experimental_protocol/11A_corrective_integration_amendment.md",
+      "sha256": "ffcfa36b62a1c2c0aab99e2d5b10a621a7289032439dfcda408630e19b1fa1b3"
+    }
+  ]
+}

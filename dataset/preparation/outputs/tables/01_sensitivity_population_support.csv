@@ -1,0 +1,16 @@
+variable,scope,records,projects,defect_positive,defect_negative,defect_pct
+isConforming,all_candidate,1726,82,1138,588,65.93279258400926
+isConforming,unchanged_text,1501,81,991,510,66.02265156562291
+isConforming,consensus_preserved,1685,82,1126,559,66.82492581602374
+isConforming,unchanged_consensus_preserved,1468,81,981,487,66.82561307901908
+isConforming,consensus_revised,28,16,10,18,35.714285714285715
+isAtomic,all_candidate,1726,82,687,1039,39.80301274623407
+isAtomic,unchanged_text,1501,81,572,929,38.107928047968024
+isAtomic,consensus_preserved,1179,80,180,999,15.267175572519085
+isAtomic,unchanged_consensus_preserved,1043,80,151,892,14.477468839884947
+isAtomic,consensus_revised,525,71,492,33,93.71428571428572
+isAmbiguous,all_candidate,1726,82,1171,555,67.84472769409038
+isAmbiguous,unchanged_text,1501,81,996,505,66.35576282478348
+isAmbiguous,consensus_preserved,1136,79,724,412,63.732394366197184
+isAmbiguous,unchanged_consensus_preserved,979,77,601,378,61.389172625127685
+isAmbiguous,consensus_revised,25,18,17,8,68.0

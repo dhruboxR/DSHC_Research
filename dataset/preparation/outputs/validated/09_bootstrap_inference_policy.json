@@ -1,0 +1,22 @@
+{
+  "method": "Paired fold-stratified cluster bootstrap",
+  "resampling_unit": "leakage_group",
+  "stratification_variable": "outer_fold",
+  "replicates": 10000,
+  "seed": 2026,
+  "confidence_level": 0.95,
+  "interval_method": "Percentile",
+  "minimum_valid_replicate_fraction": 0.95,
+  "resample_components_with_replacement": true,
+  "retain_all_records_within_sampled_component": true,
+  "same_resample_for_both_methods": true,
+  "recompute_nonlinear_metrics_per_replicate": true,
+  "undefined_replicates": "Record and exclude undefined statistics; report their frequency",
+  "primary_weighting": "Requirement weighted",
+  "secondary_weighting": "Equal leakage-component weight",
+  "models_refitted_per_bootstrap": false,
+  "association_regression_refitted_per_bootstrap": true,
+  "interpretation": "Conditional uncertainty for held-out predictions under the observed fold-specific fitted models",
+  "limitations": "Shared cross-validation training data creates dependence across fitted models; prediction-only bootstrap intervals do not capture complete retraining or model-selection variability",
+  "formal_population_coverage_guaranteed": false
+}

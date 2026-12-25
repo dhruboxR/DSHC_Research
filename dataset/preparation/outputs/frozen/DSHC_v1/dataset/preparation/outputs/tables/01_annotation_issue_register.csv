@@ -1,0 +1,5 @@
+issue_id,description,status,required_action
+V01,Codebook source checksum remains unmatched.,UNRESOLVED_DOCUMENTED,Preserve provenance and restrict claims about complete dataset-version equivalence.
+V02,Original and released requirement text versions differ.,DOCUMENTED,Use released text as the main source and unchanged-text sensitivity populations.
+V03,Substantial singularity consensus revisions.,UNRESOLVED_RATIONALE,Keep released labels; evaluate original-consensus preserved and unchanged-text sensitivity populations.
+V04,Ambiguity reference labels differ between artifacts.,DOCUMENTED_UNRESOLVED_RATIONALE,Use current released labels and report their own expert agreement separately.

@@ -1,0 +1,5 @@
+scope,records,projects,components,minimum_component_size,maximum_component_size,median_component_size,largest_component_pct,size_concentration_effective_components
+pooled,1726,82,75,1,117,11.0,6.778679026651218,30.285627147591647
+fold_1,562,30,26,2,103,13.5,18.327402135231317,11.716151049781141
+fold_2,507,26,25,1,80,10.0,15.779092702169626,9.737811114899419
+fold_3,657,26,24,1,117,12.5,17.80821917808219,9.589855813023485

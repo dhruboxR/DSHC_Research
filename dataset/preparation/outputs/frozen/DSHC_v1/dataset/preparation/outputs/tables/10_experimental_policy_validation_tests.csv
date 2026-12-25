@@ -1,0 +1,28 @@
+test,status
+Fine candidate removes redundant ancestors,PASS
+Parent candidate replaces child with ancestor,PASS
+Correct fine action has zero loss,PASS
+Correct parent action has partial loss,PASS
+Lower fine risk selects fine action,PASS
+Lower parent risk selects back-off,PASS
+Tied action risks prefer fine prediction,PASS
+Empty action candidates require review,PASS
+Multiple child branches preserved,PASS
+Multiple parent branches preserved,PASS
+Unavailable parent action cannot be selected,PASS
+Fixed-budget retention is feasible,PASS
+Fixed-budget retains requested records,PASS
+Highest-risk record deferred,PASS
+Insufficient eligible records reported,PASS
+Deterministic identifier tie-breaking,PASS
+Retention and inference utilities agree,PASS
+Calibration selects maximum feasible coverage,PASS
+Calibration threshold respects empirical target,PASS
+Calibration threshold value,PASS
+Unachievable calibration risk reported,PASS
+Practical effect supported by interval,PASS
+Positive effect with practical point estimate,PASS
+Small effect below practical target,PASS
+Uncertain effect remains inconclusive,PASS
+Negative effect detected,PASS
+Undefined effect remains not estimable,PASS

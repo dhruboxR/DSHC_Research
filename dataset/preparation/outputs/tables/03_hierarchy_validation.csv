@@ -1,0 +1,3588 @@
+population,requirementID,projectID,released_parents,released_children,derived_parents,unknown_parents,unknown_children,hierarchy_valid
+primary,200,4,SE,SE.CON,SE,,,True
+primary,201,4,SE,SE.CON,SE,,,True
+primary,202,4,SE,SE.ACC,SE,,,True
+primary,203,5,FS,FS.APP,FS,,,True
+primary,204,5,FS,FS.APP,FS,,,True
+primary,207,5,FS,FS.APP,FS,,,True
+primary,208,5,FS,FS.APP,FS,,,True
+primary,209,5,FS,FS.APP,FS,,,True
+primary,212,5,FS,FS.APP,FS,,,True
+primary,213,5,FS,FS.APP,FS,,,True
+primary,214,5,FS,FS.APP,FS,,,True
+primary,215,5,FS,FS.COR,FS,,,True
+primary,217,5,FS,FS.COR,FS,,,True
+primary,218,5,FS,FS.APP,FS,,,True
+primary,220,5,FS,FS.APP,FS,,,True
+primary,221,5,FS,FS.APP,FS,,,True
+primary,228,5,FS,FS.APP,FS,,,True
+primary,236,5,FS,FS.APP,FS,,,True
+primary,238,5,FS,FS.APP,FS,,,True
+primary,241,5,PE,PE.TBE,PE,,,True
+primary,242,5,PE,PE.TBE,PE,,,True
+primary,243,5,PE,PE.TBE,PE,,,True
+primary,244,5,IC,IC.UAS,IC,,,True
+primary,245,5,IC,IC.LEA,IC,,,True
+primary,248,5,IC,IC.OPE,IC,,,True
+primary,253,5,C,C.IOP,C,,,True
+primary,256,5,PE,PE.TBE,PE,,,True
+primary,259,5,PE,PE.CAP,PE,,,True
+primary,260,5,RE,RE.AVA,RE,,,True
+primary,262,5,SE,SE.RES,SE,,,True
+primary,263,5,SE,SE.RES,SE,,,True
+primary,264,5,SE,SE.CON,SE,,,True
+primary,266,5,SE,SE.CON; SE.INT,SE,,,True
+primary,267,5,SE,SE.CON; SE.INT,SE,,,True
+primary,273,5,PE,PE.CAP,PE,,,True
+primary,274,5,PE,PE.CAP,PE,,,True
+primary,275,5,SE,SE.CON; SE.INT,SE,,,True
+primary,271,5,C; PE,C.IOP; PE.TBE,C; PE,,,True
+primary,257,5,RE,RE.AVA,RE,,,True
+primary,276,6,FS,FS.APP,FS,,,True
+primary,277,6,FS,FS.APP,FS,,,True
+primary,278,6,FS,FS.APP,FS,,,True
+primary,279,6,FS,FS.APP,FS,,,True
+primary,280,6,FS,FS.APP,FS,,,True
+primary,282,6,SE,SE.INT,SE,,,True
+primary,283,6,IC,IC.ARE,IC,,,True
+primary,284,6,IC,IC.INC,IC,,,True
+primary,285,6,SE,SE.RES,SE,,,True
+primary,286,6,RE; SE,RE.FTO; SE.INT; SE.RES,RE; SE,,,True
+primary,287,6,IC; RE,IC.UEP; RE.FTO,IC; RE,,,True
+primary,288,6,FS,FS.APP,FS,,,True
+primary,289,6,SE,SE.CON,SE,,,True
+primary,291,6,FS,FS.APP,FS,,,True
+primary,292,6,FS,FS.APP,FS,,,True
+primary,293,6,FS,FS.APP,FS,,,True
+primary,294,6,FS,FS.APP,FS,,,True
+primary,295,6,SE,SE.AUT; SE.CON,SE,,,True
+primary,296,6,IC,IC.OPE; IC.UEN,IC,,,True
+primary,298,6,FS,FS.APP,FS,,,True
+primary,299,6,FS,FS.APP,FS,,,True
+primary,300,6,FS,FS.APP,FS,,,True
+primary,301,6,FS,FS.APP,FS,,,True
+primary,302,6,FS,FS.APP,FS,,,True
+primary,303,6,FS,FS.APP,FS,,,True
+primary,304,6,FS,FS.APP,FS,,,True
+primary,305,6,FS,FS.APP,FS,,,True
+primary,307,6,FS,FS.APP,FS,,,True
+primary,308,6,FS,FS.APP,FS,,,True
+primary,309,6,FS,FS.APP,FS,,,True
+primary,311,6,FL,FL.ADA; FL.INS,FL,,,True
+primary,312,6,FS,FS.APP,FS,,,True
+primary,313,6,MN,MN.MDF,MN,,,True
+primary,314,6,IC,IC.OPE; IC.UEN,IC,,,True
+primary,315,6,IC,IC.OPE,IC,,,True
+primary,316,6,IC,IC.OPE,IC,,,True
+primary,319,6,IC,IC.LEA; IC.OPE,IC,,,True
+primary,326,6,C,C.CEX,C,,,True
+primary,327,6,FL,FL.ADA,FL,,,True
+primary,330,6,PE,PE.TBE,PE,,,True
+primary,331,6,IC,IC.LEA,IC,,,True
+primary,332,6,MN,MN.ANA,MN,,,True
+primary,333,6,MN,MN.MDF,MN,,,True
+primary,334,6,IC,IC.UAS,IC,,,True
+primary,335,6,PE,PE.TBE,PE,,,True
+primary,336,6,RE,RE.AVA,RE,,,True
+primary,338,6,PE,PE.TBE,PE,,,True
+primary,341,6,FL; MN,FL.ADA; MN.MDF,FL; MN,,,True
+primary,347,6,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+primary,348,6,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+primary,342,6,C,C.IOP,C,,,True
+primary,343,6,C; RE,C.IOP; RE.FAU,C; RE,,,True
+primary,344,6,C; RE,C.IOP; RE.FAU,C; RE,,,True
+primary,337,6,MN,MN.MDF; MN.REU,MN,,,True
+primary,350,7,FS,FS.APP,FS,,,True
+primary,351,7,FS,FS.APP,FS,,,True
+primary,353,7,FS,FS.APP,FS,,,True
+primary,355,7,FS,FS.APP,FS,,,True
+primary,356,7,FS,FS.APP,FS,,,True
+primary,357,7,FS,FS.APP,FS,,,True
+primary,358,7,FS,FS.APP,FS,,,True
+primary,360,7,FS,FS.APP,FS,,,True
+primary,362,7,FS,FS.APP,FS,,,True
+primary,363,7,FS,FS.APP,FS,,,True
+primary,364,7,PE,PE.CAP,PE,,,True
+primary,366,7,RE,RE.REC,RE,,,True
+primary,367,7,PE,PE.TBE,PE,,,True
+primary,368,7,SE,SE.CON,SE,,,True
+primary,371,7,FS,FS.APP,FS,,,True
+primary,372,7,SE,SE.INT,SE,,,True
+primary,373,8,SE,SE.INT,SE,,,True
+primary,374,8,IC,IC.INC,IC,,,True
+primary,375,8,SE,SE.RES,SE,,,True
+primary,376,8,SE,SE.CON,SE,,,True
+primary,377,8,SE,SE.CON,SE,,,True
+primary,378,8,SE,SE.CON,SE,,,True
+primary,379,8,FS,FS.APP,FS,,,True
+primary,381,8,SE,SE.RES,SE,,,True
+primary,382,8,FS,FS.COR,FS,,,True
+primary,383,8,SE,SE.CON,SE,,,True
+primary,384,8,SE,SE.CON,SE,,,True
+primary,385,8,SE,SE.CON,SE,,,True
+primary,386,8,IC,IC.INC,IC,,,True
+primary,387,8,SE,SE.CON,SE,,,True
+primary,388,8,FL,FL.INS,FL,,,True
+primary,392,8,IC,IC.UEP,IC,,,True
+primary,393,8,IC,IC.INC,IC,,,True
+primary,394,8,FS,FS.APP,FS,,,True
+primary,396,8,PE,PE.TBE,PE,,,True
+primary,398,8,FS,FS.APP,FS,,,True
+primary,400,8,FS,FS.APP,FS,,,True
+primary,401,8,FS,FS.APP,FS,,,True
+primary,404,8,FS,FS.APP,FS,,,True
+primary,406,8,FS,FS.APP,FS,,,True
+primary,407,8,FS,FS.APP,FS,,,True
+primary,408,8,FS,FS.APP,FS,,,True
+primary,409,8,FS,FS.APP,FS,,,True
+primary,410,8,FS,FS.APP,FS,,,True
+primary,411,8,FS,FS.APP,FS,,,True
+primary,412,8,FS,FS.APP,FS,,,True
+primary,413,8,FS,FS.APP,FS,,,True
+primary,416,8,FS,FS.APP,FS,,,True
+primary,417,8,PE,PE.TBE,PE,,,True
+primary,418,8,FS,FS.APP,FS,,,True
+primary,420,8,FS,FS.APP,FS,,,True
+primary,423,8,IC,IC.OPE,IC,,,True
+primary,424,8,IC,IC.LEA,IC,,,True
+primary,429,8,IC; PE,IC.LEA; PE.TBE,IC; PE,,,True
+primary,430,8,PE,PE.TBE,PE,,,True
+primary,433,8,PE,PE.TBE,PE,,,True
+primary,435,8,PE,PE.TBE,PE,,,True
+primary,436,8,PE,PE.TBE,PE,,,True
+primary,437,8,PE,PE.TBE,PE,,,True
+primary,438,8,PE,PE.TBE,PE,,,True
+primary,439,8,PE,PE.TBE,PE,,,True
+primary,440,8,PE,PE.TBE,PE,,,True
+primary,441,8,IC,IC.OPE; IC.SDE,IC,,,True
+primary,442,8,IC,IC.OPE,IC,,,True
+primary,443,8,PE,PE.TBE,PE,,,True
+primary,447,8,C,C.IOP,C,,,True
+primary,451,8,PE,PE.CAP,PE,,,True
+primary,452,8,PE,PE.CAP,PE,,,True
+primary,453,8,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+primary,455,8,RE,RE.FTO,RE,,,True
+primary,456,8,RE,RE.FTO,RE,,,True
+primary,457,8,RE,RE.AVA,RE,,,True
+primary,458,8,RE,RE.AVA,RE,,,True
+primary,459,8,RE,RE.AVA,RE,,,True
+primary,460,8,SE,SE.CON,SE,,,True
+primary,461,8,PE,PE.RUT,PE,,,True
+primary,462,8,PE,PE.TBE,PE,,,True
+primary,463,8,PE,PE.TBE,PE,,,True
+primary,464,8,PE,PE.CAP,PE,,,True
+primary,428,8,FS; PE,FS.COR; PE.TBE,FS; PE,,,True
+primary,432,8,FS; PE,FS.COM; PE.TBE,FS; PE,,,True
+primary,434,8,FS; PE,FS.COM; PE.TBE,FS; PE,,,True
+primary,446,8,C,C.IOP,C,,,True
+primary,465,9,FS,FS.APP,FS,,,True
+primary,466,9,FS,FS.APP,FS,,,True
+primary,467,9,FS,FS.APP,FS,,,True
+primary,468,9,FS,FS.APP,FS,,,True
+primary,469,9,FS,FS.APP,FS,,,True
+primary,471,9,FS,FS.APP,FS,,,True
+primary,472,9,FS,FS.APP,FS,,,True
+primary,473,9,FS,FS.APP,FS,,,True
+primary,474,9,FS,FS.APP,FS,,,True
+primary,476,9,FS,FS.APP,FS,,,True
+primary,477,9,PE,PE.TBE,PE,,,True
+primary,478,9,FS,FS.APP,FS,,,True
+primary,482,9,RE,RE.AVA,RE,,,True
+primary,484,9,C,C.CEX,C,,,True
+primary,485,9,PE,PE.TBE,PE,,,True
+primary,486,9,FS,FS.APP,FS,,,True
+primary,487,9,PE,PE.TBE,PE,,,True
+primary,488,9,FS,FS.APP,FS,,,True
+primary,489,10,FS,FS.APP,FS,,,True
+primary,490,10,FS,FS.APP,FS,,,True
+primary,491,10,FS,FS.APP,FS,,,True
+primary,492,10,FS,FS.APP,FS,,,True
+primary,493,10,FS,FS.APP,FS,,,True
+primary,494,10,FS,FS.APP,FS,,,True
+primary,495,10,FS,FS.APP,FS,,,True
+primary,496,10,FS,FS.APP,FS,,,True
+primary,497,10,FS,FS.APP,FS,,,True
+primary,498,10,FS,FS.APP,FS,,,True
+primary,499,10,FS,FS.APP,FS,,,True
+primary,500,10,FS,FS.APP,FS,,,True
+primary,501,10,FS,FS.APP,FS,,,True
+primary,502,10,FS,FS.APP,FS,,,True
+primary,503,10,FS,FS.APP,FS,,,True
+primary,504,10,FS,FS.APP,FS,,,True
+primary,505,10,FS,FS.APP,FS,,,True
+primary,507,10,FS,FS.APP,FS,,,True
+primary,508,10,FS,FS.APP,FS,,,True
+primary,509,10,FS,FS.APP,FS,,,True
+primary,511,10,FS,FS.APP,FS,,,True
+primary,512,10,FS,FS.APP,FS,,,True
+primary,513,10,FS,FS.APP,FS,,,True
+primary,514,10,FS,FS.APP,FS,,,True
+primary,515,10,FS,FS.APP,FS,,,True
+primary,516,10,FS,FS.APP,FS,,,True
+primary,517,10,FS,FS.APP,FS,,,True
+primary,525,10,RE,RE.AVA,RE,,,True
+primary,526,10,PE,PE.CAP,PE,,,True
+primary,527,10,SE,SE.CON,SE,,,True
+primary,528,10,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,,,True
+primary,529,10,PE,PE.TBE,PE,,,True
+primary,530,10,SE,SE.CON,SE,,,True
+primary,531,10,FS,FS.APP,FS,,,True
+primary,532,10,FS,FS.APP,FS,,,True
+primary,533,10,FS,FS.APP,FS,,,True
+primary,535,10,FS,FS.APP,FS,,,True
+primary,536,10,FS,FS.APP,FS,,,True
+primary,537,10,FS,FS.APP,FS,,,True
+primary,538,10,FS,FS.APP,FS,,,True
+primary,541,10,FS,FS.APP,FS,,,True
+primary,534,10,IC,IC.ARE; IC.INC,IC,,,True
+primary,545,11,SE,SE.CON,SE,,,True
+primary,546,11,SE,SE.CON,SE,,,True
+primary,547,11,RE,RE.AVA,RE,,,True
+primary,548,11,SE,SE.CON,SE,,,True
+primary,549,11,PE,PE.TBE,PE,,,True
+primary,550,11,PE,PE.TBE,PE,,,True
+primary,551,11,PE,PE.TBE,PE,,,True
+primary,552,11,IC,IC.LEA,IC,,,True
+primary,553,11,IC,IC.LEA; IC.OPE,IC,,,True
+primary,554,11,RE,RE.AVA,RE,,,True
+primary,543,11,IC,IC.UEN,IC,,,True
+primary,555,12,SE,SE.ACC; SE.NRE,SE,,,True
+primary,556,12,SE,SE.CON; SE.INT,SE,,,True
+primary,557,12,SE,SE.AUT; SE.CON,SE,,,True
+primary,558,12,FL,FL.ADA,FL,,,True
+primary,559,12,MN,MN.MDF,MN,,,True
+primary,560,12,RE,RE.FTO,RE,,,True
+primary,561,12,C,C.IOP,C,,,True
+primary,562,12,FL,FL.ADA,FL,,,True
+primary,564,12,RE,RE.FTO,RE,,,True
+primary,565,12,RE,RE.FTO,RE,,,True
+primary,566,12,FL; MN,FL.SCA; MN.MDF,FL; MN,,,True
+primary,567,12,RE,RE.AVA,RE,,,True
+primary,570,12,FS,FS.APP,FS,,,True
+primary,572,12,PE,PE.RUT,PE,,,True
+primary,573,12,PE,PE.RUT,PE,,,True
+primary,574,12,PE,PE.TBE,PE,,,True
+primary,575,12,PE,PE.TBE,PE,,,True
+primary,576,12,FS,FS.APP,FS,,,True
+primary,563,12,PE,PE.CAP,PE,,,True
+primary,569,12,FS; IC,FS.APP; IC.LEA,FS; IC,,,True
+primary,577,13,RE,RE.AVA,RE,,,True
+primary,578,13,SE,SE.AUT; SE.CON,SE,,,True
+primary,581,13,IC,IC.OPE,IC,,,True
+primary,582,13,C,C.CEX,C,,,True
+primary,584,13,C,C.IOP,C,,,True
+primary,587,13,IC,IC.LEA; IC.OPE,IC,,,True
+primary,588,13,IC,IC.OPE,IC,,,True
+primary,590,13,IC,IC.OPE,IC,,,True
+primary,583,13,SE,SE.CON,SE,,,True
+primary,585,13,IC,IC.ARE,IC,,,True
+primary,589,13,IC,IC.LEA; IC.OPE,IC,,,True
+primary,593,13,FL,FL.ADA,FL,,,True
+primary,606,14,FS,FS.APP,FS,,,True
+primary,600,14,RE,RE.AVA,RE,,,True
+primary,601,14,PE,PE.TBE,PE,,,True
+primary,604,14,IC,IC.OPE,IC,,,True
+primary,605,14,IC,IC.OPE,IC,,,True
+primary,609,14,SE,SE.CON,SE,,,True
+primary,610,14,SE,SE.AUT,SE,,,True
+primary,611,14,IC,IC.OPE,IC,,,True
+primary,612,15,PE,PE.TBE,PE,,,True
+primary,613,15,IC,IC.LEA; IC.OPE,IC,,,True
+primary,616,15,SE,SE.CON; SE.INT,SE,,,True
+primary,617,15,SE,SE.AUT; SE.CON,SE,,,True
+primary,622,15,RE,RE.AVA,RE,,,True
+primary,619,15,C; PE,C.IOP; PE.TBE,C; PE,,,True
+primary,624,16,IC,IC.SDE,IC,,,True
+primary,626,16,FS,FS.APP,FS,,,True
+primary,627,16,FS,FS.APP,FS,,,True
+primary,629,16,FL,FL.ADA,FL,,,True
+primary,638,17,FS,FS.COR,FS,,,True
+primary,639,17,FS,FS.APP,FS,,,True
+primary,641,17,FS,FS.COR,FS,,,True
+primary,642,18,FS,FS.APP,FS,,,True
+primary,644,18,FS,FS.APP,FS,,,True
+primary,646,18,FS,FS.APP,FS,,,True
+primary,647,18,FS,FS.APP,FS,,,True
+primary,649,18,FS,FS.APP,FS,,,True
+primary,650,18,FS,FS.APP,FS,,,True
+primary,652,18,FS,FS.APP,FS,,,True
+primary,653,19,IC,IC.LEA; IC.OPE,IC,,,True
+primary,654,19,PE,PE.TBE,PE,,,True
+primary,655,19,IC,IC.OPE; IC.UEN,IC,,,True
+primary,656,19,IC,IC.OPE; IC.SDE,IC,,,True
+primary,657,19,RE,RE.AVA,RE,,,True
+primary,658,19,FS,FS.COR,FS,,,True
+primary,660,20,SE,SE.AUT; SE.CON,SE,,,True
+primary,663,20,SE,SE.CON,SE,,,True
+primary,664,20,PE,PE.TBE,PE,,,True
+primary,665,20,PE,PE.TBE,PE,,,True
+primary,666,20,PE,PE.RUT; PE.TBE,PE,,,True
+primary,667,20,SE,SE.INT,SE,,,True
+primary,669,21,SE,SE.CON,SE,,,True
+primary,672,23,MN,MN.MDF; MN.MOD,MN,,,True
+primary,673,23,IC,IC.OPE,IC,,,True
+primary,675,24,C,C.IOP,C,,,True
+primary,676,24,MN,MN.MDF; MN.MOD,MN,,,True
+primary,678,24,FL,FL.ADA,FL,,,True
+primary,683,25,FS,FS.APP,FS,,,True
+primary,679,25,IC,IC.OPE,IC,,,True
+primary,680,25,IC,IC.OPE,IC,,,True
+primary,682,25,IC,IC.OPE,IC,,,True
+primary,684,26,FS,FS.APP,FS,,,True
+primary,685,26,FS,FS.APP,FS,,,True
+primary,688,27,SE,SE.ACC; SE.AUT,SE,,,True
+primary,689,27,SE,SE.ACC; SE.AUT,SE,,,True
+primary,690,27,SE,SE.AUT; SE.CON,SE,,,True
+primary,691,27,FS,FS.COR,FS,,,True
+primary,692,27,SE,SE.AUT; SE.CON,SE,,,True
+primary,695,27,RE,RE.REC,RE,,,True
+primary,697,27,SE,SE.CON; SE.RES,SE,,,True
+primary,698,28,FL,FL.ADA,FL,,,True
+primary,699,28,FL,FL.ADA,FL,,,True
+primary,700,29,PE,PE.TBE,PE,,,True
+primary,701,29,RE,RE.FAU,RE,,,True
+primary,703,29,SE,SE.CON; SE.INT,SE,,,True
+primary,704,29,RE,RE.FTO; RE.REC,RE,,,True
+primary,705,30,SE,SE.INT,SE,,,True
+primary,706,30,FS,FS.APP,FS,,,True
+primary,710,30,IC,IC.OPE; IC.UEN,IC,,,True
+primary,712,30,FS,FS.APP,FS,,,True
+primary,718,31,SE,SE.INT,SE,,,True
+primary,719,31,SE,SE.ACC; SE.NRE,SE,,,True
+primary,721,31,SE,SE.AUT,SE,,,True
+primary,723,31,SE,SE.CON; SE.INT,SE,,,True
+primary,722,31,C,C.IOP,C,,,True
+primary,726,32,SE,SE.INT,SE,,,True
+primary,727,32,SE,SE.AUT; SE.CON,SE,,,True
+primary,728,32,RE,RE.REC,RE,,,True
+primary,729,32,SE,SE.CON,SE,,,True
+primary,730,32,FS,FS.APP,FS,,,True
+primary,735,32,FS,FS.APP,FS,,,True
+primary,736,32,FS,FS.APP,FS,,,True
+primary,737,32,SE,SE.AUT,SE,,,True
+primary,738,32,SE,SE.CON,SE,,,True
+primary,740,32,FL,FL.ADA,FL,,,True
+primary,743,32,FS,FS.APP,FS,,,True
+primary,745,33,RE,RE.AVA,RE,,,True
+primary,756,34,SE,SE.CON,SE,,,True
+primary,757,34,SE,SE.INT,SE,,,True
+primary,758,34,SE,SE.CON,SE,,,True
+primary,759,34,SE,SE.CON,SE,,,True
+primary,760,34,SE,SE.INT,SE,,,True
+primary,761,34,RE,RE.FTO,RE,,,True
+primary,762,34,RE,RE.REC,RE,,,True
+primary,763,34,FL,FL.ADA,FL,,,True
+primary,764,35,SE,SE.INT,SE,,,True
+primary,765,35,FL,FL.ADA,FL,,,True
+primary,766,35,SE,SE.AUT; SE.CON,SE,,,True
+primary,767,35,IC,IC.SDE,IC,,,True
+primary,769,35,FL,FL.ADA,FL,,,True
+primary,771,35,C,C.CEX,C,,,True
+primary,772,36,RE,RE.FAU,RE,,,True
+primary,773,36,RE,RE.AVA,RE,,,True
+primary,774,36,SE,SE.CON,SE,,,True
+primary,775,36,SE,SE.AUT,SE,,,True
+primary,779,37,SE,SE.CON; SE.INT,SE,,,True
+primary,780,37,RE,RE.AVA,RE,,,True
+primary,781,37,PE,PE.RUT,PE,,,True
+primary,782,37,PE; RE,PE.TBE; RE.FAU,PE; RE,,,True
+primary,786,38,FS,FS.APP,FS,,,True
+primary,790,38,FS,FS.COR,FS,,,True
+primary,791,38,FS,FS.APP,FS,,,True
+primary,796,38,FS,FS.APP,FS,,,True
+primary,798,38,PE; RE,PE.CAP; RE.FAU,PE; RE,,,True
+primary,799,38,SF,SF.OPC,SF,,,True
+primary,801,38,SE,SE.CON; SE.INT,SE,,,True
+primary,802,38,SE,SE.CON,SE,,,True
+primary,805,38,SE,SE.AUT,SE,,,True
+primary,811,40,IC,IC.OPE,IC,,,True
+primary,812,40,SF,SF.HAW,SF,,,True
+primary,814,40,SE,SE.INT,SE,,,True
+primary,815,40,SE,SE.INT,SE,,,True
+primary,813,40,SE,SE.RES,SE,,,True
+primary,816,40,PE,PE.TBE,PE,,,True
+primary,818,42,FS,FS.APP,FS,,,True
+primary,819,42,FS,FS.APP,FS,,,True
+primary,828,42,FS,FS.APP,FS,,,True
+primary,829,42,FS,FS.APP,FS,,,True
+primary,831,42,SE,SE.AUT,SE,,,True
+primary,834,43,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+primary,835,43,SE,SE.AUT,SE,,,True
+primary,840,45,FS,FS.APP,FS,,,True
+primary,847,45,PE,PE.TBE,PE,,,True
+primary,848,45,SE,SE.CON,SE,,,True
+primary,850,45,SE,SE.AUT,SE,,,True
+primary,852,45,FL,FL.ADA,FL,,,True
+primary,867,45,FS,FS.APP,FS,,,True
+primary,870,45,SE,SE.AUT,SE,,,True
+primary,871,45,FS,FS.APP,FS,,,True
+primary,872,45,FS,FS.APP,FS,,,True
+primary,876,46,FS,FS.APP,FS,,,True
+primary,878,46,FS,FS.APP,FS,,,True
+primary,880,46,FS,FS.APP,FS,,,True
+primary,882,46,FS,FS.APP,FS,,,True
+primary,885,46,FS,FS.APP,FS,,,True
+primary,887,46,FS,FS.APP,FS,,,True
+primary,888,46,FS,FS.APP,FS,,,True
+primary,889,46,FS,FS.APP,FS,,,True
+primary,891,46,FS,FS.APP,FS,,,True
+primary,893,46,PE,PE.TBE,PE,,,True
+primary,896,46,SE,SE.INT,SE,,,True
+primary,897,46,SE,SE.CON; SE.INT,SE,,,True
+primary,898,46,SE,SE.CON; SE.INT,SE,,,True
+primary,899,46,SE,SE.CON; SE.INT,SE,,,True
+primary,900,46,SE,SE.CON,SE,,,True
+primary,901,46,SE,SE.CON,SE,,,True
+primary,903,46,SE,SE.CON,SE,,,True
+primary,906,46,RE,RE.AVA,RE,,,True
+primary,907,46,RE,RE.AVA,RE,,,True
+primary,908,46,IC,IC.ARE; IC.INC,IC,,,True
+primary,909,46,IC,IC.INC,IC,,,True
+primary,910,46,IC,IC.OPE,IC,,,True
+primary,911,46,SE,SE.INT,SE,,,True
+primary,912,46,FS,FS.APP,FS,,,True
+primary,913,46,FS,FS.APP,FS,,,True
+primary,916,46,FS,FS.APP,FS,,,True
+primary,921,46,FS,FS.APP,FS,,,True
+primary,924,46,FS,FS.APP,FS,,,True
+primary,926,46,FS,FS.APP,FS,,,True
+primary,928,46,FS,FS.APP,FS,,,True
+primary,930,46,FS,FS.APP,FS,,,True
+primary,935,46,FS,FS.APP,FS,,,True
+primary,936,46,FS,FS.APP,FS,,,True
+primary,937,46,FS,FS.APP,FS,,,True
+primary,939,46,FS,FS.APP,FS,,,True
+primary,940,46,FS,FS.APP,FS,,,True
+primary,949,46,FS,FS.APP,FS,,,True
+primary,952,47,FS,FS.APP,FS,,,True
+primary,953,47,SE,SE.AUT,SE,,,True
+primary,954,47,SE,SE.INT,SE,,,True
+primary,955,48,MN,MN.MDF,MN,,,True
+primary,956,48,PE,PE.TBE,PE,,,True
+primary,957,48,PE,PE.TBE,PE,,,True
+primary,958,48,IC,IC.OPE; IC.UEN,IC,,,True
+primary,959,48,SE,SE.CON,SE,,,True
+primary,960,48,PE,PE.TBE,PE,,,True
+primary,961,48,FL,FL.SCA,FL,,,True
+primary,962,48,PE,PE.CAP,PE,,,True
+primary,963,48,PE; RE,PE.CAP; PE.TBE; RE.AVA,PE; RE,,,True
+primary,964,48,FL,FL.ADA,FL,,,True
+primary,965,48,RE,RE.FAU,RE,,,True
+primary,966,49,FL; PE,FL.SCA; PE.CAP; PE.RUT; PE.TBE,FL; PE,,,True
+primary,967,49,SE,SE.ACC; SE.AUT; SE.CON; SE.INT,SE,,,True
+primary,968,49,RE; SE,RE.AVA; SE.AUT,RE; SE,,,True
+primary,970,49,PE,PE.CAP; PE.TBE,PE,,,True
+primary,977,49,IC,IC.UAS,IC,,,True
+primary,978,49,IC,IC.INC,IC,,,True
+primary,979,49,IC,IC.SDE; IC.UEP,IC,,,True
+primary,980,49,IC; RE,IC.UEP; RE.REC,IC; RE,,,True
+primary,981,49,PE,PE.TBE,PE,,,True
+primary,982,49,PE,PE.CAP; PE.TBE,PE,,,True
+primary,984,49,IC,IC.OPE,IC,,,True
+primary,985,49,IC,IC.OPE; IC.UEP,IC,,,True
+primary,986,49,IC,IC.OPE,IC,,,True
+primary,987,49,IC,IC.OPE,IC,,,True
+primary,988,49,IC,IC.UAS,IC,,,True
+primary,989,49,IC,IC.SDE,IC,,,True
+primary,990,49,IC,IC.SDE,IC,,,True
+primary,991,49,IC,IC.INC,IC,,,True
+primary,993,49,IC,IC.OPE,IC,,,True
+primary,994,49,FL,FL.SCA,FL,,,True
+primary,995,49,IC,IC.ARE; IC.SDE,IC,,,True
+primary,996,49,IC,IC.INC; IC.OPE; IC.UAS,IC,,,True
+primary,997,49,IC,IC.ARE; IC.SDE,IC,,,True
+primary,998,49,IC,IC.OPE; IC.SDE,IC,,,True
+primary,999,49,PE,PE.CAP; PE.TBE,PE,,,True
+primary,1000,49,RE,RE.REC,RE,,,True
+primary,1001,49,RE,RE.AVA,RE,,,True
+primary,1002,49,RE,RE.AVA,RE,,,True
+primary,1003,49,RE,RE.AVA,RE,,,True
+primary,1004,49,RE,RE.AVA,RE,,,True
+primary,1005,49,RE,RE.AVA,RE,,,True
+primary,1007,49,FS,FS.COM,FS,,,True
+primary,1008,49,IC,IC.SDE,IC,,,True
+primary,1009,49,IC,IC.SDE,IC,,,True
+primary,1011,49,IC,IC.INC; IC.UAS,IC,,,True
+primary,1013,49,IC,IC.SDE,IC,,,True
+primary,1014,49,IC,IC.OPE,IC,,,True
+primary,1015,49,IC,IC.OPE,IC,,,True
+primary,1018,49,IC,IC.ARE; IC.SDE,IC,,,True
+primary,1019,49,IC,IC.OPE,IC,,,True
+primary,1020,49,IC,IC.INC,IC,,,True
+primary,1023,49,IC,IC.UAS,IC,,,True
+primary,1024,49,IC,IC.SDE,IC,,,True
+primary,1025,49,PE,PE.TBE,PE,,,True
+primary,1027,49,IC,IC.OPE,IC,,,True
+primary,1028,49,IC,IC.UAS,IC,,,True
+primary,1029,49,IC,IC.UAS,IC,,,True
+primary,1032,49,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+primary,1034,49,FL,FL.ADA,FL,,,True
+primary,1035,49,SE,SE.INT,SE,,,True
+primary,1036,49,SE,SE.CON,SE,,,True
+primary,1037,49,SE,SE.INT,SE,,,True
+primary,1041,49,C,C.CEX,C,,,True
+primary,1042,49,FL,FL.ADA,FL,,,True
+primary,1049,49,PE,PE.TBE,PE,,,True
+primary,1050,49,RE,RE.AVA; RE.FTO,RE,,,True
+primary,1051,49,RE,RE.FTO; RE.REC,RE,,,True
+primary,1052,49,IC,IC.INC,IC,,,True
+primary,1053,49,IC,IC.OPE,IC,,,True
+primary,1056,49,SE,SE.AUT,SE,,,True
+primary,1058,49,FS,FS.APP,FS,,,True
+primary,1059,49,FS,FS.APP,FS,,,True
+primary,1060,49,IC,IC.OPE,IC,,,True
+primary,1061,49,FS,FS.APP,FS,,,True
+primary,1063,49,IC,IC.SDE,IC,,,True
+primary,1064,49,FS,FS.APP,FS,,,True
+primary,1065,49,SE,SE.ACC; SE.NRE,SE,,,True
+primary,1066,49,SE,SE.CON,SE,,,True
+primary,1071,49,IC,IC.INC; IC.OPE; IC.UEN,IC,,,True
+primary,1075,49,FS,FS.APP,FS,,,True
+primary,1076,49,FS,FS.APP,FS,,,True
+primary,1077,49,IC; SE,IC.LEA; SE.ACC; SE.CON,IC; SE,,,True
+primary,1078,49,FS,FS.APP,FS,,,True
+primary,1080,49,FS,FS.APP,FS,,,True
+primary,1081,49,FS,FS.APP,FS,,,True
+primary,1082,49,FS,FS.APP,FS,,,True
+primary,1070,49,SE,SE.CON; SE.INT,SE,,,True
+primary,969,49,IC,IC.ARE; IC.OPE; IC.SDE,IC,,,True
+primary,1030,49,PE,PE.CAP; PE.RUT,PE,,,True
+primary,1031,49,SE,SE.CON; SE.INT,SE,,,True
+primary,1084,50,PE,PE.TBE,PE,,,True
+primary,1086,50,PE,PE.TBE,PE,,,True
+primary,1087,50,PE,PE.CAP,PE,,,True
+primary,1088,50,PE,PE.CAP,PE,,,True
+primary,1089,50,PE,PE.TBE,PE,,,True
+primary,1090,50,PE,PE.TBE,PE,,,True
+primary,1091,50,IC,IC.OPE,IC,,,True
+primary,1092,50,PE,PE.TBE,PE,,,True
+primary,1093,50,PE,PE.TBE,PE,,,True
+primary,1094,50,IC,IC.SDE,IC,,,True
+primary,1095,50,PE,PE.TBE,PE,,,True
+primary,1096,50,SE,SE.RES,SE,,,True
+primary,1097,50,SE,SE.INT,SE,,,True
+primary,1098,50,SE,SE.INT,SE,,,True
+primary,1099,50,SE,SE.RES,SE,,,True
+primary,1100,50,SE,SE.ACC; SE.INT,SE,,,True
+primary,1101,50,RE,RE.AVA,RE,,,True
+primary,1102,50,FL,FL.REP,FL,,,True
+primary,1103,50,MN,MN.MDF,MN,,,True
+primary,1104,50,MN,MN.ANA,MN,,,True
+primary,1105,50,MN,MN.MDF,MN,,,True
+primary,1106,50,FL,FL.ADA,FL,,,True
+primary,1107,50,FL,FL.ADA,FL,,,True
+primary,1108,50,IC,IC.UAS,IC,,,True
+primary,1109,50,SE,SE.INT,SE,,,True
+primary,1110,50,IC,IC.LEA,IC,,,True
+primary,1117,50,IC,IC.OPE,IC,,,True
+primary,1118,50,FS,FS.APP,FS,,,True
+primary,1120,50,FS,FS.APP,FS,,,True
+primary,1121,50,IC,IC.SDE,IC,,,True
+primary,1123,50,FL,FL.ADA,FL,,,True
+primary,1124,50,C,C.IOP,C,,,True
+primary,1126,50,RE,RE.REC,RE,,,True
+primary,1129,50,MN,MN.MDF,MN,,,True
+primary,1132,50,MN,MN.TST,MN,,,True
+primary,1133,50,FS,FS.COR,FS,,,True
+primary,1135,50,FS,FS.APP,FS,,,True
+primary,1136,50,FS,FS.COR,FS,,,True
+primary,1138,50,MN,MN.ANA,MN,,,True
+primary,1139,51,RE,RE.AVA,RE,,,True
+primary,1143,51,IC,IC.LEA,IC,,,True
+primary,1144,51,IC,IC.LEA; IC.OPE,IC,,,True
+primary,1145,51,FL,FL.ADA; FL.INS,FL,,,True
+primary,1146,51,RE,RE.REC,RE,,,True
+primary,1147,51,SE,SE.AUT,SE,,,True
+primary,1148,51,SE,SE.CON,SE,,,True
+primary,1149,51,SE,SE.CON,SE,,,True
+primary,1150,51,PE,PE.TBE,PE,,,True
+primary,1152,51,FS,FS.APP,FS,,,True
+primary,1153,51,FL,FL.ADA,FL,,,True
+primary,1154,51,FS,FS.APP,FS,,,True
+primary,1165,51,FS,FS.APP,FS,,,True
+primary,1166,51,SE,SE.CON,SE,,,True
+primary,1169,51,FS,FS.COR,FS,,,True
+primary,1170,51,FS,FS.APP,FS,,,True
+primary,1171,52,C,C.IOP,C,,,True
+primary,1172,52,PE,PE.CAP; PE.TBE,PE,,,True
+primary,1173,52,PE,PE.TBE,PE,,,True
+primary,1174,52,PE,PE.TBE,PE,,,True
+primary,1175,52,PE,PE.TBE,PE,,,True
+primary,1176,52,MN,MN.TST,MN,,,True
+primary,1177,52,PE,PE.TBE,PE,,,True
+primary,1180,52,MN,MN.TST,MN,,,True
+primary,1182,52,PE,PE.TBE,PE,,,True
+primary,1184,52,PE,PE.TBE,PE,,,True
+primary,1185,52,PE,PE.TBE,PE,,,True
+primary,1186,52,RE,RE.FTO; RE.REC,RE,,,True
+primary,1187,52,PE,PE.CAP; PE.RUT,PE,,,True
+primary,1189,52,MN,MN.TST,MN,,,True
+primary,1191,52,RE,RE.FTO; RE.REC,RE,,,True
+primary,1193,52,PE,PE.TBE,PE,,,True
+primary,1194,52,PE,PE.TBE,PE,,,True
+primary,1195,52,PE,PE.TBE,PE,,,True
+primary,1196,52,PE,PE.TBE,PE,,,True
+primary,1197,53,FS,FS.COR,FS,,,True
+primary,1198,53,FS,FS.APP,FS,,,True
+primary,1200,53,FS,FS.APP,FS,,,True
+primary,1201,53,FS,FS.COR,FS,,,True
+primary,1202,53,FS,FS.APP,FS,,,True
+primary,1203,53,FS,FS.APP,FS,,,True
+primary,1204,53,FS,FS.APP,FS,,,True
+primary,1205,53,FS,FS.COR,FS,,,True
+primary,1206,53,FS,FS.APP,FS,,,True
+primary,1207,53,FS,FS.APP; FS.COM,FS,,,True
+primary,1208,53,FS,FS.APP,FS,,,True
+primary,1209,53,FS,FS.COR,FS,,,True
+primary,1210,53,FS,FS.APP,FS,,,True
+primary,1212,53,FS,FS.COR,FS,,,True
+primary,1213,53,FS,FS.APP,FS,,,True
+primary,1214,53,FS,FS.APP,FS,,,True
+primary,1215,53,FS,FS.COR,FS,,,True
+primary,1219,54,FS,FS.APP,FS,,,True
+primary,1220,54,FS,FS.APP,FS,,,True
+primary,1221,54,PE,PE.CAP,PE,,,True
+primary,1222,54,PE,PE.TBE,PE,,,True
+primary,1223,54,FS,FS.APP,FS,,,True
+primary,1224,54,PE,PE.TBE,PE,,,True
+primary,1230,54,FS,FS.APP,FS,,,True
+primary,1231,54,C,C.IOP,C,,,True
+primary,1233,54,FS,FS.APP,FS,,,True
+primary,1236,54,FS,FS.APP,FS,,,True
+primary,1252,55,FS,FS.APP,FS,,,True
+primary,1254,55,MN,MN.ANA; MN.TST,MN,,,True
+primary,1275,55,FS,FS.APP,FS,,,True
+primary,1277,55,FS,FS.APP,FS,,,True
+primary,1279,55,FS,FS.APP,FS,,,True
+primary,1281,55,FS,FS.APP,FS,,,True
+primary,1253,55,C,C.IOP,C,,,True
+primary,1293,56,RE,RE.FAU,RE,,,True
+primary,1308,56,FS,FS.APP,FS,,,True
+primary,1309,56,FS,FS.APP,FS,,,True
+primary,1310,56,FS,FS.APP,FS,,,True
+primary,1311,56,FS,FS.APP,FS,,,True
+primary,1312,56,FS,FS.APP,FS,,,True
+primary,1313,56,FS,FS.APP,FS,,,True
+primary,1314,56,FS,FS.APP,FS,,,True
+primary,1315,56,FS,FS.APP,FS,,,True
+primary,1316,56,SE,SE.CON,SE,,,True
+primary,1317,56,RE,RE.FTO,RE,,,True
+primary,1318,56,SE,SE.CON,SE,,,True
+primary,1324,57,FS,FS.APP,FS,,,True
+primary,1325,57,FS,FS.APP,FS,,,True
+primary,1326,57,FS,FS.APP,FS,,,True
+primary,1327,57,FS,FS.APP,FS,,,True
+primary,1328,57,FS,FS.APP,FS,,,True
+primary,1329,57,FS,FS.APP,FS,,,True
+primary,1331,57,IC,IC.OPE; IC.SDE,IC,,,True
+primary,1336,57,FS,FS.APP,FS,,,True
+primary,1338,57,FS,FS.APP,FS,,,True
+primary,1339,57,FS,FS.APP,FS,,,True
+primary,1341,57,FS,FS.APP,FS,,,True
+primary,1342,57,FS,FS.COR,FS,,,True
+primary,1343,57,FS,FS.COR,FS,,,True
+primary,1344,57,FS,FS.APP,FS,,,True
+primary,1345,57,FS,FS.APP,FS,,,True
+primary,1346,57,FS,FS.COR,FS,,,True
+primary,1347,57,FS,FS.APP,FS,,,True
+primary,1348,57,FS,FS.COR,FS,,,True
+primary,1350,57,FS,FS.APP,FS,,,True
+primary,1351,57,FS,FS.APP,FS,,,True
+primary,1353,57,FS,FS.APP,FS,,,True
+primary,1357,57,PE,PE.TBE,PE,,,True
+primary,1358,57,PE,PE.TBE,PE,,,True
+primary,1359,57,PE,PE.TBE,PE,,,True
+primary,1360,57,PE,PE.CAP; PE.TBE,PE,,,True
+primary,1362,57,PE,PE.CAP; PE.TBE,PE,,,True
+primary,1363,57,PE,PE.TBE,PE,,,True
+primary,1364,57,FS,FS.COR,FS,,,True
+primary,1365,57,FS,FS.APP,FS,,,True
+primary,1366,57,IC,IC.OPE,IC,,,True
+primary,1372,57,FS,FS.APP,FS,,,True
+primary,1373,57,FS,FS.APP,FS,,,True
+primary,1374,57,FS,FS.APP,FS,,,True
+primary,1375,57,FS,FS.APP,FS,,,True
+primary,1377,57,FS,FS.APP,FS,,,True
+primary,1379,57,FS,FS.COR,FS,,,True
+primary,1381,57,FS,FS.APP,FS,,,True
+primary,1388,57,FS,FS.COR,FS,,,True
+primary,1394,57,FS,FS.COR,FS,,,True
+primary,1403,57,FS,FS.COR,FS,,,True
+primary,1405,57,FS,FS.APP,FS,,,True
+primary,1406,57,FS,FS.COR,FS,,,True
+primary,1409,57,FS,FS.APP,FS,,,True
+primary,1412,57,FS,FS.APP,FS,,,True
+primary,1415,57,IC,IC.OPE,IC,,,True
+primary,1417,57,FS,FS.COR,FS,,,True
+primary,1418,57,FS,FS.APP,FS,,,True
+primary,1434,57,FS,FS.COM,FS,,,True
+primary,1435,57,IC,IC.SDE; IC.UEP,IC,,,True
+primary,1330,57,IC,IC.OPE,IC,,,True
+primary,1433,57,C,C.IOP,C,,,True
+primary,1354,57,FL,FL.ADA,FL,,,True
+primary,1438,58,FS; RE,FS.APP; RE.FTO,FS; RE,,,True
+primary,1439,58,PE,PE.RUT,PE,,,True
+primary,1440,58,PE,PE.RUT; PE.TBE,PE,,,True
+primary,1441,58,PE; RE,PE.CAP; PE.TBE; RE.REC,PE; RE,,,True
+primary,1442,58,PE,PE.RUT; PE.TBE,PE,,,True
+primary,1443,58,PE,PE.CAP; PE.RUT; PE.TBE,PE,,,True
+primary,1444,58,FL; PE,FL.SCA; PE.CAP; PE.TBE,FL; PE,,,True
+primary,1445,58,FL; PE,FL.SCA; PE.CAP; PE.TBE,FL; PE,,,True
+primary,1446,58,PE,PE.RUT,PE,,,True
+primary,1447,58,RE,RE.AVA; RE.FTO,RE,,,True
+primary,1448,58,MN,MN.ANA,MN,,,True
+primary,1452,58,FS,FS.APP,FS,,,True
+primary,1453,58,FS,FS.APP,FS,,,True
+primary,1454,58,FS,FS.APP,FS,,,True
+primary,1459,58,FS,FS.COR,FS,,,True
+primary,1460,58,RE,RE.FTO; RE.REC,RE,,,True
+primary,1461,58,FL,FL.ADA; FL.REP; FL.SCA,FL,,,True
+primary,1462,58,RE,RE.FTO,RE,,,True
+primary,1464,58,SE,SE.CON,SE,,,True
+primary,1468,58,SE,SE.CON; SE.INT,SE,,,True
+primary,1470,58,SE,SE.CON; SE.INT,SE,,,True
+primary,1471,58,SE,SE.AUT,SE,,,True
+primary,1472,58,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+primary,1473,58,RE,RE.FTO,RE,,,True
+primary,1474,58,RE,RE.FAU,RE,,,True
+primary,1475,58,MN,MN.ANA,MN,,,True
+primary,1476,58,MN,MN.ANA,MN,,,True
+primary,1477,58,MN,MN.ANA; MN.TST,MN,,,True
+primary,1478,58,MN,MN.ANA,MN,,,True
+primary,1480,58,MN,MN.ANA; MN.MDF,MN,,,True
+primary,1481,58,RE,RE.AVA,RE,,,True
+primary,1482,58,RE,RE.FTO; RE.REC,RE,,,True
+primary,1483,58,RE,RE.AVA; RE.FTO,RE,,,True
+primary,1484,58,RE,RE.FTO; RE.REC,RE,,,True
+primary,1485,58,C,C.CEX,C,,,True
+primary,1486,58,PE,PE.RUT,PE,,,True
+primary,1487,58,RE,RE.FTO,RE,,,True
+primary,1489,58,FS,FS.APP,FS,,,True
+primary,1490,58,FS,FS.APP,FS,,,True
+primary,1491,58,FS,FS.COR,FS,,,True
+primary,1492,58,FS,FS.APP,FS,,,True
+primary,1493,58,FS,FS.APP,FS,,,True
+primary,1494,58,FS,FS.APP,FS,,,True
+primary,1495,58,FS,FS.APP,FS,,,True
+primary,1496,58,FS,FS.APP,FS,,,True
+primary,1497,58,FS,FS.APP,FS,,,True
+primary,1498,58,FS,FS.COR,FS,,,True
+primary,1500,58,FS,FS.APP,FS,,,True
+primary,1501,58,FS,FS.APP,FS,,,True
+primary,1502,58,FS,FS.APP; FS.COM,FS,,,True
+primary,1504,58,PE,PE.CAP,PE,,,True
+primary,1505,58,PE,PE.CAP,PE,,,True
+primary,1507,58,FS,FS.APP,FS,,,True
+primary,1508,58,FS,FS.APP,FS,,,True
+primary,1511,58,FS,FS.APP,FS,,,True
+primary,1512,58,FS,FS.APP,FS,,,True
+primary,1513,58,FS,FS.APP,FS,,,True
+primary,1514,58,FS,FS.COR,FS,,,True
+primary,1516,58,C,C.IOP,C,,,True
+primary,1524,58,FS,FS.COR,FS,,,True
+primary,1528,58,FS,FS.APP,FS,,,True
+primary,1532,58,FS,FS.APP,FS,,,True
+primary,1533,58,FS,FS.APP,FS,,,True
+primary,1534,58,FS,FS.APP,FS,,,True
+primary,1535,58,FS,FS.APP,FS,,,True
+primary,1536,58,FS,FS.APP,FS,,,True
+primary,1538,59,RE,RE.AVA,RE,,,True
+primary,1543,59,SE,SE.CON,SE,,,True
+primary,1545,59,FS,FS.APP,FS,,,True
+primary,1546,59,FL,FL.INS,FL,,,True
+primary,1547,59,RE,RE.FTO; RE.REC,RE,,,True
+primary,1548,59,PE,PE.RUT,PE,,,True
+primary,1549,59,MN,MN.ANA,MN,,,True
+primary,1550,59,PE,PE.TBE,PE,,,True
+primary,1551,59,PE,PE.TBE,PE,,,True
+primary,1552,59,FS,FS.APP,FS,,,True
+primary,1553,59,FS,FS.APP,FS,,,True
+primary,1554,59,FS,FS.COR,FS,,,True
+primary,1555,59,MN; SE,MN.TST; SE.CON,MN; SE,,,True
+primary,1556,59,IC,IC.OPE,IC,,,True
+primary,1557,59,MN,MN.ANA; MN.MDF,MN,,,True
+primary,1559,59,FS,FS.COR,FS,,,True
+primary,1560,59,MN,MN.ANA; MN.TST,MN,,,True
+primary,1561,59,RE,RE.FTO,RE,,,True
+primary,1563,59,RE,RE.FTO,RE,,,True
+primary,1565,59,FS; RE,FS.APP; RE.FTO,FS; RE,,,True
+primary,1566,59,RE,RE.FTO,RE,,,True
+primary,1567,59,RE,RE.FTO,RE,,,True
+primary,1568,59,PE,PE.TBE,PE,,,True
+primary,1569,59,MN,MN.ANA,MN,,,True
+primary,1570,59,MN,MN.ANA,MN,,,True
+primary,1571,59,FL,FL.ADA; FL.REP; FL.SCA,FL,,,True
+primary,1572,59,C,C.CEX,C,,,True
+primary,1574,59,SE,SE.AUT,SE,,,True
+primary,1575,59,SE,SE.CON; SE.INT,SE,,,True
+primary,1576,59,RE,RE.FTO,RE,,,True
+primary,1577,59,SE,SE.CON,SE,,,True
+primary,1578,59,SE,SE.CON,SE,,,True
+primary,1580,59,RE,RE.FTO,RE,,,True
+primary,1583,59,SE,SE.CON,SE,,,True
+primary,1585,59,SE,SE.INT,SE,,,True
+primary,1544,59,RE,RE.FTO,RE,,,True
+primary,1584,59,C,C.IOP,C,,,True
+primary,1592,60,C,C.IOP,C,,,True
+primary,1593,60,PE,PE.CAP,PE,,,True
+primary,1594,60,PE; RE,PE.TBE; RE.AVA,PE; RE,,,True
+primary,1595,60,FL,FL.ADA,FL,,,True
+primary,1596,60,FL; MN,FL.SCA; MN.MDF,FL; MN,,,True
+primary,1597,60,FL,FL.ADA,FL,,,True
+primary,1602,60,RE,RE.FTO; RE.REC,RE,,,True
+primary,1603,60,RE,RE.FAU,RE,,,True
+primary,1604,60,RE,RE.FAU,RE,,,True
+primary,1605,60,IC,IC.OPE,IC,,,True
+primary,1606,60,FS,FS.APP,FS,,,True
+primary,1608,60,IC,IC.LEA,IC,,,True
+primary,1610,60,IC,IC.SDE,IC,,,True
+primary,1612,60,FS,FS.APP,FS,,,True
+primary,1613,60,FS,FS.APP,FS,,,True
+primary,1614,60,FS,FS.APP,FS,,,True
+primary,1615,60,FS,FS.APP,FS,,,True
+primary,1617,60,FS,FS.APP,FS,,,True
+primary,1619,60,IC,IC.OPE,IC,,,True
+primary,1620,60,SE,SE.CON; SE.INT,SE,,,True
+primary,1598,60,C,C.IOP,C,,,True
+primary,1627,61,FS,FS.COM,FS,,,True
+primary,1630,61,FS,FS.COR,FS,,,True
+primary,1637,61,SE,SE.AUT; SE.CON,SE,,,True
+primary,1639,61,SE,SE.INT,SE,,,True
+primary,1640,61,FL,FL.ADA,FL,,,True
+primary,1642,61,PE,PE.TBE,PE,,,True
+primary,1643,61,SE,SE.AUT,SE,,,True
+primary,1646,61,SE,SE.CON,SE,,,True
+primary,1647,61,FS,FS.APP,FS,,,True
+primary,1651,61,FS,FS.APP,FS,,,True
+primary,1653,61,FS,FS.COR,FS,,,True
+primary,1670,61,FS,FS.APP,FS,,,True
+primary,1675,61,FS,FS.APP,FS,,,True
+primary,1680,62,FS,FS.APP,FS,,,True
+primary,1681,62,FS,FS.APP,FS,,,True
+primary,1682,62,FS,FS.APP,FS,,,True
+primary,1683,62,FS,FS.APP,FS,,,True
+primary,1684,62,FS,FS.APP,FS,,,True
+primary,1685,62,FS,FS.APP,FS,,,True
+primary,1693,62,FS,FS.APP,FS,,,True
+primary,1694,62,FS,FS.APP,FS,,,True
+primary,1695,62,C; MN,C.IOP; MN.MDF,C; MN,,,True
+primary,1705,62,FS,FS.APP,FS,,,True
+primary,1706,62,FS,FS.APP,FS,,,True
+primary,1708,62,RE; SE,RE.REC; SE.CON; SE.INT,RE; SE,,,True
+primary,1717,62,FS,FS.APP,FS,,,True
+primary,1719,62,FS,FS.APP,FS,,,True
+primary,1721,62,FS,FS.APP,FS,,,True
+primary,1723,62,FS,FS.APP,FS,,,True
+primary,1726,62,C,C.IOP,C,,,True
+primary,1728,62,FS,FS.APP,FS,,,True
+primary,1729,62,FS,FS.APP,FS,,,True
+primary,1730,62,FS,FS.APP,FS,,,True
+primary,1731,62,FS,FS.APP,FS,,,True
+primary,1733,62,FS,FS.APP,FS,,,True
+primary,1736,62,C,C.IOP,C,,,True
+primary,1739,62,FS,FS.APP,FS,,,True
+primary,1747,62,FS,FS.APP,FS,,,True
+primary,1758,62,FS,FS.APP,FS,,,True
+primary,1760,62,FS,FS.APP,FS,,,True
+primary,1761,62,FL,FL.ADA,FL,,,True
+primary,1762,62,FS,FS.APP,FS,,,True
+primary,1765,62,FS,FS.APP,FS,,,True
+primary,1768,62,FS,FS.APP,FS,,,True
+primary,1769,62,FS,FS.APP,FS,,,True
+primary,1771,62,FS,FS.APP,FS,,,True
+primary,1773,62,FS,FS.APP,FS,,,True
+primary,1775,62,FS,FS.APP,FS,,,True
+primary,1778,62,FS,FS.APP,FS,,,True
+primary,1782,62,FS,FS.APP,FS,,,True
+primary,1783,62,FS,FS.APP,FS,,,True
+primary,1786,62,FS,FS.APP,FS,,,True
+primary,1795,62,FS,FS.APP,FS,,,True
+primary,1759,62,C,C.CEX,C,,,True
+primary,1718,62,C,C.IOP,C,,,True
+primary,1798,63,FS,FS.COR,FS,,,True
+primary,1799,63,SE,SE.CON,SE,,,True
+primary,1800,63,SE,SE.ACC,SE,,,True
+primary,1801,63,PE,PE.CAP,PE,,,True
+primary,1803,63,FS,FS.APP,FS,,,True
+primary,1805,63,SE,SE.AUT,SE,,,True
+primary,1807,63,FS,FS.APP,FS,,,True
+primary,1808,63,SE,SE.INT,SE,,,True
+primary,1818,63,FS,FS.APP,FS,,,True
+primary,1828,63,FS,FS.APP,FS,,,True
+primary,1833,63,FS,FS.COR,FS,,,True
+primary,1834,63,C,C.CEX,C,,,True
+primary,1844,63,PE,PE.RUT,PE,,,True
+primary,1846,63,PE,PE.RUT,PE,,,True
+primary,1848,63,PE,PE.TBE,PE,,,True
+primary,1849,63,RE,RE.AVA,RE,,,True
+primary,1858,63,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+primary,1859,63,SE,SE.INT,SE,,,True
+primary,1860,63,SE,SE.CON,SE,,,True
+primary,1863,63,FS,FS.APP,FS,,,True
+primary,1871,63,FS,FS.APP,FS,,,True
+primary,1872,63,FS,FS.APP,FS,,,True
+primary,1875,63,IC,IC.ARE; IC.INC,IC,,,True
+primary,1876,63,C,C.IOP,C,,,True
+primary,1879,63,FS,FS.APP,FS,,,True
+primary,1884,63,IC,IC.OPE; IC.SDE; IC.UEN,IC,,,True
+primary,1886,63,IC,IC.LEA,IC,,,True
+primary,1890,63,FS,FS.APP,FS,,,True
+primary,1891,63,FS,FS.COR,FS,,,True
+primary,1893,63,FS,FS.APP,FS,,,True
+primary,1895,63,FS,FS.APP,FS,,,True
+primary,1904,63,SE,SE.CON,SE,,,True
+primary,1909,63,FS,FS.APP,FS,,,True
+primary,1911,63,FS,FS.APP,FS,,,True
+primary,1912,63,FS,FS.APP,FS,,,True
+primary,1914,63,FS,FS.APP,FS,,,True
+primary,1918,63,FS,FS.APP; FS.COM,FS,,,True
+primary,1919,63,FS,FS.APP,FS,,,True
+primary,1920,63,FS,FS.APP,FS,,,True
+primary,1921,63,FS,FS.APP,FS,,,True
+primary,1926,63,FS,FS.APP; FS.COM,FS,,,True
+primary,1927,63,FS,FS.APP,FS,,,True
+primary,1928,63,FS,FS.APP,FS,,,True
+primary,1934,63,FS,FS.APP,FS,,,True
+primary,1917,63,SE,SE.CON,SE,,,True
+primary,1945,63,FS,FS.APP,FS,,,True
+primary,1946,63,FS,FS.APP; FS.COM,FS,,,True
+primary,1955,63,FS,FS.APP,FS,,,True
+primary,1956,63,FS,FS.APP,FS,,,True
+primary,1957,63,FS,FS.APP,FS,,,True
+primary,1958,63,FS,FS.APP,FS,,,True
+primary,1960,63,FS,FS.APP,FS,,,True
+primary,1962,63,FS,FS.APP,FS,,,True
+primary,1964,63,FS,FS.APP,FS,,,True
+primary,1965,63,FS,FS.APP,FS,,,True
+primary,1966,63,FS,FS.APP,FS,,,True
+primary,1967,63,FS,FS.APP,FS,,,True
+primary,1969,63,FS,FS.APP,FS,,,True
+primary,1937,63,SE,SE.CON,SE,,,True
+primary,1971,63,FS,FS.APP,FS,,,True
+primary,1972,63,FS,FS.APP,FS,,,True
+primary,1973,63,FS,FS.APP,FS,,,True
+primary,1974,63,FS,FS.APP,FS,,,True
+primary,1975,63,FS,FS.APP,FS,,,True
+primary,1976,63,FS,FS.APP,FS,,,True
+primary,1977,63,FS,FS.APP,FS,,,True
+primary,1978,63,FS,FS.APP,FS,,,True
+primary,1979,63,FS,FS.APP,FS,,,True
+primary,1980,63,FS,FS.APP,FS,,,True
+primary,1982,63,FS,FS.APP,FS,,,True
+primary,1970,63,SE,SE.CON,SE,,,True
+primary,1821,63,SE,SE.INT,SE,,,True
+primary,1822,63,PE,PE.CAP,PE,,,True
+primary,1985,64,RE,RE.FAU,RE,,,True
+primary,1986,64,PE,PE.TBE,PE,,,True
+primary,1997,64,FS,FS.APP,FS,,,True
+primary,1999,64,FS,FS.APP,FS,,,True
+primary,2000,64,IC,IC.OPE,IC,,,True
+primary,2003,64,IC,IC.OPE,IC,,,True
+primary,2006,64,FS,FS.APP,FS,,,True
+primary,2007,64,FL,FL.ADA,FL,,,True
+primary,2022,65,FS,FS.APP,FS,,,True
+primary,2009,65,FS,FS.COM,FS,,,True
+primary,2010,65,IC,IC.OPE,IC,,,True
+primary,2012,65,PE,PE.RUT,PE,,,True
+primary,2013,65,SE,SE.INT; SE.RES,SE,,,True
+primary,2020,65,FS,FS.APP,FS,,,True
+primary,2018,65,IC,IC.OPE,IC,,,True
+primary,2026,65,RE,RE.FAU,RE,,,True
+primary,2027,65,FS,FS.APP,FS,,,True
+primary,2029,65,FS,FS.APP,FS,,,True
+primary,2030,65,FS,FS.COM,FS,,,True
+primary,2033,65,FS,FS.APP,FS,,,True
+primary,2034,65,FS,FS.APP,FS,,,True
+primary,2035,65,FS,FS.APP,FS,,,True
+primary,2036,65,FS,FS.APP,FS,,,True
+primary,2037,65,FS,FS.APP,FS,,,True
+primary,2038,65,FS,FS.APP,FS,,,True
+primary,2039,65,FS,FS.APP,FS,,,True
+primary,2058,66,IC,IC.SDE,IC,,,True
+primary,2059,66,FS,FS.APP,FS,,,True
+primary,2060,66,IC,IC.SDE,IC,,,True
+primary,2067,66,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,,,True
+primary,2071,66,IC,IC.SDE,IC,,,True
+primary,2072,66,RE,RE.REC,RE,,,True
+primary,2075,66,PE,PE.CAP,PE,,,True
+primary,2086,66,FL,FL.ADA,FL,,,True
+primary,2091,66,FS,FS.APP,FS,,,True
+primary,2092,66,FS,FS.APP,FS,,,True
+primary,2095,66,RE,RE.AVA,RE,,,True
+primary,2096,66,SE,SE.CON,SE,,,True
+primary,2099,66,RE,RE.FTO; RE.REC,RE,,,True
+primary,2100,66,PE,PE.TBE,PE,,,True
+primary,2101,66,PE,PE.TBE,PE,,,True
+primary,2102,66,FL,FL.ADA,FL,,,True
+primary,2103,66,SE,SE.CON; SE.INT,SE,,,True
+primary,2104,67,SE,SE.INT,SE,,,True
+primary,2105,67,PE,PE.RUT; PE.TBE,PE,,,True
+primary,2106,67,PE,PE.RUT,PE,,,True
+primary,2107,67,SE,SE.INT,SE,,,True
+primary,2109,67,SE,SE.CON,SE,,,True
+primary,2110,67,SE,SE.CON,SE,,,True
+primary,2111,67,SE,SE.CON,SE,,,True
+primary,2112,67,SE,SE.CON,SE,,,True
+primary,2114,67,SE,SE.CON,SE,,,True
+primary,2116,67,FS,FS.APP,FS,,,True
+primary,2118,67,RE,RE.AVA,RE,,,True
+primary,2119,67,RE,RE.FTO,RE,,,True
+primary,2120,67,IC,IC.INC,IC,,,True
+primary,2121,67,IC,IC.INC,IC,,,True
+primary,2122,67,IC,IC.OPE,IC,,,True
+primary,2128,67,SE,SE.CON,SE,,,True
+primary,2130,67,SE,SE.INT,SE,,,True
+primary,2131,67,FL,FL.ADA,FL,,,True
+primary,2135,67,C,C.IOP,C,,,True
+primary,2138,67,C,C.IOP,C,,,True
+primary,2139,67,C,C.IOP,C,,,True
+primary,2140,67,C,C.IOP,C,,,True
+primary,2142,67,FS,FS.APP,FS,,,True
+primary,2143,67,FS,FS.APP,FS,,,True
+primary,2152,67,IC,IC.SDE,IC,,,True
+primary,2155,67,PE,PE.TBE,PE,,,True
+primary,2159,67,FS,FS.APP,FS,,,True
+primary,2160,67,RE,RE.AVA,RE,,,True
+primary,2162,67,IC,IC.SDE,IC,,,True
+primary,2164,67,FS,FS.APP,FS,,,True
+primary,2167,67,FS,FS.APP,FS,,,True
+primary,2171,67,FS,FS.APP,FS,,,True
+primary,2177,67,FS,FS.APP,FS,,,True
+primary,2182,67,FS,FS.APP,FS,,,True
+primary,2183,67,FS,FS.APP,FS,,,True
+primary,2185,67,FS,FS.APP,FS,,,True
+primary,2197,67,FS,FS.APP,FS,,,True
+primary,2201,67,FS,FS.APP,FS,,,True
+primary,2202,67,FS,FS.APP,FS,,,True
+primary,2203,67,FS,FS.APP,FS,,,True
+primary,2204,67,FS,FS.APP,FS,,,True
+primary,2208,67,FS,FS.APP,FS,,,True
+primary,2136,67,C,C.IOP,C,,,True
+primary,2141,67,C,C.IOP,C,,,True
+primary,2115,67,RE,RE.AVA,RE,,,True
+primary,2129,67,RE,RE.AVA,RE,,,True
+primary,2217,68,SF,SF.FSA,SF,,,True
+primary,2220,68,SF,SF.FSA,SF,,,True
+primary,2221,68,FS,FS.COR,FS,,,True
+primary,2222,68,FS,FS.APP,FS,,,True
+primary,2223,68,FS,FS.APP,FS,,,True
+primary,2225,68,FS,FS.APP,FS,,,True
+primary,2226,68,SF,SF.FSA,SF,,,True
+primary,2228,68,FS,FS.APP,FS,,,True
+primary,2233,68,FS,FS.APP,FS,,,True
+primary,2235,68,FS,FS.APP,FS,,,True
+primary,2236,68,FS,FS.APP,FS,,,True
+primary,2237,68,SF,SF.FSA,SF,,,True
+primary,2239,68,SF,SF.OPC,SF,,,True
+primary,2242,68,FS,FS.APP,FS,,,True
+primary,2245,68,FS,FS.APP,FS,,,True
+primary,2246,68,FS,FS.APP,FS,,,True
+primary,2250,68,FS,FS.APP,FS,,,True
+primary,2256,68,FS,FS.APP,FS,,,True
+primary,2259,68,FS,FS.APP,FS,,,True
+primary,2260,68,FS,FS.COR,FS,,,True
+primary,2263,68,FS,FS.APP,FS,,,True
+primary,2268,68,FS,FS.APP,FS,,,True
+primary,2269,68,FS,FS.APP,FS,,,True
+primary,2270,68,C,C.CEX,C,,,True
+primary,2271,68,FS,FS.APP,FS,,,True
+primary,2272,68,FS,FS.APP,FS,,,True
+primary,2273,68,FS,FS.APP,FS,,,True
+primary,2274,68,FS,FS.COR,FS,,,True
+primary,2276,68,FS,FS.COR,FS,,,True
+primary,2277,68,FS,FS.APP,FS,,,True
+primary,2278,68,FS,FS.COR,FS,,,True
+primary,2279,68,FS,FS.COR,FS,,,True
+primary,2280,68,FS,FS.APP,FS,,,True
+primary,2283,68,FS,FS.COR,FS,,,True
+primary,2284,68,FS,FS.COR,FS,,,True
+primary,2285,68,FS,FS.APP,FS,,,True
+primary,2286,68,SF,SF.FSA,SF,,,True
+primary,2287,68,RE,RE.FAU,RE,,,True
+primary,2289,68,FS,FS.APP,FS,,,True
+primary,2292,68,FS,FS.COR,FS,,,True
+primary,2295,68,FS,FS.APP,FS,,,True
+primary,2297,68,FS,FS.APP,FS,,,True
+primary,2298,68,C,C.IOP,C,,,True
+primary,2302,68,FS,FS.COR,FS,,,True
+primary,2305,68,FS,FS.APP,FS,,,True
+primary,2306,68,FS,FS.APP,FS,,,True
+primary,2308,68,FS,FS.COR,FS,,,True
+primary,2309,68,FS,FS.APP,FS,,,True
+primary,2312,68,FS,FS.APP,FS,,,True
+primary,2313,68,FS,FS.APP,FS,,,True
+primary,2314,68,SF,SF.OPC; SF.RID,SF,,,True
+primary,2316,68,FS,FS.APP,FS,,,True
+primary,2317,68,FS,FS.COR,FS,,,True
+primary,2322,68,FS,FS.APP,FS,,,True
+primary,2323,68,FS,FS.COR,FS,,,True
+primary,2324,68,FS,FS.APP,FS,,,True
+primary,2327,68,FS,FS.APP,FS,,,True
+primary,2329,68,FS,FS.COR,FS,,,True
+primary,2331,68,FS,FS.APP,FS,,,True
+primary,2332,68,FS,FS.COR,FS,,,True
+primary,2333,68,FS,FS.APP,FS,,,True
+primary,2334,68,FS,FS.COR,FS,,,True
+primary,2336,68,FS,FS.APP,FS,,,True
+primary,2338,68,FS,FS.APP,FS,,,True
+primary,2339,68,FS,FS.APP,FS,,,True
+primary,2341,68,FS,FS.COR,FS,,,True
+primary,2344,68,SE,SE.CON,SE,,,True
+primary,2345,68,FS,FS.APP,FS,,,True
+primary,2347,68,SF,SF.OPC,SF,,,True
+primary,2348,68,FS,FS.APP,FS,,,True
+primary,2349,68,FS,FS.APP,FS,,,True
+primary,2350,68,FS,FS.COR,FS,,,True
+primary,2351,68,FS,FS.COR,FS,,,True
+primary,2353,68,FS,FS.APP,FS,,,True
+primary,2354,68,PE,PE.TBE,PE,,,True
+primary,2356,68,FS,FS.APP,FS,,,True
+primary,2357,68,FS,FS.APP,FS,,,True
+primary,2359,68,FS,FS.COR,FS,,,True
+primary,2360,68,FS,FS.COR,FS,,,True
+primary,2361,68,FS,FS.APP,FS,,,True
+primary,2362,68,FS,FS.APP,FS,,,True
+primary,2363,68,FS,FS.COR,FS,,,True
+primary,2367,68,FS,FS.APP,FS,,,True
+primary,2368,68,SF,SF.FSA,SF,,,True
+primary,2369,68,FS,FS.COR,FS,,,True
+primary,2370,68,FS,FS.COR,FS,,,True
+primary,2371,68,FS,FS.APP,FS,,,True
+primary,2372,68,SF,SF.OPC,SF,,,True
+primary,2373,68,SF,SF.RID,SF,,,True
+primary,2375,68,FS,FS.APP,FS,,,True
+primary,2376,68,FS,FS.APP,FS,,,True
+primary,2377,68,FS,FS.COR,FS,,,True
+primary,2378,68,FS,FS.APP,FS,,,True
+primary,2379,68,FS,FS.COR,FS,,,True
+primary,2380,68,FS,FS.APP,FS,,,True
+primary,2381,68,FS,FS.APP,FS,,,True
+primary,2382,68,SF,SF.HAW,SF,,,True
+primary,2383,68,FS,FS.COR,FS,,,True
+primary,2384,68,PE; SF,PE.TBE; SF.HAW,PE; SF,,,True
+primary,2385,68,FS,FS.COR,FS,,,True
+primary,2386,68,FS; SF,FS.COR; SF.FSA; SF.OPC,FS; SF,,,True
+primary,2387,68,SF,SF.OPC,SF,,,True
+primary,2388,68,SF,SF.OPC,SF,,,True
+primary,2389,68,IC,IC.ARE,IC,,,True
+primary,2390,68,FS,FS.COR,FS,,,True
+primary,2391,68,FS,FS.COR,FS,,,True
+primary,2392,68,FS,FS.APP,FS,,,True
+primary,2394,68,FS,FS.APP,FS,,,True
+primary,2395,68,FS,FS.APP,FS,,,True
+primary,2397,68,FS,FS.COR,FS,,,True
+primary,2398,68,IC,IC.ARE,IC,,,True
+primary,2399,68,FS,FS.COR,FS,,,True
+primary,2400,68,FS,FS.APP,FS,,,True
+primary,2401,68,SF,SF.OPC,SF,,,True
+primary,2402,68,FS,FS.APP,FS,,,True
+primary,2406,68,FS,FS.APP,FS,,,True
+primary,2410,68,FS,FS.COR,FS,,,True
+primary,2416,69,PE,PE.TBE,PE,,,True
+primary,2420,70,FS,FS.APP,FS,,,True
+primary,2421,70,FS,FS.APP,FS,,,True
+primary,2422,70,FS,FS.APP,FS,,,True
+primary,2423,70,FS,FS.APP,FS,,,True
+primary,2426,70,FS,FS.APP,FS,,,True
+primary,2427,70,FS,FS.APP,FS,,,True
+primary,2428,70,FS,FS.APP,FS,,,True
+primary,2429,70,FS,FS.APP,FS,,,True
+primary,2431,70,FS,FS.APP,FS,,,True
+primary,2432,70,FS,FS.COR,FS,,,True
+primary,2433,70,FS,FS.APP,FS,,,True
+primary,2435,70,FS,FS.APP,FS,,,True
+primary,2453,70,FS,FS.APP,FS,,,True
+primary,2424,70,FS,FS.APP,FS,,,True
+primary,2425,70,FS,FS.APP,FS,,,True
+primary,2430,70,FS,FS.APP,FS,,,True
+primary,2434,70,FS,FS.APP,FS,,,True
+primary,2436,70,FS,FS.APP,FS,,,True
+primary,2438,70,FS,FS.APP,FS,,,True
+primary,2439,70,FS,FS.APP,FS,,,True
+primary,2441,70,FS,FS.APP,FS,,,True
+primary,2442,70,FS,FS.APP,FS,,,True
+primary,2443,70,FS,FS.APP,FS,,,True
+primary,2444,70,FS,FS.APP,FS,,,True
+primary,2445,70,FS,FS.APP,FS,,,True
+primary,2446,70,FS,FS.APP,FS,,,True
+primary,2447,70,FS,FS.APP,FS,,,True
+primary,2448,70,FS,FS.APP,FS,,,True
+primary,2449,70,FS,FS.APP,FS,,,True
+primary,2450,70,FS,FS.APP,FS,,,True
+primary,2451,70,FS,FS.APP,FS,,,True
+primary,2456,70,IC,IC.ARE,IC,,,True
+primary,2458,70,SE,SE.AUT,SE,,,True
+primary,2459,70,SE,SE.AUT,SE,,,True
+primary,2460,70,SE,SE.AUT,SE,,,True
+primary,2461,70,FS,FS.APP,FS,,,True
+primary,2470,70,FS,FS.APP,FS,,,True
+primary,2471,70,SE,SE.CON,SE,,,True
+primary,2476,70,FS,FS.APP,FS,,,True
+primary,2478,70,FS,FS.APP,FS,,,True
+primary,2480,70,FS,FS.APP,FS,,,True
+primary,2481,70,FS,FS.APP,FS,,,True
+primary,2492,70,FS,FS.APP,FS,,,True
+primary,2494,70,FS,FS.APP,FS,,,True
+primary,2495,70,FS,FS.APP,FS,,,True
+primary,2496,70,FS,FS.APP,FS,,,True
+primary,2499,70,C,C.IOP,C,,,True
+primary,2500,70,C,C.IOP,C,,,True
+primary,2501,70,C,C.IOP,C,,,True
+primary,2502,70,C,C.IOP,C,,,True
+primary,2503,70,C,C.IOP,C,,,True
+primary,2504,70,C,C.IOP,C,,,True
+primary,2505,70,C,C.IOP,C,,,True
+primary,2506,70,C,C.IOP,C,,,True
+primary,2507,70,C,C.IOP,C,,,True
+primary,2508,70,C,C.IOP,C,,,True
+primary,2509,70,FS,FS.APP,FS,,,True
+primary,2511,70,FS,FS.APP,FS,,,True
+primary,2512,70,FS,FS.APP,FS,,,True
+primary,2513,70,C,C.IOP,C,,,True
+primary,2514,70,FS,FS.APP,FS,,,True
+primary,2515,70,FS,FS.APP,FS,,,True
+primary,2517,70,C,C.IOP,C,,,True
+primary,2518,70,C,C.IOP,C,,,True
+primary,2519,70,C,C.IOP,C,,,True
+primary,2520,70,C,C.IOP,C,,,True
+primary,2521,70,C,C.IOP,C,,,True
+primary,2522,70,C,C.IOP,C,,,True
+primary,2523,70,C,C.IOP,C,,,True
+primary,2524,70,C,C.IOP,C,,,True
+primary,2525,70,C,C.IOP,C,,,True
+primary,2526,70,FS,FS.APP,FS,,,True
+primary,2527,70,C,C.IOP,C,,,True
+primary,2528,70,C,C.IOP,C,,,True
+primary,2529,70,C,C.IOP,C,,,True
+primary,2530,70,C,C.IOP,C,,,True
+primary,2531,70,C,C.IOP,C,,,True
+primary,2532,70,FS,FS.APP,FS,,,True
+primary,2533,70,FS,FS.APP,FS,,,True
+primary,2534,70,FS,FS.APP,FS,,,True
+primary,2535,70,FS,FS.APP,FS,,,True
+primary,2536,70,FS,FS.APP,FS,,,True
+primary,2537,70,FS,FS.APP,FS,,,True
+primary,2538,70,FS,FS.APP,FS,,,True
+primary,2539,70,FS,FS.APP,FS,,,True
+primary,2540,70,FS,FS.APP,FS,,,True
+primary,2541,70,FS,FS.APP,FS,,,True
+primary,2542,70,FS,FS.APP,FS,,,True
+primary,2543,70,FS,FS.APP,FS,,,True
+primary,2544,70,FS,FS.APP,FS,,,True
+primary,2545,70,FS,FS.APP,FS,,,True
+primary,2546,70,FS,FS.APP,FS,,,True
+primary,2547,70,FS,FS.APP,FS,,,True
+primary,2548,70,FS,FS.APP,FS,,,True
+primary,2549,70,FS,FS.APP,FS,,,True
+primary,2550,70,FS,FS.APP,FS,,,True
+primary,2551,70,FS,FS.APP,FS,,,True
+primary,2552,70,FS,FS.APP,FS,,,True
+primary,2553,70,FS,FS.APP,FS,,,True
+primary,2554,70,FS,FS.COM,FS,,,True
+primary,2555,70,FS,FS.COM,FS,,,True
+primary,2556,70,FS,FS.COM,FS,,,True
+primary,2557,70,SE,SE.CON,SE,,,True
+primary,2558,70,FS,FS.APP,FS,,,True
+primary,2559,70,FS,FS.COM,FS,,,True
+primary,2560,70,FS,FS.COM,FS,,,True
+primary,2561,70,FS,FS.APP,FS,,,True
+primary,2562,70,FS,FS.APP,FS,,,True
+primary,2563,70,FS,FS.APP,FS,,,True
+primary,2564,70,FS,FS.APP,FS,,,True
+primary,2565,70,FS,FS.APP,FS,,,True
+primary,2566,70,FS,FS.APP,FS,,,True
+primary,2567,70,FS,FS.COR,FS,,,True
+primary,2608,71,RE,RE.AVA,RE,,,True
+primary,2569,71,FS,FS.APP,FS,,,True
+primary,2570,71,FS,FS.COR,FS,,,True
+primary,2571,71,RE,RE.AVA; RE.FTO,RE,,,True
+primary,2572,71,FL,FL.SCA,FL,,,True
+primary,2579,71,C,C.IOP,C,,,True
+primary,2580,71,FS,FS.APP,FS,,,True
+primary,2581,71,RE,RE.FAU,RE,,,True
+primary,2582,71,RE,RE.FAU,RE,,,True
+primary,2583,71,FS,FS.APP,FS,,,True
+primary,2584,71,FS,FS.APP,FS,,,True
+primary,2585,71,C,C.IOP,C,,,True
+primary,2586,71,C; PE,C.IOP; PE.TBE,C; PE,,,True
+primary,2591,71,FS,FS.APP,FS,,,True
+primary,2592,71,PE,PE.CAP,PE,,,True
+primary,2593,71,FS,FS.APP,FS,,,True
+primary,2594,71,PE,PE.TBE,PE,,,True
+primary,2595,71,FS,FS.APP,FS,,,True
+primary,2596,71,C,C.IOP,C,,,True
+primary,2597,71,SE,SE.CON,SE,,,True
+primary,2598,71,RE,RE.REC,RE,,,True
+primary,2599,71,RE,RE.REC,RE,,,True
+primary,2600,71,SE,SE.INT,SE,,,True
+primary,2601,71,SE,SE.INT,SE,,,True
+primary,2602,71,SE,SE.INT,SE,,,True
+primary,2603,71,RE,RE.REC,RE,,,True
+primary,2604,71,RE,RE.REC,RE,,,True
+primary,2605,71,RE,RE.REC,RE,,,True
+primary,2607,71,PE,PE.TBE,PE,,,True
+primary,2609,71,PE,PE.TBE,PE,,,True
+primary,2610,71,RE,RE.AVA,RE,,,True
+primary,2611,71,RE,RE.AVA,RE,,,True
+primary,2612,71,RE,RE.AVA,RE,,,True
+primary,2613,71,RE,RE.AVA,RE,,,True
+primary,2614,71,RE,RE.AVA,RE,,,True
+primary,2616,71,PE,PE.CAP,PE,,,True
+primary,2617,71,PE,PE.CAP,PE,,,True
+primary,2618,71,PE,PE.CAP,PE,,,True
+primary,2620,71,FS,FS.APP,FS,,,True
+primary,2621,71,FS,FS.APP,FS,,,True
+primary,2622,71,PE,PE.TBE,PE,,,True
+primary,2623,71,C,C.IOP,C,,,True
+primary,2624,71,MN,MN.REU,MN,,,True
+primary,2626,71,FS,FS.APP,FS,,,True
+primary,2627,71,FS,FS.APP,FS,,,True
+primary,2628,71,FS,FS.APP,FS,,,True
+primary,2629,71,FS,FS.APP,FS,,,True
+primary,2630,71,FS,FS.APP,FS,,,True
+primary,2631,71,FS,FS.APP,FS,,,True
+primary,2632,71,FS,FS.APP,FS,,,True
+primary,2633,71,FS,FS.APP,FS,,,True
+primary,2634,71,FS,FS.APP,FS,,,True
+primary,2635,71,FS,FS.APP,FS,,,True
+primary,2636,71,FS,FS.APP,FS,,,True
+primary,2637,71,FS,FS.APP,FS,,,True
+primary,2638,71,C,C.IOP,C,,,True
+primary,2640,71,FS,FS.APP,FS,,,True
+primary,2642,71,PE,PE.CAP,PE,,,True
+primary,2643,71,MN,MN.TST,MN,,,True
+primary,2644,71,FS,FS.APP,FS,,,True
+primary,2646,71,FS,FS.APP,FS,,,True
+primary,2647,71,SE,SE.CON,SE,,,True
+primary,2648,71,FS,FS.APP,FS,,,True
+primary,2649,71,RE,RE.FTO,RE,,,True
+primary,2650,71,SE,SE.CON; SE.INT,SE,,,True
+primary,2651,71,FS,FS.APP,FS,,,True
+primary,2652,71,FS,FS.APP,FS,,,True
+primary,2653,71,FS,FS.APP,FS,,,True
+primary,2654,71,PE,PE.TBE,PE,,,True
+primary,2655,71,FS,FS.APP,FS,,,True
+primary,2656,71,C,C.IOP,C,,,True
+primary,2657,71,C,C.IOP,C,,,True
+primary,2663,71,FS,FS.APP,FS,,,True
+primary,2665,71,SE,SE.INT,SE,,,True
+primary,2666,71,RE,RE.FTO,RE,,,True
+primary,2668,71,FS,FS.APP,FS,,,True
+primary,2670,71,RE,RE.REC,RE,,,True
+primary,2679,71,SE,SE.CON,SE,,,True
+primary,2690,72,FS; SE,FS.COR; SE.CON,FS; SE,,,True
+primary,2702,72,IC; MN,IC.OPE; MN.ANA,IC; MN,,,True
+primary,2681,72,IC,IC.OPE,IC,,,True
+primary,2685,72,FS,FS.APP,FS,,,True
+primary,2687,72,FS,FS.APP,FS,,,True
+primary,2688,72,FS,FS.APP,FS,,,True
+primary,2691,72,FS,FS.APP,FS,,,True
+primary,2692,72,FS,FS.APP,FS,,,True
+primary,2695,72,IC,IC.OPE,IC,,,True
+primary,2696,72,RE,RE.REC,RE,,,True
+primary,2697,72,RE,RE.REC,RE,,,True
+primary,2698,72,RE,RE.AVA,RE,,,True
+primary,2700,72,IC,IC.SDE,IC,,,True
+primary,2704,72,MN,MN.MDF,MN,,,True
+primary,2706,72,IC,IC.OPE,IC,,,True
+primary,2707,72,PE,PE.CAP,PE,,,True
+primary,2709,72,RE,RE.REC,RE,,,True
+primary,2713,72,FS,FS.APP,FS,,,True
+primary,2717,72,FS,FS.APP,FS,,,True
+primary,2718,72,FS,FS.APP,FS,,,True
+primary,2721,72,FS,FS.APP,FS,,,True
+primary,2727,72,FS,FS.APP,FS,,,True
+primary,2730,72,FS,FS.APP,FS,,,True
+primary,2739,72,FS,FS.APP,FS,,,True
+primary,2741,72,FS,FS.APP,FS,,,True
+primary,2742,73,FS,FS.APP,FS,,,True
+primary,2749,73,RE,RE.AVA,RE,,,True
+primary,2752,73,RE,RE.FAU,RE,,,True
+primary,2754,73,FS,FS.APP,FS,,,True
+primary,2757,73,FS,FS.APP,FS,,,True
+primary,2758,73,FS,FS.APP,FS,,,True
+primary,2760,73,FS,FS.APP,FS,,,True
+primary,2761,73,FS,FS.APP,FS,,,True
+primary,2762,73,FS,FS.APP,FS,,,True
+primary,2763,73,FS,FS.APP,FS,,,True
+primary,2772,73,FS,FS.APP,FS,,,True
+primary,2773,73,PE,PE.TBE,PE,,,True
+primary,2774,73,PE,PE.TBE,PE,,,True
+primary,2777,73,IC,IC.UAS,IC,,,True
+primary,2778,73,FL,FL.ADA,FL,,,True
+primary,2781,73,IC,IC.UAS,IC,,,True
+primary,2783,73,RE,RE.AVA,RE,,,True
+primary,2787,73,IC,IC.LEA; IC.OPE,IC,,,True
+primary,2794,73,PE,PE.TBE,PE,,,True
+primary,2803,73,FS,FS.APP,FS,,,True
+primary,2805,73,FS,FS.APP,FS,,,True
+primary,2806,73,FS,FS.APP,FS,,,True
+primary,2809,73,FS,FS.APP,FS,,,True
+primary,2810,73,FS,FS.APP,FS,,,True
+primary,2811,73,FS,FS.APP,FS,,,True
+primary,2812,73,FS,FS.APP,FS,,,True
+primary,2813,73,FS,FS.APP,FS,,,True
+primary,2815,73,FS,FS.APP,FS,,,True
+primary,2816,73,FS,FS.APP,FS,,,True
+primary,2817,73,FS,FS.APP,FS,,,True
+primary,2818,73,FS,FS.APP,FS,,,True
+primary,2819,73,FS,FS.APP,FS,,,True
+primary,2820,73,FS,FS.APP,FS,,,True
+primary,2822,73,FS,FS.APP,FS,,,True
+primary,2823,73,FS,FS.APP,FS,,,True
+primary,2824,73,FS,FS.APP,FS,,,True
+primary,2825,73,FS,FS.APP,FS,,,True
+primary,2826,73,FS,FS.APP,FS,,,True
+primary,2829,73,FS,FS.APP,FS,,,True
+primary,2830,73,FS,FS.APP,FS,,,True
+primary,2831,73,FS,FS.APP,FS,,,True
+primary,2833,73,FS,FS.APP,FS,,,True
+primary,2834,73,FS,FS.APP,FS,,,True
+primary,2835,73,FS,FS.APP,FS,,,True
+primary,2836,73,FS,FS.APP,FS,,,True
+primary,2837,73,FS,FS.APP,FS,,,True
+primary,2838,73,FS,FS.APP,FS,,,True
+primary,2839,73,FS,FS.APP,FS,,,True
+primary,2840,73,FS,FS.APP,FS,,,True
+primary,2841,73,FS,FS.APP,FS,,,True
+primary,2843,73,FS,FS.APP,FS,,,True
+primary,2844,73,FS,FS.APP,FS,,,True
+primary,2845,73,FS,FS.APP,FS,,,True
+primary,2847,73,FS,FS.APP,FS,,,True
+primary,2848,73,FS,FS.APP,FS,,,True
+primary,2849,73,FS,FS.APP,FS,,,True
+primary,2850,73,FS,FS.APP,FS,,,True
+primary,2852,73,FS,FS.APP,FS,,,True
+primary,2854,73,FS,FS.APP,FS,,,True
+primary,2856,73,FS,FS.APP,FS,,,True
+primary,2857,73,FS,FS.APP,FS,,,True
+primary,2858,73,FS,FS.APP,FS,,,True
+primary,2859,73,FS,FS.APP,FS,,,True
+primary,2860,73,FS,FS.APP,FS,,,True
+primary,2867,74,PE,PE.TBE,PE,,,True
+primary,2870,74,RE,RE.REC,RE,,,True
+primary,2879,75,SE,SE.RES,SE,,,True
+primary,2896,75,SE,SE.RES,SE,,,True
+primary,2903,76,IC,IC.OPE,IC,,,True
+primary,2950,76,FS; PE,FS.COR; PE.CAP,FS; PE,,,True
+primary,2909,76,IC,IC.OPE; IC.SDE,IC,,,True
+primary,2910,76,SE,SE.INT,SE,,,True
+primary,2911,76,SE,SE.AUT,SE,,,True
+primary,2912,76,RE,RE.REC,RE,,,True
+primary,2916,76,SE,SE.CON,SE,,,True
+primary,2917,76,SE,SE.CON,SE,,,True
+primary,2918,76,IC,IC.OPE,IC,,,True
+primary,2919,76,SE,SE.ACC,SE,,,True
+primary,2923,76,SE,SE.CON,SE,,,True
+primary,2926,76,SE,SE.ACC,SE,,,True
+primary,2927,76,PE,PE.RUT,PE,,,True
+primary,2928,76,RE,RE.AVA,RE,,,True
+primary,2929,76,SE,SE.INT; SE.RES,SE,,,True
+primary,2930,76,PE,PE.TBE,PE,,,True
+primary,2931,76,C,C.IOP,C,,,True
+primary,2932,76,FL,FL.INS,FL,,,True
+primary,2933,76,FL,FL.ADA,FL,,,True
+primary,2935,76,C,C.IOP,C,,,True
+primary,2941,76,SE,SE.ACC,SE,,,True
+primary,2942,76,SE,SE.CON,SE,,,True
+primary,2943,76,MN,MN.MDF,MN,,,True
+primary,2944,76,SE,SE.CON,SE,,,True
+primary,2945,76,FS,FS.APP,FS,,,True
+primary,2948,76,SE,SE.CON,SE,,,True
+primary,2949,76,FS,FS.APP,FS,,,True
+primary,2954,76,SE,SE.INT; SE.RES,SE,,,True
+primary,2963,76,SE,SE.CON,SE,,,True
+primary,2964,76,RE; SE,RE.AVA; SE.AUT,RE; SE,,,True
+primary,2965,76,SE,SE.CON,SE,,,True
+primary,2967,76,FL,FL.ADA,FL,,,True
+primary,2983,77,SE,SE.CON,SE,,,True
+primary,2984,77,SE,SE.CON,SE,,,True
+primary,2985,77,SE,SE.RES,SE,,,True
+primary,2986,77,SE,SE.CON; SE.INT,SE,,,True
+primary,2987,77,SE,SE.CON; SE.INT,SE,,,True
+primary,2991,77,RE,RE.REC,RE,,,True
+primary,2992,77,SE,SE.INT,SE,,,True
+primary,2993,77,RE,RE.REC,RE,,,True
+primary,2994,77,RE,RE.REC,RE,,,True
+primary,2995,77,RE,RE.REC,RE,,,True
+primary,2996,77,RE,RE.REC,RE,,,True
+primary,2997,77,RE,RE.REC,RE,,,True
+primary,2998,77,RE,RE.REC,RE,,,True
+primary,3014,77,RE,RE.FTO,RE,,,True
+primary,3015,77,RE,RE.AVA,RE,,,True
+primary,3016,77,RE,RE.AVA,RE,,,True
+primary,3017,77,FS,FS.APP,FS,,,True
+primary,3026,77,SE,SE.CON,SE,,,True
+primary,3027,77,FS,FS.APP,FS,,,True
+primary,3044,77,FS,FS.APP,FS,,,True
+primary,3049,77,FS,FS.COM,FS,,,True
+primary,3053,77,FS,FS.APP,FS,,,True
+primary,3057,77,FS,FS.APP,FS,,,True
+primary,3076,78,FS,FS.APP,FS,,,True
+primary,3077,78,FS,FS.APP,FS,,,True
+primary,3079,78,FL,FL.ADA,FL,,,True
+primary,3080,78,PE,PE.RUT,PE,,,True
+primary,3081,78,FL,FL.ADA,FL,,,True
+primary,3090,78,FS,FS.COR,FS,,,True
+primary,3105,79,SE,SE.ACC,SE,,,True
+primary,3100,79,IC,IC.OPE; IC.UEN; IC.UEP,IC,,,True
+primary,3101,79,RE,RE.AVA,RE,,,True
+primary,3102,79,RE,RE.AVA,RE,,,True
+primary,3103,79,RE,RE.AVA,RE,,,True
+primary,3106,79,PE,PE.TBE,PE,,,True
+primary,3107,79,FS,FS.APP,FS,,,True
+primary,3109,79,SE,SE.CON,SE,,,True
+primary,3110,79,FS,FS.APP,FS,,,True
+primary,3111,79,RE,RE.AVA,RE,,,True
+primary,3113,79,FS,FS.APP,FS,,,True
+primary,3119,79,FS,FS.APP,FS,,,True
+primary,3123,79,FS,FS.APP,FS,,,True
+primary,3124,79,FS,FS.COM,FS,,,True
+primary,3175,80,IC,IC.OPE,IC,,,True
+primary,3125,80,FS,FS.APP,FS,,,True
+primary,3126,80,FS,FS.APP,FS,,,True
+primary,3127,80,FS,FS.APP; FS.COM,FS,,,True
+primary,3128,80,FS,FS.APP,FS,,,True
+primary,3130,80,FS,FS.APP,FS,,,True
+primary,3131,80,FS,FS.APP,FS,,,True
+primary,3132,80,FS,FS.APP,FS,,,True
+primary,3133,80,FS,FS.APP,FS,,,True
+primary,3134,80,FS,FS.APP,FS,,,True
+primary,3135,80,FS,FS.APP,FS,,,True
+primary,3136,80,FS,FS.APP,FS,,,True
+primary,3137,80,FS,FS.APP,FS,,,True
+primary,3138,80,FS,FS.APP,FS,,,True
+primary,3139,80,FS,FS.APP,FS,,,True
+primary,3140,80,FS,FS.APP,FS,,,True
+primary,3141,80,FS,FS.APP,FS,,,True
+primary,3142,80,FS,FS.APP,FS,,,True
+primary,3143,80,FS,FS.APP,FS,,,True
+primary,3144,80,FS,FS.APP,FS,,,True
+primary,3146,80,FS,FS.APP,FS,,,True
+primary,3147,80,FS,FS.APP,FS,,,True
+primary,3149,80,FS,FS.APP,FS,,,True
+primary,3150,80,FS,FS.APP,FS,,,True
+primary,3153,80,PE; RE,PE.CAP; RE.AVA,PE; RE,,,True
+primary,3156,80,FL,FL.ADA,FL,,,True
+primary,3157,80,IC,IC.INC; IC.UAS,IC,,,True
+primary,3161,80,SE,SE.CON,SE,,,True
+primary,3165,80,IC,IC.SDE,IC,,,True
+primary,3166,80,FS,FS.APP,FS,,,True
+primary,3170,80,C,C.IOP,C,,,True
+primary,3171,80,C,C.IOP,C,,,True
+primary,3172,80,SE,SE.AUT,SE,,,True
+primary,3173,80,FS,FS.APP; FS.COM,FS,,,True
+primary,3174,80,SE,SE.CON,SE,,,True
+primary,3176,80,FS,FS.APP,FS,,,True
+primary,3178,80,FS,FS.APP,FS,,,True
+primary,3177,80,SE,SE.CON,SE,,,True
+primary,3179,81,IC; RE,IC.UEP; RE.FTO,IC; RE,,,True
+primary,3180,81,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+primary,3183,82,FS,FS.APP,FS,,,True
+primary,3184,82,FS,FS.APP,FS,,,True
+primary,3192,82,FS,FS.APP,FS,,,True
+primary,3210,82,FS,FS.APP,FS,,,True
+primary,3221,82,FS,FS.APP,FS,,,True
+primary,3223,82,FS,FS.COR,FS,,,True
+primary,3225,82,SE,SE.NRE,SE,,,True
+primary,3226,82,FS,FS.APP,FS,,,True
+primary,3234,82,FS,FS.APP,FS,,,True
+primary,3239,82,IC,IC.ARE; IC.INC,IC,,,True
+primary,3243,82,MN,MN.TST,MN,,,True
+primary,3252,82,SE,SE.AUT,SE,,,True
+primary,3254,82,SE,SE.AUT,SE,,,True
+primary,3256,82,SE,SE.AUT,SE,,,True
+primary,3258,82,FS,FS.APP,FS,,,True
+primary,3264,82,SE,SE.CON,SE,,,True
+primary,3265,82,FS,FS.APP,FS,,,True
+primary,3268,82,SE,SE.AUT,SE,,,True
+primary,3275,82,C,C.IOP,C,,,True
+primary,3276,82,SE,SE.ACC,SE,,,True
+primary,3284,82,RE,RE.FTO,RE,,,True
+primary,3309,82,FS,FS.APP,FS,,,True
+primary,3312,82,SE,SE.AUT,SE,,,True
+primary,3313,82,FS,FS.APP,FS,,,True
+primary,3327,82,FS,FS.APP,FS,,,True
+primary,3328,82,FS,FS.APP,FS,,,True
+primary,3330,82,C,C.IOP,C,,,True
+primary,3331,82,FS,FS.COR,FS,,,True
+primary,3332,82,SE,SE.AUT,SE,,,True
+primary,3335,82,FS,FS.APP,FS,,,True
+primary,3343,82,SE,SE.AUT; SE.CON,SE,,,True
+primary,3346,82,SE,SE.AUT,SE,,,True
+primary,3349,82,FS,FS.APP,FS,,,True
+primary,3351,82,FS,FS.APP,FS,,,True
+primary,3352,82,FS,FS.APP,FS,,,True
+primary,3354,82,FS,FS.APP,FS,,,True
+primary,3355,82,FS,FS.APP,FS,,,True
+primary,3356,82,FS,FS.APP,FS,,,True
+primary,3357,82,FS,FS.APP,FS,,,True
+primary,3359,82,FS,FS.COR,FS,,,True
+primary,3363,82,FS,FS.APP,FS,,,True
+primary,3390,82,SE,SE.AUT,SE,,,True
+primary,3397,82,SE,SE.CON; SE.INT,SE,,,True
+primary,3401,82,FS,FS.COR,FS,,,True
+primary,3402,82,FS,FS.COR,FS,,,True
+primary,3404,82,FS,FS.APP,FS,,,True
+primary,3407,82,FS,FS.APP,FS,,,True
+primary,3408,82,FS,FS.APP,FS,,,True
+primary,3411,82,FS,FS.APP,FS,,,True
+primary,3413,82,FS,FS.APP,FS,,,True
+primary,3416,82,FS,FS.APP,FS,,,True
+primary,3417,82,FS,FS.APP,FS,,,True
+primary,3418,82,FS,FS.APP,FS,,,True
+primary,3420,82,FS,FS.COR,FS,,,True
+primary,3422,82,FS,FS.APP,FS,,,True
+primary,3423,82,FS,FS.COR,FS,,,True
+primary,3426,83,FS,FS.COR,FS,,,True
+primary,3427,83,PE,PE.TBE,PE,,,True
+primary,3428,83,PE,PE.TBE,PE,,,True
+primary,3429,83,FS,FS.COR,FS,,,True
+primary,3430,83,PE,PE.TBE,PE,,,True
+primary,3431,83,FS,FS.COR,FS,,,True
+primary,3433,83,IC,IC.OPE,IC,,,True
+primary,3441,83,PE,PE.TBE,PE,,,True
+primary,3444,83,IC,IC.OPE,IC,,,True
+primary,3447,83,FS,FS.APP,FS,,,True
+primary,3458,84,FL,FL.SCA,FL,,,True
+primary,3459,84,FS,FS.APP,FS,,,True
+primary,3467,84,PE,PE.CAP,PE,,,True
+primary,3480,84,FS,FS.APP,FS,,,True
+primary,3486,84,C,C.IOP,C,,,True
+primary,3488,84,FS,FS.COR,FS,,,True
+primary,3490,84,FS,FS.APP,FS,,,True
+primary,3493,84,FS,FS.APP,FS,,,True
+primary,3494,84,C,C.IOP,C,,,True
+primary,3499,84,FS,FS.COR,FS,,,True
+primary,3503,84,FS,FS.APP,FS,,,True
+primary,3506,84,FS,FS.COR,FS,,,True
+primary,3510,84,FS,FS.COR,FS,,,True
+primary,3473,84,IC,IC.OPE,IC,,,True
+primary,3515,85,IC,IC.OPE,IC,,,True
+primary,3521,85,FS,FS.APP,FS,,,True
+primary,3532,85,MN,MN.ANA,MN,,,True
+primary,3534,85,MN,MN.ANA,MN,,,True
+primary,3535,85,FS,FS.APP,FS,,,True
+primary,3541,85,FS,FS.APP,FS,,,True
+primary,3544,85,FS,FS.APP,FS,,,True
+primary,3546,85,FS,FS.APP,FS,,,True
+primary,3547,85,FS,FS.APP,FS,,,True
+primary,3550,85,FS,FS.APP,FS,,,True
+primary,3552,85,FS,FS.APP,FS,,,True
+primary,3554,85,FS,FS.COR,FS,,,True
+primary,3555,85,FS,FS.COR,FS,,,True
+primary,3556,85,FS,FS.COR,FS,,,True
+primary,3557,85,FS,FS.COR,FS,,,True
+primary,3559,85,FS,FS.APP,FS,,,True
+primary,3562,85,IC,IC.UEP,IC,,,True
+primary,3563,85,IC,IC.OPE,IC,,,True
+primary,3564,85,FS,FS.APP,FS,,,True
+primary,3565,85,FS,FS.APP,FS,,,True
+primary,3589,86,FS; SE,FS.APP; SE.INT,FS; SE,,,True
+primary,3570,86,SE,SE.INT,SE,,,True
+primary,3573,86,FS,FS.APP,FS,,,True
+primary,3574,86,FS,FS.COR,FS,,,True
+primary,3575,86,FS,FS.COR,FS,,,True
+primary,3576,86,FS,FS.APP; FS.COM,FS,,,True
+primary,3577,86,FS,FS.COR,FS,,,True
+primary,3579,86,FS,FS.COR,FS,,,True
+primary,3580,86,IC,IC.ARE,IC,,,True
+primary,3583,86,FS,FS.COR,FS,,,True
+primary,3586,86,IC,IC.ARE,IC,,,True
+primary,3587,86,FS,FS.APP,FS,,,True
+primary,3590,86,FS,FS.APP,FS,,,True
+primary,3591,86,FS,FS.APP,FS,,,True
+primary,3593,86,FS,FS.COR,FS,,,True
+primary,3594,86,FS,FS.APP,FS,,,True
+primary,3595,86,FS,FS.APP,FS,,,True
+primary,3597,86,SE,SE.ACC; SE.NRE,SE,,,True
+primary,3598,86,SE,SE.ACC,SE,,,True
+primary,3599,86,FS,FS.APP,FS,,,True
+primary,3601,86,FS,FS.APP,FS,,,True
+primary,3602,86,FS,FS.APP,FS,,,True
+primary,3603,86,FS,FS.APP,FS,,,True
+primary,3609,86,FS,FS.APP,FS,,,True
+primary,3620,88,C,C.IOP,C,,,True
+primary,3614,88,PE,PE.TBE,PE,,,True
+primary,3616,88,SE,SE.AUT,SE,,,True
+primary,3617,88,SE,SE.AUT; SE.CON,SE,,,True
+primary,3619,88,PE,PE.TBE,PE,,,True
+primary,3632,89,SE,SE.CON; SE.INT,SE,,,True
+primary,3633,89,RE,RE.REC,RE,,,True
+primary,3634,89,SE,SE.AUT,SE,,,True
+primary,3636,89,SE,SE.AUT,SE,,,True
+primary,3638,89,SE,SE.INT,SE,,,True
+primary,3640,89,FS,FS.APP,FS,,,True
+primary,3643,89,SE,SE.ACC; SE.RES,SE,,,True
+primary,3647,89,FS,FS.APP,FS,,,True
+primary,3651,89,FS,FS.COM,FS,,,True
+primary,3654,89,FL,FL.SCA,FL,,,True
+primary,3657,89,SE,SE.CON; SE.INT,SE,,,True
+primary,3660,89,FS,FS.COR,FS,,,True
+primary,3661,89,FS,FS.COR,FS,,,True
+primary,3665,90,MN,MN.MDF,MN,,,True
+primary,3666,90,PE,PE.RUT; PE.TBE,PE,,,True
+primary,3670,90,IC,IC.ARE,IC,,,True
+primary,3675,90,SE,SE.INT,SE,,,True
+primary,3677,90,IC; RE,IC.UEP; RE.FTO,IC; RE,,,True
+pilot_inclusive,1,1,PE,PE.TBE,PE,,,True
+pilot_inclusive,2,1,FS,FS.APP,FS,,,True
+pilot_inclusive,3,1,FS,FS.APP,FS,,,True
+pilot_inclusive,6,1,FS,FS.APP,FS,,,True
+pilot_inclusive,9,1,FS,FS.APP,FS,,,True
+pilot_inclusive,10,1,FS,FS.APP,FS,,,True
+pilot_inclusive,11,1,FS,FS.APP,FS,,,True
+pilot_inclusive,15,1,FS,FS.APP,FS,,,True
+pilot_inclusive,19,1,IC,IC.OPE,IC,,,True
+pilot_inclusive,20,1,IC,IC.ARE,IC,,,True
+pilot_inclusive,22,1,RE,RE.AVA,RE,,,True
+pilot_inclusive,23,1,PE,PE.TBE,PE,,,True
+pilot_inclusive,28,1,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,,,True
+pilot_inclusive,21,1,SE,SE.CON,SE,,,True
+pilot_inclusive,29,2,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+pilot_inclusive,30,2,FS,FS.APP,FS,,,True
+pilot_inclusive,31,2,IC,IC.LEA,IC,,,True
+pilot_inclusive,32,2,IC,IC.LEA,IC,,,True
+pilot_inclusive,33,2,SE,SE.CON,SE,,,True
+pilot_inclusive,34,2,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,35,2,SE,SE.INT,SE,,,True
+pilot_inclusive,36,2,FS,FS.APP,FS,,,True
+pilot_inclusive,37,2,FS,FS.APP,FS,,,True
+pilot_inclusive,39,2,FS,FS.APP,FS,,,True
+pilot_inclusive,40,2,FS,FS.APP,FS,,,True
+pilot_inclusive,41,2,FS,FS.APP,FS,,,True
+pilot_inclusive,42,2,FS,FS.APP,FS,,,True
+pilot_inclusive,43,2,FS,FS.APP,FS,,,True
+pilot_inclusive,44,2,FS,FS.APP,FS,,,True
+pilot_inclusive,45,2,PE,PE.CAP,PE,,,True
+pilot_inclusive,46,2,FS,FS.APP,FS,,,True
+pilot_inclusive,47,2,PE,PE.CAP,PE,,,True
+pilot_inclusive,48,2,FL,FL.ADA,FL,,,True
+pilot_inclusive,49,2,RE,RE.REC,RE,,,True
+pilot_inclusive,50,2,RE,RE.REC,RE,,,True
+pilot_inclusive,54,2,IC,IC.LEA,IC,,,True
+pilot_inclusive,55,2,IC,IC.OPE; IC.SDE; IC.UEN,IC,,,True
+pilot_inclusive,56,2,IC,IC.LEA,IC,,,True
+pilot_inclusive,57,2,IC,IC.ARE,IC,,,True
+pilot_inclusive,58,2,PE,PE.TBE,PE,,,True
+pilot_inclusive,60,2,PE,PE.TBE,PE,,,True
+pilot_inclusive,61,2,PE,PE.TBE,PE,,,True
+pilot_inclusive,62,2,PE,PE.TBE,PE,,,True
+pilot_inclusive,63,2,PE,PE.TBE,PE,,,True
+pilot_inclusive,64,2,RE,RE.AVA,RE,,,True
+pilot_inclusive,65,2,RE,RE.AVA,RE,,,True
+pilot_inclusive,66,2,RE,RE.FTO,RE,,,True
+pilot_inclusive,67,2,PE,PE.TBE,PE,,,True
+pilot_inclusive,69,3,FS,FS.APP,FS,,,True
+pilot_inclusive,70,3,FS,FS.APP,FS,,,True
+pilot_inclusive,72,3,FS,FS.APP,FS,,,True
+pilot_inclusive,74,3,FS,FS.APP,FS,,,True
+pilot_inclusive,75,3,FS,FS.APP,FS,,,True
+pilot_inclusive,76,3,FS,FS.APP,FS,,,True
+pilot_inclusive,82,3,FS,FS.APP,FS,,,True
+pilot_inclusive,83,3,FS,FS.APP,FS,,,True
+pilot_inclusive,84,3,FS,FS.APP,FS,,,True
+pilot_inclusive,85,3,FS,FS.APP,FS,,,True
+pilot_inclusive,86,3,FS,FS.APP,FS,,,True
+pilot_inclusive,87,3,FS,FS.APP,FS,,,True
+pilot_inclusive,88,3,FS,FS.APP,FS,,,True
+pilot_inclusive,89,3,FS,FS.APP,FS,,,True
+pilot_inclusive,95,3,FS,FS.APP,FS,,,True
+pilot_inclusive,96,3,FS,FS.APP,FS,,,True
+pilot_inclusive,97,3,FS,FS.APP,FS,,,True
+pilot_inclusive,98,3,FS,FS.APP,FS,,,True
+pilot_inclusive,102,3,FS,FS.APP,FS,,,True
+pilot_inclusive,103,3,FS,FS.APP,FS,,,True
+pilot_inclusive,104,3,FS,FS.APP,FS,,,True
+pilot_inclusive,105,3,FS,FS.APP,FS,,,True
+pilot_inclusive,106,3,FS,FS.APP,FS,,,True
+pilot_inclusive,107,3,FS,FS.APP,FS,,,True
+pilot_inclusive,109,3,FS,FS.APP,FS,,,True
+pilot_inclusive,112,3,PE; RE,PE.CAP; RE.AVA,PE; RE,,,True
+pilot_inclusive,113,3,PE,PE.CAP,PE,,,True
+pilot_inclusive,114,3,PE,PE.CAP,PE,,,True
+pilot_inclusive,115,3,RE,RE.AVA,RE,,,True
+pilot_inclusive,116,3,RE,RE.AVA,RE,,,True
+pilot_inclusive,117,3,PE,PE.TBE,PE,,,True
+pilot_inclusive,118,3,PE,PE.TBE,PE,,,True
+pilot_inclusive,120,3,FS,FS.APP,FS,,,True
+pilot_inclusive,121,3,IC,IC.LEA,IC,,,True
+pilot_inclusive,122,3,IC,IC.OPE; IC.UEN,IC,,,True
+pilot_inclusive,124,3,IC,IC.UEP,IC,,,True
+pilot_inclusive,125,3,IC,IC.LEA,IC,,,True
+pilot_inclusive,126,3,IC,IC.OPE,IC,,,True
+pilot_inclusive,129,3,IC,IC.ARE,IC,,,True
+pilot_inclusive,130,3,C,C.IOP,C,,,True
+pilot_inclusive,131,3,C,C.IOP,C,,,True
+pilot_inclusive,135,3,SE,SE.RES,SE,,,True
+pilot_inclusive,136,3,SE,SE.RES,SE,,,True
+pilot_inclusive,137,3,SE,SE.CON,SE,,,True
+pilot_inclusive,138,3,SE,SE.INT,SE,,,True
+pilot_inclusive,140,3,SE,SE.CON,SE,,,True
+pilot_inclusive,141,3,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,142,3,SE,SE.CON,SE,,,True
+pilot_inclusive,143,3,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,144,3,SE,SE.CON,SE,,,True
+pilot_inclusive,145,3,C,C.IOP,C,,,True
+pilot_inclusive,146,3,C; SE,C.IOP; SE.CON,C; SE,,,True
+pilot_inclusive,147,3,C,C.IOP,C,,,True
+pilot_inclusive,151,4,FS,FS.APP,FS,,,True
+pilot_inclusive,153,4,SE,SE.CON,SE,,,True
+pilot_inclusive,154,4,FS,FS.COR,FS,,,True
+pilot_inclusive,155,4,FS,FS.APP,FS,,,True
+pilot_inclusive,156,4,RE,RE.AVA,RE,,,True
+pilot_inclusive,159,4,SE,SE.CON,SE,,,True
+pilot_inclusive,160,4,FS,FS.APP,FS,,,True
+pilot_inclusive,162,4,FS,FS.APP,FS,,,True
+pilot_inclusive,163,4,FS,FS.COR,FS,,,True
+pilot_inclusive,164,4,FS,FS.COR,FS,,,True
+pilot_inclusive,168,4,FS,FS.APP,FS,,,True
+pilot_inclusive,169,4,FS,FS.APP,FS,,,True
+pilot_inclusive,170,4,FS,FS.APP,FS,,,True
+pilot_inclusive,171,4,FS,FS.COR,FS,,,True
+pilot_inclusive,173,4,FS,FS.APP,FS,,,True
+pilot_inclusive,174,4,SE,SE.ACC,SE,,,True
+pilot_inclusive,181,4,IC,IC.LEA,IC,,,True
+pilot_inclusive,182,4,IC,IC.LEA,IC,,,True
+pilot_inclusive,183,4,PE,PE.TBE,PE,,,True
+pilot_inclusive,184,4,PE,PE.CAP,PE,,,True
+pilot_inclusive,185,4,RE,RE.AVA,RE,,,True
+pilot_inclusive,189,4,IC,IC.LEA,IC,,,True
+pilot_inclusive,193,4,SE,SE.INT,SE,,,True
+pilot_inclusive,195,4,SE,SE.CON,SE,,,True
+pilot_inclusive,196,4,SE,SE.CON,SE,,,True
+pilot_inclusive,197,4,SE,SE.ACC,SE,,,True
+pilot_inclusive,198,4,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,199,4,SE,SE.CON,SE,,,True
+pilot_inclusive,200,4,SE,SE.CON,SE,,,True
+pilot_inclusive,201,4,SE,SE.CON,SE,,,True
+pilot_inclusive,202,4,SE,SE.ACC,SE,,,True
+pilot_inclusive,194,4,SE,SE.CON,SE,,,True
+pilot_inclusive,186,4,C,C.IOP,C,,,True
+pilot_inclusive,187,4,C,C.IOP,C,,,True
+pilot_inclusive,188,4,C,C.IOP,C,,,True
+pilot_inclusive,190,4,C,C.IOP,C,,,True
+pilot_inclusive,192,4,C,C.IOP,C,,,True
+pilot_inclusive,203,5,FS,FS.APP,FS,,,True
+pilot_inclusive,204,5,FS,FS.APP,FS,,,True
+pilot_inclusive,207,5,FS,FS.APP,FS,,,True
+pilot_inclusive,208,5,FS,FS.APP,FS,,,True
+pilot_inclusive,209,5,FS,FS.APP,FS,,,True
+pilot_inclusive,212,5,FS,FS.APP,FS,,,True
+pilot_inclusive,213,5,FS,FS.APP,FS,,,True
+pilot_inclusive,214,5,FS,FS.APP,FS,,,True
+pilot_inclusive,215,5,FS,FS.COR,FS,,,True
+pilot_inclusive,217,5,FS,FS.COR,FS,,,True
+pilot_inclusive,218,5,FS,FS.APP,FS,,,True
+pilot_inclusive,220,5,FS,FS.APP,FS,,,True
+pilot_inclusive,221,5,FS,FS.APP,FS,,,True
+pilot_inclusive,228,5,FS,FS.APP,FS,,,True
+pilot_inclusive,236,5,FS,FS.APP,FS,,,True
+pilot_inclusive,238,5,FS,FS.APP,FS,,,True
+pilot_inclusive,241,5,PE,PE.TBE,PE,,,True
+pilot_inclusive,242,5,PE,PE.TBE,PE,,,True
+pilot_inclusive,243,5,PE,PE.TBE,PE,,,True
+pilot_inclusive,244,5,IC,IC.UAS,IC,,,True
+pilot_inclusive,245,5,IC,IC.LEA,IC,,,True
+pilot_inclusive,248,5,IC,IC.OPE,IC,,,True
+pilot_inclusive,253,5,C,C.IOP,C,,,True
+pilot_inclusive,256,5,PE,PE.TBE,PE,,,True
+pilot_inclusive,259,5,PE,PE.CAP,PE,,,True
+pilot_inclusive,260,5,RE,RE.AVA,RE,,,True
+pilot_inclusive,262,5,SE,SE.RES,SE,,,True
+pilot_inclusive,263,5,SE,SE.RES,SE,,,True
+pilot_inclusive,264,5,SE,SE.CON,SE,,,True
+pilot_inclusive,266,5,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,267,5,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,273,5,PE,PE.CAP,PE,,,True
+pilot_inclusive,274,5,PE,PE.CAP,PE,,,True
+pilot_inclusive,275,5,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,271,5,C; PE,C.IOP; PE.TBE,C; PE,,,True
+pilot_inclusive,257,5,RE,RE.AVA,RE,,,True
+pilot_inclusive,276,6,FS,FS.APP,FS,,,True
+pilot_inclusive,277,6,FS,FS.APP,FS,,,True
+pilot_inclusive,278,6,FS,FS.APP,FS,,,True
+pilot_inclusive,279,6,FS,FS.APP,FS,,,True
+pilot_inclusive,280,6,FS,FS.APP,FS,,,True
+pilot_inclusive,282,6,SE,SE.INT,SE,,,True
+pilot_inclusive,283,6,IC,IC.ARE,IC,,,True
+pilot_inclusive,284,6,IC,IC.INC,IC,,,True
+pilot_inclusive,285,6,SE,SE.RES,SE,,,True
+pilot_inclusive,286,6,RE; SE,RE.FTO; SE.INT; SE.RES,RE; SE,,,True
+pilot_inclusive,287,6,IC; RE,IC.UEP; RE.FTO,IC; RE,,,True
+pilot_inclusive,288,6,FS,FS.APP,FS,,,True
+pilot_inclusive,289,6,SE,SE.CON,SE,,,True
+pilot_inclusive,291,6,FS,FS.APP,FS,,,True
+pilot_inclusive,292,6,FS,FS.APP,FS,,,True
+pilot_inclusive,293,6,FS,FS.APP,FS,,,True
+pilot_inclusive,294,6,FS,FS.APP,FS,,,True
+pilot_inclusive,295,6,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,296,6,IC,IC.OPE; IC.UEN,IC,,,True
+pilot_inclusive,298,6,FS,FS.APP,FS,,,True
+pilot_inclusive,299,6,FS,FS.APP,FS,,,True
+pilot_inclusive,300,6,FS,FS.APP,FS,,,True
+pilot_inclusive,301,6,FS,FS.APP,FS,,,True
+pilot_inclusive,302,6,FS,FS.APP,FS,,,True
+pilot_inclusive,303,6,FS,FS.APP,FS,,,True
+pilot_inclusive,304,6,FS,FS.APP,FS,,,True
+pilot_inclusive,305,6,FS,FS.APP,FS,,,True
+pilot_inclusive,307,6,FS,FS.APP,FS,,,True
+pilot_inclusive,308,6,FS,FS.APP,FS,,,True
+pilot_inclusive,309,6,FS,FS.APP,FS,,,True
+pilot_inclusive,311,6,FL,FL.ADA; FL.INS,FL,,,True
+pilot_inclusive,312,6,FS,FS.APP,FS,,,True
+pilot_inclusive,313,6,MN,MN.MDF,MN,,,True
+pilot_inclusive,314,6,IC,IC.OPE; IC.UEN,IC,,,True
+pilot_inclusive,315,6,IC,IC.OPE,IC,,,True
+pilot_inclusive,316,6,IC,IC.OPE,IC,,,True
+pilot_inclusive,319,6,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,326,6,C,C.CEX,C,,,True
+pilot_inclusive,327,6,FL,FL.ADA,FL,,,True
+pilot_inclusive,330,6,PE,PE.TBE,PE,,,True
+pilot_inclusive,331,6,IC,IC.LEA,IC,,,True
+pilot_inclusive,332,6,MN,MN.ANA,MN,,,True
+pilot_inclusive,333,6,MN,MN.MDF,MN,,,True
+pilot_inclusive,334,6,IC,IC.UAS,IC,,,True
+pilot_inclusive,335,6,PE,PE.TBE,PE,,,True
+pilot_inclusive,336,6,RE,RE.AVA,RE,,,True
+pilot_inclusive,338,6,PE,PE.TBE,PE,,,True
+pilot_inclusive,341,6,FL; MN,FL.ADA; MN.MDF,FL; MN,,,True
+pilot_inclusive,347,6,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+pilot_inclusive,348,6,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+pilot_inclusive,342,6,C,C.IOP,C,,,True
+pilot_inclusive,343,6,C; RE,C.IOP; RE.FAU,C; RE,,,True
+pilot_inclusive,344,6,C; RE,C.IOP; RE.FAU,C; RE,,,True
+pilot_inclusive,337,6,MN,MN.MDF; MN.REU,MN,,,True
+pilot_inclusive,350,7,FS,FS.APP,FS,,,True
+pilot_inclusive,351,7,FS,FS.APP,FS,,,True
+pilot_inclusive,353,7,FS,FS.APP,FS,,,True
+pilot_inclusive,355,7,FS,FS.APP,FS,,,True
+pilot_inclusive,356,7,FS,FS.APP,FS,,,True
+pilot_inclusive,357,7,FS,FS.APP,FS,,,True
+pilot_inclusive,358,7,FS,FS.APP,FS,,,True
+pilot_inclusive,360,7,FS,FS.APP,FS,,,True
+pilot_inclusive,362,7,FS,FS.APP,FS,,,True
+pilot_inclusive,363,7,FS,FS.APP,FS,,,True
+pilot_inclusive,364,7,PE,PE.CAP,PE,,,True
+pilot_inclusive,366,7,RE,RE.REC,RE,,,True
+pilot_inclusive,367,7,PE,PE.TBE,PE,,,True
+pilot_inclusive,368,7,SE,SE.CON,SE,,,True
+pilot_inclusive,371,7,FS,FS.APP,FS,,,True
+pilot_inclusive,372,7,SE,SE.INT,SE,,,True
+pilot_inclusive,373,8,SE,SE.INT,SE,,,True
+pilot_inclusive,374,8,IC,IC.INC,IC,,,True
+pilot_inclusive,375,8,SE,SE.RES,SE,,,True
+pilot_inclusive,376,8,SE,SE.CON,SE,,,True
+pilot_inclusive,377,8,SE,SE.CON,SE,,,True
+pilot_inclusive,378,8,SE,SE.CON,SE,,,True
+pilot_inclusive,379,8,FS,FS.APP,FS,,,True
+pilot_inclusive,381,8,SE,SE.RES,SE,,,True
+pilot_inclusive,382,8,FS,FS.COR,FS,,,True
+pilot_inclusive,383,8,SE,SE.CON,SE,,,True
+pilot_inclusive,384,8,SE,SE.CON,SE,,,True
+pilot_inclusive,385,8,SE,SE.CON,SE,,,True
+pilot_inclusive,386,8,IC,IC.INC,IC,,,True
+pilot_inclusive,387,8,SE,SE.CON,SE,,,True
+pilot_inclusive,388,8,FL,FL.INS,FL,,,True
+pilot_inclusive,392,8,IC,IC.UEP,IC,,,True
+pilot_inclusive,393,8,IC,IC.INC,IC,,,True
+pilot_inclusive,394,8,FS,FS.APP,FS,,,True
+pilot_inclusive,396,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,398,8,FS,FS.APP,FS,,,True
+pilot_inclusive,400,8,FS,FS.APP,FS,,,True
+pilot_inclusive,401,8,FS,FS.APP,FS,,,True
+pilot_inclusive,404,8,FS,FS.APP,FS,,,True
+pilot_inclusive,406,8,FS,FS.APP,FS,,,True
+pilot_inclusive,407,8,FS,FS.APP,FS,,,True
+pilot_inclusive,408,8,FS,FS.APP,FS,,,True
+pilot_inclusive,409,8,FS,FS.APP,FS,,,True
+pilot_inclusive,410,8,FS,FS.APP,FS,,,True
+pilot_inclusive,411,8,FS,FS.APP,FS,,,True
+pilot_inclusive,412,8,FS,FS.APP,FS,,,True
+pilot_inclusive,413,8,FS,FS.APP,FS,,,True
+pilot_inclusive,416,8,FS,FS.APP,FS,,,True
+pilot_inclusive,417,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,418,8,FS,FS.APP,FS,,,True
+pilot_inclusive,420,8,FS,FS.APP,FS,,,True
+pilot_inclusive,423,8,IC,IC.OPE,IC,,,True
+pilot_inclusive,424,8,IC,IC.LEA,IC,,,True
+pilot_inclusive,429,8,IC; PE,IC.LEA; PE.TBE,IC; PE,,,True
+pilot_inclusive,430,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,433,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,435,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,436,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,437,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,438,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,439,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,440,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,441,8,IC,IC.OPE; IC.SDE,IC,,,True
+pilot_inclusive,442,8,IC,IC.OPE,IC,,,True
+pilot_inclusive,443,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,447,8,C,C.IOP,C,,,True
+pilot_inclusive,451,8,PE,PE.CAP,PE,,,True
+pilot_inclusive,452,8,PE,PE.CAP,PE,,,True
+pilot_inclusive,453,8,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+pilot_inclusive,455,8,RE,RE.FTO,RE,,,True
+pilot_inclusive,456,8,RE,RE.FTO,RE,,,True
+pilot_inclusive,457,8,RE,RE.AVA,RE,,,True
+pilot_inclusive,458,8,RE,RE.AVA,RE,,,True
+pilot_inclusive,459,8,RE,RE.AVA,RE,,,True
+pilot_inclusive,460,8,SE,SE.CON,SE,,,True
+pilot_inclusive,461,8,PE,PE.RUT,PE,,,True
+pilot_inclusive,462,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,463,8,PE,PE.TBE,PE,,,True
+pilot_inclusive,464,8,PE,PE.CAP,PE,,,True
+pilot_inclusive,428,8,FS; PE,FS.COR; PE.TBE,FS; PE,,,True
+pilot_inclusive,432,8,FS; PE,FS.COM; PE.TBE,FS; PE,,,True
+pilot_inclusive,434,8,FS; PE,FS.COM; PE.TBE,FS; PE,,,True
+pilot_inclusive,446,8,C,C.IOP,C,,,True
+pilot_inclusive,465,9,FS,FS.APP,FS,,,True
+pilot_inclusive,466,9,FS,FS.APP,FS,,,True
+pilot_inclusive,467,9,FS,FS.APP,FS,,,True
+pilot_inclusive,468,9,FS,FS.APP,FS,,,True
+pilot_inclusive,469,9,FS,FS.APP,FS,,,True
+pilot_inclusive,471,9,FS,FS.APP,FS,,,True
+pilot_inclusive,472,9,FS,FS.APP,FS,,,True
+pilot_inclusive,473,9,FS,FS.APP,FS,,,True
+pilot_inclusive,474,9,FS,FS.APP,FS,,,True
+pilot_inclusive,476,9,FS,FS.APP,FS,,,True
+pilot_inclusive,477,9,PE,PE.TBE,PE,,,True
+pilot_inclusive,478,9,FS,FS.APP,FS,,,True
+pilot_inclusive,482,9,RE,RE.AVA,RE,,,True
+pilot_inclusive,484,9,C,C.CEX,C,,,True
+pilot_inclusive,485,9,PE,PE.TBE,PE,,,True
+pilot_inclusive,486,9,FS,FS.APP,FS,,,True
+pilot_inclusive,487,9,PE,PE.TBE,PE,,,True
+pilot_inclusive,488,9,FS,FS.APP,FS,,,True
+pilot_inclusive,489,10,FS,FS.APP,FS,,,True
+pilot_inclusive,490,10,FS,FS.APP,FS,,,True
+pilot_inclusive,491,10,FS,FS.APP,FS,,,True
+pilot_inclusive,492,10,FS,FS.APP,FS,,,True
+pilot_inclusive,493,10,FS,FS.APP,FS,,,True
+pilot_inclusive,494,10,FS,FS.APP,FS,,,True
+pilot_inclusive,495,10,FS,FS.APP,FS,,,True
+pilot_inclusive,496,10,FS,FS.APP,FS,,,True
+pilot_inclusive,497,10,FS,FS.APP,FS,,,True
+pilot_inclusive,498,10,FS,FS.APP,FS,,,True
+pilot_inclusive,499,10,FS,FS.APP,FS,,,True
+pilot_inclusive,500,10,FS,FS.APP,FS,,,True
+pilot_inclusive,501,10,FS,FS.APP,FS,,,True
+pilot_inclusive,502,10,FS,FS.APP,FS,,,True
+pilot_inclusive,503,10,FS,FS.APP,FS,,,True
+pilot_inclusive,504,10,FS,FS.APP,FS,,,True
+pilot_inclusive,505,10,FS,FS.APP,FS,,,True
+pilot_inclusive,507,10,FS,FS.APP,FS,,,True
+pilot_inclusive,508,10,FS,FS.APP,FS,,,True
+pilot_inclusive,509,10,FS,FS.APP,FS,,,True
+pilot_inclusive,511,10,FS,FS.APP,FS,,,True
+pilot_inclusive,512,10,FS,FS.APP,FS,,,True
+pilot_inclusive,513,10,FS,FS.APP,FS,,,True
+pilot_inclusive,514,10,FS,FS.APP,FS,,,True
+pilot_inclusive,515,10,FS,FS.APP,FS,,,True
+pilot_inclusive,516,10,FS,FS.APP,FS,,,True
+pilot_inclusive,517,10,FS,FS.APP,FS,,,True
+pilot_inclusive,525,10,RE,RE.AVA,RE,,,True
+pilot_inclusive,526,10,PE,PE.CAP,PE,,,True
+pilot_inclusive,527,10,SE,SE.CON,SE,,,True
+pilot_inclusive,528,10,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,,,True
+pilot_inclusive,529,10,PE,PE.TBE,PE,,,True
+pilot_inclusive,530,10,SE,SE.CON,SE,,,True
+pilot_inclusive,531,10,FS,FS.APP,FS,,,True
+pilot_inclusive,532,10,FS,FS.APP,FS,,,True
+pilot_inclusive,533,10,FS,FS.APP,FS,,,True
+pilot_inclusive,535,10,FS,FS.APP,FS,,,True
+pilot_inclusive,536,10,FS,FS.APP,FS,,,True
+pilot_inclusive,537,10,FS,FS.APP,FS,,,True
+pilot_inclusive,538,10,FS,FS.APP,FS,,,True
+pilot_inclusive,541,10,FS,FS.APP,FS,,,True
+pilot_inclusive,534,10,IC,IC.ARE; IC.INC,IC,,,True
+pilot_inclusive,545,11,SE,SE.CON,SE,,,True
+pilot_inclusive,546,11,SE,SE.CON,SE,,,True
+pilot_inclusive,547,11,RE,RE.AVA,RE,,,True
+pilot_inclusive,548,11,SE,SE.CON,SE,,,True
+pilot_inclusive,549,11,PE,PE.TBE,PE,,,True
+pilot_inclusive,550,11,PE,PE.TBE,PE,,,True
+pilot_inclusive,551,11,PE,PE.TBE,PE,,,True
+pilot_inclusive,552,11,IC,IC.LEA,IC,,,True
+pilot_inclusive,553,11,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,554,11,RE,RE.AVA,RE,,,True
+pilot_inclusive,543,11,IC,IC.UEN,IC,,,True
+pilot_inclusive,555,12,SE,SE.ACC; SE.NRE,SE,,,True
+pilot_inclusive,556,12,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,557,12,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,558,12,FL,FL.ADA,FL,,,True
+pilot_inclusive,559,12,MN,MN.MDF,MN,,,True
+pilot_inclusive,560,12,RE,RE.FTO,RE,,,True
+pilot_inclusive,561,12,C,C.IOP,C,,,True
+pilot_inclusive,562,12,FL,FL.ADA,FL,,,True
+pilot_inclusive,564,12,RE,RE.FTO,RE,,,True
+pilot_inclusive,565,12,RE,RE.FTO,RE,,,True
+pilot_inclusive,566,12,FL; MN,FL.SCA; MN.MDF,FL; MN,,,True
+pilot_inclusive,567,12,RE,RE.AVA,RE,,,True
+pilot_inclusive,570,12,FS,FS.APP,FS,,,True
+pilot_inclusive,572,12,PE,PE.RUT,PE,,,True
+pilot_inclusive,573,12,PE,PE.RUT,PE,,,True
+pilot_inclusive,574,12,PE,PE.TBE,PE,,,True
+pilot_inclusive,575,12,PE,PE.TBE,PE,,,True
+pilot_inclusive,576,12,FS,FS.APP,FS,,,True
+pilot_inclusive,563,12,PE,PE.CAP,PE,,,True
+pilot_inclusive,569,12,FS; IC,FS.APP; IC.LEA,FS; IC,,,True
+pilot_inclusive,577,13,RE,RE.AVA,RE,,,True
+pilot_inclusive,578,13,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,581,13,IC,IC.OPE,IC,,,True
+pilot_inclusive,582,13,C,C.CEX,C,,,True
+pilot_inclusive,584,13,C,C.IOP,C,,,True
+pilot_inclusive,587,13,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,588,13,IC,IC.OPE,IC,,,True
+pilot_inclusive,590,13,IC,IC.OPE,IC,,,True
+pilot_inclusive,583,13,SE,SE.CON,SE,,,True
+pilot_inclusive,585,13,IC,IC.ARE,IC,,,True
+pilot_inclusive,589,13,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,593,13,FL,FL.ADA,FL,,,True
+pilot_inclusive,606,14,FS,FS.APP,FS,,,True
+pilot_inclusive,600,14,RE,RE.AVA,RE,,,True
+pilot_inclusive,601,14,PE,PE.TBE,PE,,,True
+pilot_inclusive,604,14,IC,IC.OPE,IC,,,True
+pilot_inclusive,605,14,IC,IC.OPE,IC,,,True
+pilot_inclusive,609,14,SE,SE.CON,SE,,,True
+pilot_inclusive,610,14,SE,SE.AUT,SE,,,True
+pilot_inclusive,611,14,IC,IC.OPE,IC,,,True
+pilot_inclusive,612,15,PE,PE.TBE,PE,,,True
+pilot_inclusive,613,15,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,616,15,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,617,15,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,622,15,RE,RE.AVA,RE,,,True
+pilot_inclusive,619,15,C; PE,C.IOP; PE.TBE,C; PE,,,True
+pilot_inclusive,624,16,IC,IC.SDE,IC,,,True
+pilot_inclusive,626,16,FS,FS.APP,FS,,,True
+pilot_inclusive,627,16,FS,FS.APP,FS,,,True
+pilot_inclusive,629,16,FL,FL.ADA,FL,,,True
+pilot_inclusive,638,17,FS,FS.COR,FS,,,True
+pilot_inclusive,639,17,FS,FS.APP,FS,,,True
+pilot_inclusive,641,17,FS,FS.COR,FS,,,True
+pilot_inclusive,642,18,FS,FS.APP,FS,,,True
+pilot_inclusive,644,18,FS,FS.APP,FS,,,True
+pilot_inclusive,646,18,FS,FS.APP,FS,,,True
+pilot_inclusive,647,18,FS,FS.APP,FS,,,True
+pilot_inclusive,649,18,FS,FS.APP,FS,,,True
+pilot_inclusive,650,18,FS,FS.APP,FS,,,True
+pilot_inclusive,652,18,FS,FS.APP,FS,,,True
+pilot_inclusive,653,19,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,654,19,PE,PE.TBE,PE,,,True
+pilot_inclusive,655,19,IC,IC.OPE; IC.UEN,IC,,,True
+pilot_inclusive,656,19,IC,IC.OPE; IC.SDE,IC,,,True
+pilot_inclusive,657,19,RE,RE.AVA,RE,,,True
+pilot_inclusive,658,19,FS,FS.COR,FS,,,True
+pilot_inclusive,660,20,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,663,20,SE,SE.CON,SE,,,True
+pilot_inclusive,664,20,PE,PE.TBE,PE,,,True
+pilot_inclusive,665,20,PE,PE.TBE,PE,,,True
+pilot_inclusive,666,20,PE,PE.RUT; PE.TBE,PE,,,True
+pilot_inclusive,667,20,SE,SE.INT,SE,,,True
+pilot_inclusive,669,21,SE,SE.CON,SE,,,True
+pilot_inclusive,672,23,MN,MN.MDF; MN.MOD,MN,,,True
+pilot_inclusive,673,23,IC,IC.OPE,IC,,,True
+pilot_inclusive,675,24,C,C.IOP,C,,,True
+pilot_inclusive,676,24,MN,MN.MDF; MN.MOD,MN,,,True
+pilot_inclusive,678,24,FL,FL.ADA,FL,,,True
+pilot_inclusive,683,25,FS,FS.APP,FS,,,True
+pilot_inclusive,679,25,IC,IC.OPE,IC,,,True
+pilot_inclusive,680,25,IC,IC.OPE,IC,,,True
+pilot_inclusive,682,25,IC,IC.OPE,IC,,,True
+pilot_inclusive,684,26,FS,FS.APP,FS,,,True
+pilot_inclusive,685,26,FS,FS.APP,FS,,,True
+pilot_inclusive,688,27,SE,SE.ACC; SE.AUT,SE,,,True
+pilot_inclusive,689,27,SE,SE.ACC; SE.AUT,SE,,,True
+pilot_inclusive,690,27,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,691,27,FS,FS.COR,FS,,,True
+pilot_inclusive,692,27,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,695,27,RE,RE.REC,RE,,,True
+pilot_inclusive,697,27,SE,SE.CON; SE.RES,SE,,,True
+pilot_inclusive,698,28,FL,FL.ADA,FL,,,True
+pilot_inclusive,699,28,FL,FL.ADA,FL,,,True
+pilot_inclusive,700,29,PE,PE.TBE,PE,,,True
+pilot_inclusive,701,29,RE,RE.FAU,RE,,,True
+pilot_inclusive,703,29,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,704,29,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,705,30,SE,SE.INT,SE,,,True
+pilot_inclusive,706,30,FS,FS.APP,FS,,,True
+pilot_inclusive,710,30,IC,IC.OPE; IC.UEN,IC,,,True
+pilot_inclusive,712,30,FS,FS.APP,FS,,,True
+pilot_inclusive,718,31,SE,SE.INT,SE,,,True
+pilot_inclusive,719,31,SE,SE.ACC; SE.NRE,SE,,,True
+pilot_inclusive,721,31,SE,SE.AUT,SE,,,True
+pilot_inclusive,723,31,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,722,31,C,C.IOP,C,,,True
+pilot_inclusive,726,32,SE,SE.INT,SE,,,True
+pilot_inclusive,727,32,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,728,32,RE,RE.REC,RE,,,True
+pilot_inclusive,729,32,SE,SE.CON,SE,,,True
+pilot_inclusive,730,32,FS,FS.APP,FS,,,True
+pilot_inclusive,735,32,FS,FS.APP,FS,,,True
+pilot_inclusive,736,32,FS,FS.APP,FS,,,True
+pilot_inclusive,737,32,SE,SE.AUT,SE,,,True
+pilot_inclusive,738,32,SE,SE.CON,SE,,,True
+pilot_inclusive,740,32,FL,FL.ADA,FL,,,True
+pilot_inclusive,743,32,FS,FS.APP,FS,,,True
+pilot_inclusive,745,33,RE,RE.AVA,RE,,,True
+pilot_inclusive,756,34,SE,SE.CON,SE,,,True
+pilot_inclusive,757,34,SE,SE.INT,SE,,,True
+pilot_inclusive,758,34,SE,SE.CON,SE,,,True
+pilot_inclusive,759,34,SE,SE.CON,SE,,,True
+pilot_inclusive,760,34,SE,SE.INT,SE,,,True
+pilot_inclusive,761,34,RE,RE.FTO,RE,,,True
+pilot_inclusive,762,34,RE,RE.REC,RE,,,True
+pilot_inclusive,763,34,FL,FL.ADA,FL,,,True
+pilot_inclusive,764,35,SE,SE.INT,SE,,,True
+pilot_inclusive,765,35,FL,FL.ADA,FL,,,True
+pilot_inclusive,766,35,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,767,35,IC,IC.SDE,IC,,,True
+pilot_inclusive,769,35,FL,FL.ADA,FL,,,True
+pilot_inclusive,771,35,C,C.CEX,C,,,True
+pilot_inclusive,772,36,RE,RE.FAU,RE,,,True
+pilot_inclusive,773,36,RE,RE.AVA,RE,,,True
+pilot_inclusive,774,36,SE,SE.CON,SE,,,True
+pilot_inclusive,775,36,SE,SE.AUT,SE,,,True
+pilot_inclusive,779,37,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,780,37,RE,RE.AVA,RE,,,True
+pilot_inclusive,781,37,PE,PE.RUT,PE,,,True
+pilot_inclusive,782,37,PE; RE,PE.TBE; RE.FAU,PE; RE,,,True
+pilot_inclusive,786,38,FS,FS.APP,FS,,,True
+pilot_inclusive,790,38,FS,FS.COR,FS,,,True
+pilot_inclusive,791,38,FS,FS.APP,FS,,,True
+pilot_inclusive,796,38,FS,FS.APP,FS,,,True
+pilot_inclusive,798,38,PE; RE,PE.CAP; RE.FAU,PE; RE,,,True
+pilot_inclusive,799,38,SF,SF.OPC,SF,,,True
+pilot_inclusive,801,38,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,802,38,SE,SE.CON,SE,,,True
+pilot_inclusive,805,38,SE,SE.AUT,SE,,,True
+pilot_inclusive,811,40,IC,IC.OPE,IC,,,True
+pilot_inclusive,812,40,SF,SF.HAW,SF,,,True
+pilot_inclusive,814,40,SE,SE.INT,SE,,,True
+pilot_inclusive,815,40,SE,SE.INT,SE,,,True
+pilot_inclusive,813,40,SE,SE.RES,SE,,,True
+pilot_inclusive,816,40,PE,PE.TBE,PE,,,True
+pilot_inclusive,818,42,FS,FS.APP,FS,,,True
+pilot_inclusive,819,42,FS,FS.APP,FS,,,True
+pilot_inclusive,828,42,FS,FS.APP,FS,,,True
+pilot_inclusive,829,42,FS,FS.APP,FS,,,True
+pilot_inclusive,831,42,SE,SE.AUT,SE,,,True
+pilot_inclusive,834,43,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+pilot_inclusive,835,43,SE,SE.AUT,SE,,,True
+pilot_inclusive,840,45,FS,FS.APP,FS,,,True
+pilot_inclusive,847,45,PE,PE.TBE,PE,,,True
+pilot_inclusive,848,45,SE,SE.CON,SE,,,True
+pilot_inclusive,850,45,SE,SE.AUT,SE,,,True
+pilot_inclusive,852,45,FL,FL.ADA,FL,,,True
+pilot_inclusive,867,45,FS,FS.APP,FS,,,True
+pilot_inclusive,870,45,SE,SE.AUT,SE,,,True
+pilot_inclusive,871,45,FS,FS.APP,FS,,,True
+pilot_inclusive,872,45,FS,FS.APP,FS,,,True
+pilot_inclusive,876,46,FS,FS.APP,FS,,,True
+pilot_inclusive,878,46,FS,FS.APP,FS,,,True
+pilot_inclusive,880,46,FS,FS.APP,FS,,,True
+pilot_inclusive,882,46,FS,FS.APP,FS,,,True
+pilot_inclusive,885,46,FS,FS.APP,FS,,,True
+pilot_inclusive,887,46,FS,FS.APP,FS,,,True
+pilot_inclusive,888,46,FS,FS.APP,FS,,,True
+pilot_inclusive,889,46,FS,FS.APP,FS,,,True
+pilot_inclusive,891,46,FS,FS.APP,FS,,,True
+pilot_inclusive,893,46,PE,PE.TBE,PE,,,True
+pilot_inclusive,896,46,SE,SE.INT,SE,,,True
+pilot_inclusive,897,46,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,898,46,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,899,46,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,900,46,SE,SE.CON,SE,,,True
+pilot_inclusive,901,46,SE,SE.CON,SE,,,True
+pilot_inclusive,903,46,SE,SE.CON,SE,,,True
+pilot_inclusive,906,46,RE,RE.AVA,RE,,,True
+pilot_inclusive,907,46,RE,RE.AVA,RE,,,True
+pilot_inclusive,908,46,IC,IC.ARE; IC.INC,IC,,,True
+pilot_inclusive,909,46,IC,IC.INC,IC,,,True
+pilot_inclusive,910,46,IC,IC.OPE,IC,,,True
+pilot_inclusive,911,46,SE,SE.INT,SE,,,True
+pilot_inclusive,912,46,FS,FS.APP,FS,,,True
+pilot_inclusive,913,46,FS,FS.APP,FS,,,True
+pilot_inclusive,916,46,FS,FS.APP,FS,,,True
+pilot_inclusive,921,46,FS,FS.APP,FS,,,True
+pilot_inclusive,924,46,FS,FS.APP,FS,,,True
+pilot_inclusive,926,46,FS,FS.APP,FS,,,True
+pilot_inclusive,928,46,FS,FS.APP,FS,,,True
+pilot_inclusive,930,46,FS,FS.APP,FS,,,True
+pilot_inclusive,935,46,FS,FS.APP,FS,,,True
+pilot_inclusive,936,46,FS,FS.APP,FS,,,True
+pilot_inclusive,937,46,FS,FS.APP,FS,,,True
+pilot_inclusive,939,46,FS,FS.APP,FS,,,True
+pilot_inclusive,940,46,FS,FS.APP,FS,,,True
+pilot_inclusive,949,46,FS,FS.APP,FS,,,True
+pilot_inclusive,952,47,FS,FS.APP,FS,,,True
+pilot_inclusive,953,47,SE,SE.AUT,SE,,,True
+pilot_inclusive,954,47,SE,SE.INT,SE,,,True
+pilot_inclusive,955,48,MN,MN.MDF,MN,,,True
+pilot_inclusive,956,48,PE,PE.TBE,PE,,,True
+pilot_inclusive,957,48,PE,PE.TBE,PE,,,True
+pilot_inclusive,958,48,IC,IC.OPE; IC.UEN,IC,,,True
+pilot_inclusive,959,48,SE,SE.CON,SE,,,True
+pilot_inclusive,960,48,PE,PE.TBE,PE,,,True
+pilot_inclusive,961,48,FL,FL.SCA,FL,,,True
+pilot_inclusive,962,48,PE,PE.CAP,PE,,,True
+pilot_inclusive,963,48,PE; RE,PE.CAP; PE.TBE; RE.AVA,PE; RE,,,True
+pilot_inclusive,964,48,FL,FL.ADA,FL,,,True
+pilot_inclusive,965,48,RE,RE.FAU,RE,,,True
+pilot_inclusive,966,49,FL; PE,FL.SCA; PE.CAP; PE.RUT; PE.TBE,FL; PE,,,True
+pilot_inclusive,967,49,SE,SE.ACC; SE.AUT; SE.CON; SE.INT,SE,,,True
+pilot_inclusive,968,49,RE; SE,RE.AVA; SE.AUT,RE; SE,,,True
+pilot_inclusive,970,49,PE,PE.CAP; PE.TBE,PE,,,True
+pilot_inclusive,977,49,IC,IC.UAS,IC,,,True
+pilot_inclusive,978,49,IC,IC.INC,IC,,,True
+pilot_inclusive,979,49,IC,IC.SDE; IC.UEP,IC,,,True
+pilot_inclusive,980,49,IC; RE,IC.UEP; RE.REC,IC; RE,,,True
+pilot_inclusive,981,49,PE,PE.TBE,PE,,,True
+pilot_inclusive,982,49,PE,PE.CAP; PE.TBE,PE,,,True
+pilot_inclusive,984,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,985,49,IC,IC.OPE; IC.UEP,IC,,,True
+pilot_inclusive,986,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,987,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,988,49,IC,IC.UAS,IC,,,True
+pilot_inclusive,989,49,IC,IC.SDE,IC,,,True
+pilot_inclusive,990,49,IC,IC.SDE,IC,,,True
+pilot_inclusive,991,49,IC,IC.INC,IC,,,True
+pilot_inclusive,993,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,994,49,FL,FL.SCA,FL,,,True
+pilot_inclusive,995,49,IC,IC.ARE; IC.SDE,IC,,,True
+pilot_inclusive,996,49,IC,IC.INC; IC.OPE; IC.UAS,IC,,,True
+pilot_inclusive,997,49,IC,IC.ARE; IC.SDE,IC,,,True
+pilot_inclusive,998,49,IC,IC.OPE; IC.SDE,IC,,,True
+pilot_inclusive,999,49,PE,PE.CAP; PE.TBE,PE,,,True
+pilot_inclusive,1000,49,RE,RE.REC,RE,,,True
+pilot_inclusive,1001,49,RE,RE.AVA,RE,,,True
+pilot_inclusive,1002,49,RE,RE.AVA,RE,,,True
+pilot_inclusive,1003,49,RE,RE.AVA,RE,,,True
+pilot_inclusive,1004,49,RE,RE.AVA,RE,,,True
+pilot_inclusive,1005,49,RE,RE.AVA,RE,,,True
+pilot_inclusive,1007,49,FS,FS.COM,FS,,,True
+pilot_inclusive,1008,49,IC,IC.SDE,IC,,,True
+pilot_inclusive,1009,49,IC,IC.SDE,IC,,,True
+pilot_inclusive,1011,49,IC,IC.INC; IC.UAS,IC,,,True
+pilot_inclusive,1013,49,IC,IC.SDE,IC,,,True
+pilot_inclusive,1014,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,1015,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,1018,49,IC,IC.ARE; IC.SDE,IC,,,True
+pilot_inclusive,1019,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,1020,49,IC,IC.INC,IC,,,True
+pilot_inclusive,1023,49,IC,IC.UAS,IC,,,True
+pilot_inclusive,1024,49,IC,IC.SDE,IC,,,True
+pilot_inclusive,1025,49,PE,PE.TBE,PE,,,True
+pilot_inclusive,1027,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,1028,49,IC,IC.UAS,IC,,,True
+pilot_inclusive,1029,49,IC,IC.UAS,IC,,,True
+pilot_inclusive,1032,49,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+pilot_inclusive,1034,49,FL,FL.ADA,FL,,,True
+pilot_inclusive,1035,49,SE,SE.INT,SE,,,True
+pilot_inclusive,1036,49,SE,SE.CON,SE,,,True
+pilot_inclusive,1037,49,SE,SE.INT,SE,,,True
+pilot_inclusive,1041,49,C,C.CEX,C,,,True
+pilot_inclusive,1042,49,FL,FL.ADA,FL,,,True
+pilot_inclusive,1049,49,PE,PE.TBE,PE,,,True
+pilot_inclusive,1050,49,RE,RE.AVA; RE.FTO,RE,,,True
+pilot_inclusive,1051,49,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1052,49,IC,IC.INC,IC,,,True
+pilot_inclusive,1053,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,1056,49,SE,SE.AUT,SE,,,True
+pilot_inclusive,1058,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1059,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1060,49,IC,IC.OPE,IC,,,True
+pilot_inclusive,1061,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1063,49,IC,IC.SDE,IC,,,True
+pilot_inclusive,1064,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1065,49,SE,SE.ACC; SE.NRE,SE,,,True
+pilot_inclusive,1066,49,SE,SE.CON,SE,,,True
+pilot_inclusive,1071,49,IC,IC.INC; IC.OPE; IC.UEN,IC,,,True
+pilot_inclusive,1075,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1076,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1077,49,IC; SE,IC.LEA; SE.ACC; SE.CON,IC; SE,,,True
+pilot_inclusive,1078,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1080,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1081,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1082,49,FS,FS.APP,FS,,,True
+pilot_inclusive,1070,49,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,969,49,IC,IC.ARE; IC.OPE; IC.SDE,IC,,,True
+pilot_inclusive,1030,49,PE,PE.CAP; PE.RUT,PE,,,True
+pilot_inclusive,1031,49,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,1084,50,PE,PE.TBE,PE,,,True
+pilot_inclusive,1086,50,PE,PE.TBE,PE,,,True
+pilot_inclusive,1087,50,PE,PE.CAP,PE,,,True
+pilot_inclusive,1088,50,PE,PE.CAP,PE,,,True
+pilot_inclusive,1089,50,PE,PE.TBE,PE,,,True
+pilot_inclusive,1090,50,PE,PE.TBE,PE,,,True
+pilot_inclusive,1091,50,IC,IC.OPE,IC,,,True
+pilot_inclusive,1092,50,PE,PE.TBE,PE,,,True
+pilot_inclusive,1093,50,PE,PE.TBE,PE,,,True
+pilot_inclusive,1094,50,IC,IC.SDE,IC,,,True
+pilot_inclusive,1095,50,PE,PE.TBE,PE,,,True
+pilot_inclusive,1096,50,SE,SE.RES,SE,,,True
+pilot_inclusive,1097,50,SE,SE.INT,SE,,,True
+pilot_inclusive,1098,50,SE,SE.INT,SE,,,True
+pilot_inclusive,1099,50,SE,SE.RES,SE,,,True
+pilot_inclusive,1100,50,SE,SE.ACC; SE.INT,SE,,,True
+pilot_inclusive,1101,50,RE,RE.AVA,RE,,,True
+pilot_inclusive,1102,50,FL,FL.REP,FL,,,True
+pilot_inclusive,1103,50,MN,MN.MDF,MN,,,True
+pilot_inclusive,1104,50,MN,MN.ANA,MN,,,True
+pilot_inclusive,1105,50,MN,MN.MDF,MN,,,True
+pilot_inclusive,1106,50,FL,FL.ADA,FL,,,True
+pilot_inclusive,1107,50,FL,FL.ADA,FL,,,True
+pilot_inclusive,1108,50,IC,IC.UAS,IC,,,True
+pilot_inclusive,1109,50,SE,SE.INT,SE,,,True
+pilot_inclusive,1110,50,IC,IC.LEA,IC,,,True
+pilot_inclusive,1117,50,IC,IC.OPE,IC,,,True
+pilot_inclusive,1118,50,FS,FS.APP,FS,,,True
+pilot_inclusive,1120,50,FS,FS.APP,FS,,,True
+pilot_inclusive,1121,50,IC,IC.SDE,IC,,,True
+pilot_inclusive,1123,50,FL,FL.ADA,FL,,,True
+pilot_inclusive,1124,50,C,C.IOP,C,,,True
+pilot_inclusive,1126,50,RE,RE.REC,RE,,,True
+pilot_inclusive,1129,50,MN,MN.MDF,MN,,,True
+pilot_inclusive,1132,50,MN,MN.TST,MN,,,True
+pilot_inclusive,1133,50,FS,FS.COR,FS,,,True
+pilot_inclusive,1135,50,FS,FS.APP,FS,,,True
+pilot_inclusive,1136,50,FS,FS.COR,FS,,,True
+pilot_inclusive,1138,50,MN,MN.ANA,MN,,,True
+pilot_inclusive,1139,51,RE,RE.AVA,RE,,,True
+pilot_inclusive,1143,51,IC,IC.LEA,IC,,,True
+pilot_inclusive,1144,51,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,1145,51,FL,FL.ADA; FL.INS,FL,,,True
+pilot_inclusive,1146,51,RE,RE.REC,RE,,,True
+pilot_inclusive,1147,51,SE,SE.AUT,SE,,,True
+pilot_inclusive,1148,51,SE,SE.CON,SE,,,True
+pilot_inclusive,1149,51,SE,SE.CON,SE,,,True
+pilot_inclusive,1150,51,PE,PE.TBE,PE,,,True
+pilot_inclusive,1152,51,FS,FS.APP,FS,,,True
+pilot_inclusive,1153,51,FL,FL.ADA,FL,,,True
+pilot_inclusive,1154,51,FS,FS.APP,FS,,,True
+pilot_inclusive,1165,51,FS,FS.APP,FS,,,True
+pilot_inclusive,1166,51,SE,SE.CON,SE,,,True
+pilot_inclusive,1169,51,FS,FS.COR,FS,,,True
+pilot_inclusive,1170,51,FS,FS.APP,FS,,,True
+pilot_inclusive,1171,52,C,C.IOP,C,,,True
+pilot_inclusive,1172,52,PE,PE.CAP; PE.TBE,PE,,,True
+pilot_inclusive,1173,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1174,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1175,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1176,52,MN,MN.TST,MN,,,True
+pilot_inclusive,1177,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1180,52,MN,MN.TST,MN,,,True
+pilot_inclusive,1182,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1184,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1185,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1186,52,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1187,52,PE,PE.CAP; PE.RUT,PE,,,True
+pilot_inclusive,1189,52,MN,MN.TST,MN,,,True
+pilot_inclusive,1191,52,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1193,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1194,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1195,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1196,52,PE,PE.TBE,PE,,,True
+pilot_inclusive,1197,53,FS,FS.COR,FS,,,True
+pilot_inclusive,1198,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1200,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1201,53,FS,FS.COR,FS,,,True
+pilot_inclusive,1202,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1203,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1204,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1205,53,FS,FS.COR,FS,,,True
+pilot_inclusive,1206,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1207,53,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,1208,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1209,53,FS,FS.COR,FS,,,True
+pilot_inclusive,1210,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1212,53,FS,FS.COR,FS,,,True
+pilot_inclusive,1213,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1214,53,FS,FS.APP,FS,,,True
+pilot_inclusive,1215,53,FS,FS.COR,FS,,,True
+pilot_inclusive,1219,54,FS,FS.APP,FS,,,True
+pilot_inclusive,1220,54,FS,FS.APP,FS,,,True
+pilot_inclusive,1221,54,PE,PE.CAP,PE,,,True
+pilot_inclusive,1222,54,PE,PE.TBE,PE,,,True
+pilot_inclusive,1223,54,FS,FS.APP,FS,,,True
+pilot_inclusive,1224,54,PE,PE.TBE,PE,,,True
+pilot_inclusive,1230,54,FS,FS.APP,FS,,,True
+pilot_inclusive,1231,54,C,C.IOP,C,,,True
+pilot_inclusive,1233,54,FS,FS.APP,FS,,,True
+pilot_inclusive,1236,54,FS,FS.APP,FS,,,True
+pilot_inclusive,1252,55,FS,FS.APP,FS,,,True
+pilot_inclusive,1254,55,MN,MN.ANA; MN.TST,MN,,,True
+pilot_inclusive,1275,55,FS,FS.APP,FS,,,True
+pilot_inclusive,1277,55,FS,FS.APP,FS,,,True
+pilot_inclusive,1279,55,FS,FS.APP,FS,,,True
+pilot_inclusive,1281,55,FS,FS.APP,FS,,,True
+pilot_inclusive,1253,55,C,C.IOP,C,,,True
+pilot_inclusive,1293,56,RE,RE.FAU,RE,,,True
+pilot_inclusive,1308,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1309,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1310,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1311,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1312,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1313,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1314,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1315,56,FS,FS.APP,FS,,,True
+pilot_inclusive,1316,56,SE,SE.CON,SE,,,True
+pilot_inclusive,1317,56,RE,RE.FTO,RE,,,True
+pilot_inclusive,1318,56,SE,SE.CON,SE,,,True
+pilot_inclusive,1324,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1325,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1326,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1327,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1328,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1329,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1331,57,IC,IC.OPE; IC.SDE,IC,,,True
+pilot_inclusive,1336,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1338,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1339,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1341,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1342,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1343,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1344,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1345,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1346,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1347,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1348,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1350,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1351,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1353,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1357,57,PE,PE.TBE,PE,,,True
+pilot_inclusive,1358,57,PE,PE.TBE,PE,,,True
+pilot_inclusive,1359,57,PE,PE.TBE,PE,,,True
+pilot_inclusive,1360,57,PE,PE.CAP; PE.TBE,PE,,,True
+pilot_inclusive,1362,57,PE,PE.CAP; PE.TBE,PE,,,True
+pilot_inclusive,1363,57,PE,PE.TBE,PE,,,True
+pilot_inclusive,1364,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1365,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1366,57,IC,IC.OPE,IC,,,True
+pilot_inclusive,1372,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1373,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1374,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1375,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1377,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1379,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1381,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1388,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1394,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1403,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1405,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1406,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1409,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1412,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1415,57,IC,IC.OPE,IC,,,True
+pilot_inclusive,1417,57,FS,FS.COR,FS,,,True
+pilot_inclusive,1418,57,FS,FS.APP,FS,,,True
+pilot_inclusive,1434,57,FS,FS.COM,FS,,,True
+pilot_inclusive,1435,57,IC,IC.SDE; IC.UEP,IC,,,True
+pilot_inclusive,1330,57,IC,IC.OPE,IC,,,True
+pilot_inclusive,1433,57,C,C.IOP,C,,,True
+pilot_inclusive,1354,57,FL,FL.ADA,FL,,,True
+pilot_inclusive,1438,58,FS; RE,FS.APP; RE.FTO,FS; RE,,,True
+pilot_inclusive,1439,58,PE,PE.RUT,PE,,,True
+pilot_inclusive,1440,58,PE,PE.RUT; PE.TBE,PE,,,True
+pilot_inclusive,1441,58,PE; RE,PE.CAP; PE.TBE; RE.REC,PE; RE,,,True
+pilot_inclusive,1442,58,PE,PE.RUT; PE.TBE,PE,,,True
+pilot_inclusive,1443,58,PE,PE.CAP; PE.RUT; PE.TBE,PE,,,True
+pilot_inclusive,1444,58,FL; PE,FL.SCA; PE.CAP; PE.TBE,FL; PE,,,True
+pilot_inclusive,1445,58,FL; PE,FL.SCA; PE.CAP; PE.TBE,FL; PE,,,True
+pilot_inclusive,1446,58,PE,PE.RUT,PE,,,True
+pilot_inclusive,1447,58,RE,RE.AVA; RE.FTO,RE,,,True
+pilot_inclusive,1448,58,MN,MN.ANA,MN,,,True
+pilot_inclusive,1452,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1453,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1454,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1459,58,FS,FS.COR,FS,,,True
+pilot_inclusive,1460,58,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1461,58,FL,FL.ADA; FL.REP; FL.SCA,FL,,,True
+pilot_inclusive,1462,58,RE,RE.FTO,RE,,,True
+pilot_inclusive,1464,58,SE,SE.CON,SE,,,True
+pilot_inclusive,1468,58,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,1470,58,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,1471,58,SE,SE.AUT,SE,,,True
+pilot_inclusive,1472,58,FL; PE,FL.SCA; PE.CAP,FL; PE,,,True
+pilot_inclusive,1473,58,RE,RE.FTO,RE,,,True
+pilot_inclusive,1474,58,RE,RE.FAU,RE,,,True
+pilot_inclusive,1475,58,MN,MN.ANA,MN,,,True
+pilot_inclusive,1476,58,MN,MN.ANA,MN,,,True
+pilot_inclusive,1477,58,MN,MN.ANA; MN.TST,MN,,,True
+pilot_inclusive,1478,58,MN,MN.ANA,MN,,,True
+pilot_inclusive,1480,58,MN,MN.ANA; MN.MDF,MN,,,True
+pilot_inclusive,1481,58,RE,RE.AVA,RE,,,True
+pilot_inclusive,1482,58,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1483,58,RE,RE.AVA; RE.FTO,RE,,,True
+pilot_inclusive,1484,58,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1485,58,C,C.CEX,C,,,True
+pilot_inclusive,1486,58,PE,PE.RUT,PE,,,True
+pilot_inclusive,1487,58,RE,RE.FTO,RE,,,True
+pilot_inclusive,1489,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1490,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1491,58,FS,FS.COR,FS,,,True
+pilot_inclusive,1492,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1493,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1494,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1495,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1496,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1497,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1498,58,FS,FS.COR,FS,,,True
+pilot_inclusive,1500,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1501,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1502,58,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,1504,58,PE,PE.CAP,PE,,,True
+pilot_inclusive,1505,58,PE,PE.CAP,PE,,,True
+pilot_inclusive,1507,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1508,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1511,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1512,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1513,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1514,58,FS,FS.COR,FS,,,True
+pilot_inclusive,1516,58,C,C.IOP,C,,,True
+pilot_inclusive,1524,58,FS,FS.COR,FS,,,True
+pilot_inclusive,1528,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1532,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1533,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1534,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1535,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1536,58,FS,FS.APP,FS,,,True
+pilot_inclusive,1538,59,RE,RE.AVA,RE,,,True
+pilot_inclusive,1543,59,SE,SE.CON,SE,,,True
+pilot_inclusive,1545,59,FS,FS.APP,FS,,,True
+pilot_inclusive,1546,59,FL,FL.INS,FL,,,True
+pilot_inclusive,1547,59,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1548,59,PE,PE.RUT,PE,,,True
+pilot_inclusive,1549,59,MN,MN.ANA,MN,,,True
+pilot_inclusive,1550,59,PE,PE.TBE,PE,,,True
+pilot_inclusive,1551,59,PE,PE.TBE,PE,,,True
+pilot_inclusive,1552,59,FS,FS.APP,FS,,,True
+pilot_inclusive,1553,59,FS,FS.APP,FS,,,True
+pilot_inclusive,1554,59,FS,FS.COR,FS,,,True
+pilot_inclusive,1555,59,MN; SE,MN.TST; SE.CON,MN; SE,,,True
+pilot_inclusive,1556,59,IC,IC.OPE,IC,,,True
+pilot_inclusive,1557,59,MN,MN.ANA; MN.MDF,MN,,,True
+pilot_inclusive,1559,59,FS,FS.COR,FS,,,True
+pilot_inclusive,1560,59,MN,MN.ANA; MN.TST,MN,,,True
+pilot_inclusive,1561,59,RE,RE.FTO,RE,,,True
+pilot_inclusive,1563,59,RE,RE.FTO,RE,,,True
+pilot_inclusive,1565,59,FS; RE,FS.APP; RE.FTO,FS; RE,,,True
+pilot_inclusive,1566,59,RE,RE.FTO,RE,,,True
+pilot_inclusive,1567,59,RE,RE.FTO,RE,,,True
+pilot_inclusive,1568,59,PE,PE.TBE,PE,,,True
+pilot_inclusive,1569,59,MN,MN.ANA,MN,,,True
+pilot_inclusive,1570,59,MN,MN.ANA,MN,,,True
+pilot_inclusive,1571,59,FL,FL.ADA; FL.REP; FL.SCA,FL,,,True
+pilot_inclusive,1572,59,C,C.CEX,C,,,True
+pilot_inclusive,1574,59,SE,SE.AUT,SE,,,True
+pilot_inclusive,1575,59,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,1576,59,RE,RE.FTO,RE,,,True
+pilot_inclusive,1577,59,SE,SE.CON,SE,,,True
+pilot_inclusive,1578,59,SE,SE.CON,SE,,,True
+pilot_inclusive,1580,59,RE,RE.FTO,RE,,,True
+pilot_inclusive,1583,59,SE,SE.CON,SE,,,True
+pilot_inclusive,1585,59,SE,SE.INT,SE,,,True
+pilot_inclusive,1544,59,RE,RE.FTO,RE,,,True
+pilot_inclusive,1584,59,C,C.IOP,C,,,True
+pilot_inclusive,1592,60,C,C.IOP,C,,,True
+pilot_inclusive,1593,60,PE,PE.CAP,PE,,,True
+pilot_inclusive,1594,60,PE; RE,PE.TBE; RE.AVA,PE; RE,,,True
+pilot_inclusive,1595,60,FL,FL.ADA,FL,,,True
+pilot_inclusive,1596,60,FL; MN,FL.SCA; MN.MDF,FL; MN,,,True
+pilot_inclusive,1597,60,FL,FL.ADA,FL,,,True
+pilot_inclusive,1602,60,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,1603,60,RE,RE.FAU,RE,,,True
+pilot_inclusive,1604,60,RE,RE.FAU,RE,,,True
+pilot_inclusive,1605,60,IC,IC.OPE,IC,,,True
+pilot_inclusive,1606,60,FS,FS.APP,FS,,,True
+pilot_inclusive,1608,60,IC,IC.LEA,IC,,,True
+pilot_inclusive,1610,60,IC,IC.SDE,IC,,,True
+pilot_inclusive,1612,60,FS,FS.APP,FS,,,True
+pilot_inclusive,1613,60,FS,FS.APP,FS,,,True
+pilot_inclusive,1614,60,FS,FS.APP,FS,,,True
+pilot_inclusive,1615,60,FS,FS.APP,FS,,,True
+pilot_inclusive,1617,60,FS,FS.APP,FS,,,True
+pilot_inclusive,1619,60,IC,IC.OPE,IC,,,True
+pilot_inclusive,1620,60,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,1598,60,C,C.IOP,C,,,True
+pilot_inclusive,1627,61,FS,FS.COM,FS,,,True
+pilot_inclusive,1630,61,FS,FS.COR,FS,,,True
+pilot_inclusive,1637,61,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,1639,61,SE,SE.INT,SE,,,True
+pilot_inclusive,1640,61,FL,FL.ADA,FL,,,True
+pilot_inclusive,1642,61,PE,PE.TBE,PE,,,True
+pilot_inclusive,1643,61,SE,SE.AUT,SE,,,True
+pilot_inclusive,1646,61,SE,SE.CON,SE,,,True
+pilot_inclusive,1647,61,FS,FS.APP,FS,,,True
+pilot_inclusive,1651,61,FS,FS.APP,FS,,,True
+pilot_inclusive,1653,61,FS,FS.COR,FS,,,True
+pilot_inclusive,1670,61,FS,FS.APP,FS,,,True
+pilot_inclusive,1675,61,FS,FS.APP,FS,,,True
+pilot_inclusive,1680,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1681,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1682,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1683,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1684,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1685,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1693,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1694,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1695,62,C; MN,C.IOP; MN.MDF,C; MN,,,True
+pilot_inclusive,1705,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1706,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1708,62,RE; SE,RE.REC; SE.CON; SE.INT,RE; SE,,,True
+pilot_inclusive,1717,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1719,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1721,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1723,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1726,62,C,C.IOP,C,,,True
+pilot_inclusive,1728,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1729,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1730,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1731,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1733,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1736,62,C,C.IOP,C,,,True
+pilot_inclusive,1739,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1747,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1758,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1760,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1761,62,FL,FL.ADA,FL,,,True
+pilot_inclusive,1762,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1765,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1768,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1769,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1771,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1773,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1775,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1778,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1782,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1783,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1786,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1795,62,FS,FS.APP,FS,,,True
+pilot_inclusive,1759,62,C,C.CEX,C,,,True
+pilot_inclusive,1718,62,C,C.IOP,C,,,True
+pilot_inclusive,1798,63,FS,FS.COR,FS,,,True
+pilot_inclusive,1799,63,SE,SE.CON,SE,,,True
+pilot_inclusive,1800,63,SE,SE.ACC,SE,,,True
+pilot_inclusive,1801,63,PE,PE.CAP,PE,,,True
+pilot_inclusive,1803,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1805,63,SE,SE.AUT,SE,,,True
+pilot_inclusive,1807,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1808,63,SE,SE.INT,SE,,,True
+pilot_inclusive,1818,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1828,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1833,63,FS,FS.COR,FS,,,True
+pilot_inclusive,1834,63,C,C.CEX,C,,,True
+pilot_inclusive,1844,63,PE,PE.RUT,PE,,,True
+pilot_inclusive,1846,63,PE,PE.RUT,PE,,,True
+pilot_inclusive,1848,63,PE,PE.TBE,PE,,,True
+pilot_inclusive,1849,63,RE,RE.AVA,RE,,,True
+pilot_inclusive,1858,63,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+pilot_inclusive,1859,63,SE,SE.INT,SE,,,True
+pilot_inclusive,1860,63,SE,SE.CON,SE,,,True
+pilot_inclusive,1863,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1871,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1872,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1875,63,IC,IC.ARE; IC.INC,IC,,,True
+pilot_inclusive,1876,63,C,C.IOP,C,,,True
+pilot_inclusive,1879,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1884,63,IC,IC.OPE; IC.SDE; IC.UEN,IC,,,True
+pilot_inclusive,1886,63,IC,IC.LEA,IC,,,True
+pilot_inclusive,1890,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1891,63,FS,FS.COR,FS,,,True
+pilot_inclusive,1893,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1895,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1904,63,SE,SE.CON,SE,,,True
+pilot_inclusive,1909,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1911,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1912,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1914,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1918,63,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,1919,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1920,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1921,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1926,63,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,1927,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1928,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1934,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1917,63,SE,SE.CON,SE,,,True
+pilot_inclusive,1945,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1946,63,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,1955,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1956,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1957,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1958,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1960,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1962,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1964,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1965,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1966,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1967,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1969,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1937,63,SE,SE.CON,SE,,,True
+pilot_inclusive,1971,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1972,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1973,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1974,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1975,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1976,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1977,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1978,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1979,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1980,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1982,63,FS,FS.APP,FS,,,True
+pilot_inclusive,1970,63,SE,SE.CON,SE,,,True
+pilot_inclusive,1821,63,SE,SE.INT,SE,,,True
+pilot_inclusive,1822,63,PE,PE.CAP,PE,,,True
+pilot_inclusive,1985,64,RE,RE.FAU,RE,,,True
+pilot_inclusive,1986,64,PE,PE.TBE,PE,,,True
+pilot_inclusive,1997,64,FS,FS.APP,FS,,,True
+pilot_inclusive,1999,64,FS,FS.APP,FS,,,True
+pilot_inclusive,2000,64,IC,IC.OPE,IC,,,True
+pilot_inclusive,2003,64,IC,IC.OPE,IC,,,True
+pilot_inclusive,2006,64,FS,FS.APP,FS,,,True
+pilot_inclusive,2007,64,FL,FL.ADA,FL,,,True
+pilot_inclusive,2022,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2009,65,FS,FS.COM,FS,,,True
+pilot_inclusive,2010,65,IC,IC.OPE,IC,,,True
+pilot_inclusive,2012,65,PE,PE.RUT,PE,,,True
+pilot_inclusive,2013,65,SE,SE.INT; SE.RES,SE,,,True
+pilot_inclusive,2020,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2018,65,IC,IC.OPE,IC,,,True
+pilot_inclusive,2026,65,RE,RE.FAU,RE,,,True
+pilot_inclusive,2027,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2029,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2030,65,FS,FS.COM,FS,,,True
+pilot_inclusive,2033,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2034,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2035,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2036,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2037,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2038,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2039,65,FS,FS.APP,FS,,,True
+pilot_inclusive,2058,66,IC,IC.SDE,IC,,,True
+pilot_inclusive,2059,66,FS,FS.APP,FS,,,True
+pilot_inclusive,2060,66,IC,IC.SDE,IC,,,True
+pilot_inclusive,2067,66,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,,,True
+pilot_inclusive,2071,66,IC,IC.SDE,IC,,,True
+pilot_inclusive,2072,66,RE,RE.REC,RE,,,True
+pilot_inclusive,2075,66,PE,PE.CAP,PE,,,True
+pilot_inclusive,2086,66,FL,FL.ADA,FL,,,True
+pilot_inclusive,2091,66,FS,FS.APP,FS,,,True
+pilot_inclusive,2092,66,FS,FS.APP,FS,,,True
+pilot_inclusive,2095,66,RE,RE.AVA,RE,,,True
+pilot_inclusive,2096,66,SE,SE.CON,SE,,,True
+pilot_inclusive,2099,66,RE,RE.FTO; RE.REC,RE,,,True
+pilot_inclusive,2100,66,PE,PE.TBE,PE,,,True
+pilot_inclusive,2101,66,PE,PE.TBE,PE,,,True
+pilot_inclusive,2102,66,FL,FL.ADA,FL,,,True
+pilot_inclusive,2103,66,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,2104,67,SE,SE.INT,SE,,,True
+pilot_inclusive,2105,67,PE,PE.RUT; PE.TBE,PE,,,True
+pilot_inclusive,2106,67,PE,PE.RUT,PE,,,True
+pilot_inclusive,2107,67,SE,SE.INT,SE,,,True
+pilot_inclusive,2109,67,SE,SE.CON,SE,,,True
+pilot_inclusive,2110,67,SE,SE.CON,SE,,,True
+pilot_inclusive,2111,67,SE,SE.CON,SE,,,True
+pilot_inclusive,2112,67,SE,SE.CON,SE,,,True
+pilot_inclusive,2114,67,SE,SE.CON,SE,,,True
+pilot_inclusive,2116,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2118,67,RE,RE.AVA,RE,,,True
+pilot_inclusive,2119,67,RE,RE.FTO,RE,,,True
+pilot_inclusive,2120,67,IC,IC.INC,IC,,,True
+pilot_inclusive,2121,67,IC,IC.INC,IC,,,True
+pilot_inclusive,2122,67,IC,IC.OPE,IC,,,True
+pilot_inclusive,2128,67,SE,SE.CON,SE,,,True
+pilot_inclusive,2130,67,SE,SE.INT,SE,,,True
+pilot_inclusive,2131,67,FL,FL.ADA,FL,,,True
+pilot_inclusive,2135,67,C,C.IOP,C,,,True
+pilot_inclusive,2138,67,C,C.IOP,C,,,True
+pilot_inclusive,2139,67,C,C.IOP,C,,,True
+pilot_inclusive,2140,67,C,C.IOP,C,,,True
+pilot_inclusive,2142,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2143,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2152,67,IC,IC.SDE,IC,,,True
+pilot_inclusive,2155,67,PE,PE.TBE,PE,,,True
+pilot_inclusive,2159,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2160,67,RE,RE.AVA,RE,,,True
+pilot_inclusive,2162,67,IC,IC.SDE,IC,,,True
+pilot_inclusive,2164,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2167,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2171,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2177,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2182,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2183,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2185,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2197,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2201,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2202,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2203,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2204,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2208,67,FS,FS.APP,FS,,,True
+pilot_inclusive,2136,67,C,C.IOP,C,,,True
+pilot_inclusive,2141,67,C,C.IOP,C,,,True
+pilot_inclusive,2115,67,RE,RE.AVA,RE,,,True
+pilot_inclusive,2129,67,RE,RE.AVA,RE,,,True
+pilot_inclusive,2217,68,SF,SF.FSA,SF,,,True
+pilot_inclusive,2220,68,SF,SF.FSA,SF,,,True
+pilot_inclusive,2221,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2222,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2223,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2225,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2226,68,SF,SF.FSA,SF,,,True
+pilot_inclusive,2228,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2233,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2235,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2236,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2237,68,SF,SF.FSA,SF,,,True
+pilot_inclusive,2239,68,SF,SF.OPC,SF,,,True
+pilot_inclusive,2242,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2245,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2246,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2250,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2256,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2259,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2260,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2263,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2268,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2269,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2270,68,C,C.CEX,C,,,True
+pilot_inclusive,2271,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2272,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2273,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2274,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2276,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2277,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2278,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2279,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2280,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2283,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2284,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2285,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2286,68,SF,SF.FSA,SF,,,True
+pilot_inclusive,2287,68,RE,RE.FAU,RE,,,True
+pilot_inclusive,2289,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2292,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2295,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2297,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2298,68,C,C.IOP,C,,,True
+pilot_inclusive,2302,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2305,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2306,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2308,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2309,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2312,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2313,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2314,68,SF,SF.OPC; SF.RID,SF,,,True
+pilot_inclusive,2316,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2317,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2322,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2323,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2324,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2327,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2329,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2331,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2332,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2333,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2334,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2336,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2338,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2339,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2341,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2344,68,SE,SE.CON,SE,,,True
+pilot_inclusive,2345,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2347,68,SF,SF.OPC,SF,,,True
+pilot_inclusive,2348,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2349,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2350,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2351,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2353,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2354,68,PE,PE.TBE,PE,,,True
+pilot_inclusive,2356,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2357,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2359,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2360,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2361,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2362,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2363,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2367,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2368,68,SF,SF.FSA,SF,,,True
+pilot_inclusive,2369,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2370,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2371,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2372,68,SF,SF.OPC,SF,,,True
+pilot_inclusive,2373,68,SF,SF.RID,SF,,,True
+pilot_inclusive,2375,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2376,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2377,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2378,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2379,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2380,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2381,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2382,68,SF,SF.HAW,SF,,,True
+pilot_inclusive,2383,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2384,68,PE; SF,PE.TBE; SF.HAW,PE; SF,,,True
+pilot_inclusive,2385,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2386,68,FS; SF,FS.COR; SF.FSA; SF.OPC,FS; SF,,,True
+pilot_inclusive,2387,68,SF,SF.OPC,SF,,,True
+pilot_inclusive,2388,68,SF,SF.OPC,SF,,,True
+pilot_inclusive,2389,68,IC,IC.ARE,IC,,,True
+pilot_inclusive,2390,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2391,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2392,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2394,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2395,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2397,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2398,68,IC,IC.ARE,IC,,,True
+pilot_inclusive,2399,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2400,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2401,68,SF,SF.OPC,SF,,,True
+pilot_inclusive,2402,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2406,68,FS,FS.APP,FS,,,True
+pilot_inclusive,2410,68,FS,FS.COR,FS,,,True
+pilot_inclusive,2416,69,PE,PE.TBE,PE,,,True
+pilot_inclusive,2420,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2421,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2422,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2423,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2426,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2427,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2428,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2429,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2431,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2432,70,FS,FS.COR,FS,,,True
+pilot_inclusive,2433,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2435,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2453,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2424,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2425,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2430,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2434,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2436,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2438,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2439,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2441,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2442,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2443,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2444,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2445,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2446,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2447,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2448,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2449,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2450,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2451,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2456,70,IC,IC.ARE,IC,,,True
+pilot_inclusive,2458,70,SE,SE.AUT,SE,,,True
+pilot_inclusive,2459,70,SE,SE.AUT,SE,,,True
+pilot_inclusive,2460,70,SE,SE.AUT,SE,,,True
+pilot_inclusive,2461,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2470,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2471,70,SE,SE.CON,SE,,,True
+pilot_inclusive,2476,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2478,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2480,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2481,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2492,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2494,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2495,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2496,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2499,70,C,C.IOP,C,,,True
+pilot_inclusive,2500,70,C,C.IOP,C,,,True
+pilot_inclusive,2501,70,C,C.IOP,C,,,True
+pilot_inclusive,2502,70,C,C.IOP,C,,,True
+pilot_inclusive,2503,70,C,C.IOP,C,,,True
+pilot_inclusive,2504,70,C,C.IOP,C,,,True
+pilot_inclusive,2505,70,C,C.IOP,C,,,True
+pilot_inclusive,2506,70,C,C.IOP,C,,,True
+pilot_inclusive,2507,70,C,C.IOP,C,,,True
+pilot_inclusive,2508,70,C,C.IOP,C,,,True
+pilot_inclusive,2509,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2511,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2512,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2513,70,C,C.IOP,C,,,True
+pilot_inclusive,2514,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2515,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2517,70,C,C.IOP,C,,,True
+pilot_inclusive,2518,70,C,C.IOP,C,,,True
+pilot_inclusive,2519,70,C,C.IOP,C,,,True
+pilot_inclusive,2520,70,C,C.IOP,C,,,True
+pilot_inclusive,2521,70,C,C.IOP,C,,,True
+pilot_inclusive,2522,70,C,C.IOP,C,,,True
+pilot_inclusive,2523,70,C,C.IOP,C,,,True
+pilot_inclusive,2524,70,C,C.IOP,C,,,True
+pilot_inclusive,2525,70,C,C.IOP,C,,,True
+pilot_inclusive,2526,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2527,70,C,C.IOP,C,,,True
+pilot_inclusive,2528,70,C,C.IOP,C,,,True
+pilot_inclusive,2529,70,C,C.IOP,C,,,True
+pilot_inclusive,2530,70,C,C.IOP,C,,,True
+pilot_inclusive,2531,70,C,C.IOP,C,,,True
+pilot_inclusive,2532,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2533,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2534,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2535,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2536,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2537,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2538,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2539,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2540,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2541,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2542,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2543,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2544,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2545,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2546,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2547,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2548,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2549,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2550,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2551,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2552,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2553,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2554,70,FS,FS.COM,FS,,,True
+pilot_inclusive,2555,70,FS,FS.COM,FS,,,True
+pilot_inclusive,2556,70,FS,FS.COM,FS,,,True
+pilot_inclusive,2557,70,SE,SE.CON,SE,,,True
+pilot_inclusive,2558,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2559,70,FS,FS.COM,FS,,,True
+pilot_inclusive,2560,70,FS,FS.COM,FS,,,True
+pilot_inclusive,2561,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2562,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2563,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2564,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2565,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2566,70,FS,FS.APP,FS,,,True
+pilot_inclusive,2567,70,FS,FS.COR,FS,,,True
+pilot_inclusive,2608,71,RE,RE.AVA,RE,,,True
+pilot_inclusive,2569,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2570,71,FS,FS.COR,FS,,,True
+pilot_inclusive,2571,71,RE,RE.AVA; RE.FTO,RE,,,True
+pilot_inclusive,2572,71,FL,FL.SCA,FL,,,True
+pilot_inclusive,2579,71,C,C.IOP,C,,,True
+pilot_inclusive,2580,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2581,71,RE,RE.FAU,RE,,,True
+pilot_inclusive,2582,71,RE,RE.FAU,RE,,,True
+pilot_inclusive,2583,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2584,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2585,71,C,C.IOP,C,,,True
+pilot_inclusive,2586,71,C; PE,C.IOP; PE.TBE,C; PE,,,True
+pilot_inclusive,2591,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2592,71,PE,PE.CAP,PE,,,True
+pilot_inclusive,2593,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2594,71,PE,PE.TBE,PE,,,True
+pilot_inclusive,2595,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2596,71,C,C.IOP,C,,,True
+pilot_inclusive,2597,71,SE,SE.CON,SE,,,True
+pilot_inclusive,2598,71,RE,RE.REC,RE,,,True
+pilot_inclusive,2599,71,RE,RE.REC,RE,,,True
+pilot_inclusive,2600,71,SE,SE.INT,SE,,,True
+pilot_inclusive,2601,71,SE,SE.INT,SE,,,True
+pilot_inclusive,2602,71,SE,SE.INT,SE,,,True
+pilot_inclusive,2603,71,RE,RE.REC,RE,,,True
+pilot_inclusive,2604,71,RE,RE.REC,RE,,,True
+pilot_inclusive,2605,71,RE,RE.REC,RE,,,True
+pilot_inclusive,2607,71,PE,PE.TBE,PE,,,True
+pilot_inclusive,2609,71,PE,PE.TBE,PE,,,True
+pilot_inclusive,2610,71,RE,RE.AVA,RE,,,True
+pilot_inclusive,2611,71,RE,RE.AVA,RE,,,True
+pilot_inclusive,2612,71,RE,RE.AVA,RE,,,True
+pilot_inclusive,2613,71,RE,RE.AVA,RE,,,True
+pilot_inclusive,2614,71,RE,RE.AVA,RE,,,True
+pilot_inclusive,2616,71,PE,PE.CAP,PE,,,True
+pilot_inclusive,2617,71,PE,PE.CAP,PE,,,True
+pilot_inclusive,2618,71,PE,PE.CAP,PE,,,True
+pilot_inclusive,2620,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2621,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2622,71,PE,PE.TBE,PE,,,True
+pilot_inclusive,2623,71,C,C.IOP,C,,,True
+pilot_inclusive,2624,71,MN,MN.REU,MN,,,True
+pilot_inclusive,2626,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2627,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2628,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2629,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2630,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2631,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2632,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2633,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2634,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2635,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2636,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2637,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2638,71,C,C.IOP,C,,,True
+pilot_inclusive,2640,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2642,71,PE,PE.CAP,PE,,,True
+pilot_inclusive,2643,71,MN,MN.TST,MN,,,True
+pilot_inclusive,2644,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2646,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2647,71,SE,SE.CON,SE,,,True
+pilot_inclusive,2648,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2649,71,RE,RE.FTO,RE,,,True
+pilot_inclusive,2650,71,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,2651,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2652,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2653,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2654,71,PE,PE.TBE,PE,,,True
+pilot_inclusive,2655,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2656,71,C,C.IOP,C,,,True
+pilot_inclusive,2657,71,C,C.IOP,C,,,True
+pilot_inclusive,2663,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2665,71,SE,SE.INT,SE,,,True
+pilot_inclusive,2666,71,RE,RE.FTO,RE,,,True
+pilot_inclusive,2668,71,FS,FS.APP,FS,,,True
+pilot_inclusive,2670,71,RE,RE.REC,RE,,,True
+pilot_inclusive,2679,71,SE,SE.CON,SE,,,True
+pilot_inclusive,2690,72,FS; SE,FS.COR; SE.CON,FS; SE,,,True
+pilot_inclusive,2702,72,IC; MN,IC.OPE; MN.ANA,IC; MN,,,True
+pilot_inclusive,2681,72,IC,IC.OPE,IC,,,True
+pilot_inclusive,2685,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2687,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2688,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2691,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2692,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2695,72,IC,IC.OPE,IC,,,True
+pilot_inclusive,2696,72,RE,RE.REC,RE,,,True
+pilot_inclusive,2697,72,RE,RE.REC,RE,,,True
+pilot_inclusive,2698,72,RE,RE.AVA,RE,,,True
+pilot_inclusive,2700,72,IC,IC.SDE,IC,,,True
+pilot_inclusive,2704,72,MN,MN.MDF,MN,,,True
+pilot_inclusive,2706,72,IC,IC.OPE,IC,,,True
+pilot_inclusive,2707,72,PE,PE.CAP,PE,,,True
+pilot_inclusive,2709,72,RE,RE.REC,RE,,,True
+pilot_inclusive,2713,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2717,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2718,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2721,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2727,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2730,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2739,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2741,72,FS,FS.APP,FS,,,True
+pilot_inclusive,2742,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2749,73,RE,RE.AVA,RE,,,True
+pilot_inclusive,2752,73,RE,RE.FAU,RE,,,True
+pilot_inclusive,2754,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2757,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2758,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2760,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2761,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2762,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2763,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2772,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2773,73,PE,PE.TBE,PE,,,True
+pilot_inclusive,2774,73,PE,PE.TBE,PE,,,True
+pilot_inclusive,2777,73,IC,IC.UAS,IC,,,True
+pilot_inclusive,2778,73,FL,FL.ADA,FL,,,True
+pilot_inclusive,2781,73,IC,IC.UAS,IC,,,True
+pilot_inclusive,2783,73,RE,RE.AVA,RE,,,True
+pilot_inclusive,2787,73,IC,IC.LEA; IC.OPE,IC,,,True
+pilot_inclusive,2794,73,PE,PE.TBE,PE,,,True
+pilot_inclusive,2803,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2805,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2806,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2809,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2810,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2811,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2812,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2813,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2815,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2816,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2817,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2818,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2819,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2820,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2822,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2823,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2824,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2825,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2826,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2829,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2830,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2831,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2833,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2834,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2835,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2836,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2837,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2838,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2839,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2840,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2841,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2843,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2844,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2845,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2847,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2848,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2849,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2850,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2852,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2854,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2856,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2857,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2858,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2859,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2860,73,FS,FS.APP,FS,,,True
+pilot_inclusive,2867,74,PE,PE.TBE,PE,,,True
+pilot_inclusive,2870,74,RE,RE.REC,RE,,,True
+pilot_inclusive,2879,75,SE,SE.RES,SE,,,True
+pilot_inclusive,2896,75,SE,SE.RES,SE,,,True
+pilot_inclusive,2903,76,IC,IC.OPE,IC,,,True
+pilot_inclusive,2950,76,FS; PE,FS.COR; PE.CAP,FS; PE,,,True
+pilot_inclusive,2909,76,IC,IC.OPE; IC.SDE,IC,,,True
+pilot_inclusive,2910,76,SE,SE.INT,SE,,,True
+pilot_inclusive,2911,76,SE,SE.AUT,SE,,,True
+pilot_inclusive,2912,76,RE,RE.REC,RE,,,True
+pilot_inclusive,2916,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2917,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2918,76,IC,IC.OPE,IC,,,True
+pilot_inclusive,2919,76,SE,SE.ACC,SE,,,True
+pilot_inclusive,2923,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2926,76,SE,SE.ACC,SE,,,True
+pilot_inclusive,2927,76,PE,PE.RUT,PE,,,True
+pilot_inclusive,2928,76,RE,RE.AVA,RE,,,True
+pilot_inclusive,2929,76,SE,SE.INT; SE.RES,SE,,,True
+pilot_inclusive,2930,76,PE,PE.TBE,PE,,,True
+pilot_inclusive,2931,76,C,C.IOP,C,,,True
+pilot_inclusive,2932,76,FL,FL.INS,FL,,,True
+pilot_inclusive,2933,76,FL,FL.ADA,FL,,,True
+pilot_inclusive,2935,76,C,C.IOP,C,,,True
+pilot_inclusive,2941,76,SE,SE.ACC,SE,,,True
+pilot_inclusive,2942,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2943,76,MN,MN.MDF,MN,,,True
+pilot_inclusive,2944,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2945,76,FS,FS.APP,FS,,,True
+pilot_inclusive,2948,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2949,76,FS,FS.APP,FS,,,True
+pilot_inclusive,2954,76,SE,SE.INT; SE.RES,SE,,,True
+pilot_inclusive,2963,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2964,76,RE; SE,RE.AVA; SE.AUT,RE; SE,,,True
+pilot_inclusive,2965,76,SE,SE.CON,SE,,,True
+pilot_inclusive,2967,76,FL,FL.ADA,FL,,,True
+pilot_inclusive,2983,77,SE,SE.CON,SE,,,True
+pilot_inclusive,2984,77,SE,SE.CON,SE,,,True
+pilot_inclusive,2985,77,SE,SE.RES,SE,,,True
+pilot_inclusive,2986,77,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,2987,77,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,2991,77,RE,RE.REC,RE,,,True
+pilot_inclusive,2992,77,SE,SE.INT,SE,,,True
+pilot_inclusive,2993,77,RE,RE.REC,RE,,,True
+pilot_inclusive,2994,77,RE,RE.REC,RE,,,True
+pilot_inclusive,2995,77,RE,RE.REC,RE,,,True
+pilot_inclusive,2996,77,RE,RE.REC,RE,,,True
+pilot_inclusive,2997,77,RE,RE.REC,RE,,,True
+pilot_inclusive,2998,77,RE,RE.REC,RE,,,True
+pilot_inclusive,3014,77,RE,RE.FTO,RE,,,True
+pilot_inclusive,3015,77,RE,RE.AVA,RE,,,True
+pilot_inclusive,3016,77,RE,RE.AVA,RE,,,True
+pilot_inclusive,3017,77,FS,FS.APP,FS,,,True
+pilot_inclusive,3026,77,SE,SE.CON,SE,,,True
+pilot_inclusive,3027,77,FS,FS.APP,FS,,,True
+pilot_inclusive,3044,77,FS,FS.APP,FS,,,True
+pilot_inclusive,3049,77,FS,FS.COM,FS,,,True
+pilot_inclusive,3053,77,FS,FS.APP,FS,,,True
+pilot_inclusive,3057,77,FS,FS.APP,FS,,,True
+pilot_inclusive,3076,78,FS,FS.APP,FS,,,True
+pilot_inclusive,3077,78,FS,FS.APP,FS,,,True
+pilot_inclusive,3079,78,FL,FL.ADA,FL,,,True
+pilot_inclusive,3080,78,PE,PE.RUT,PE,,,True
+pilot_inclusive,3081,78,FL,FL.ADA,FL,,,True
+pilot_inclusive,3090,78,FS,FS.COR,FS,,,True
+pilot_inclusive,3105,79,SE,SE.ACC,SE,,,True
+pilot_inclusive,3100,79,IC,IC.OPE; IC.UEN; IC.UEP,IC,,,True
+pilot_inclusive,3101,79,RE,RE.AVA,RE,,,True
+pilot_inclusive,3102,79,RE,RE.AVA,RE,,,True
+pilot_inclusive,3103,79,RE,RE.AVA,RE,,,True
+pilot_inclusive,3106,79,PE,PE.TBE,PE,,,True
+pilot_inclusive,3107,79,FS,FS.APP,FS,,,True
+pilot_inclusive,3109,79,SE,SE.CON,SE,,,True
+pilot_inclusive,3110,79,FS,FS.APP,FS,,,True
+pilot_inclusive,3111,79,RE,RE.AVA,RE,,,True
+pilot_inclusive,3113,79,FS,FS.APP,FS,,,True
+pilot_inclusive,3119,79,FS,FS.APP,FS,,,True
+pilot_inclusive,3123,79,FS,FS.APP,FS,,,True
+pilot_inclusive,3124,79,FS,FS.COM,FS,,,True
+pilot_inclusive,3175,80,IC,IC.OPE,IC,,,True
+pilot_inclusive,3125,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3126,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3127,80,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,3128,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3130,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3131,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3132,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3133,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3134,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3135,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3136,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3137,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3138,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3139,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3140,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3141,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3142,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3143,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3144,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3146,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3147,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3149,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3150,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3153,80,PE; RE,PE.CAP; RE.AVA,PE; RE,,,True
+pilot_inclusive,3156,80,FL,FL.ADA,FL,,,True
+pilot_inclusive,3157,80,IC,IC.INC; IC.UAS,IC,,,True
+pilot_inclusive,3161,80,SE,SE.CON,SE,,,True
+pilot_inclusive,3165,80,IC,IC.SDE,IC,,,True
+pilot_inclusive,3166,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3170,80,C,C.IOP,C,,,True
+pilot_inclusive,3171,80,C,C.IOP,C,,,True
+pilot_inclusive,3172,80,SE,SE.AUT,SE,,,True
+pilot_inclusive,3173,80,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,3174,80,SE,SE.CON,SE,,,True
+pilot_inclusive,3176,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3178,80,FS,FS.APP,FS,,,True
+pilot_inclusive,3177,80,SE,SE.CON,SE,,,True
+pilot_inclusive,3179,81,IC; RE,IC.UEP; RE.FTO,IC; RE,,,True
+pilot_inclusive,3180,81,SE,SE.AUT; SE.CON; SE.INT,SE,,,True
+pilot_inclusive,3183,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3184,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3192,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3210,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3221,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3223,82,FS,FS.COR,FS,,,True
+pilot_inclusive,3225,82,SE,SE.NRE,SE,,,True
+pilot_inclusive,3226,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3234,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3239,82,IC,IC.ARE; IC.INC,IC,,,True
+pilot_inclusive,3243,82,MN,MN.TST,MN,,,True
+pilot_inclusive,3252,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3254,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3256,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3258,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3264,82,SE,SE.CON,SE,,,True
+pilot_inclusive,3265,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3268,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3275,82,C,C.IOP,C,,,True
+pilot_inclusive,3276,82,SE,SE.ACC,SE,,,True
+pilot_inclusive,3284,82,RE,RE.FTO,RE,,,True
+pilot_inclusive,3309,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3312,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3313,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3327,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3328,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3330,82,C,C.IOP,C,,,True
+pilot_inclusive,3331,82,FS,FS.COR,FS,,,True
+pilot_inclusive,3332,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3335,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3343,82,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,3346,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3349,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3351,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3352,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3354,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3355,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3356,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3357,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3359,82,FS,FS.COR,FS,,,True
+pilot_inclusive,3363,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3390,82,SE,SE.AUT,SE,,,True
+pilot_inclusive,3397,82,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,3401,82,FS,FS.COR,FS,,,True
+pilot_inclusive,3402,82,FS,FS.COR,FS,,,True
+pilot_inclusive,3404,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3407,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3408,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3411,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3413,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3416,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3417,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3418,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3420,82,FS,FS.COR,FS,,,True
+pilot_inclusive,3422,82,FS,FS.APP,FS,,,True
+pilot_inclusive,3423,82,FS,FS.COR,FS,,,True
+pilot_inclusive,3426,83,FS,FS.COR,FS,,,True
+pilot_inclusive,3427,83,PE,PE.TBE,PE,,,True
+pilot_inclusive,3428,83,PE,PE.TBE,PE,,,True
+pilot_inclusive,3429,83,FS,FS.COR,FS,,,True
+pilot_inclusive,3430,83,PE,PE.TBE,PE,,,True
+pilot_inclusive,3431,83,FS,FS.COR,FS,,,True
+pilot_inclusive,3433,83,IC,IC.OPE,IC,,,True
+pilot_inclusive,3441,83,PE,PE.TBE,PE,,,True
+pilot_inclusive,3444,83,IC,IC.OPE,IC,,,True
+pilot_inclusive,3447,83,FS,FS.APP,FS,,,True
+pilot_inclusive,3458,84,FL,FL.SCA,FL,,,True
+pilot_inclusive,3459,84,FS,FS.APP,FS,,,True
+pilot_inclusive,3467,84,PE,PE.CAP,PE,,,True
+pilot_inclusive,3480,84,FS,FS.APP,FS,,,True
+pilot_inclusive,3486,84,C,C.IOP,C,,,True
+pilot_inclusive,3488,84,FS,FS.COR,FS,,,True
+pilot_inclusive,3490,84,FS,FS.APP,FS,,,True
+pilot_inclusive,3493,84,FS,FS.APP,FS,,,True
+pilot_inclusive,3494,84,C,C.IOP,C,,,True
+pilot_inclusive,3499,84,FS,FS.COR,FS,,,True
+pilot_inclusive,3503,84,FS,FS.APP,FS,,,True
+pilot_inclusive,3506,84,FS,FS.COR,FS,,,True
+pilot_inclusive,3510,84,FS,FS.COR,FS,,,True
+pilot_inclusive,3473,84,IC,IC.OPE,IC,,,True
+pilot_inclusive,3515,85,IC,IC.OPE,IC,,,True
+pilot_inclusive,3521,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3532,85,MN,MN.ANA,MN,,,True
+pilot_inclusive,3534,85,MN,MN.ANA,MN,,,True
+pilot_inclusive,3535,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3541,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3544,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3546,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3547,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3550,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3552,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3554,85,FS,FS.COR,FS,,,True
+pilot_inclusive,3555,85,FS,FS.COR,FS,,,True
+pilot_inclusive,3556,85,FS,FS.COR,FS,,,True
+pilot_inclusive,3557,85,FS,FS.COR,FS,,,True
+pilot_inclusive,3559,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3562,85,IC,IC.UEP,IC,,,True
+pilot_inclusive,3563,85,IC,IC.OPE,IC,,,True
+pilot_inclusive,3564,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3565,85,FS,FS.APP,FS,,,True
+pilot_inclusive,3589,86,FS; SE,FS.APP; SE.INT,FS; SE,,,True
+pilot_inclusive,3570,86,SE,SE.INT,SE,,,True
+pilot_inclusive,3573,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3574,86,FS,FS.COR,FS,,,True
+pilot_inclusive,3575,86,FS,FS.COR,FS,,,True
+pilot_inclusive,3576,86,FS,FS.APP; FS.COM,FS,,,True
+pilot_inclusive,3577,86,FS,FS.COR,FS,,,True
+pilot_inclusive,3579,86,FS,FS.COR,FS,,,True
+pilot_inclusive,3580,86,IC,IC.ARE,IC,,,True
+pilot_inclusive,3583,86,FS,FS.COR,FS,,,True
+pilot_inclusive,3586,86,IC,IC.ARE,IC,,,True
+pilot_inclusive,3587,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3590,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3591,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3593,86,FS,FS.COR,FS,,,True
+pilot_inclusive,3594,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3595,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3597,86,SE,SE.ACC; SE.NRE,SE,,,True
+pilot_inclusive,3598,86,SE,SE.ACC,SE,,,True
+pilot_inclusive,3599,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3601,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3602,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3603,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3609,86,FS,FS.APP,FS,,,True
+pilot_inclusive,3620,88,C,C.IOP,C,,,True
+pilot_inclusive,3614,88,PE,PE.TBE,PE,,,True
+pilot_inclusive,3616,88,SE,SE.AUT,SE,,,True
+pilot_inclusive,3617,88,SE,SE.AUT; SE.CON,SE,,,True
+pilot_inclusive,3619,88,PE,PE.TBE,PE,,,True
+pilot_inclusive,3632,89,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,3633,89,RE,RE.REC,RE,,,True
+pilot_inclusive,3634,89,SE,SE.AUT,SE,,,True
+pilot_inclusive,3636,89,SE,SE.AUT,SE,,,True
+pilot_inclusive,3638,89,SE,SE.INT,SE,,,True
+pilot_inclusive,3640,89,FS,FS.APP,FS,,,True
+pilot_inclusive,3643,89,SE,SE.ACC; SE.RES,SE,,,True
+pilot_inclusive,3647,89,FS,FS.APP,FS,,,True
+pilot_inclusive,3651,89,FS,FS.COM,FS,,,True
+pilot_inclusive,3654,89,FL,FL.SCA,FL,,,True
+pilot_inclusive,3657,89,SE,SE.CON; SE.INT,SE,,,True
+pilot_inclusive,3660,89,FS,FS.COR,FS,,,True
+pilot_inclusive,3661,89,FS,FS.COR,FS,,,True
+pilot_inclusive,3665,90,MN,MN.MDF,MN,,,True
+pilot_inclusive,3666,90,PE,PE.RUT; PE.TBE,PE,,,True
+pilot_inclusive,3670,90,IC,IC.ARE,IC,,,True
+pilot_inclusive,3675,90,SE,SE.INT,SE,,,True
+pilot_inclusive,3677,90,IC; RE,IC.UEP; RE.FTO,IC; RE,,,True

@@ -1,0 +1,233 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+08 | EVALUATION METRICS AND HIERARCHICAL LOSS
+================================================================================
+Execution time: 2026-12-12T03:00:22.465983
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Verified inherited artifacts: 273
+Artifact integrity: PASS
+Dataset checksum: PASS
+
+2. TAXONOMY AND TARGET VERIFICATION
+--------------------------------------------------------------------------------
+Primary records: 1726
+Parent dimensions: 9
+Child dimensions: 40
+Gold hierarchy consistency: PASS
+
+3. EVALUATION METRIC REGISTER
+--------------------------------------------------------------------------------
+task
+child                   11
+defect_prediction        7
+error_detection          7
+hierarchical             3
+parent                  11
+selective_prediction     8
+Registered metrics: 47
+
+4. CLASSIFICATION ERROR DEFINITIONS
+--------------------------------------------------------------------------------
+child_exact_set_error               | PRIMARY
+parent_exact_set_error              | SECONDARY
+hierarchical_exact_set_error        | SECONDARY
+child_omission_error                | DIAGNOSTIC
+child_commission_error              | DIAGNOSTIC
+child_jaccard_loss                  | SECONDARY_CONTINUOUS
+
+Primary error-estimation target: child_exact_set_error
+Missing true labels count as classification errors.
+
+5. CREATE REUSABLE EVALUATION MODULE
+--------------------------------------------------------------------------------
+Reusable evaluation module created.
+Module: dshc_evaluation_metrics.py
+
+6. HIERARCHICAL DECISION LOSS
+--------------------------------------------------------------------------------
+Exact child match cost: 0
+Correct parent back-off cost: 0.5
+Omitted gold child cost: 1
+Unmatched prediction cost: 1
+Empty prediction loss: 1
+Root prediction: PROHIBITED
+
+7. SYNTHETIC HIERARCHICAL LOSS TESTS
+--------------------------------------------------------------------------------
+perfect_child_prediction                      | Loss=0.0000 | PASS
+correct_parent_backoff                        | Loss=0.5000 | PASS
+wrong_sibling                                 | Loss=1.0000 | PASS
+wrong_branch                                  | Loss=1.0000 | PASS
+empty_prediction                              | Loss=1.0000 | PASS
+omitted_second_child                          | Loss=0.5000 | PASS
+single_parent_multiple_gold_children          | Loss=0.7500 | PASS
+correct_child_plus_false_child                | Loss=0.5000 | PASS
+redundant_correct_parent                      | Loss=0.0000 | PASS
+mixed_exact_and_parent_backoff                | Loss=0.2500 | PASS
+redundant_parent_cannot_hide_omission         | Loss=0.5000 | PASS
+
+Hierarchical loss tests: 11/11 PASS
+
+8. STANDARD METRIC SANITY CHECKS
+--------------------------------------------------------------------------------
+Perfect prediction micro-F1                  : PASS
+Perfect prediction observed macro-F1         : PASS
+Perfect prediction fixed-taxonomy macro-F1   : PASS
+Perfect prediction exact match               : PASS
+Perfect prediction Hamming loss              : PASS
+Perfect prediction Brier score               : PASS
+Empty prediction micro-F1                    : PASS
+Empty prediction exact match                 : PASS
+Empty prediction rate                        : PASS
+Gold hierarchy violation rate                : PASS
+Missing parent violation detection           : PASS
+Ancestor closure reconstruction              : PASS
+Perfect prediction zero error targets        : PASS
+Empty prediction exact-set errors            : PASS
+Empty prediction omission errors             : PASS
+Perfect binary AUROC                         : PASS
+Perfect binary average precision             : PASS
+Perfect binary Brier score                   : PASS
+Undefined single-class AUROC                 : PASS
+Undefined single-class average precision     : PASS
+
+9. SELECTIVE PREDICTION SANITY CHECKS
+--------------------------------------------------------------------------------
+Full coverage                                : PASS
+Selective risk with mixed predictions        : PASS
+Specificity calculation                      : PASS
+Correct child recall                         : PASS
+Partial coverage                             : PASS
+Partial review rate                          : PASS
+Partial selective risk                       : PASS
+Deferred review cost included                : PASS
+Full deferral has zero coverage              : PASS
+Full deferral risk is undefined              : PASS
+Full deferral incurs review cost             : PASS
+Risk-coverage ordering                       : PASS
+AURC prefix aggregation                      : PASS
+Root prediction rejected                     : PASS
+Empty automated output rejected              : PASS
+
+10. BACK-OFF COST SENSITIVITY
+--------------------------------------------------------------------------------
+                      synthetic_case  backoff_cost  hierarchical_loss
+              correct_parent_backoff          0.25              0.250
+single_parent_multiple_gold_children          0.25              0.625
+      mixed_exact_and_parent_backoff          0.25              0.125
+              correct_parent_backoff          0.50              0.500
+single_parent_multiple_gold_children          0.50              0.750
+      mixed_exact_and_parent_backoff          0.50              0.250
+              correct_parent_backoff          0.75              0.750
+single_parent_multiple_gold_children          0.75              0.875
+      mixed_exact_and_parent_backoff          0.75              0.375
+
+11. SELECTIVE PREDICTION POLICY
+--------------------------------------------------------------------------------
+Coverage targets: [0.6, 0.7, 0.8, 0.9, 1.0]
+Illustrative risk targets: [0.05, 0.1, 0.15, 0.2]
+Fixed-budget evaluation: PROPOSED
+Calibration-threshold evaluation: PROPOSED
+Formal risk guarantees: NOT ESTABLISHED
+
+12. SELECTIVE COMPARISON REGISTER
+--------------------------------------------------------------------------------
+S00 | Nonselective fine-grained classifier
+S01 | Entropy-based abstention
+S02 | Control-based abstention
+S03 | Defect-informed abstention
+S04 | Control-based hierarchical back-off
+S05 | Defect-informed hierarchical back-off
+
+13. METRIC AGGREGATION POLICY
+--------------------------------------------------------------------------------
+Per-fold evaluation: REQUIRED
+Pooled outer test evaluation: REQUIRED
+Project and component summaries: REQUIRED
+Unsupported labels retained: YES
+Cluster-aware inference: PENDING
+
+14. MODEL-SELECTION METRIC POLICY
+--------------------------------------------------------------------------------
+Classification selection: Inner-validation child micro-F1
+Defect model selection: Inner-validation average precision
+Error-estimator tuning: NO
+
+15. EVALUATION OUTPUT CONTRACT
+--------------------------------------------------------------------------------
+Registered prediction output fields: 20
+
+16. SAVE EVALUATION ARTIFACTS
+--------------------------------------------------------------------------------
+Source dataset preservation: PASS
+
+================================================================================
+08 | FINAL EVALUATION SPECIFICATION SUMMARY
+================================================================================
+Primary requirements        : 1726
+Registered metrics          : 47
+Error target definitions    : 6
+Selective comparators       : 6
+Hierarchical loss tests     : 11
+Additional metric tests     : 35
+All synthetic metric tests   : PASS
+
+PRIMARY EVALUATION DEFINITIONS
+Classification metric : Child micro-F1
+Error target          : Child exact-set error
+Error detection       : Average precision
+Primary comparison    : E03 vs E04
+Hierarchical loss     : Omission-aware
+Back-off cost         : 0.5
+Review cost           : 0.5
+
+RESEARCH STATUS
+Evaluation implementation        : COMPLETED
+Classification error definitions : COMPLETED
+Hierarchical loss tests          : PASS
+Selective metric tests           : PASS
+Metric approval                 : PENDING
+Selective action algorithm      : PENDING
+Calibration policy              : PENDING
+Statistical inference           : PENDING
+Binary polarity approval        : PENDING
+Dataset freeze                  : PENDING
+Modeling approval               : PENDING
+Model training                  : NO
+Actual model evaluation         : NO
+Records removed                 : 0
+Labels modified                 : 0
+
+METHODOLOGICAL RESTRICTIONS
+Synthetic metric tests establish implementation behavior, not research effectiveness.
+The hierarchical loss is a proposed custom loss and must be reported with standard metrics.
+Back-off and review costs are provisional evaluation assumptions.
+Matched-coverage risk and calibration-threshold risk must be reported separately.
+High specificity alone does not establish correct fine-grained classification.
+No formal risk guarantee or statistical significance has been established.
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/scripts/dshc_evaluation_metrics.py
+dataset/preparation/outputs/tables/08_evaluation_metric_register.csv
+dataset/preparation/outputs/tables/08_classification_error_definitions.csv
+dataset/preparation/outputs/tables/08_hierarchical_loss_synthetic_tests.csv
+dataset/preparation/outputs/tables/08_evaluation_metric_sanity_checks.csv
+dataset/preparation/outputs/tables/08_backoff_cost_sensitivity.csv
+dataset/preparation/outputs/tables/08_selective_comparator_register.csv
+dataset/preparation/outputs/tables/08_evaluation_output_contract.csv
+dataset/preparation/outputs/validated/08_hierarchical_loss_policy.json
+dataset/preparation/outputs/validated/08_selective_prediction_policy.json
+dataset/preparation/outputs/validated/08_selective_comparison_policy.json
+dataset/preparation/outputs/validated/08_metric_aggregation_policy.json
+dataset/preparation/outputs/validated/08_model_selection_metric_policy.json
+documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md
+dataset/preparation/outputs/validated/08_evaluation_metrics_hierarchical_loss_manifest.json
+dataset/preparation/outputs/reports/08_evaluation_metrics_hierarchical_loss_report.txt
+
+================================================================================
+08 | EVALUATION METRICS AND LOSS SPECIFICATION COMPLETED
+================================================================================

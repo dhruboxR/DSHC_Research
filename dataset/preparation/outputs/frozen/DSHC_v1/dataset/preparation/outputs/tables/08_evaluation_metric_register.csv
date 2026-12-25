@@ -1,0 +1,48 @@
+task,metric,priority,preferred_direction,definition
+parent,micro_f1,PRIMARY,HIGHER,"Pool TP, FP and FN across target dimensions."
+parent,macro_f1_fixed_taxonomy,SECONDARY,HIGHER,Average label-wise F1 over all documented labels.
+parent,macro_f1_observed,SECONDARY,HIGHER,Average F1 over labels with positive evaluation support.
+parent,macro_f1_training_supported,DIAGNOSTIC,HIGHER,Restrict to labels having both classes in training.
+parent,exact_match,SECONDARY,HIGHER,Fraction of requirements with completely correct label sets.
+parent,sample_jaccard,SECONDARY,HIGHER,Mean intersection divided by union.
+parent,hamming_loss,SECONDARY,LOWER,Incorrect binary decisions divided by all label decisions.
+parent,micro_mcc,SECONDARY,HIGHER,Matthews correlation over flattened binary indicators.
+parent,micro_brier,SECONDARY,LOWER,Mean squared probability error across all dimensions.
+parent,macro_average_precision,SECONDARY,HIGHER,Average label-wise AP over evaluable binary targets.
+parent,empty_prediction_rate,DIAGNOSTIC,LOWER,Fraction of records without predicted positive labels.
+child,micro_f1,PRIMARY,HIGHER,"Pool TP, FP and FN across target dimensions."
+child,macro_f1_fixed_taxonomy,SECONDARY,HIGHER,Average label-wise F1 over all documented labels.
+child,macro_f1_observed,SECONDARY,HIGHER,Average F1 over labels with positive evaluation support.
+child,macro_f1_training_supported,DIAGNOSTIC,HIGHER,Restrict to labels having both classes in training.
+child,exact_match,SECONDARY,HIGHER,Fraction of requirements with completely correct label sets.
+child,sample_jaccard,SECONDARY,HIGHER,Mean intersection divided by union.
+child,hamming_loss,SECONDARY,LOWER,Incorrect binary decisions divided by all label decisions.
+child,micro_mcc,SECONDARY,HIGHER,Matthews correlation over flattened binary indicators.
+child,micro_brier,SECONDARY,LOWER,Mean squared probability error across all dimensions.
+child,macro_average_precision,SECONDARY,HIGHER,Average label-wise AP over evaluable binary targets.
+child,empty_prediction_rate,DIAGNOSTIC,LOWER,Fraction of records without predicted positive labels.
+hierarchical,hierarchical_micro_f1,PRIMARY,HIGHER,Micro-F1 over ancestor-closed parent and child label sets.
+hierarchical,hierarchy_violation_rate,DIAGNOSTIC,LOWER,Fraction of requirements containing a child without its parent.
+hierarchical,hierarchical_decision_loss,SECONDARY,LOWER,Omission-aware loss with partial credit for correct parent back-off.
+defect_prediction,average_precision,PRIMARY,HIGHER,Precision-recall average precision.
+defect_prediction,auroc,SECONDARY,HIGHER,Area under the ROC curve.
+defect_prediction,f1,SECONDARY,HIGHER,Binary F1 at a prespecified decision threshold.
+defect_prediction,brier_score,SECONDARY,LOWER,Mean squared probability error.
+defect_prediction,log_loss,SECONDARY,LOWER,Binary negative log likelihood with numerical clipping.
+defect_prediction,mcc,SECONDARY,HIGHER,Binary Matthews correlation coefficient.
+defect_prediction,positive_prevalence,REFERENCE,NONE,Observed fraction of positive targets.
+error_detection,average_precision,PRIMARY,HIGHER,Precision-recall average precision.
+error_detection,auroc,SECONDARY,HIGHER,Area under the ROC curve.
+error_detection,f1,SECONDARY,HIGHER,Binary F1 at a prespecified decision threshold.
+error_detection,brier_score,SECONDARY,LOWER,Mean squared probability error.
+error_detection,log_loss,SECONDARY,LOWER,Binary negative log likelihood with numerical clipping.
+error_detection,mcc,SECONDARY,HIGHER,Binary Matthews correlation coefficient.
+error_detection,positive_prevalence,REFERENCE,NONE,Observed fraction of positive targets.
+selective_prediction,selective_risk,PRIMARY,LOWER,Mean hierarchical decision loss among retained requirements.
+selective_prediction,coverage,PRIMARY,HIGHER,Fraction of requirements receiving an automated decision.
+selective_prediction,specificity,PRIMARY,HIGHER,Fraction of emitted nonredundant labels at child level.
+selective_prediction,correct_child_recall,SECONDARY,HIGHER,Correctly emitted child labels divided by all gold child labels.
+selective_prediction,aurc,SECONDARY,LOWER,Mean risk across ordered retained-record prefixes.
+selective_prediction,review_rate,SECONDARY,LOWER,Fraction of requirements deferred for review.
+selective_prediction,overall_decision_cost,SECONDARY,LOWER,Retained decision loss plus explicit cost of deferred records.
+selective_prediction,backoff_rate,DIAGNOSTIC,NONE,Fraction of retained decisions containing parent-only predictions.

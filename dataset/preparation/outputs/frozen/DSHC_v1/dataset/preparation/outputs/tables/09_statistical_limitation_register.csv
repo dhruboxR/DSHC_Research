@@ -1,0 +1,10 @@
+id,limitation,restriction
+SL01,Cross-validation training dependence,Bootstrap intervals are conditional on observed held-out predictions
+SL02,Unequal leakage-component sizes,Report record-weighted and component-weighted results separately
+SL03,Only three outer folds,Do not treat folds as three independent replications for a conventional t-test
+SL04,Unknown classification error prevalence,Assess regression and error-estimator feasibility after OOF prediction generation
+SL05,Rare fine-grained categories,Report label support and uncertainty; do not claim reliable rare-label improvement from small counts
+SL06,Full-dataset exploratory analysis,Treat protocol as prospectively fixed after dataset exploration rather than independently preregistered confirmation
+SL07,Annotation-version discrepancies,Preserve released labels and report annotation sensitivity
+SL08,Limited calibration components,Report empirical risk rather than distribution-free guarantees
+SL09,No external dataset evaluation,Restrict claims to unseen projects within the investigated corpus

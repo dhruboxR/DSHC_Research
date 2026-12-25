@@ -1,0 +1,36 @@
+test,status
+Perfect prediction micro-F1,PASS
+Perfect prediction observed macro-F1,PASS
+Perfect prediction fixed-taxonomy macro-F1,PASS
+Perfect prediction exact match,PASS
+Perfect prediction Hamming loss,PASS
+Perfect prediction Brier score,PASS
+Empty prediction micro-F1,PASS
+Empty prediction exact match,PASS
+Empty prediction rate,PASS
+Gold hierarchy violation rate,PASS
+Missing parent violation detection,PASS
+Ancestor closure reconstruction,PASS
+Perfect prediction zero error targets,PASS
+Empty prediction exact-set errors,PASS
+Empty prediction omission errors,PASS
+Perfect binary AUROC,PASS
+Perfect binary average precision,PASS
+Perfect binary Brier score,PASS
+Undefined single-class AUROC,PASS
+Undefined single-class average precision,PASS
+Full coverage,PASS
+Selective risk with mixed predictions,PASS
+Specificity calculation,PASS
+Correct child recall,PASS
+Partial coverage,PASS
+Partial review rate,PASS
+Partial selective risk,PASS
+Deferred review cost included,PASS
+Full deferral has zero coverage,PASS
+Full deferral risk is undefined,PASS
+Full deferral incurs review cost,PASS
+Risk-coverage ordering,PASS
+AURC prefix aggregation,PASS
+Root prediction rejected,PASS
+Empty automated output rejected,PASS

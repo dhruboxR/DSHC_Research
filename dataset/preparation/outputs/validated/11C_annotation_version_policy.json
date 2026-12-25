@@ -1,0 +1,30 @@
+{
+  "primary_annotation_reference": "Audited UTF-8 candidate derived from the local current dataset release",
+  "primary_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "released_annotations_preserved": true,
+  "original_rater_annotations_used_as_primary": false,
+  "original_rater_reliability_transferred_to_release": false,
+  "codebook_release_identity_verified": false,
+  "codebook_checksum_mismatch_accepted_as_limitation": true,
+  "independent_annotation_correctness_established": false,
+  "defect_roles": {
+    "non_conformance": "PRIMARY",
+    "non_singularity": "SECONDARY_CONDITIONAL",
+    "ambiguity_cue_present": "EXPLORATORY"
+  },
+  "mandatory_sensitivity_populations": {
+    "non_conformance": {
+      "unchanged_consensus_preserved_records": 1468
+    },
+    "non_singularity": {
+      "unchanged_consensus_preserved_records": 1043
+    },
+    "ambiguity_cue_present": {
+      "unchanged_consensus_preserved_records": 979
+    }
+  },
+  "ambiguity_reference_policy": "Keep benchmark, expert artifact, sample key and current release reference versions separate.",
+  "sensitivity_interpretation": "Consensus-preserved subsets are selected populations and may differ in classification difficulty.",
+  "annotation_revision_causes_established": false,
+  "annotation_version_policy_approved": true
+}

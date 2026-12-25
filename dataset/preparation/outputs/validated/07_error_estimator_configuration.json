@@ -1,0 +1,31 @@
+{
+  "model": "LogisticRegression",
+  "penalty": "l2",
+  "C": 1.0,
+  "solver": "lbfgs",
+  "max_iter": 2000,
+  "class_weight": null,
+  "random_state": 42,
+  "scaling": "StandardScaler",
+  "scaler_fit_scope": "Current outer development OOF features",
+  "training_scope": "Current outer development OOF features and prespecified classification error outcomes",
+  "hyperparameter_search": false,
+  "training_error_target": "DEFINE_IN_SCRIPT_08",
+  "single_class_error_target_policy": "Mark estimator infeasible; report event counts and use descriptive uncertainty-only evaluation",
+  "primary_comparison": [
+    "E03",
+    "E04"
+  ],
+  "matched_comparison_requirements": [
+    "Same classifier predictions",
+    "Same requirement identifiers",
+    "Same error targets",
+    "Same outer folds",
+    "Same estimator configuration",
+    "Same calibration protocol",
+    "Only the prespecified feature set changes"
+  ],
+  "gold_defect_oracle_separate": true,
+  "in_sample_performance_reportable": false,
+  "configuration_finalized": false
+}

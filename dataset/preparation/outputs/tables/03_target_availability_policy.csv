@@ -1,0 +1,11 @@
+component,policy,status
+Documented taxonomy,Fixed 9-parent and 40-child vocabulary,VERIFIED
+Classification supervision,Multi-hot parent and child targets,CANDIDATE
+Zero-support labels,Retain taxonomy; report unsupported labels,REQUIRED
+Training-absent labels,Identify using training partitions only; retain corresponding test annotations,REQUIRED
+Class weighting,Estimate using training data only; handle zero-positive classes explicitly,REQUIRED
+Parent predictions,Gold parents must not be supplied to operational child classifiers,REQUIRED
+Hierarchical prediction consistency,Evaluate independent predictions and candidate hierarchy-consistent inference,PENDING_PROTOCOL
+Gold defect annotations,"Supervision, diagnosis and oracle analysis only",REQUIRED
+Alternative defect population,"Respect outer test, tuning and calibration group boundaries",REQUIRED
+Target information leakage,Load features through an explicit input allowlist; never use complete annotation tables as features,REQUIRED

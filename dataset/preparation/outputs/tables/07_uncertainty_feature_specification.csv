@@ -1,0 +1,19 @@
+feature,level,definition,source,role
+parent_maximum_probability,parent,Maximum probability across target dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_mean_confidence,parent,"Mean max(p, 1-p) over trainable dimensions",Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_minimum_confidence,parent,"Minimum max(p, 1-p) over trainable dimensions",Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_mean_binary_entropy,parent,Mean binary entropy over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_maximum_binary_entropy,parent,Maximum binary entropy over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_mean_boundary_distance,parent,Mean absolute distance from 0.5 over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_minimum_boundary_distance,parent,Minimum absolute distance from 0.5 over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_top_two_margin,parent,Largest minus second-largest probability,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+parent_trainable_label_fraction,parent,Fraction of dimensions having both training classes,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_maximum_probability,child,Maximum probability across target dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_mean_confidence,child,"Mean max(p, 1-p) over trainable dimensions",Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_minimum_confidence,child,"Minimum max(p, 1-p) over trainable dimensions",Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_mean_binary_entropy,child,Mean binary entropy over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_maximum_binary_entropy,child,Maximum binary entropy over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_mean_boundary_distance,child,Mean absolute distance from 0.5 over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_minimum_boundary_distance,child,Minimum absolute distance from 0.5 over trainable dimensions,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_top_two_margin,child,Largest minus second-largest probability,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL
+child_trainable_label_fraction,child,Fraction of dimensions having both training classes,Current fitted classifier and training-only class support,UNCERTAINTY_CONTROL

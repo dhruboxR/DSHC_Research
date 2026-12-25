@@ -1,0 +1,8 @@
+component,source,status,restriction
+Primary text,Validated current released dataset,PROPOSED,Preserve original source text.
+Primary classification labels,Current released dataset,PROPOSED,No silent relabeling.
+Non-conformance,Released isConforming,PRIMARY_CANDIDATE,Explicit numerical polarity verification.
+Non-singularity,Released isAtomic,SECONDARY_CONDITIONAL,Annotation-version sensitivity required.
+Ambiguity cue,Released isAmbiguous,EXPLORATORY,Do not interpret cue presence as independently verified semantic ambiguity.
+Historical rater labels,Original annotation archive,SENSITIVITY_ONLY,Not operational model inputs.
+Expert ambiguity annotations,350-record audit sample,AUDIT_ONLY,Do not substitute alternative reference labels without a documented protocol.

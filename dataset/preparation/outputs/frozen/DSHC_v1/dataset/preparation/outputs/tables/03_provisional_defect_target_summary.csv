@@ -1,0 +1,10 @@
+population,target,source_variable,defect_value,records,positive_records,negative_records,positive_projects,negative_projects,positive_pct,research_role,encoding_status
+primary,non_conformance,isConforming,0,1726,1138,588,80,62,65.93279258400926,PRIMARY_CANDIDATE,PROVISIONAL
+primary,non_singularity,isAtomic,0,1726,687,1039,72,78,39.80301274623407,SECONDARY_CONDITIONAL,PROVISIONAL
+primary,ambiguity_cue_present,isAmbiguous,1,1726,1171,555,78,69,67.84472769409038,EXPLORATORY,PROVISIONAL
+alternative_defect,non_conformance,isConforming,0,3281,2147,1134,85,67,65.43736665650717,PRIMARY_CANDIDATE,PROVISIONAL
+alternative_defect,non_singularity,isAtomic,0,3281,1169,2112,77,83,35.62938128619324,SECONDARY_CONDITIONAL,PROVISIONAL
+alternative_defect,ambiguity_cue_present,isAmbiguous,1,3281,2153,1128,83,76,65.62023773239865,EXPLORATORY,PROVISIONAL
+pilot_inclusive,non_conformance,isConforming,0,1861,1211,650,83,65,65.07254164427727,PRIMARY_CANDIDATE,PROVISIONAL
+pilot_inclusive,non_singularity,isAtomic,0,1861,735,1126,75,81,39.49489521762493,SECONDARY_CONDITIONAL,PROVISIONAL
+pilot_inclusive,ambiguity_cue_present,isAmbiguous,1,1861,1247,614,81,72,67.00698549167114,EXPLORATORY,PROVISIONAL

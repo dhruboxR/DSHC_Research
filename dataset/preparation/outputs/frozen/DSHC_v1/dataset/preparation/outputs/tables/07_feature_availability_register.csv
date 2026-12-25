@@ -1,0 +1,160 @@
+feature,source,operational_input,role
+word_count,Raw requirement text,True,TEXT_CONTROL
+character_count,Raw requirement text,True,TEXT_CONTROL
+contains_shall,Raw requirement text,True,TEXT_CONTROL
+contains_must,Raw requirement text,True,TEXT_CONTROL
+contains_mandatory_modal,Raw requirement text,True,TEXT_CONTROL
+contains_weak_modal,Raw requirement text,True,TEXT_CONTROL
+contains_will,Raw requirement text,True,TEXT_CONTROL
+contains_can,Raw requirement text,True,TEXT_CONTROL
+contains_and,Raw requirement text,True,TEXT_CONTROL
+contains_or,Raw requirement text,True,TEXT_CONTROL
+contains_and_or,Raw requirement text,True,TEXT_CONTROL
+contains_multiple_modal_occurrences,Raw requirement text,True,TEXT_CONTROL
+contains_vague_word,Raw requirement text,True,TEXT_CONTROL
+contains_open_ended_phrase,Raw requirement text,True,TEXT_CONTROL
+contains_tbd,Raw requirement text,True,TEXT_CONTROL
+contains_reference_phrase,Raw requirement text,True,TEXT_CONTROL
+contains_condition,Raw requirement text,True,TEXT_CONTROL
+contains_ability_phrase,Raw requirement text,True,TEXT_CONTROL
+contains_numeric_value,Raw requirement text,True,TEXT_CONTROL
+contains_measurement_unit,Raw requirement text,True,TEXT_CONTROL
+contains_negation,Raw requirement text,True,TEXT_CONTROL
+contains_parentheses,Raw requirement text,True,TEXT_CONTROL
+contains_semicolon,Raw requirement text,True,TEXT_CONTROL
+contains_list_marker,Raw requirement text,True,TEXT_CONTROL
+missing_mandatory_modal,Raw requirement text,True,TEXT_CONTROL
+word_count_above_10,Raw requirement text,True,TEXT_CONTROL
+word_count_above_20,Raw requirement text,True,TEXT_CONTROL
+word_count_above_30,Raw requirement text,True,TEXT_CONTROL
+word_count_above_50,Raw requirement text,True,TEXT_CONTROL
+prob__parent__C,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__FL,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__FS,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__IC,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__MN,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__PE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__RE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__SE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__parent__SF,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__C.CEX,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__C.IOP,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__FL.ADA,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__FL.INS,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__FL.REP,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__FL.SCA,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__FS.APP,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__FS.COM,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__FS.COR,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.ARE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.INC,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.LEA,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.OPE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.SDE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.UAS,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.UEN,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__IC.UEP,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__MN.ANA,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__MN.MDF,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__MN.MOD,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__MN.REU,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__MN.TST,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__PE.CAP,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__PE.RUT,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__PE.TBE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__RE.AVA,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__RE.FAU,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__RE.FTO,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__RE.REC,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SE.ACC,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SE.AUT,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SE.CON,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SE.INT,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SE.NRE,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SE.RES,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SF.FSA,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SF.HAW,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SF.OPC,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SF.RID,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+prob__child__SF.SIN,Permitted classifier predictions,True,CLASSIFICATION_PROBABILITY
+trainable__parent__C,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__FL,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__FS,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__IC,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__MN,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__PE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__RE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__SE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__parent__SF,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__C.CEX,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__C.IOP,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__FL.ADA,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__FL.INS,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__FL.REP,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__FL.SCA,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__FS.APP,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__FS.COM,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__FS.COR,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.ARE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.INC,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.LEA,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.OPE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.SDE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.UAS,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.UEN,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__IC.UEP,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__MN.ANA,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__MN.MDF,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__MN.MOD,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__MN.REU,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__MN.TST,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__PE.CAP,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__PE.RUT,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__PE.TBE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__RE.AVA,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__RE.FAU,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__RE.FTO,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__RE.REC,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SE.ACC,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SE.AUT,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SE.CON,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SE.INT,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SE.NRE,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SE.RES,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SF.FSA,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SF.HAW,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SF.OPC,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SF.RID,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+trainable__child__SF.SIN,Current training partition only,True,TRAINING_SUPPORT_CONTROL
+parent_maximum_probability,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_mean_confidence,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_minimum_confidence,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_mean_binary_entropy,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_maximum_binary_entropy,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_mean_boundary_distance,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_minimum_boundary_distance,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_top_two_margin,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_trainable_label_fraction,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_maximum_probability,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_mean_confidence,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_minimum_confidence,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_mean_binary_entropy,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_maximum_binary_entropy,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_mean_boundary_distance,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_minimum_boundary_distance,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_top_two_margin,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+child_trainable_label_fraction,Current fitted classifier and training-only class support,True,UNCERTAINTY_CONTROL
+parent_predicted_cardinality,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+parent_empty_prediction,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+parent_minimum_predicted_label_frequency,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+parent_mean_predicted_label_frequency,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+parent_maximum_predicted_label_frequency,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+child_predicted_cardinality,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+child_empty_prediction,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+child_minimum_predicted_label_frequency,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+child_mean_predicted_label_frequency,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+child_maximum_predicted_label_frequency,Current model predictions and training-only label frequencies,True,CLASSIFICATION_CONTROL
+predicted_non_conformance_probability,Permitted defect model predictions,True,PREDICTED_DEFECT
+predicted_non_singularity_probability,Permitted defect model predictions,True,PREDICTED_DEFECT
+predicted_ambiguity_cue_probability,Permitted defect model predictions,True,PREDICTED_DEFECT
+gold_non_conformance,Released quality annotation,False,ORACLE_ONLY

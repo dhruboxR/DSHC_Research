@@ -1,0 +1,10 @@
+population,target,records,positive_records,negative_records,status
+primary,non_conformance,1726,1138,588,PASS
+primary,non_singularity,1726,687,1039,PASS
+primary,ambiguity_cue_present,1726,1171,555,PASS
+alternative_defect,non_conformance,3281,2147,1134,PASS
+alternative_defect,non_singularity,3281,1169,2112,PASS
+alternative_defect,ambiguity_cue_present,3281,2153,1128,PASS
+pilot_inclusive,non_conformance,1861,1211,650,PASS
+pilot_inclusive,non_singularity,1861,735,1126,PASS
+pilot_inclusive,ambiguity_cue_present,1861,1247,614,PASS

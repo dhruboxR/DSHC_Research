@@ -1,0 +1,273 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+05 | LEAKAGE-CONTROLLED PARTITION CONSTRUCTION
+================================================================================
+Execution time: 2026-12-12T02:49:53.428879
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Inherited artifact integrity: PASS
+Dataset checksum: PASS
+
+2. LOAD RESEARCH POPULATIONS
+--------------------------------------------------------------------------------
+full_corpus               | Records=3650 | Projects=88
+primary                   | Records=1726 | Projects=82
+alternative_defect        | Records=3281 | Projects=85
+pilot_inclusive           | Records=1861 | Projects=85
+Population and target alignment: PASS
+
+3. COMBINED LEAKAGE GROUPS
+--------------------------------------------------------------------------------
+Full-corpus leakage components: 78
+
+4. PHASE 2 PARTITION DESIGN RECONCILIATION
+--------------------------------------------------------------------------------
+Phase 2 scenario: normalized_plus_near_085
+Outer folds: 3
+Leakage component equivalence: PASS
+New random split search: NOT PERFORMED
+
+5. OUTER FOLD PARTITION CONSTRUCTION
+--------------------------------------------------------------------------------
+
+OUTER FOLD 1
+  Partition leakage validation: PASS
+  full_corpus            | train        | N=1971 | Groups=41
+  full_corpus            | calibration  | N= 462 | Groups=11
+  full_corpus            | test         | N=1217 | Groups=26
+  primary                | train        | N= 860 | Groups=38
+  primary                | calibration  | N= 304 | Groups=11
+  primary                | test         | N= 562 | Groups=26
+  alternative_defect     | train        | N=1696 | Groups=40
+  alternative_defect     | calibration  | N= 446 | Groups=11
+  alternative_defect     | test         | N=1139 | Groups=26
+  pilot_inclusive        | train        | N= 995 | Groups=39
+  pilot_inclusive        | calibration  | N= 304 | Groups=11
+  pilot_inclusive        | test         | N= 562 | Groups=26
+
+OUTER FOLD 2
+  Partition leakage validation: PASS
+  full_corpus            | train        | N=1703 | Groups=41
+  full_corpus            | calibration  | N= 730 | Groups=11
+  full_corpus            | test         | N=1217 | Groups=26
+  primary                | train        | N= 934 | Groups=40
+  primary                | calibration  | N= 285 | Groups=10
+  primary                | test         | N= 507 | Groups=25
+  alternative_defect     | train        | N=1648 | Groups=41
+  alternative_defect     | calibration  | N= 636 | Groups=10
+  alternative_defect     | test         | N= 997 | Groups=26
+  pilot_inclusive        | train        | N= 934 | Groups=40
+  pilot_inclusive        | calibration  | N= 299 | Groups=11
+  pilot_inclusive        | test         | N= 628 | Groups=25
+
+OUTER FOLD 3
+  Partition leakage validation: PASS
+  full_corpus            | train        | N=1827 | Groups=41
+  full_corpus            | calibration  | N= 607 | Groups=11
+  full_corpus            | test         | N=1216 | Groups=26
+  primary                | train        | N= 779 | Groups=41
+  primary                | calibration  | N= 290 | Groups=10
+  primary                | test         | N= 657 | Groups=24
+  alternative_defect     | train        | N=1684 | Groups=41
+  alternative_defect     | calibration  | N= 452 | Groups=11
+  alternative_defect     | test         | N=1145 | Groups=25
+  pilot_inclusive        | train        | N= 813 | Groups=41
+  pilot_inclusive        | calibration  | N= 377 | Groups=10
+  pilot_inclusive        | test         | N= 671 | Groups=25
+
+6. COMPLETE OUTER TEST COVERAGE
+--------------------------------------------------------------------------------
+full_corpus               | Test coverage=3650 | PASS
+primary                   | Test coverage=1726 | PASS
+alternative_defect        | Test coverage=3281 | PASS
+pilot_inclusive           | Test coverage=1861 | PASS
+Every record appears in exactly one outer test fold.
+
+7. PRIMARY PARTITION SUPPORT
+--------------------------------------------------------------------------------
+ fold   partition  records  projects  components
+    1       train      860        41          38
+    1 calibration      304        11          11
+    1        test      562        30          26
+    2       train      934        46          40
+    2 calibration      285        10          10
+    2        test      507        26          25
+    3       train      779        44          41
+    3 calibration      290        12          10
+    3        test      657        26          24
+
+Phase 2 partition size reconciliation: PASS
+
+8. TRAINING-ABSENT CLASSIFICATION LABELS
+--------------------------------------------------------------------------------
+ fold  level  label  train_positive  test_positive  test_positive_components
+    1  child FL.REP               0              3                         2
+    3 parent     SF               0             18                         2
+    3  child SF.FSA               0              7                         1
+    3  child SF.HAW               0              3                         2
+    3  child SF.OPC               0              8                         1
+    3  child SF.RID               0              2                         1
+
+Unseen child-label fold events: 5
+Unseen parent-label fold events: 1
+Training-absent test annotations retained: YES
+
+9. CLASSIFICATION SUPPORT SUMMARY
+--------------------------------------------------------------------------------
+     population  level  documented_labels  observed_labels  zero_support_labels  positive_in_every_partition  at_least_5_test_positives_every_fold  at_least_10_test_positives_every_fold  at_least_3_positive_test_components_every_fold
+pilot_inclusive  child                 40               39                    1                           22                                    15                                      9                                              20
+pilot_inclusive parent                  9                9                    0                            8                                     8                                      7                                               8
+        primary  child                 40               39                    1                           21                                    14                                      9                                              20
+        primary parent                  9                9                    0                            8                                     8                                      7                                               8
+
+10. DEFECT PARTITION SUPPORT
+--------------------------------------------------------------------------------
+ fold                defect  train_positive  train_negative  calibration_positive  calibration_negative  test_positive  test_negative  all_partitions_have_both_classes
+    1       non_conformance             590             270                   198                   106            350            212                              True
+    1       non_singularity             326             534                   113                   191            248            314                              True
+    1 ambiguity_cue_present             530             330                   200                   104            441            121                              True
+    2       non_conformance             588             346                   153                   132            397            110                              True
+    2       non_singularity             348             586                   123                   162            216            291                              True
+    2 ambiguity_cue_present             635             299                   216                    69            320            187                              True
+    3       non_conformance             555             224                   192                    98            391            266                              True
+    3       non_singularity             317             462                   147                   143            223            434                              True
+    3 ambiguity_cue_present             548             231                   213                    77            410            247                              True
+All candidate defect partitions contain both classes.
+
+11. CROSS-POPULATION LEAKAGE VALIDATION
+--------------------------------------------------------------------------------
+Cross-population boundary validation: PASS
+
+12. SENSITIVITY POPULATION PARTITION SUPPORT
+--------------------------------------------------------------------------------
+Sensitivity partition profiles: 270
+Sensitivity subsets inherit existing fold assignments.
+
+13. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+14. SAVE PARTITION ARTIFACTS
+--------------------------------------------------------------------------------
+Partition assignment round-trip validation: PASS
+Source dataset preservation: PASS
+
+================================================================================
+05 | FINAL PARTITION CONSTRUCTION SUMMARY
+================================================================================
+Research population       : 1726
+Research projects         : 82
+Outer folds               : 3
+Full-corpus components    : 78
+Partition assignments     : 10950
+Group assignments         : 234
+Unseen child-label events : 5
+Unseen parent-label events: 1
+
+PRIMARY PARTITION PROFILE
+ fold population   partition  records  projects  components  pilot_records
+    1    primary       train      860        41          38              0
+    1    primary calibration      304        11          11              0
+    1    primary        test      562        30          26              0
+    2    primary       train      934        46          40              0
+    2    primary calibration      285        10          10              0
+    2    primary        test      507        26          25              0
+    3    primary       train      779        44          41              0
+    3    primary calibration      290        12          10              0
+    3    primary        test      657        26          24              0
+
+CLASSIFICATION COVERAGE
+population  level  documented_labels  observed_labels  zero_support_labels  positive_in_every_partition  at_least_5_test_positives_every_fold  at_least_10_test_positives_every_fold  at_least_3_positive_test_components_every_fold
+   primary  child                 40               39                    1                           21                                    14                                      9                                              20
+   primary parent                  9                9                    0                            8                                     8                                      7                                               8
+
+LEAKAGE VALIDATION
+ fold  project_overlap_violations  component_overlap_violations  normalized_duplicate_violations  near_duplicate_violations  reference_group_violations
+    1                           0                             0                                0                          0                           0
+    2                           0                             0                                0                          0                           0
+    3                           0                             0                                0                          0                           0
+
+RESEARCH STATUS
+Outer partition construction      : COMPLETED
+Outer test coverage               : PASS
+Project-disjoint validation       : PASS
+Detected duplicate leakage checks : PASS
+Reference group validation        : PASS
+Auxiliary population separation   : PASS
+Outer partition approval          : PENDING
+Nested validation                 : PENDING
+Cross-fitting protocol            : PENDING
+Binary polarity approval          : PENDING
+Final calibration protocol        : PENDING
+Dataset freeze                    : PENDING
+Modeling approval                 : PENDING
+Model training                    : NO
+Records removed                   : 0
+Labels modified                   : 0
+
+METHODOLOGICAL RESTRICTIONS
+The train partition is a development pool, not the final inner training partition.
+Reserved calibration and outer test groups must remain excluded from model and risk-estimator fitting.
+Training-absent labels remain in the evaluation taxonomy and are not removed from test annotations.
+Sensitivity populations inherit existing partitions and must not trigger new test split selection.
+Detected leakage control does not establish complete statistical independence.
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/splits/fold_01/full_corpus/train_ids.csv
+dataset/preparation/outputs/splits/fold_01/full_corpus/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_01/full_corpus/test_ids.csv
+dataset/preparation/outputs/splits/fold_01/primary/train_ids.csv
+dataset/preparation/outputs/splits/fold_01/primary/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_01/primary/test_ids.csv
+dataset/preparation/outputs/splits/fold_01/alternative_defect/train_ids.csv
+dataset/preparation/outputs/splits/fold_01/alternative_defect/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_01/alternative_defect/test_ids.csv
+dataset/preparation/outputs/splits/fold_01/pilot_inclusive/train_ids.csv
+dataset/preparation/outputs/splits/fold_01/pilot_inclusive/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_01/pilot_inclusive/test_ids.csv
+dataset/preparation/outputs/splits/fold_02/full_corpus/train_ids.csv
+dataset/preparation/outputs/splits/fold_02/full_corpus/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_02/full_corpus/test_ids.csv
+dataset/preparation/outputs/splits/fold_02/primary/train_ids.csv
+dataset/preparation/outputs/splits/fold_02/primary/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_02/primary/test_ids.csv
+dataset/preparation/outputs/splits/fold_02/alternative_defect/train_ids.csv
+dataset/preparation/outputs/splits/fold_02/alternative_defect/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_02/alternative_defect/test_ids.csv
+dataset/preparation/outputs/splits/fold_02/pilot_inclusive/train_ids.csv
+dataset/preparation/outputs/splits/fold_02/pilot_inclusive/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_02/pilot_inclusive/test_ids.csv
+dataset/preparation/outputs/splits/fold_03/full_corpus/train_ids.csv
+dataset/preparation/outputs/splits/fold_03/full_corpus/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_03/full_corpus/test_ids.csv
+dataset/preparation/outputs/splits/fold_03/primary/train_ids.csv
+dataset/preparation/outputs/splits/fold_03/primary/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_03/primary/test_ids.csv
+dataset/preparation/outputs/splits/fold_03/alternative_defect/train_ids.csv
+dataset/preparation/outputs/splits/fold_03/alternative_defect/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_03/alternative_defect/test_ids.csv
+dataset/preparation/outputs/splits/fold_03/pilot_inclusive/train_ids.csv
+dataset/preparation/outputs/splits/fold_03/pilot_inclusive/calibration_ids.csv
+dataset/preparation/outputs/splits/fold_03/pilot_inclusive/test_ids.csv
+dataset/preparation/outputs/figures/05_primary_partition_sizes.png
+dataset/preparation/outputs/figures/05_primary_partition_components.png
+dataset/preparation/outputs/figures/05_child_label_test_support.png
+dataset/preparation/outputs/splits/05_outer_partition_assignments.csv
+dataset/preparation/outputs/splits/05_outer_group_assignments.csv
+dataset/preparation/outputs/tables/05_partition_population_support.csv
+dataset/preparation/outputs/tables/05_partition_classification_support.csv
+dataset/preparation/outputs/tables/05_partition_defect_support.csv
+dataset/preparation/outputs/tables/05_training_only_class_support.csv
+dataset/preparation/outputs/tables/05_unseen_test_labels.csv
+dataset/preparation/outputs/tables/05_classification_coverage_summary.csv
+dataset/preparation/outputs/tables/05_partition_leakage_checks.csv
+dataset/preparation/outputs/tables/05_cross_population_leakage_checks.csv
+dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv
+dataset/preparation/outputs/validated/05_leakage_controlled_partition_manifest.json
+dataset/preparation/outputs/reports/05_leakage_controlled_partition_construction_report.txt
+
+================================================================================
+05 | LEAKAGE-CONTROLLED PARTITION CONSTRUCTION COMPLETED
+================================================================================

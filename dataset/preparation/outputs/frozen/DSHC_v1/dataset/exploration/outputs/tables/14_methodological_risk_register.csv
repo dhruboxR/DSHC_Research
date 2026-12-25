@@ -1,0 +1,21 @@
+risk_id,risk,severity,status,mitigation
+RISK01,Mixed source encoding,MEDIUM,PARTIALLY_RESOLVED,Preserve source files and review uncertain characters.
+RISK02,Codebook dataset checksum mismatch,HIGH,UNRESOLVED,Verify source-version identity or report the mismatch.
+RISK03,Binary quality-label semantic polarity,HIGH,MANUAL_CONFIRMATION_REQUIRED,Verify codebook definitions before target construction.
+RISK04,Fine-grained label imbalance,HIGH,IDENTIFIED,Report support-stratified results and uncertainty.
+RISK05,Zero-support and single-project labels,HIGH,IDENTIFIED,Preserve taxonomy and report unsupported label cases.
+RISK06,Singularity annotation revisions,HIGH,UNRESOLVED,Use annotation-version sensitivity and cautious claims.
+RISK07,Weak original ambiguity agreement,HIGH,IDENTIFIED,Treat ambiguity as exploratory and assess robustness.
+RISK08,Ambiguity reference-version disagreement,HIGH,UNRESOLVED,Do not equate alternative expert-reference metrics with current Zenodo reliability.
+RISK09,Duplicate text with conflicting annotations,HIGH,IDENTIFIED,Use connected project groups and conflict sensitivity.
+RISK10,Near-duplicate leakage,HIGH,PARTIALLY_CONTROLLED,Validate provisional lexical matches and group mappings.
+RISK11,Annotation circularity,HIGH,NOT_PROVEN,Exclude gold classification labels from operational inputs.
+RISK12,Linguistic shortcuts,HIGH,IDENTIFIED,Include simple text-feature control baselines.
+RISK13,Project dependence,HIGH,IDENTIFIED,Use grouped evaluation and cluster-aware uncertainty.
+RISK14,Limited calibration components,HIGH,IDENTIFIED,Use empirical calibration claims unless stronger guarantees are established.
+RISK15,Unknown organizational and domain provenance,MEDIUM,UNRESOLVED,Restrict claims to unseen project identifiers.
+RISK16,External dataset generalization,HIGH,NOT_TESTED,Audit external corpus compatibility and text overlap.
+RISK17,Pilot annotation sensitivity,MEDIUM,IDENTIFIED,Use non-pilot primary population and pilot sensitivity.
+RISK18,Quality-bearing population selection,HIGH,IDENTIFIED,Distinguish conditional product classification from end-to-end classification.
+RISK19,Small detectable performance improvements,HIGH,IDENTIFIED,"Report effect sizes, grouped intervals and null results."
+RISK20,Post-hoc protocol selection,HIGH,PREVENTIVE_CONTROL,Freeze the experimental protocol before model testing.

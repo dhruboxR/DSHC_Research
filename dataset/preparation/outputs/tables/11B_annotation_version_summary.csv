@@ -1,0 +1,4 @@
+variable,records,proposed_defect_value,provisional_positive_records,provisional_negative_records,original_consensus_records,consensus_preserved,consensus_revised,consensus_revision_pct,unchanged_consensus_preserved,revised_unchanged_text,projects_with_consensus_revision
+isConforming,1726,0,1138,588,1713,1685,28,1.634559252772913,1468,24,16
+isAtomic,1726,0,687,1039,1704,1179,525,30.809859154929576,1043,443,71
+isAmbiguous,1726,1,1171,555,1161,1136,25,2.153316106804479,979,22,18

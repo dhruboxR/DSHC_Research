@@ -1,0 +1,14 @@
+approval_id,requirement,status
+AP01,Source dataset structural integrity,PASS
+AP02,Binary annotation polarity approval,PENDING
+AP03,Annotation-version limitation acceptance,PENDING
+AP04,Primary population approval,PENDING
+AP05,Taxonomy and target encoding approval,PENDING
+AP06,Duplicate handling policy approval,PENDING
+AP07,Outer and nested partition approval,PENDING
+AP08,Baseline configuration approval,PENDING
+AP09,Evaluation metric and loss approval,PENDING
+AP10,Statistical inference protocol approval,PENDING
+AP11,Hypotheses and practical effect approval,PENDING
+AP12,Selective action and calibration policy approval,PENDING
+AP13,Dataset and protocol freeze,PENDING

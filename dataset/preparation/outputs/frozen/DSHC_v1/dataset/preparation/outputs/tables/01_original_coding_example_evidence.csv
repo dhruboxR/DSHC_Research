@@ -1,0 +1,2 @@
+example_row,matched_topics,source_evidence
+11,isAmbiguous,1103 | 50 | The system shall be easily updatable for fixes and patches. | MN.MDF | MN | MN.MDF | 19 | Updating fixes and patches concerns modification of the product. The vague ease qualifier is a separate ambiguity issue.

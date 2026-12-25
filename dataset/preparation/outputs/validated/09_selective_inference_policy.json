@@ -1,0 +1,28 @@
+{
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_candidate": 0.8,
+  "secondary_coverage_targets": [
+    0.6,
+    0.7,
+    0.9,
+    1.0
+  ],
+  "primary_effect": "S04 hierarchical risk minus S05 hierarchical risk",
+  "coverage_matching_scope": "Within each outer fold",
+  "coverage_rounding": "Ceiling of requested retained count",
+  "fold_aggregation": "Weight fold risk by retained record count",
+  "bootstrap_policy": "Recompute matched-budget ranking within each resampled outer fold",
+  "eligible_predictions": "Nonempty automated predictions permitted by the frozen decision policy",
+  "infeasible_coverage_policy": "Report unavailable result; do not count empty automated predictions as valid coverage",
+  "specificity_reported": true,
+  "correct_child_recall_reported": true,
+  "review_rate_reported": true,
+  "overall_decision_cost_reported": true,
+  "aurc_comparison_policy": "Use a common feasible coverage range and prespecified aggregation; report the range",
+  "calibration_threshold_evaluation": "Freeze thresholds using reserved calibration; evaluate achieved coverage on test separately",
+  "backoff_action_specific_risk": "Must be separately defined; exact-set error probability is not an estimate of back-off loss",
+  "formal_risk_guarantee": false
+}

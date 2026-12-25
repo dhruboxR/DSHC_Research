@@ -1,0 +1,11 @@
+step,operation,allowed_data,restriction
+1,Outer development selection,Current outer development only,Exclude reserved calibration and outer test.
+2,Nested base-model hyperparameter tuning,Tuning fit and validation within the crossfit-fit population,"Crossfit holdout cannot influence tuning, preprocessing or early stopping."
+3,Crossfit base-model refitting,Complete crossfit-fit population,Use selected hyperparameters and training duration from nested tuning.
+4,OOF classification and defect prediction,Crossfit holdout text,Generate predictions before accessing holdout gold targets for error construction.
+5,OOF classification error construction,OOF predictions and aligned gold classification targets,Define error outcomes and decision rules before evaluating outer test predictions.
+6,Error-estimator training,Combined development OOF features and OOF error outcomes,Do not report in-sample estimator performance as generalization.
+7,Final base-model configuration selection,Grouped tuning inside outer development,Do not use calibration or test performance.
+8,Final base-model fitting,Complete outer development,Retain the shared auxiliary population group restrictions.
+9,Reserved calibration,Predictions on reserved calibration groups,Do not fit base models or the underlying error-estimator model on calibration records.
+10,Outer test evaluation,Current held-out outer test,"Freeze model settings, calibration mappings and decision policies before evaluation."

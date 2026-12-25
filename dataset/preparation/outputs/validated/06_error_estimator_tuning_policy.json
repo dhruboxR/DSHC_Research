@@ -1,0 +1,8 @@
+{
+  "initial_error_estimator_configuration": "PRESPECIFIED_BEFORE_MODEL_EVALUATION",
+  "meta_model_hyperparameter_search": "NOT_AUTHORIZED_BY_CURRENT_SPLITS",
+  "additional_meta_tuning_requirement": "Reconstruct base-model OOF features inside each meta-development partition while excluding its meta-validation groups from all base fitting.",
+  "in_sample_meta_performance_reportable": false,
+  "reserved_calibration_for_meta_model_fitting": false,
+  "outer_test_for_configuration_selection": false
+}

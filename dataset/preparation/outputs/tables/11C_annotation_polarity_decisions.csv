@@ -1,0 +1,4 @@
+variable,defect_target,defect_value,nondefect_value,evidence_ids,required_excerpt,direct_evidence_id,rationale,research_role
+isConforming,non_conformance,0,1,"['AE00002', 'AE00137']",isConforming=0,AE00137,Original manuscript explicitly defines conforming requirements as 1 and non-conforming requirements as 0.,PRIMARY
+isAtomic,non_singularity,0,1,"['AE00005', 'AE00164', 'AE00124']",isAtomic=0,AE00164,"Original manuscript and supplementary material define multiple distinct capabilities as non-atomic, encoded 0.",SECONDARY_CONDITIONAL
+isAmbiguous,ambiguity_cue_present,1,0,"['AE00007', 'AE00130', 'AE00189']",1: Ambiguous,AE00130,Original supplementary material explicitly assigns 1 to ambiguous requirements and 0 to unambiguous requirements.,EXPLORATORY

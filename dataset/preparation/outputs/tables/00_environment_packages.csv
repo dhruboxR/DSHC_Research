@@ -1,0 +1,11 @@
+package,version,status
+pandas,3.1.1,AVAILABLE
+numpy,2.5.4,AVAILABLE
+scipy,1.18.1,AVAILABLE
+scikit-learn,1.9.1,AVAILABLE
+matplotlib,3.11.2,AVAILABLE
+torch,2.14.1+cu130,AVAILABLE
+transformers,5.22.1,AVAILABLE
+datasets,5.1.0,AVAILABLE
+accelerate,1.15.0,AVAILABLE
+statsmodels,,NOT_INSTALLED

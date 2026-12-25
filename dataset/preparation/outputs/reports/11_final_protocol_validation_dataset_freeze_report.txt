@@ -1,0 +1,354 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+11 | FINAL PROTOCOL VALIDATION AND FREEZE READINESS
+================================================================================
+Execution time: 2026-12-12T03:13:51.486103
+
+1. PHASE 3 MANIFEST INVENTORY
+--------------------------------------------------------------------------------
+00 | 00_phase3_initialization_manifest.json | PASS
+01 | 01_annotation_semantics_version_manifest.json | PASS
+02 | 02_research_population_manifest.json | PASS
+03 | 03_hierarchical_target_encoding_manifest.json | PASS
+04 | 04_duplicate_conflict_handling_manifest.json | PASS
+05 | 05_leakage_controlled_partition_manifest.json | PASS
+06 | 06_nested_validation_cross_fitting_manifest.json | PASS
+07 | 07_baseline_control_feature_manifest.json | PASS
+08 | 08_evaluation_metrics_hierarchical_loss_manifest.json | PASS
+09 | 09_statistical_evaluation_protocol_manifest.json | PASS
+10 | 10_experimental_hypotheses_decision_gates_manifest.json | PASS
+All previous Phase 3 manifests available                    : PASS
+
+2. COMPLETE ARTIFACT INTEGRITY VERIFICATION
+--------------------------------------------------------------------------------
+Historically fingerprinted artifacts: 319
+Checksum failures: 0
+Historical artifact integrity                               : PASS
+
+3. PHASE 3 REPORT AND SCRIPT INVENTORY
+--------------------------------------------------------------------------------
+00 | Scripts=1 | Reports=1 | PASS
+01 | Scripts=1 | Reports=1 | PASS
+02 | Scripts=1 | Reports=1 | PASS
+03 | Scripts=1 | Reports=1 | PASS
+04 | Scripts=1 | Reports=1 | PASS
+05 | Scripts=1 | Reports=1 | PASS
+06 | Scripts=1 | Reports=1 | PASS
+07 | Scripts=1 | Reports=1 | PASS
+08 | Scripts=1 | Reports=1 | PASS
+09 | Scripts=1 | Reports=1 | PASS
+10 | Scripts=1 | Reports=1 | PASS
+All previous Phase 3 scripts and reports available          : PASS
+
+4. FINAL DATASET RECONCILIATION
+--------------------------------------------------------------------------------
+full_corpus: expected record count                          : PASS
+full_corpus: expected project count                         : PASS
+full_corpus: unique identifiers                             : PASS
+primary: expected record count                              : PASS
+primary: expected project count                             : PASS
+primary: unique identifiers                                 : PASS
+alternative_defect: expected record count                   : PASS
+alternative_defect: expected project count                  : PASS
+alternative_defect: unique identifiers                      : PASS
+pilot_inclusive: expected record count                      : PASS
+pilot_inclusive: expected project count                     : PASS
+pilot_inclusive: unique identifiers                         : PASS
+Primary population excludes pilot requirements              : PASS
+Primary population has child annotations                    : PASS
+Primary population included in alternative defect data      : PASS
+Primary population included in pilot-inclusive data         : PASS
+        population  records  projects raw_annotation_preservation
+       full_corpus     3650        88                        PASS
+           primary     1726        82                        PASS
+alternative_defect     3281        85                        PASS
+   pilot_inclusive     1861        85                        PASS
+
+5. TAXONOMY AND TARGET VALIDATION
+--------------------------------------------------------------------------------
+Documented parent dimensions                                : PASS
+Documented child dimensions                                 : PASS
+Incidence matrix dimensions                                 : PASS
+Every child has exactly one parent                          : PASS
+Classification targets are binary                           : PASS
+Classification identifier alignment                         : PASS
+Defect identifier alignment                                 : PASS
+Gold parent-child consistency                               : PASS
+No empty gold child annotations                             : PASS
+Documented unsupported category retained                    : PASS
+Multilabel child population reconciled                      : PASS
+Reversible provisional encoding: non_conformance            : PASS
+Reversible provisional encoding: non_singularity            : PASS
+Reversible provisional encoding: ambiguity_cue_present      : PASS
+               target source_variable defect_value  positive_records  negative_records      status
+      non_conformance    isConforming            0              1138               588 PROVISIONAL
+      non_singularity        isAtomic            0               687              1039 PROVISIONAL
+ambiguity_cue_present     isAmbiguous            1              1171               555 PROVISIONAL
+
+6. OUTER PARTITION INTEGRITY
+--------------------------------------------------------------------------------
+Outer assignment count                                      : PASS
+Three outer folds available                                 : PASS
+Outer assignment uniqueness                                 : PASS
+Full-corpus leakage component count                         : PASS
+Outer assignments match validated leakage mapping           : PASS
+Fold 1: complete corpus coverage                            : PASS
+Fold 1: project separation                                  : PASS
+Fold 1: component separation                                : PASS
+Fold 2: complete corpus coverage                            : PASS
+Fold 2: project separation                                  : PASS
+Fold 2: component separation                                : PASS
+Fold 3: complete corpus coverage                            : PASS
+Fold 3: project separation                                  : PASS
+Fold 3: component separation                                : PASS
+Every primary requirement tested exactly once               : PASS
+Primary evaluation component count                          : PASS
+ fold   partition  primary_records  projects  components
+    1       train              860        41          38
+    1 calibration              304        11          11
+    1        test              562        30          26
+    2       train              934        46          40
+    2 calibration              285        10          10
+    2        test              507        26          25
+    3       train              779        44          41
+    3 calibration              290        12          10
+    3        test              657        26          24
+
+7. DETECTED DUPLICATE LEAKAGE REVALIDATION
+--------------------------------------------------------------------------------
+Fold 1: normalized duplicate separation                     : PASS
+Fold 1: detected near-duplicate separation                  : PASS
+Fold 1: author reference group separation                   : PASS
+Fold 2: normalized duplicate separation                     : PASS
+Fold 2: detected near-duplicate separation                  : PASS
+Fold 2: author reference group separation                   : PASS
+Fold 3: normalized duplicate separation                     : PASS
+Fold 3: detected near-duplicate separation                  : PASS
+Fold 3: author reference group separation                   : PASS
+
+8. NESTED PARTITION REVALIDATION
+--------------------------------------------------------------------------------
+crossfit: assignment uniqueness                             : PASS
+crossfit: development boundary protection                   : PASS
+nested_tuning: assignment uniqueness                        : PASS
+nested_tuning: development boundary protection              : PASS
+final_refit_tuning: assignment uniqueness                   : PASS
+final_refit_tuning: development boundary protection         : PASS
+Total nested validation designs                             : PASS
+            design  assignment_rows  partition_designs  leakage_violations
+          crossfit            16503                  9                   0
+     nested_tuning            33006                 27                   0
+final_refit_tuning            16503                  9                   0
+Nested tuning restricted to corresponding crossfit-fit data : PASS
+Primary OOF slot count                                      : PASS
+Primary OOF slot uniqueness                                 : PASS
+Primary OOF development coverage                            : PASS
+
+9. FEATURE AND ESTIMATOR CONTRACT
+--------------------------------------------------------------------------------
+Primary text-control record count                           : PASS
+Text-control feature count                                  : PASS
+Text feature identifiers aligned                            : PASS
+Text-control columns match specification                    : PASS
+Text-control features finite                                : PASS
+E03 baseline feature count                                  : PASS
+E04 defect-informed feature count                           : PASS
+E04 differs only by predicted non-conformance               : PASS
+E00: operational allowlist compliance                       : PASS
+E01: operational allowlist compliance                       : PASS
+E02: operational allowlist compliance                       : PASS
+E03: operational allowlist compliance                       : PASS
+E04: operational allowlist compliance                       : PASS
+E05: operational allowlist compliance                       : PASS
+E06: operational allowlist compliance                       : PASS
+E08: operational allowlist compliance                       : PASS
+E09: operational allowlist compliance                       : PASS
+Gold non-conformance isolated to oracle                     : PASS
+
+10. EVALUATION AND STATISTICAL MODULE VALIDATION
+--------------------------------------------------------------------------------
+Reusable module available: dshc_evaluation_metrics.py       : PASS
+Compilation: dshc_evaluation_metrics.py | PASS
+Reusable module available: dshc_statistical_inference.py    : PASS
+Compilation: dshc_statistical_inference.py | PASS
+Reusable module available: dshc_selective_policy.py         : PASS
+Compilation: dshc_selective_policy.py | PASS
+Integrated perfect child micro-F1                           : PASS
+Integrated hierarchical micro-F1                            : PASS
+Integrated parent back-off loss                             : PASS
+Integrated selective action utility                         : PASS
+Integrated matched-budget risk                              : PASS
+Historical validation results: hierarchical_loss            : PASS
+Historical validation results: evaluation_metrics           : PASS
+Historical validation results: statistical_inference        : PASS
+Historical validation results: experimental_policy          : PASS
+           validation  tests  passed
+    hierarchical_loss     11      11
+   evaluation_metrics     35      35
+statistical_inference     26      26
+  experimental_policy     27      27
+
+11. PROTOCOL CONSISTENCY VALIDATION
+--------------------------------------------------------------------------------
+Primary error target consistency                            : PASS
+Primary error-detection metric consistency                  : PASS
+Primary error comparison consistency                        : PASS
+Primary selective comparison consistency                    : PASS
+Primary coverage consistency                                : PASS
+Back-off cost consistency                                   : PASS
+Meta-model tuning remains prohibited                        : PASS
+Action-risk estimator tuning remains prohibited             : PASS
+No formal risk guarantee claimed                            : PASS
+No empirical effect sizes claimed                           : PASS
+No empirical hypotheses tested                              : PASS
+
+12. INTEGRATION ISSUE DETECTION
+--------------------------------------------------------------------------------
+Statistical utility handles undefined ineligible scores: False
+
+13. ANNOTATION APPROVAL REVIEW
+--------------------------------------------------------------------------------
+Binary polarity approved: False
+Annotation-version policy approved: False
+Codebook checksum matches: 0
+
+14. IMPLEMENTATION READINESS REVIEW
+--------------------------------------------------------------------------------
+                                 component                              status
+                        Dataset validation                         IMPLEMENTED
+            Classification target encoding                         IMPLEMENTED
+               Provisional defect encoding             IMPLEMENTED_PROVISIONAL
+               Outer and nested partitions                         IMPLEMENTED
+                     Text control features                         IMPLEMENTED
+       Classification evaluation utilities                         IMPLEMENTED
+                Hierarchical decision loss             IMPLEMENTED_PROVISIONAL
+                  Paired cluster bootstrap                         IMPLEMENTED
+              Selective decision utilities IMPLEMENTED_WITH_INTEGRATION_ISSUES
+              Baseline classifier training                     NOT_IMPLEMENTED
+                     Defect model training                     NOT_IMPLEMENTED
+          Actual OOF prediction generation                     NOT_IMPLEMENTED
+           Uncertainty feature computation           SPECIFIED_NOT_IMPLEMENTED
+           Adjusted association regression           SPECIFIED_NOT_IMPLEMENTED
+                  Error-estimator training           SPECIFIED_NOT_IMPLEMENTED
+             Action-risk estimator fitting           SPECIFIED_NOT_IMPLEMENTED
+                 Probability recalibration           SPECIFIED_NOT_IMPLEMENTED
+Equal-component nonlinear metric weighting               PARTIALLY_IMPLEMENTED
+               Common-range selective AURC           SPECIFIED_NOT_IMPLEMENTED
+
+15. PRETRAINING APPROVAL MATRIX
+--------------------------------------------------------------------------------
+Pretraining approval requirement count                      : PASS
+approval_id            technical_status final_approval
+       AP01                   VALIDATED       APPROVED
+       AP02    EVIDENCE_REVIEW_REQUIRED        PENDING
+       AP03      LIMITATIONS_DOCUMENTED        PENDING
+       AP04         CANDIDATE_VALIDATED        PENDING
+       AP05         CANDIDATE_VALIDATED        PENDING
+       AP06         CANDIDATE_VALIDATED        PENDING
+       AP07         CANDIDATE_VALIDATED        PENDING
+       AP08                   SPECIFIED        PENDING
+       AP09     IMPLEMENTED_PROVISIONAL        PENDING
+       AP10       PARTIALLY_IMPLEMENTED        PENDING
+       AP11                   SPECIFIED        PENDING
+       AP12 INTEGRATION_REVIEW_REQUIRED        PENDING
+       AP13       CANDIDATE_FREEZE_ONLY        PENDING
+
+Pending approvals: 12
+
+16. CANDIDATE FREEZE INVENTORY
+--------------------------------------------------------------------------------
+Candidate snapshot artifacts: 373
+Inventory SHA-256: 3675077457a56ad1e56c9ae94e28aea3c310a6876790679d61575bf6f3c8ed02
+
+17. CONSOLIDATED READINESS DECISION
+--------------------------------------------------------------------------------
+Source dataset remains unchanged                            : PASS
+No earlier manifest authorizes model training               : PASS
+No earlier manifest reports model training                  : PASS
+Technical validation checks: 114
+Passed checks: 114
+Failed checks: 0
+Open blockers: 5
+Documented risks: 11
+
+Readiness decision: TECHNICALLY_VALIDATED_APPROVAL_PENDING
+
+18. SAVE FINAL AUDIT ARTIFACTS
+--------------------------------------------------------------------------------
+
+19. CONSOLIDATED PROTOCOL DOCUMENT
+--------------------------------------------------------------------------------
+
+================================================================================
+11 | FINAL PHASE 3 READINESS SUMMARY
+================================================================================
+Research name                  : DSHC
+Planned scripts                : 12/12
+Previous manifests verified    : 11
+Historical artifacts verified  : 319
+Candidate snapshot artifacts   : 373
+Historical validation tests    : 99
+Final technical checks          : 114
+Passed technical checks         : 114
+Failed technical checks         : 0
+Primary requirements           : 1726
+Primary projects               : 82
+Primary leakage components     : 75
+Parent dimensions              : 9
+Child dimensions               : 40
+Outer folds                    : 3
+Nested designs                 : 45
+Primary OOF slots              : 2573
+Open blockers                  : 5
+Pending approvals              : 12
+Documented risks               : 11
+
+OPEN BLOCKERS
+FB01 | Selective/statistical missing-value contract
+FB02 | Fine-action naming and eligibility semantics
+FB03 | Binary annotation polarity
+FB04 | Annotation-version suitability
+FB05 | Final scientific protocol approval
+
+FINAL RESEARCH STATUS
+Technical validation           : PASS
+Candidate snapshot             : READY
+Planned Phase 3 script sequence: COMPLETED
+Final scientific approval      : PENDING
+Binary polarity approval       : PENDING
+Final dataset freeze           : PENDING
+Final protocol approval         : PENDING
+Modeling approval              : PENDING
+Model training                 : NO
+Actual OOF predictions         : NO
+Empirical hypotheses tested    : NO
+Formal statistical power       : NOT ESTABLISHED
+Formal risk guarantees         : NOT ESTABLISHED
+
+READINESS DECISION: TECHNICALLY_VALIDATED_APPROVAL_PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/tables/11_manifest_inventory.csv
+dataset/preparation/outputs/tables/11_historical_artifact_integrity.csv
+dataset/preparation/outputs/tables/11_phase3_completion_inventory.csv
+dataset/preparation/outputs/tables/11_final_population_summary.csv
+dataset/preparation/outputs/tables/11_final_defect_encoding_summary.csv
+dataset/preparation/outputs/tables/11_final_outer_partition_profile.csv
+dataset/preparation/outputs/tables/11_final_nested_partition_profile.csv
+dataset/preparation/outputs/tables/11_validation_test_reconciliation.csv
+dataset/preparation/outputs/tables/11_final_validation_checks.csv
+dataset/preparation/outputs/tables/11_implementation_readiness.csv
+dataset/preparation/outputs/tables/11_open_blockers.csv
+dataset/preparation/outputs/tables/11_methodological_risk_register.csv
+dataset/preparation/outputs/tables/11_pretraining_approval_matrix.csv
+dataset/preparation/outputs/tables/11_candidate_freeze_inventory.csv
+dataset/preparation/outputs/validated/11_candidate_dataset_freeze_manifest.json
+documentation/experimental_protocol/11_consolidated_experimental_protocol.md
+dataset/preparation/outputs/validated/11_final_protocol_readiness_manifest.json
+dataset/preparation/outputs/reports/11_final_protocol_validation_dataset_freeze_report.txt
+
+================================================================================
+11 | FINAL PHASE 3 TECHNICAL AUDIT COMPLETED
+================================================================================

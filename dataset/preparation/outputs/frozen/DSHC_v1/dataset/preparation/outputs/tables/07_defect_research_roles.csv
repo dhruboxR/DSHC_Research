@@ -1,0 +1,4 @@
+target,source,defect_value,role,training_population
+non_conformance,isConforming,0,PRIMARY_CANDIDATE,primary
+non_singularity,isAtomic,0,SECONDARY_CONDITIONAL,primary
+ambiguity_cue_present,isAmbiguous,1,EXPLORATORY,primary

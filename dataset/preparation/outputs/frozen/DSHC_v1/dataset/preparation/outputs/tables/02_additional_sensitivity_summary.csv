@@ -1,0 +1,6 @@
+scope,records,projects,candidate_pct
+no_detected_normalized_duplicate,1640,82,95.01738122827346
+no_detected_duplicate_annotation_conflict,1676,82,97.10312862108923
+single_child_label,1541,81,89.28157589803013
+multiple_child_labels,185,53,10.718424101969873
+all_three_original_consensus_preserved,753,74,43.626882966396295

@@ -1,0 +1,12 @@
+risk_id,issue,mitigation,status
+FR01,Calibration reuse,Keep the primary fixed-budget analysis separate. Treat calibration-selected thresholds as empirical policies and evaluate them on held-out test groups.,DOCUMENTED
+FR02,Cross-fold probability comparability,Report fold-specific AP and pooled AP separately. Do not assume all fold-specific scores have identical calibration.,DOCUMENTED
+FR03,Identifier-based tie-breaking,Report tie frequency and perform a prespecified seeded tie-breaking sensitivity when extensive score ties occur.,DOCUMENTED
+FR04,Non-conformance annotation validity,"Evaluate the released annotation construct, not independently verified real-world defects.",DOCUMENTED
+FR05,Non-singularity annotation revisions,Keep non-singularity secondary and report unchanged consensus-preserved sensitivity.,DOCUMENTED
+FR06,Ambiguity reference-version disagreement,Keep ambiguity cue prediction exploratory and distinguish each reference version.,DOCUMENTED
+FR07,Prediction-only bootstrap intervals,Intervals remain conditional on fitted models and do not fully capture training variability.,DOCUMENTED
+FR08,Rare and unsupported labels,Retain the full taxonomy and report training-absent label diagnostics.,DOCUMENTED
+FR09,Full-corpus prior exploration,"Describe the protocol as specified after dataset exploration, not independent preregistration.",DOCUMENTED
+FR10,Conditional research population,Restrict conclusions to known product-quality requirements within the investigated corpus.,DOCUMENTED
+FR11,Transformer computational budget,Verify hardware and development-only pilot runtime before approving the full budget.,DOCUMENTED

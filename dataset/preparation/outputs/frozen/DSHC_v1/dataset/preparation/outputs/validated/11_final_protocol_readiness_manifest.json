@@ -1,0 +1,100 @@
+{
+  "research_name": "DSHC",
+  "phase": 3,
+  "script": "11",
+  "created_at": "2026-12-12T03:13:53.291701",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "previous_manifests_verified": 11,
+  "historical_artifacts_verified": 319,
+  "candidate_snapshot_artifacts": 373,
+  "historical_synthetic_validation_tests": 99,
+  "final_technical_validation_checks": 114,
+  "final_validation_passed_checks": 114,
+  "final_validation_failed_checks": 0,
+  "open_blocker_count": 5,
+  "documented_risk_count": 11,
+  "pending_approval_count": 12,
+  "phase3_planned_script_sequence_completed": true,
+  "technical_validation_passed": true,
+  "candidate_snapshot_ready": true,
+  "phase3_scientifically_approved": false,
+  "binary_polarities_approved": false,
+  "annotation_version_policy_finalized": false,
+  "dataset_frozen": false,
+  "experimental_protocol_finalized": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "actual_oof_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "formal_statistical_power_established": false,
+  "formal_risk_guarantee_established": false,
+  "readiness_decision": "TECHNICALLY_VALIDATED_APPROVAL_PENDING",
+  "candidate_freeze_manifest": "dataset/preparation/outputs/validated/11_candidate_dataset_freeze_manifest.json",
+  "candidate_freeze_manifest_sha256": "80acf355d5b69a4338cad9b5dcdf5d40556f54965824592a732c5333288858b8",
+  "exported_artifacts": [
+    {
+      "path": "dataset/preparation/outputs/tables/11_manifest_inventory.csv",
+      "sha256": "39256c37f1aba735ce5e20d714fe12e2d501fb584a2fbeb86dd76e60de1821c5"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_historical_artifact_integrity.csv",
+      "sha256": "5f9891eb3ec764aa178f4f92e7e9bca6425a75dfc0fe58c5bad7f472750795b1"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_phase3_completion_inventory.csv",
+      "sha256": "970dccfa8c88fcb1b5e65a435e660493def6a7c6da349425502fd077b0839422"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_final_population_summary.csv",
+      "sha256": "4863f15466a6bdc38d3a0983c98fba6dbc69821615da8f1fd6dd642f3a4344f7"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_final_defect_encoding_summary.csv",
+      "sha256": "01aba81bab263c13b39c4ea7c05b09d81616cac0cc446c2929f02f014b9c3cd2"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_final_outer_partition_profile.csv",
+      "sha256": "820c666a3f39217a51268e05f32874d4164a2abf427a37eab9e3068bca448217"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_final_nested_partition_profile.csv",
+      "sha256": "95211dce8a6d03c77f4b4f8a6dd936caa1466a81371917fb132a900e5f83e1b5"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_validation_test_reconciliation.csv",
+      "sha256": "9b89509289124895db49bcd30d26d77d27577b98b2eca704bd7e290e220993c9"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_final_validation_checks.csv",
+      "sha256": "1618324250cce928fab32cc6e17d3a1e07a37d76c593fac7aacd807554e44a14"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_implementation_readiness.csv",
+      "sha256": "cdf95bf9b2ff1f1693820b237ec05e79498ba75358275dd5c030c2bd535676ca"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_open_blockers.csv",
+      "sha256": "c0784ec3a63a768984b79bd966b58776ac9a6bf17d8168e30373ac6a9ce06a08"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_methodological_risk_register.csv",
+      "sha256": "4b6875aa0c2ee6f542d6070cc9da7d4e0bfabdf9995fe93a1f89861e68123fb9"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_pretraining_approval_matrix.csv",
+      "sha256": "fb249929343ea633481108cfe2cc7b5483bf593293d99e5ebb4baa5606bea140"
+    },
+    {
+      "path": "dataset/preparation/outputs/tables/11_candidate_freeze_inventory.csv",
+      "sha256": "c3ea324b892e9fa71322f5cdf27a32ce16e6f987c6832ab6ea34438c536579f6"
+    },
+    {
+      "path": "dataset/preparation/outputs/validated/11_candidate_dataset_freeze_manifest.json",
+      "sha256": "80acf355d5b69a4338cad9b5dcdf5d40556f54965824592a732c5333288858b8"
+    },
+    {
+      "path": "documentation/experimental_protocol/11_consolidated_experimental_protocol.md",
+      "sha256": "2ae013ec32da0100cb1bd7e7387f6f9829804021d0f2758fe427af6425999259"
+    }
+  ]
+}

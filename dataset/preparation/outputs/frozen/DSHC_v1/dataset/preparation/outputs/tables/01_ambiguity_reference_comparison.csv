@@ -1,0 +1,5 @@
+reference,records,positive_labels,differences_from_current,expert_agreement,expert_kappa
+benchmark_reference,350,240,26,0.9114285714285715,0.8090797114200247
+expert_artifact_reference,350,240,26,0.9114285714285715,0.8090797114200247
+sample_key_reference,350,230,0,0.8371428571428572,0.6531038080333855
+current_zenodo_reference,350,230,0,0.8371428571428572,0.6531038080333855

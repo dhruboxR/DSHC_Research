@@ -1,0 +1,266 @@
+{
+  "research_name": "DSHC",
+  "research_full_name": "Defect-Informed Selective Hierarchical Classification",
+  "phase": 3,
+  "script": "00",
+  "created_at": "2026-12-12T02:37:38.227939",
+  "source_dataset": "dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "source_artifacts_verified": 24,
+  "phase2_reports_available": 18,
+  "dataset_suitability": "CONDITIONALLY_SUITABLE",
+  "dataset_profile": {
+    "total_records": 3650,
+    "total_projects": 88,
+    "quality_assessed": 3479,
+    "pilot_records": 199,
+    "product_quality": 1861,
+    "candidate_records": 1726,
+    "candidate_projects": 82
+  },
+  "environment": {
+    "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "python_executable": "/home/dhrubo_roy/Unofficial Thesis/.venv-transformers/bin/python",
+    "virtual_environment_active": true,
+    "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+    "architecture": "x86_64"
+  },
+  "packages": [
+    {
+      "package": "pandas",
+      "version": "3.1.1",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "numpy",
+      "version": "2.5.4",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "scipy",
+      "version": "1.18.1",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "scikit-learn",
+      "version": "1.9.1",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "matplotlib",
+      "version": "3.11.2",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "torch",
+      "version": "2.14.1+cu130",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "transformers",
+      "version": "5.22.1",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "datasets",
+      "version": "5.1.0",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "accelerate",
+      "version": "1.15.0",
+      "status": "AVAILABLE"
+    },
+    {
+      "package": "statsmodels",
+      "version": null,
+      "status": "NOT_INSTALLED"
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": "dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv",
+      "status": "PASS",
+      "size_bytes": 659348,
+      "sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70"
+    },
+    {
+      "path": "dataset/exploration/outputs/validated/01C_dataset_provenance_manifest.json",
+      "status": "PASS",
+      "size_bytes": 1136,
+      "sha256": "9e73d287dc4bedfe2b2a3253038f620b61ba38acc11f4dc98d4e56708aea9497"
+    },
+    {
+      "path": "dataset/exploration/outputs/validated/14_final_dataset_suitability_manifest.json",
+      "status": "PASS",
+      "size_bytes": 3825,
+      "sha256": "50180b7c7d4a494f2d5ab5ae408567832eb42560a9af2556db438a58eafd550f"
+    },
+    {
+      "path": "dataset/raw/Promise++_full.csv",
+      "status": "PASS",
+      "size_bytes": 659346,
+      "sha256": "095233af859b620fee83b24bfcfbee466e21eea3d3e6057d3c4f018993d6b156"
+    },
+    {
+      "path": "replication/Archive.zip",
+      "status": "PASS",
+      "size_bytes": 9434246,
+      "sha256": "88ff8e551a471efe167aae8c6edbe1483adec5c530347675b32b775482881c25"
+    },
+    {
+      "path": "replication/replication_package.zip",
+      "status": "PASS",
+      "size_bytes": 38981498,
+      "sha256": "5c3181c97fb4829b215d9d2607330ee3a4a786ee8869ce483027e57d643162ed"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/05_original_annotation_codebook.csv",
+      "status": "PASS",
+      "size_bytes": 33154,
+      "sha256": "8d738cc4dae0e3688ced80bda6729654acfa0117b000d87175aa1902109b19c1"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/05_original_coding_examples.csv",
+      "status": "PASS",
+      "size_bytes": 4024,
+      "sha256": "e038a0a274034cef0cc382df15965ff8ce4cdd56dd6a4b0a5ea3660271490f11"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/07_corrected_taxonomy_edges.csv",
+      "status": "PASS",
+      "size_bytes": 1198,
+      "sha256": "525a04d3ec6268f9fcf4827697a0a1b724e3d30515eedb470a7ff7a0961f67ad"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/07B_recomputed_reliability.csv",
+      "status": "PASS",
+      "size_bytes": 17343,
+      "sha256": "f4b1ae1e84cd36ebc4afe7edbdfa35e018b49c065e5cf8d11753500f76b6d9fb"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/07B_ambiguity_annotation_versions.csv",
+      "status": "PASS",
+      "size_bytes": 14063,
+      "sha256": "1aa4c34067f19e1f20d27f54bd7d4e74ca5578cc37a7124008681372ef5a6f3b"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/08_requirement_provenance_profile.csv",
+      "status": "PASS",
+      "size_bytes": 573299,
+      "sha256": "aaa27a87fc0dc2e771dff32a077d9ac104822262ef23400e4a1cb231fd26f2b2"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/09_duplicate_groups.csv",
+      "status": "PASS",
+      "size_bytes": 28416,
+      "sha256": "009ae9a2a670c167ef7d594d6f1a917a5a536af8bc94bda1bd359c2794eed47f"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/09_duplicate_records.csv",
+      "status": "PASS",
+      "size_bytes": 48640,
+      "sha256": "a79b89540113541ffad5ed48cd538804eb1445504a5bff604b9c336f24bb7df6"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/09_near_duplicate_candidates.csv",
+      "status": "PASS",
+      "size_bytes": 31986,
+      "sha256": "9882d58d72c4b2ba4585a292801c247df2efff4e7fd8c0c82880ef38a87b1f44"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/09_leakage_group_assignments.csv",
+      "status": "PASS",
+      "size_bytes": 16083,
+      "sha256": "e588aacf8d159a1f57daf6c96de2f463eb2d831acbf939abed284bca1743cb3e"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/11_requirement_shortcut_profile.csv",
+      "status": "PASS",
+      "size_bytes": 744903,
+      "sha256": "03663b2bc0da098e7fa5ad0fe1f4b79d0666e4cb5d890bc47db97f7fee225a50"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/12_candidate_partition_assignments.csv",
+      "status": "PASS",
+      "size_bytes": 6617068,
+      "sha256": "c3cb3589a11354061c66043fdab2a686a94e32a28ac169a30c7538cb5173d46b"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/12_reference_leakage_groups.csv",
+      "status": "PASS",
+      "size_bytes": 1090485,
+      "sha256": "8b06c5892e9078befb93a67a0d73dcc7e159aaa82a7ae371d7fb9ca61c7f16a8"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/13_reference_group_compatibility.csv",
+      "status": "PASS",
+      "size_bytes": 1173,
+      "sha256": "f93a5198bd860d36462a60438a18117f4254987b112938314078420653255ff8"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/14_final_taxonomy_support.csv",
+      "status": "PASS",
+      "size_bytes": 2662,
+      "sha256": "746bbf2bcc088cf1c1ad77a71f5501599a02fc55c80005638037ea391b172fe8"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/14_quality_annotation_suitability.csv",
+      "status": "PASS",
+      "size_bytes": 653,
+      "sha256": "b179f2364e670878ef3e771528c62112e5f69892ebb370431c4442d0ca37abdc"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/14_methodological_risk_register.csv",
+      "status": "PASS",
+      "size_bytes": 2361,
+      "sha256": "ae297fa5468cd576aa706e1cf00f4525cdd6c7ed98b5560cc6723fc8246976be"
+    },
+    {
+      "path": "dataset/exploration/outputs/tables/14_dataset_suitability_gates.csv",
+      "status": "PASS",
+      "size_bytes": 549,
+      "sha256": "531878693e273ef1f6c61ffa2b8ee0718d53d914f9999a7661ce39cb342c0915"
+    }
+  ],
+  "pending_requirements": [
+    {
+      "item": "Annotation semantics",
+      "status": "REVIEW_REQUIRED"
+    },
+    {
+      "item": "Source-version discrepancies",
+      "status": "UNRESOLVED"
+    },
+    {
+      "item": "Final research population",
+      "status": "PROVISIONAL"
+    },
+    {
+      "item": "Hierarchy and target encoding",
+      "status": "PENDING"
+    },
+    {
+      "item": "Final leakage-controlled partitions",
+      "status": "PENDING"
+    },
+    {
+      "item": "Experimental protocol",
+      "status": "PENDING"
+    },
+    {
+      "item": "Modeling approval",
+      "status": "PENDING"
+    }
+  ],
+  "workspace_validated": true,
+  "source_integrity_verified": true,
+  "population_finalized": false,
+  "partitions_finalized": false,
+  "experimental_protocol_finalized": false,
+  "dataset_frozen": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "records_removed": 0,
+  "labels_modified": 0
+}

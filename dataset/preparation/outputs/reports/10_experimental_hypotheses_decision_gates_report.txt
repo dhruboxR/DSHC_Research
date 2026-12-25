@@ -1,0 +1,243 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+10 | EXPERIMENTAL HYPOTHESES AND DECISION GATES
+================================================================================
+Execution time: 2026-12-12T03:09:19.792804
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Verified inherited artifacts: 303
+Artifact integrity: PASS
+Dataset checksum: PASS
+
+2. RESEARCH QUESTION REGISTER
+--------------------------------------------------------------------------------
+
+RQ1 | PRIMARY
+How are specification quality defects associated with hierarchical requirements classification errors across unseen projects?
+
+RQ2 | PRIMARY
+Do predicted specification defect signals improve classification error detection beyond conventional uncertainty measures?
+
+RQ3 | PRIMARY_CONDITIONAL
+Can defect-informed selective hierarchical prediction reduce classification risk while preserving coverage and specificity?
+
+RQ4 | EXPLORATORY
+Does joint learning of requirement classification and quality assessment improve performance compared with independent learning?
+
+3. EXPERIMENTAL HYPOTHESES
+--------------------------------------------------------------------------------
+
+H1 | RQ1
+Null: The adjusted marginal risk difference associated with non-conformance equals zero.
+Alternative: The adjusted marginal risk difference associated with non-conformance differs from zero.
+Effect: Standardized error probability with non-conformance minus without non-conformance
+Minimum practical effect: 0.03
+
+H2 | RQ2
+Null: The average precision difference between E04 and E03 equals zero.
+Alternative: The average precision difference between E04 and E03 differs from zero.
+Effect: AP(E04) - AP(E03)
+Minimum practical effect: 0.03
+
+H3 | RQ3
+Null: The hierarchical risk difference between S04 and S05 equals zero at matched 80% coverage.
+Alternative: The hierarchical risk difference between S04 and S05 differs from zero at matched 80% coverage.
+Effect: Risk(S04) - Risk(S05)
+Minimum practical effect: 0.02
+
+H4 | RQ4
+Null: No classification performance difference between joint and independent learning.
+Alternative: Joint learning changes classification performance.
+Effect: Child micro-F1(joint) - Child micro-F1(independent)
+Minimum practical effect: None
+
+Hypothesis-estimand alignment: PASS
+
+4. PRACTICAL IMPROVEMENT CRITERIA
+--------------------------------------------------------------------------------
+Minimum H1 association: 3 percentage points
+Minimum H2 AP improvement: 0.03
+Minimum H3 risk reduction: 0.02
+Maximum H3 specificity loss: 5 percentage points
+Maximum H3 correct child recall loss: 2 percentage points
+Primary matched coverage: 80%
+Adjusted confidence level: 98.3333%
+
+5. SELECTIVE HIERARCHICAL ACTION DESIGN
+--------------------------------------------------------------------------------
+Available actions: Fine-grained, parent back-off, review
+Mixed branch-specific back-off: Deferred extension
+Action selection: Lowest estimated hierarchical loss
+Candidate generation: Identical across S04 and S05
+
+6. ACTION-SPECIFIC RISK ESTIMATION
+--------------------------------------------------------------------------------
+AR01 | FINE     | CONTROL          | Features=155
+AR02 | PARENT   | CONTROL          | Features=155
+AR03 | FINE     | DEFECT_INFORMED  | Features=156
+AR04 | PARENT   | DEFECT_INFORMED  | Features=156
+
+Action estimator: Ridge regression
+Regularization alpha: 1.0
+Fitting: Development OOF features only
+Action loss target: Continuous, bounded in [0, 1]
+
+7. CREATE SELECTIVE ACTION MODULE
+--------------------------------------------------------------------------------
+Created module: dshc_selective_policy.py
+
+8. SYNTHETIC ACTION POLICY VALIDATION
+--------------------------------------------------------------------------------
+Fine candidate removes redundant ancestors             : PASS
+Parent candidate replaces child with ancestor          : PASS
+Correct fine action has zero loss                      : PASS
+Correct parent action has partial loss                 : PASS
+Lower fine risk selects fine action                    : PASS
+Lower parent risk selects back-off                     : PASS
+Tied action risks prefer fine prediction               : PASS
+Empty action candidates require review                 : PASS
+Multiple child branches preserved                      : PASS
+Multiple parent branches preserved                     : PASS
+Unavailable parent action cannot be selected           : PASS
+
+9. MATCHED COVERAGE VALIDATION
+--------------------------------------------------------------------------------
+Fixed-budget retention is feasible                     : PASS
+Fixed-budget retains requested records                 : PASS
+Highest-risk record deferred                           : PASS
+Insufficient eligible records reported                 : PASS
+Deterministic identifier tie-breaking                  : PASS
+Retention and inference utilities agree                : PASS
+
+10. CALIBRATION THRESHOLD POLICY
+--------------------------------------------------------------------------------
+Calibration selects maximum feasible coverage          : PASS
+Calibration threshold respects empirical target        : PASS
+Calibration threshold value                            : PASS
+Unachievable calibration risk reported                 : PASS
+Calibration targets represent empirical objectives.
+Formal risk guarantees: NOT ESTABLISHED
+
+11. EXPERIMENTAL COMPARISON POLICY
+--------------------------------------------------------------------------------
+S00 | FINE_CHILD_ONLY | NONE
+S01 | FINE_CHILD_ONLY_OR_REVIEW | E00
+S02 | FINE_CHILD_ONLY_OR_REVIEW | E03
+S03 | FINE_CHILD_ONLY_OR_REVIEW | E04
+S04 | FINE_PARENT_OR_REVIEW | SELECTED_ACTION_RISK
+S05 | FINE_PARENT_OR_REVIEW | SELECTED_ACTION_RISK
+
+12. EVIDENCE CLASSIFICATION VALIDATION
+--------------------------------------------------------------------------------
+Practical effect supported by interval                 : PASS
+Positive effect with practical point estimate          : PASS
+Small effect below practical target                    : PASS
+Uncertain effect remains inconclusive                  : PASS
+Negative effect detected                               : PASS
+Undefined effect remains not estimable                 : PASS
+
+13. RESEARCH DECISION GATES
+--------------------------------------------------------------------------------
+G01 | Dataset and protocol suitability | CONDITIONAL_PENDING
+G02 | Defect-error association | NOT_TESTED
+G03 | Incremental defect prediction value | NOT_TESTED
+G04 | Selective hierarchical benefit | NOT_TESTED
+G05 | Generalization and robustness | NOT_TESTED
+
+14. EXPERIMENTAL OUTCOME POLICY
+--------------------------------------------------------------------------------
+Positive results are not assumed.
+Null and negative findings remain valid research outcomes.
+Post-test changes must be reported as exploratory.
+
+15. COMPUTATIONAL EXECUTION GATES
+--------------------------------------------------------------------------------
+Full transformer planning budget: 480
+Traditional baselines precede transformer experiments.
+No outer test results used for resource decisions.
+
+16. PRETRAINING APPROVAL REQUIREMENTS
+--------------------------------------------------------------------------------
+approval_id                                      requirement  status
+       AP01              Source dataset structural integrity    PASS
+       AP02              Binary annotation polarity approval PENDING
+       AP03         Annotation-version limitation acceptance PENDING
+       AP04                      Primary population approval PENDING
+       AP05            Taxonomy and target encoding approval PENDING
+       AP06               Duplicate handling policy approval PENDING
+       AP07              Outer and nested partition approval PENDING
+       AP08                  Baseline configuration approval PENDING
+       AP09              Evaluation metric and loss approval PENDING
+       AP10          Statistical inference protocol approval PENDING
+       AP11         Hypotheses and practical effect approval PENDING
+       AP12 Selective action and calibration policy approval PENDING
+       AP13                      Dataset and protocol freeze PENDING
+
+17. SAVE EXPERIMENTAL SPECIFICATION
+--------------------------------------------------------------------------------
+Source dataset preservation: PASS
+
+================================================================================
+10 | FINAL EXPERIMENTAL HYPOTHESES SUMMARY
+================================================================================
+Research questions          : 4
+Experimental hypotheses     : 4
+Primary hypotheses          : 3
+Exploratory hypotheses      : 1
+Action-risk estimators      : 4
+Research decision gates     : 5
+Pretraining approvals       : 13
+Policy validation tests     : 27/27 PASS
+
+PRIMARY PRACTICAL EFFECT CRITERIA
+H1 minimum risk difference  : 0.03
+H2 minimum AP improvement   : 0.03
+H3 minimum risk reduction   : 0.02
+Maximum specificity loss    : 0.05
+Maximum child recall loss   : 0.02
+Primary matched coverage    : 80%
+
+RESEARCH STATUS
+Experimental hypotheses constructed : COMPLETED
+Research decision gates constructed : COMPLETED
+Selective action utility validation  : PASS
+Calibration threshold validation     : PASS
+Practical effect criteria approval   : PENDING
+Action-risk estimator fitting        : PENDING
+Adjusted association implementation  : PENDING
+Binary polarity approval             : PENDING
+Annotation-version policy approval   : PENDING
+Experimental protocol approval       : PENDING
+Dataset freeze                       : PENDING
+Modeling approval                    : PENDING
+Empirical hypotheses tested          : NO
+Model training                       : NO
+Records removed                      : 0
+Labels modified                      : 0
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/scripts/dshc_selective_policy.py
+dataset/preparation/outputs/tables/10_research_question_register.csv
+dataset/preparation/outputs/tables/10_experimental_hypotheses.csv
+dataset/preparation/outputs/tables/10_action_risk_estimator_register.csv
+dataset/preparation/outputs/tables/10_selective_method_register.csv
+dataset/preparation/outputs/tables/10_research_decision_gates.csv
+dataset/preparation/outputs/tables/10_pretraining_approval_requirements.csv
+dataset/preparation/outputs/tables/10_experimental_policy_validation_tests.csv
+dataset/preparation/outputs/validated/10_practical_effect_criteria.json
+dataset/preparation/outputs/validated/10_selective_action_policy.json
+dataset/preparation/outputs/validated/10_action_risk_estimator_configuration.json
+dataset/preparation/outputs/validated/10_calibration_threshold_policy.json
+dataset/preparation/outputs/validated/10_matched_comparison_policy.json
+dataset/preparation/outputs/validated/10_experimental_outcome_policy.json
+dataset/preparation/outputs/validated/10_computational_execution_policy.json
+documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md
+dataset/preparation/outputs/validated/10_experimental_hypotheses_decision_gates_manifest.json
+dataset/preparation/outputs/reports/10_experimental_hypotheses_decision_gates_report.txt
+
+================================================================================
+10 | EXPERIMENTAL HYPOTHESES SPECIFICATION COMPLETED
+================================================================================

@@ -1,0 +1,24 @@
+{
+  "action_candidates": [
+    "FINE",
+    "PARENT",
+    "REVIEW"
+  ],
+  "fine_candidate": "Thresholded child predictions and any additional independently predicted parents",
+  "parent_candidate": "Replace all predicted children with their parent categories, retaining additional parents",
+  "mixed_candidate_status": "DEFERRED_EXTENSION",
+  "classification_threshold": 0.5,
+  "candidate_generation_uses_gold_labels": false,
+  "candidate_generation_identical_across_methods": true,
+  "empty_candidate_policy": "Action unavailable; defer if no automated candidate remains",
+  "unsupported_label_probability_policy": "Inherit training-only fallback probabilities",
+  "root_prediction_allowed": false,
+  "automated_action_selection": "Select available automated action with lowest predicted hierarchical decision loss",
+  "action_score_tie_break": "Prefer fine-grained prediction",
+  "record_ranking_score": "Predicted loss of the selected automated action",
+  "fixed_budget_review_policy": "Retain lowest-risk eligible requirements until the prespecified within-fold budget is met",
+  "review_cost": 0.5,
+  "backoff_cost": 0.5,
+  "formal_risk_guarantee": false,
+  "policy_finalized": false
+}

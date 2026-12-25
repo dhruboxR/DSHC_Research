@@ -1,0 +1,5 @@
+population,level,documented_labels,observed_labels,zero_support_labels,positive_in_every_partition,at_least_5_test_positives_every_fold,at_least_10_test_positives_every_fold,at_least_3_positive_test_components_every_fold
+pilot_inclusive,child,40,39,1,22,15,9,20
+pilot_inclusive,parent,9,9,0,8,8,7,8
+primary,child,40,39,1,21,14,9,20
+primary,parent,9,9,0,8,8,7,8

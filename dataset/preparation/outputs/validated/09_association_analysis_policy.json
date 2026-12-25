@@ -1,0 +1,25 @@
+{
+  "outcome": "child_exact_set_error",
+  "primary_exposure": "gold_non_conformance",
+  "secondary_exposure": "gold_non_singularity",
+  "exploratory_exposure": "gold_ambiguity_cue_present",
+  "primary_adjustment_model": "A02",
+  "model_family": "Logistic regression",
+  "primary_effect_size": "Standardized marginal risk difference",
+  "secondary_effect_sizes": [
+    "Unadjusted risk difference",
+    "Odds ratio",
+    "Risk ratio"
+  ],
+  "standardization_population": "Pooled held-out evaluation requirements",
+  "cluster_resampling_unit": "leakage_group",
+  "training_prevalence_source": "Corresponding outer development partition only",
+  "gold_covariates_allowed_for_diagnostic_analysis": true,
+  "gold_covariates_allowed_for_operational_prediction": false,
+  "linguistic_adjustment_interpretation": "Sensitivity analysis because some linguistic features may form part of the annotation definition",
+  "separation_policy": "Report nonconvergence or separation; do not silently replace the primary model",
+  "penalized_regression_sensitivity": "Permitted only as a separately reported analysis",
+  "sparse_error_support_policy": "Report descriptive associations if adjusted estimation is not adequately supported",
+  "causal_interpretation_allowed": false,
+  "association_estimator_implementation": "PENDING"
+}

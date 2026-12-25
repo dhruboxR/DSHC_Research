@@ -1,0 +1,31 @@
+{
+  "primary_error_detection_comparison": [
+    "E03",
+    "E04"
+  ],
+  "defect_effect_without_backoff": [
+    "S02",
+    "S03"
+  ],
+  "defect_effect_with_backoff": [
+    "S04",
+    "S05"
+  ],
+  "backoff_effect_with_defect_information": [
+    "S03",
+    "S05"
+  ],
+  "backoff_effect_without_defect_information": [
+    "S02",
+    "S04"
+  ],
+  "matched_requirements": [
+    "Identical outer test identifiers",
+    "Identical classifier",
+    "Identical candidate predictions",
+    "Identical coverage budgets",
+    "Identical hierarchical loss",
+    "Identical action costs",
+    "Identical calibration opportunities"
+  ]
+}

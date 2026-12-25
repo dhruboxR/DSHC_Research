@@ -1,0 +1,5 @@
+population,population_records,globally_duplicate_affected_records,internal_duplicate_groups,internal_duplicate_records,classification_conflict_groups,defect_conflict_groups,any_annotation_conflict_groups,applicability_difference_groups,characteristic_conflict_groups,subCharacteristic_conflict_groups,isConforming_conflict_groups,isAtomic_conflict_groups,isAmbiguous_conflict_groups,_OriginalClass__conflict_groups,requirementType_conflict_groups,constraintCategory_conflict_groups,hasQualityProperty_conflict_groups
+full_corpus,3650,174,87,174,9,30,47,14,1,9,2,7,23,4,6,0,11
+primary,1726,86,37,74,9,12,19,2,1,9,1,4,8,0,3,0,0
+alternative_defect,3281,173,86,172,9,30,46,13,1,9,2,7,23,4,5,0,11
+pilot_inclusive,1861,86,37,74,9,12,19,2,1,9,1,4,8,0,3,0,0

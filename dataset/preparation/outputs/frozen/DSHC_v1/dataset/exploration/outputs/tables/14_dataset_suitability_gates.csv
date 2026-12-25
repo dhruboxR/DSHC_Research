@@ -1,0 +1,11 @@
+gate,criterion,status,blocking_for_modeling
+G01A,Dataset structural integrity,PASS,True
+G01B,Documented taxonomy consistency,PASS,True
+G01C,Detected leakage control,CONDITIONAL_PASS,True
+G01D,Descriptive defect sample support,PASS,False
+G01E,Quality annotation semantic verification,PENDING,True
+G01F,Annotation-version suitability,CONDITIONAL,True
+G01G,Full fine-grained label support,LIMITED,False
+G01H,Formal risk-control guarantee,NOT_ESTABLISHED,False
+G01I,External generalization,NOT_TESTED,False
+G01J,Final experimental protocol,PENDING,True

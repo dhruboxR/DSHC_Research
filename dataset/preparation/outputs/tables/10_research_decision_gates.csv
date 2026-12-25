@@ -1,0 +1,6 @@
+gate,name,required_evidence,failure_action,current_status,practical_effect_candidate
+G01,Dataset and protocol suitability,"Validated dataset, approved annotation semantics, documented annotation-version policy, frozen partitions and approved experimental protocol",Do not begin empirical model training,CONDITIONAL_PENDING,
+G02,Defect-error association,Estimable adjusted association; positive expected effect and sensitivity assessment,"Report weak, negative or inconclusive association; RQ2 may still be evaluated because predictive value does not require marginal association",NOT_TESTED,0.03
+G03,Incremental defect prediction value,"Matched E04 versus E03 comparison; AP improvement, uncertainty interval and annotation sensitivity results",Do not claim improved error detection. RQ3 may be assessed separately using action-specific risk estimators.,NOT_TESTED,0.03
+G04,Selective hierarchical benefit,Matched S05 versus S04 risk reduction at 80% coverage with acceptable specificity and correct child recall,Do not claim effective defect-informed selective hierarchical prediction,NOT_TESTED,0.02
+G05,Generalization and robustness,"Consistent interpretation across held-out folds, annotation sensitivity analyses, component weighting and additional seeds where feasible",Restrict claims to supported experimental conditions and report instability,NOT_TESTED,

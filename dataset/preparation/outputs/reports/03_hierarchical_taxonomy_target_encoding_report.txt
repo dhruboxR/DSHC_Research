@@ -1,0 +1,171 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+03 | HIERARCHICAL TAXONOMY AND TARGET ENCODING
+================================================================================
+Execution time: 2026-12-12T02:44:39.325480
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Inherited artifact integrity: PASS
+Source checksum: PASS
+Primary classification records: 1726
+Alternative defect records: 3281
+Pilot-inclusive records: 1861
+
+2. DOCUMENTED HIERARCHICAL TAXONOMY
+--------------------------------------------------------------------------------
+Parent characteristics: 9
+Documented child categories: 40
+Parent-child edges: 40
+  C     |  2 children | C.CEX, C.IOP
+  FL    |  4 children | FL.ADA, FL.INS, FL.REP, FL.SCA
+  FS    |  3 children | FS.APP, FS.COM, FS.COR
+  IC    |  8 children | IC.ARE, IC.INC, IC.LEA, IC.OPE, IC.SDE, IC.UAS, IC.UEN, IC.UEP
+  MN    |  5 children | MN.ANA, MN.MDF, MN.MOD, MN.REU, MN.TST
+  PE    |  3 children | PE.CAP, PE.RUT, PE.TBE
+  RE    |  4 children | RE.AVA, RE.FAU, RE.FTO, RE.REC
+  SE    |  6 children | SE.ACC, SE.AUT, SE.CON, SE.INT, SE.NRE, SE.RES
+  SF    |  5 children | SF.FSA, SF.HAW, SF.OPC, SF.RID, SF.SIN
+
+3. HIERARCHICAL ANNOTATION VERIFICATION
+--------------------------------------------------------------------------------
+primary              | Records=1726 | Hierarchy violations=0
+pilot_inclusive      | Records=1861 | Hierarchy violations=0
+Hierarchy consistency: PASS
+
+4. FIXED TAXONOMY AND LABEL INDEXES
+--------------------------------------------------------------------------------
+Parent target dimensions: 9
+Child target dimensions: 40
+Incidence matrix shape: (9, 40)
+
+5. MULTI-HOT TARGET ENCODING
+--------------------------------------------------------------------------------
+primary          | parent | Shape=(1726, 9) | Active=9 | Multi=45
+primary          | child  | Shape=(1726, 40) | Active=39 | Multi=185
+pilot_inclusive  | parent | Shape=(1861, 9) | Active=9 | Multi=48
+pilot_inclusive  | child  | Shape=(1861, 40) | Active=39 | Multi=195
+
+Primary target encoding summary:
+population  level  records  target_dimensions  active_labels  zero_support_labels  total_label_assignments  single_label_records  multilabel_records  mean_cardinality  label_density  maximum_cardinality
+   primary parent     1726                  9              9                    0                     1771                  1681                  45          1.026072       0.114008                    2
+   primary  child     1726                 40             39                    1                     1939                  1541                 185          1.123407       0.028085                    4
+
+Zero-support child categories: ['SF.SIN']
+Unsupported categories retained: YES
+Rare categories removed: 0
+
+6. PROVISIONAL DEFECT TARGET ENCODING
+--------------------------------------------------------------------------------
+        population                target  positive_records  negative_records  positive_pct
+           primary       non_conformance              1138               588       65.9328
+           primary       non_singularity               687              1039       39.8030
+           primary ambiguity_cue_present              1171               555       67.8447
+alternative_defect       non_conformance              2147              1134       65.4374
+alternative_defect       non_singularity              1169              2112       35.6294
+alternative_defect ambiguity_cue_present              2153              1128       65.6202
+   pilot_inclusive       non_conformance              1211               650       65.0725
+   pilot_inclusive       non_singularity               735              1126       39.4949
+   pilot_inclusive ambiguity_cue_present              1247               614       67.0070
+Defect encoding reconstruction: PASS
+Final defect semantic approval: PENDING
+
+7. TARGET ROUND-TRIP VALIDATION
+--------------------------------------------------------------------------------
+primary              | Reconstruction: PASS
+pilot_inclusive      | Reconstruction: PASS
+Original source unchanged: PASS
+
+8. LABEL INDEX REGISTER
+--------------------------------------------------------------------------------
+Registered classification labels: 49
+
+9. TARGET AVAILABILITY POLICY
+--------------------------------------------------------------------------------
+Documented taxonomy: Fixed 9-parent and 40-child vocabulary
+Classification supervision: Multi-hot parent and child targets
+Zero-support labels: Retain taxonomy; report unsupported labels
+Training-absent labels: Identify using training partitions only; retain corresponding test annotations
+Class weighting: Estimate using training data only; handle zero-positive classes explicitly
+Parent predictions: Gold parents must not be supplied to operational child classifiers
+Hierarchical prediction consistency: Evaluate independent predictions and candidate hierarchy-consistent inference
+Gold defect annotations: Supervision, diagnosis and oracle analysis only
+Alternative defect population: Respect outer test, tuning and calibration group boundaries
+Target information leakage: Load features through an explicit input allowlist; never use complete annotation tables as features
+
+10. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+03 | FINAL HIERARCHICAL TARGET ENCODING SUMMARY
+================================================================================
+Primary records              : 1726
+Primary projects             : 82
+Parent target dimensions     : 9
+Child target dimensions      : 40
+Combined target dimensions   : 49
+Observed child categories    : 39
+Zero-support children        : ['SF.SIN']
+Multilabel child requirements : 185
+
+ENCODING SUMMARY
+     population  level  records  target_dimensions  active_labels  zero_support_labels  total_label_assignments  single_label_records  multilabel_records  mean_cardinality  label_density  maximum_cardinality
+        primary parent     1726                  9              9                    0                     1771                  1681                  45          1.026072       0.114008                    2
+        primary  child     1726                 40             39                    1                     1939                  1541                 185          1.123407       0.028085                    4
+pilot_inclusive parent     1861                  9              9                    0                     1909                  1813                  48          1.025793       0.113977                    2
+pilot_inclusive  child     1861                 40             39                    1                     2087                  1666                 195          1.121440       0.028036                    4
+
+DEFECT TARGET SUMMARY
+               target  positive_records  negative_records         research_role
+      non_conformance              1138               588     PRIMARY_CANDIDATE
+      non_singularity               687              1039 SECONDARY_CONDITIONAL
+ambiguity_cue_present              1171               555           EXPLORATORY
+
+RESEARCH STATUS
+Documented taxonomy verification : PASS
+Parent-child consistency         : PASS
+Classification reconstruction     : PASS
+Defect reconstruction             : PASS
+Provisional target construction   : COMPLETED
+Binary polarity approval          : PENDING
+Final target encoding approval    : PENDING
+Partition-specific label support  : PENDING
+Duplicate handling                : PENDING
+Dataset freeze                    : PENDING
+Modeling approval                 : PENDING
+Model training                    : NO
+Source records removed            : 0
+Raw labels modified               : 0
+Rare labels removed               : 0
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/tables/03_parent_child_incidence_matrix.csv
+dataset/preparation/outputs/validated/03_primary_parent_targets.csv
+dataset/preparation/outputs/validated/03_primary_child_targets.csv
+dataset/preparation/outputs/validated/03_primary_hierarchical_targets.csv
+dataset/preparation/outputs/validated/03_pilot_inclusive_parent_targets.csv
+dataset/preparation/outputs/validated/03_pilot_inclusive_child_targets.csv
+dataset/preparation/outputs/validated/03_pilot_inclusive_hierarchical_targets.csv
+dataset/preparation/outputs/validated/03_primary_provisional_defect_targets.csv
+dataset/preparation/outputs/validated/03_alternative_defect_provisional_defect_targets.csv
+dataset/preparation/outputs/validated/03_pilot_inclusive_provisional_defect_targets.csv
+dataset/preparation/outputs/figures/03_hierarchical_taxonomy_incidence.png
+dataset/preparation/outputs/figures/03_primary_parent_target_support.png
+dataset/preparation/outputs/figures/03_primary_child_target_support.png
+dataset/preparation/outputs/figures/03_primary_provisional_defect_support.png
+dataset/preparation/outputs/tables/03_hierarchy_validation.csv
+dataset/preparation/outputs/tables/03_label_index_register.csv
+dataset/preparation/outputs/tables/03_target_encoding_summary.csv
+dataset/preparation/outputs/tables/03_target_label_support.csv
+dataset/preparation/outputs/tables/03_provisional_defect_target_summary.csv
+dataset/preparation/outputs/tables/03_target_reconstruction_validation.csv
+dataset/preparation/outputs/tables/03_target_availability_policy.csv
+dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json
+dataset/preparation/outputs/validated/03_hierarchical_target_encoding_manifest.json
+dataset/preparation/outputs/reports/03_hierarchical_taxonomy_target_encoding_report.txt
+
+================================================================================
+03 | HIERARCHICAL TARGET ENCODING COMPLETED
+================================================================================

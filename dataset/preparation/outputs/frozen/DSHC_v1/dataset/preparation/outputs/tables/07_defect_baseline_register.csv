@@ -1,0 +1,5 @@
+model_id,model,representation,priority,hyperparameter_configurations
+D00,Training defect prevalence,Training-only positive rate,REQUIRED,0
+D01,Linguistic features + Logistic Regression,Fixed text-derived control features,REQUIRED,3
+D02,TF-IDF + Logistic Regression,Word unigram and bigram TF-IDF,REQUIRED,3
+D03,DistilBERT,Contextual text representation,REQUIRED,3

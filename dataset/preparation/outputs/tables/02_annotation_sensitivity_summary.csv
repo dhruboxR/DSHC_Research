@@ -1,0 +1,16 @@
+variable,scope,records,projects,raw_zero_count,raw_one_count,candidate_pct
+isConforming,all_candidate,1726,82,1138,588,100.0
+isConforming,unchanged_text,1501,81,991,510,86.96407879490151
+isConforming,consensus_preserved,1685,82,1126,559,97.62456546929316
+isConforming,unchanged_consensus_preserved,1468,81,981,487,85.0521436848204
+isConforming,consensus_revised,28,16,10,18,1.6222479721900347
+isAtomic,all_candidate,1726,82,687,1039,100.0
+isAtomic,unchanged_text,1501,81,572,929,86.96407879490151
+isAtomic,consensus_preserved,1179,80,180,999,68.3082271147161
+isAtomic,unchanged_consensus_preserved,1043,80,151,892,60.428736964078794
+isAtomic,consensus_revised,525,71,492,33,30.41714947856315
+isAmbiguous,all_candidate,1726,82,555,1171,100.0
+isAmbiguous,unchanged_text,1501,81,505,996,86.96407879490151
+isAmbiguous,consensus_preserved,1136,79,412,724,65.81691772885284
+isAmbiguous,unchanged_consensus_preserved,979,77,378,601,56.720741599073
+isAmbiguous,consensus_revised,25,18,8,17,1.4484356894553883

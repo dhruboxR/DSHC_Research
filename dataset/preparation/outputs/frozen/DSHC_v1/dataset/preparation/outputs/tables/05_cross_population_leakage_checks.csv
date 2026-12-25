@@ -1,0 +1,13 @@
+fold,auxiliary_population,auxiliary_partition,primary_heldout_partition,requirement_overlap,project_overlap,component_overlap
+1,alternative_defect,train,calibration,0,0,0
+1,alternative_defect,train,test,0,0,0
+1,pilot_inclusive,train,calibration,0,0,0
+1,pilot_inclusive,train,test,0,0,0
+2,alternative_defect,train,calibration,0,0,0
+2,alternative_defect,train,test,0,0,0
+2,pilot_inclusive,train,calibration,0,0,0
+2,pilot_inclusive,train,test,0,0,0
+3,alternative_defect,train,calibration,0,0,0
+3,alternative_defect,train,test,0,0,0
+3,pilot_inclusive,train,calibration,0,0,0
+3,pilot_inclusive,train,test,0,0,0

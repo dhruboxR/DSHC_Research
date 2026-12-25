@@ -1,0 +1,246 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | FINAL SCIENTIFIC REVIEW
+11C | SCIENTIFIC APPROVAL AND CONTROLLED DATASET FREEZE
+================================================================================
+Execution time: 2026-12-12T03:25:03.437119
+Execution mode: EXPLICIT APPROVAL
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Inherited source checksum matches                                : PASS
+Inherited source checksum matches                                : PASS
+Inherited source checksum matches                                : PASS
+Inherited source checksum matches                                : PASS
+Final technical validation passed                                : PASS
+Corrective integration tests passed                              : PASS
+Annotation review tests passed                                   : PASS
+FB01 and FB02 technically resolved                               : PASS
+Verified inherited artifacts: 408
+
+2. DOCUMENTARY ANNOTATION POLARITY REVIEW
+--------------------------------------------------------------------------------
+Evidence identifiers are unique                                  : PASS
+Evidence available: AE00002                                      : PASS
+Evidence variable aligned: AE00002                               : PASS
+Evidence available: AE00137                                      : PASS
+Evidence variable aligned: AE00137                               : PASS
+Explicit numerical polarity: isConforming                        : PASS
+isConforming = 0 -> non_conformance
+Evidence available: AE00005                                      : PASS
+Evidence variable aligned: AE00005                               : PASS
+Evidence available: AE00164                                      : PASS
+Evidence variable aligned: AE00164                               : PASS
+Evidence available: AE00124                                      : PASS
+Evidence variable aligned: AE00124                               : PASS
+Explicit numerical polarity: isAtomic                            : PASS
+isAtomic = 0 -> non_singularity
+Evidence available: AE00007                                      : PASS
+Evidence variable aligned: AE00007                               : PASS
+Evidence available: AE00130                                      : PASS
+Evidence variable aligned: AE00130                               : PASS
+Evidence available: AE00189                                      : PASS
+Evidence variable aligned: AE00189                               : PASS
+Explicit numerical polarity: isAmbiguous                         : PASS
+isAmbiguous = 1 -> ambiguity_cue_present
+All three numerical mappings supported by documentation.
+
+3. TARGET ENCODING RECONCILIATION
+--------------------------------------------------------------------------------
+primary: expected population size                                : PASS
+primary: unique identifiers                                      : PASS
+primary: complete target alignment                               : PASS
+primary: project alignment                                       : PASS
+primary: isConforming binary source values                       : PASS
+primary: non_conformance polarity reconciliation                 : PASS
+primary: isAtomic binary source values                           : PASS
+primary: non_singularity polarity reconciliation                 : PASS
+primary: isAmbiguous binary source values                        : PASS
+primary: ambiguity_cue_present polarity reconciliation           : PASS
+alternative_defect: expected population size                     : PASS
+alternative_defect: unique identifiers                           : PASS
+alternative_defect: complete target alignment                    : PASS
+alternative_defect: project alignment                            : PASS
+alternative_defect: isConforming binary source values            : PASS
+alternative_defect: non_conformance polarity reconciliation      : PASS
+alternative_defect: isAtomic binary source values                : PASS
+alternative_defect: non_singularity polarity reconciliation      : PASS
+alternative_defect: isAmbiguous binary source values             : PASS
+alternative_defect: ambiguity_cue_present polarity reconciliation: PASS
+pilot_inclusive: expected population size                        : PASS
+pilot_inclusive: unique identifiers                              : PASS
+pilot_inclusive: complete target alignment                       : PASS
+pilot_inclusive: project alignment                               : PASS
+pilot_inclusive: isConforming binary source values               : PASS
+pilot_inclusive: non_conformance polarity reconciliation         : PASS
+pilot_inclusive: isAtomic binary source values                   : PASS
+pilot_inclusive: non_singularity polarity reconciliation         : PASS
+pilot_inclusive: isAmbiguous binary source values                : PASS
+pilot_inclusive: ambiguity_cue_present polarity reconciliation   : PASS
+        population                target  records  positive_records  negative_records status
+           primary       non_conformance     1726              1138               588   PASS
+           primary       non_singularity     1726               687              1039   PASS
+           primary ambiguity_cue_present     1726              1171               555   PASS
+alternative_defect       non_conformance     3281              2147              1134   PASS
+alternative_defect       non_singularity     3281              1169              2112   PASS
+alternative_defect ambiguity_cue_present     3281              2153              1128   PASS
+   pilot_inclusive       non_conformance     1861              1211               650   PASS
+   pilot_inclusive       non_singularity     1861               735              1126   PASS
+   pilot_inclusive ambiguity_cue_present     1861              1247               614   PASS
+Existing encoded targets require no modification.
+
+4. ANNOTATION VERSION POLICY
+--------------------------------------------------------------------------------
+isConforming: consensus revision count                           : PASS
+isConforming: stable sensitivity count                           : PASS
+isAtomic: consensus revision count                               : PASS
+isAtomic: stable sensitivity count                               : PASS
+isAmbiguous: consensus revision count                            : PASS
+isAmbiguous: stable sensitivity count                            : PASS
+Primary reference: Audited current release annotations
+Non-conformance: PRIMARY
+Non-singularity: SECONDARY_CONDITIONAL
+Ambiguity cues: EXPLORATORY
+Codebook checksum mismatch: RETAINED LIMITATION
+
+5. FINAL EXPERIMENTAL SPECIFICATION
+--------------------------------------------------------------------------------
+Primary hypothesis count                                         : PASS
+Primary child dimensions                                         : PASS
+Primary parent dimensions                                        : PASS
+Primary error-estimator comparison                               : PASS
+Error-estimator tuning prohibited                                : PASS
+Action-risk tuning prohibited                                    : PASS
+Primary matched coverage                                         : PASS
+Bootstrap replicate count                                        : PASS
+Final specification reconciled.
+
+6. SCIENTIFIC APPROVAL MATRIX
+--------------------------------------------------------------------------------
+All approval requirements have documented decisions              : PASS
+approval_id                                      requirement review_status
+       AP01              Source dataset structural integrity      APPROVED
+       AP02              Binary annotation polarity approval      APPROVED
+       AP03         Annotation-version limitation acceptance      APPROVED
+       AP04                      Primary population approval      APPROVED
+       AP05            Taxonomy and target encoding approval      APPROVED
+       AP06               Duplicate handling policy approval      APPROVED
+       AP07              Outer and nested partition approval      APPROVED
+       AP08                  Baseline configuration approval      APPROVED
+       AP09              Evaluation metric and loss approval      APPROVED
+       AP10          Statistical inference protocol approval      APPROVED
+       AP11         Hypotheses and practical effect approval      APPROVED
+       AP12 Selective action and calibration policy approval      APPROVED
+       AP13                      Dataset and protocol freeze      APPROVED
+
+7. REMAINING IMPLEMENTATION REQUIREMENTS
+--------------------------------------------------------------------------------
+  id                                   component                     required_before  status
+IR01         Environment and hardware validation                Transformer training PENDING
+IR02            Checkpoint revision verification                Transformer training PENDING
+IR03         Traditional classification baseline Empirical classification evaluation PENDING
+IR04             Actual cross-fitted predictions             Error-estimator fitting PENDING
+IR05 Operational uncertainty feature computation             Error-estimator fitting PENDING
+IR06             Adjusted association regression          RQ1 statistical evaluation PENDING
+IR07                     Error-estimator fitting                      RQ2 evaluation PENDING
+IR08              Action-risk regression fitting                      RQ3 evaluation PENDING
+IR09                 Common-range selective AURC            Selective AURC reporting PENDING
+IR10         Nonlinear equal-component weighting      Component-weighted sensitivity PENDING
+IR11                   Probability recalibration   Calibrated probability evaluation PENDING
+IR12        Complete transformer resource budget         Full transformer experiment PENDING
+IR13              Near-duplicate semantic review      Claims of semantic equivalence PENDING
+IR14    Cross-fitted versus refitted score shift     Error-estimation interpretation PENDING
+
+Dataset freeze does not imply that all experimental implementations are complete.
+
+8. FINAL BLOCKER REVIEW
+--------------------------------------------------------------------------------
+blocker_id                              issue                        status                                                                  evidence
+      FB01 Statistical missing-value contract                      RESOLVED                                                 11A corrective validation
+      FB02            Fine-action eligibility                      RESOLVED                                                 11A corrective validation
+      FB03         Binary annotation polarity             EVIDENCE_VERIFIED      Explicit original manuscript and supplementary numerical definitions
+      FB04     Annotation-version suitability RESOLVED_BY_POLICY_ACCEPTANCE Version-specific policy with documented unresolved provenance limitations
+      FB05       Scientific protocol approval                      APPROVED                                     Explicit researcher approval required
+
+9. FINAL DATASET AND PARTITION CHECKS
+--------------------------------------------------------------------------------
+Final primary requirement count                                  : PASS
+Final primary project count                                      : PASS
+Primary requirement identifiers unique                           : PASS
+Primary population excludes pilot records                        : PASS
+Full outer assignment count                                      : PASS
+Outer fold assignment uniqueness                                 : PASS
+Every primary requirement tested once                            : PASS
+Final primary leakage components                                 : PASS
+Final OOF prediction slot count                                  : PASS
+OOF slots remain unique                                          : PASS
+Fold 1: project boundary protection                              : PASS
+Fold 1: component boundary protection                            : PASS
+Fold 2: project boundary protection                              : PASS
+Fold 2: component boundary protection                            : PASS
+Fold 3: project boundary protection                              : PASS
+Fold 3: component boundary protection                            : PASS
+
+10. SAVE FINAL REVIEW ARTIFACTS
+--------------------------------------------------------------------------------
+
+13. HISTORICAL ARTIFACT PRESERVATION
+--------------------------------------------------------------------------------
+Original inherited artifacts preserved                           : PASS
+Original source dataset preserved                                : PASS
+
+12. CONTROLLED DATASET FREEZE
+--------------------------------------------------------------------------------
+Frozen release: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/dataset/preparation/outputs/frozen/DSHC_v1
+Frozen artifacts: 422
+Inventory SHA-256: 997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9
+
+================================================================================
+11C | FINAL SCIENTIFIC REVIEW SUMMARY
+================================================================================
+Verified inherited artifacts : 408
+Validation checks             : 91
+Failed validation checks      : 0
+Primary requirements          : 1726
+Primary projects              : 82
+Leakage components            : 75
+Primary OOF slots             : 2573
+Planned Phase 3 scripts       : 12/12
+Corrective scripts executed   : 3/3
+
+ANNOTATION DECISIONS
+isConforming = 0 : Non-conformance
+isAtomic     = 0 : Non-singularity
+isAmbiguous  = 1 : Ambiguity cue presence
+
+FINAL RESEARCH STATUS
+Annotation evidence           : VERIFIED
+Annotation approval           : APPROVED
+Scientific protocol approval  : APPROVED
+Dataset freeze                : COMPLETED
+Phase 4 baseline implementation: AUTHORIZED
+Outer test execution          : NOT AUTHORIZED
+Full transformer budget       : NOT APPROVED
+Model training                : NO
+Empirical hypotheses tested    : NO
+Source records removed        : 0
+Labels modified               : 0
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/preparation/outputs/tables/11C_accepted_annotation_evidence.csv
+dataset/preparation/outputs/tables/11C_annotation_polarity_decisions.csv
+dataset/preparation/outputs/tables/11C_final_blocker_register.csv
+dataset/preparation/outputs/tables/11C_final_validation_checks.csv
+dataset/preparation/outputs/tables/11C_remaining_implementation_requirements.csv
+dataset/preparation/outputs/tables/11C_scientific_approval_matrix.csv
+dataset/preparation/outputs/tables/11C_target_encoding_reconciliation.csv
+dataset/preparation/outputs/validated/11C_annotation_version_policy.json
+dataset/preparation/outputs/validated/11C_final_experimental_specification.json
+dataset/preparation/outputs/validated/11C_final_scientific_approval_manifest.json
+documentation/experimental_protocol/11C_final_scientific_protocol.md
+dataset/preparation/outputs/reports/11C_final_scientific_approval_dataset_freeze_report.txt
+
+================================================================================
+11C | FINAL SCIENTIFIC REVIEW COMPLETED
+================================================================================

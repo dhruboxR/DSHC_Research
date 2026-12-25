@@ -1,0 +1,5 @@
+population,level,records,target_dimensions,active_labels,zero_support_labels,total_label_assignments,single_label_records,multilabel_records,mean_cardinality,label_density,maximum_cardinality
+primary,parent,1726,9,9,0,1771,1681,45,1.0260718424101969,0.11400798249002189,2
+primary,child,1726,40,39,1,1939,1541,185,1.123406720741599,0.028085168018539976,4
+pilot_inclusive,parent,1861,9,9,0,1909,1813,48,1.0257925846319182,0.11397695384799092,2
+pilot_inclusive,child,1861,40,39,1,2087,1666,195,1.121440085975282,0.028036002149382053,4

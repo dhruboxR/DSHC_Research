@@ -1,0 +1,316 @@
+================================================================================
+DSHC RESEARCH
+PHASE 3 | DATASET PREPARATION
+06 | NESTED VALIDATION AND CROSS-FITTING
+================================================================================
+Execution time: 2026-12-12T02:53:04.628005
+
+1. INHERITED ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Verified artifacts: 126
+Inherited artifact integrity: PASS
+Dataset checksum: PASS
+
+2. LOAD RESEARCH POPULATIONS
+--------------------------------------------------------------------------------
+full_corpus               | Records=3650 | Projects=88
+primary                   | Records=1726 | Projects=82
+alternative_defect        | Records=3281 | Projects=85
+pilot_inclusive           | Records=1861 | Projects=85
+Target alignment: PASS
+
+3. OUTER DEVELOPMENT BOUNDARIES
+--------------------------------------------------------------------------------
+
+OUTER FOLD 1
+Development records: 1971
+Development components: 41
+Primary development records: 860
+Outer boundaries: PASS
+
+Cross-fitting partitions:
+  Crossfit 1 | Primary fit= 600 | Primary OOF= 260
+    Tuning 1 | Primary fit= 383 | Validation= 217
+    Tuning 2 | Primary fit= 395 | Validation= 205
+    Tuning 3 | Primary fit= 422 | Validation= 178
+  Crossfit 2 | Primary fit= 555 | Primary OOF= 305
+    Tuning 1 | Primary fit= 360 | Validation= 195
+    Tuning 2 | Primary fit= 388 | Validation= 167
+    Tuning 3 | Primary fit= 362 | Validation= 193
+  Crossfit 3 | Primary fit= 565 | Primary OOF= 295
+    Tuning 1 | Primary fit= 424 | Validation= 141
+    Tuning 2 | Primary fit= 366 | Validation= 199
+    Tuning 3 | Primary fit= 340 | Validation= 225
+
+Complete development OOF coverage: PASS
+
+Final base-model tuning partitions:
+  Refit tuning 1 | Full fit=1313 | Full validation=658
+  Refit tuning 2 | Full fit=1314 | Full validation=657
+  Refit tuning 3 | Full fit=1315 | Full validation=656
+Final refit tuning coverage: PASS
+
+OUTER FOLD 2
+Development records: 1703
+Development components: 41
+Primary development records: 934
+Outer boundaries: PASS
+
+Cross-fitting partitions:
+  Crossfit 1 | Primary fit= 646 | Primary OOF= 288
+    Tuning 1 | Primary fit= 449 | Validation= 197
+    Tuning 2 | Primary fit= 422 | Validation= 224
+    Tuning 3 | Primary fit= 421 | Validation= 225
+  Crossfit 2 | Primary fit= 662 | Primary OOF= 272
+    Tuning 1 | Primary fit= 449 | Validation= 213
+    Tuning 2 | Primary fit= 436 | Validation= 226
+    Tuning 3 | Primary fit= 439 | Validation= 223
+  Crossfit 3 | Primary fit= 560 | Primary OOF= 374
+    Tuning 1 | Primary fit= 373 | Validation= 187
+    Tuning 2 | Primary fit= 343 | Validation= 217
+    Tuning 3 | Primary fit= 404 | Validation= 156
+
+Complete development OOF coverage: PASS
+
+Final base-model tuning partitions:
+  Refit tuning 1 | Full fit=1135 | Full validation=568
+  Refit tuning 2 | Full fit=1136 | Full validation=567
+  Refit tuning 3 | Full fit=1135 | Full validation=568
+Final refit tuning coverage: PASS
+
+OUTER FOLD 3
+Development records: 1827
+Development components: 41
+Primary development records: 779
+Outer boundaries: PASS
+
+Cross-fitting partitions:
+  Crossfit 1 | Primary fit= 532 | Primary OOF= 247
+    Tuning 1 | Primary fit= 364 | Validation= 168
+    Tuning 2 | Primary fit= 406 | Validation= 126
+    Tuning 3 | Primary fit= 294 | Validation= 238
+  Crossfit 2 | Primary fit= 479 | Primary OOF= 300
+    Tuning 1 | Primary fit= 366 | Validation= 113
+    Tuning 2 | Primary fit= 295 | Validation= 184
+    Tuning 3 | Primary fit= 297 | Validation= 182
+  Crossfit 3 | Primary fit= 547 | Primary OOF= 232
+    Tuning 1 | Primary fit= 403 | Validation= 144
+    Tuning 2 | Primary fit= 366 | Validation= 181
+    Tuning 3 | Primary fit= 325 | Validation= 222
+
+Complete development OOF coverage: PASS
+
+Final base-model tuning partitions:
+  Refit tuning 1 | Full fit=1217 | Full validation=610
+  Refit tuning 2 | Full fit=1219 | Full validation=608
+  Refit tuning 3 | Full fit=1218 | Full validation=609
+Final refit tuning coverage: PASS
+
+4. COMBINE NESTED ASSIGNMENTS
+--------------------------------------------------------------------------------
+Cross-fitting assignments: 16503
+Nested tuning assignments: 33006
+Final refit assignments: 16503
+
+5. PRIMARY CROSS-FITTING SUPPORT
+--------------------------------------------------------------------------------
+ outer_fold  crossfit_fold             role  records  projects  components
+          1              1     crossfit_fit      600        28          25
+          1              1 crossfit_holdout      260        13          13
+          1              2     crossfit_fit      555        24          24
+          1              2 crossfit_holdout      305        17          14
+          1              3     crossfit_fit      565        30          27
+          1              3 crossfit_holdout      295        11          11
+          2              1     crossfit_fit      646        30          27
+          2              1 crossfit_holdout      288        16          13
+          2              2     crossfit_fit      662        32          27
+          2              2 crossfit_holdout      272        14          13
+          2              3     crossfit_fit      560        30          26
+          2              3 crossfit_holdout      374        16          14
+          3              1     crossfit_fit      532        29          27
+          3              1 crossfit_holdout      247        15          14
+          3              2     crossfit_fit      479        30          28
+          3              2 crossfit_holdout      300        14          13
+          3              3     crossfit_fit      547        29          27
+          3              3 crossfit_holdout      232        15          14
+
+Primary OOF prediction slots: 2573
+
+6. NESTED CLASSIFICATION SUPPORT
+--------------------------------------------------------------------------------
+
+Stage: crossfit
+Primary training-absent parent events: 0
+Primary training-absent child events: 17
+
+Stage: nested_base_tuning
+Primary training-absent parent events: 4
+Primary training-absent child events: 63
+
+Stage: final_base_refit_tuning
+Primary training-absent parent events: 0
+Primary training-absent child events: 17
+
+All unsupported target dimensions retained.
+
+7. NESTED DEFECT TARGET SUPPORT
+--------------------------------------------------------------------------------
+                  stage population                target                    role  minimum_positive  minimum_negative  minimum_positive_components  minimum_negative_components  all_partitions_both_classes
+               crossfit    primary ambiguity_cue_present            crossfit_fit               330               116                           22                           19                         True
+               crossfit    primary ambiguity_cue_present        crossfit_holdout               149                57                           11                            8                         True
+               crossfit    primary       non_conformance            crossfit_fit               360               119                           23                           16                         True
+               crossfit    primary       non_conformance        crossfit_holdout               146                40                           11                            8                         True
+               crossfit    primary       non_singularity            crossfit_fit               200               279                           20                           22                         True
+               crossfit    primary       non_singularity        crossfit_holdout                94               126                            9                           10                         True
+final_base_refit_tuning    primary ambiguity_cue_present        refit_tuning_fit               330               116                           22                           19                         True
+final_base_refit_tuning    primary ambiguity_cue_present refit_tuning_validation               149                57                           11                            8                         True
+final_base_refit_tuning    primary       non_conformance        refit_tuning_fit               360               119                           23                           16                         True
+final_base_refit_tuning    primary       non_conformance refit_tuning_validation               146                40                           11                            8                         True
+final_base_refit_tuning    primary       non_singularity        refit_tuning_fit               200               279                           20                           22                         True
+final_base_refit_tuning    primary       non_singularity refit_tuning_validation                94               126                            9                           10                         True
+     nested_base_tuning    primary ambiguity_cue_present              tuning_fit               197                69                           14                           11                         True
+     nested_base_tuning    primary ambiguity_cue_present       tuning_validation                76                29                            6                            5                         True
+     nested_base_tuning    primary       non_conformance              tuning_fit               176                66                           14                            9                         True
+     nested_base_tuning    primary       non_conformance       tuning_validation                61                17                            6                            3                         True
+     nested_base_tuning    primary       non_singularity              tuning_fit               115               166                           12                           14                         True
+     nested_base_tuning    primary       non_singularity       tuning_validation                42                68                            5                            7                         True
+
+Defect partition events missing a class: 0
+Nested defect class support: PASS
+
+8. GLOBAL NESTED LEAKAGE VALIDATION
+--------------------------------------------------------------------------------
+Validated partition designs: 45
+Record overlap: NONE
+Project overlap: NONE
+Leakage-component overlap: NONE
+Reserved calibration contamination: NONE
+Outer test contamination: NONE
+Complete OOF coverage: PASS
+
+9. CROSS-FITTING PROTOCOL
+--------------------------------------------------------------------------------
+ 1. Outer development selection
+ 2. Nested base-model hyperparameter tuning
+ 3. Crossfit base-model refitting
+ 4. OOF classification and defect prediction
+ 5. OOF classification error construction
+ 6. Error-estimator training
+ 7. Final base-model configuration selection
+ 8. Final base-model fitting
+ 9. Reserved calibration
+10. Outer test evaluation
+
+10. ERROR-ESTIMATOR FEATURE CONTRACT
+--------------------------------------------------------------------------------
+Classification probabilities        | UNCERTAINTY_BASELINE
+Confidence and entropy              | UNCERTAINTY_BASELINE
+Predicted label multiplicity        | CLASSIFICATION_CONTROL
+Predicted label frequency           | CLASSIFICATION_CONTROL
+Text length and linguistic cues     | TEXT_ONLY_CONTROL
+Predicted non-conformance           | PRIMARY_DEFECT_CANDIDATE
+Predicted non-singularity           | SECONDARY_DEFECT_CANDIDATE
+Predicted ambiguity cue             | EXPLORATORY_DEFECT_CANDIDATE
+Gold specification defects          | ORACLE_ANALYSIS_ONLY
+Gold classification errors          | ERROR_ESTIMATOR_TARGET_ONLY
+
+11. ERROR-ESTIMATOR TUNING RESTRICTIONS
+--------------------------------------------------------------------------------
+initial_error_estimator_configuration: PRESPECIFIED_BEFORE_MODEL_EVALUATION
+meta_model_hyperparameter_search: NOT_AUTHORIZED_BY_CURRENT_SPLITS
+additional_meta_tuning_requirement: Reconstruct base-model OOF features inside each meta-development partition while excluding its meta-validation groups from all base fitting.
+in_sample_meta_performance_reportable: False
+reserved_calibration_for_meta_model_fitting: False
+outer_test_for_configuration_selection: False
+
+12. EXPORT NESTED ID FILES
+--------------------------------------------------------------------------------
+Master partition reconstruction: PASS
+Source dataset preservation: PASS
+
+================================================================================
+06 | FINAL NESTED VALIDATION SUMMARY
+================================================================================
+Outer folds                  : 3
+Cross-fitting folds          : 3
+Nested tuning folds          : 3
+Cross-fitting designs        : 9
+Nested tuning designs        : 27
+Final refit tuning designs   : 9
+Validated partition designs  : 45
+Primary OOF prediction slots : 2573
+Missing defect class events  : 0
+
+OOF COVERAGE SUMMARY
+ outer_fold         population  expected_oof_records  actual_oof_records  duplicate_oof_records  missing_oof_records coverage_status
+          1        full_corpus                  1971                1971                      0                    0            PASS
+          1            primary                   860                 860                      0                    0            PASS
+          1 alternative_defect                  1696                1696                      0                    0            PASS
+          1    pilot_inclusive                   995                 995                      0                    0            PASS
+          2        full_corpus                  1703                1703                      0                    0            PASS
+          2            primary                   934                 934                      0                    0            PASS
+          2 alternative_defect                  1648                1648                      0                    0            PASS
+          2    pilot_inclusive                   934                 934                      0                    0            PASS
+          3        full_corpus                  1827                1827                      0                    0            PASS
+          3            primary                   779                 779                      0                    0            PASS
+          3 alternative_defect                  1684                1684                      0                    0            PASS
+          3    pilot_inclusive                   813                 813                      0                    0            PASS
+
+PRIMARY NESTED PARTITION SUPPORT
+                  stage                    role  minimum_records  maximum_records  minimum_components
+               crossfit            crossfit_fit              479              662                  24
+               crossfit        crossfit_holdout              232              374                  11
+final_base_refit_tuning        refit_tuning_fit              479              662                  24
+final_base_refit_tuning refit_tuning_validation              232              374                  11
+     nested_base_tuning              tuning_fit              294              449                  15
+     nested_base_tuning       tuning_validation              113              238                   7
+
+RESEARCH STATUS
+Nested validation construction   : COMPLETED
+Cross-fitting construction       : COMPLETED
+Nested partition integrity       : PASS
+OOF coverage verification        : PASS
+Calibration boundary protection  : PASS
+Outer test boundary protection   : PASS
+Actual OOF predictions           : NOT GENERATED
+Baseline specification           : PENDING
+Error-estimator configuration    : PENDING
+Calibration policy               : PENDING
+Binary polarity approval         : PENDING
+Dataset freeze                   : PENDING
+Modeling approval                : PENDING
+Model training                   : NO
+Records removed                  : 0
+Labels modified                  : 0
+
+METHODOLOGICAL RESTRICTIONS
+OOF prediction slots are not actual out-of-fold predictions.
+All learned preprocessing, class weighting and model selection must use permitted fitting data.
+The crossfit holdout cannot be used for base-model hyperparameter selection.
+Naive meta-model tuning on combined OOF features is not authorized.
+The final refitted base models may differ from cross-fitted models in training size and probability distributions.
+Calibration and selective prediction policies require separate protocol approval.
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+Generated artifacts: 124
+splits/06_crossfit_assignments.csv
+splits/06_nested_base_tuning_assignments.csv
+splits/06_final_refit_tuning_assignments.csv
+splits/06_primary_oof_prediction_slots.csv
+tables/06_nested_partition_profiles.csv
+tables/06_nested_classification_support.csv
+tables/06_nested_defect_support.csv
+tables/06_nested_defect_support_summary.csv
+tables/06_training_absent_target_events.csv
+tables/06_training_only_class_support.csv
+tables/06_nested_leakage_checks.csv
+tables/06_oof_coverage_checks.csv
+tables/06_cross_fitting_protocol.csv
+tables/06_error_estimator_feature_contract.csv
+dataset/preparation/outputs/validated/06_nested_validation_cross_fitting_manifest.json
+dataset/preparation/outputs/reports/06_nested_validation_cross_fitting_report.txt
+
+================================================================================
+06 | NESTED VALIDATION AND CROSS-FITTING COMPLETED
+================================================================================

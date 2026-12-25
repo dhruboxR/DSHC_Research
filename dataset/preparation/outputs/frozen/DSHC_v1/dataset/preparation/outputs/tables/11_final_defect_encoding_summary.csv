@@ -1,0 +1,4 @@
+target,source_variable,defect_value,positive_records,negative_records,status
+non_conformance,isConforming,0,1138,588,PROVISIONAL
+non_singularity,isAtomic,0,687,1039,PROVISIONAL
+ambiguity_cue_present,isAmbiguous,1,1171,555,PROVISIONAL

@@ -1,0 +1,13 @@
+scope,defect,records,positive_records,negative_records,positive_components,negative_components,mixed_components
+pooled,non_conformance,1726,1138,588,73,57,55
+pooled,non_singularity,1726,687,1039,65,72,62
+pooled,ambiguity_cue_present,1726,1171,555,71,63,59
+fold_1,non_conformance,562,350,212,25,22,21
+fold_1,non_singularity,562,248,314,23,25,22
+fold_1,ambiguity_cue_present,562,441,121,24,21,19
+fold_2,non_conformance,507,397,110,24,18,17
+fold_2,non_singularity,507,216,291,20,24,19
+fold_2,ambiguity_cue_present,507,320,187,24,20,19
+fold_3,non_conformance,657,391,266,24,17,17
+fold_3,non_singularity,657,223,434,22,23,21
+fold_3,ambiguity_cue_present,657,410,247,23,22,21

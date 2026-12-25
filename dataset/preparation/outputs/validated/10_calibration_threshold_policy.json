@@ -1,0 +1,20 @@
+{
+  "primary_fixed_budget_analysis": "Frozen action estimators and within-fold ranking at matched 80% coverage",
+  "secondary_threshold_analysis": "Threshold selected exclusively using reserved calibration predictions and losses",
+  "candidate_thresholds": "Unique eligible calibration action-risk scores",
+  "selection_objective": "Maximum calibration coverage satisfying the requested empirical risk target",
+  "minimum_retained_calibration_records": 30,
+  "risk_targets": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "no_feasible_threshold_policy": "Defer all; report empirical risk undefined",
+  "score_ties": "Retain all eligible records at or below the selected threshold",
+  "calibration_risk_is_independent_validation": false,
+  "formal_risk_guarantee": false,
+  "error_probability_recalibration": "Optional sigmoid recalibration for E03/E04 using reserved calibration data; report uncalibrated results separately",
+  "action_risk_primary_recalibration": false,
+  "selection_uses_outer_test_labels": false
+}

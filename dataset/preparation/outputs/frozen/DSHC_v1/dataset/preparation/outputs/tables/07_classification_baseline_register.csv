@@ -1,0 +1,5 @@
+model_id,model,family,training_population,representation,output,hierarchy_policy,hyperparameter_configurations,priority
+B01,Training-label prevalence,NAIVE,primary,Training-only label frequencies,49 marginal probabilities,Independent,0,REQUIRED
+B02,TF-IDF + Logistic Regression,TRADITIONAL_ML,primary,Word unigram and bigram TF-IDF,49 one-vs-rest probabilities,Independent,3,REQUIRED
+B03,DistilBERT,TRANSFORMER,primary,Contextual text representation,49 sigmoid probabilities,Independent,3,REQUIRED
+B04,DistilBERT + hierarchy consistency,HIERARCHICAL_INFERENCE,primary,Reuse B03 predictions,Hierarchy-consistent label decisions,Parent-child consistency,0,REQUIRED

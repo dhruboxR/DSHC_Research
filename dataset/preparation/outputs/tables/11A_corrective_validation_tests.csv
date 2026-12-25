@@ -1,0 +1,40 @@
+test,status
+FB01 reproduced,PASS
+FB02 reproduced,PASS
+Ineligible NaN values accepted,PASS
+Correct risk with ineligible NaN values,PASS
+Ineligible records remain in coverage denominator,PASS
+Eligible NaN loss rejected,PASS
+Eligible NaN score rejected,PASS
+Infinite ineligible score rejected,PASS
+Invalid eligibility indicator rejected,PASS
+Infeasible coverage remains explicitly undefined,PASS
+All-ineligible population handled correctly,PASS
+Original fully eligible behavior preserved,PASS
+Paired bootstrap accepts ineligible NaN values,PASS
+Paired bootstrap point estimate correct,PASS
+Paired bootstrap interval correct,PASS
+Bootstrap repeated identifiers handled,PASS
+Infeasible bootstrap comparison remains undefined,PASS
+Parent-only prediction cannot be FINE,PASS
+Parent-only prediction remains available,PASS
+Parent-only prediction selects PARENT action,PASS
+Fine-only policy defers parent-only prediction,PASS
+Child-only prediction supports FINE action,PASS
+Child-only prediction supports parent back-off,PASS
+Fine action retains nonredundant additional parents,PASS
+Multiple child branches preserved,PASS
+Multiple parent branches preserved,PASS
+Empty classifier prediction has no automated action,PASS
+Unavailable FINE action has undefined loss,PASS
+Available PARENT action retains valid loss,PASS
+Unknown parent labels rejected,PASS
+Unknown child labels rejected,PASS
+Integrated policy achieves feasible coverage,PASS
+Integrated policy retains exactly three requirements,PASS
+Integrated statistical risk is correct,PASS
+Integrated policy preserves mandatory deferral,PASS
+Selective and statistical risk calculations agree,PASS
+Original candidate snapshot preserved,PASS
+Original final readiness artifacts preserved,PASS
+Three unresolved approval blockers retained,PASS

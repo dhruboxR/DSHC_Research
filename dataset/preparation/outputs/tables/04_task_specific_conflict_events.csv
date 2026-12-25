@@ -1,0 +1,238 @@
+population,duplicate_group,field,records,projects,substantive_conflict,applicability_difference,observed_values,requirementIDs
+full_corpus,NORMALIZED_0001,isConforming,2,2,True,False,"{""1"": 1, ""0"": 1}",756; 2128
+full_corpus,NORMALIZED_0003,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",876; 2116
+full_corpus,NORMALIZED_0004,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",877; 2146
+full_corpus,NORMALIZED_0007,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",880; 2161
+full_corpus,NORMALIZED_0007,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",880; 2161
+full_corpus,NORMALIZED_0007,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",880; 2161
+full_corpus,NORMALIZED_0008,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",881; 2193
+full_corpus,NORMALIZED_0009,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",882; 2202
+full_corpus,NORMALIZED_0011,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",885; 2197
+full_corpus,NORMALIZED_0013,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",887; 2199
+full_corpus,NORMALIZED_0013,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",887; 2199
+full_corpus,NORMALIZED_0013,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",887; 2199
+full_corpus,NORMALIZED_0014,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",888; 2200
+full_corpus,NORMALIZED_0014,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",888; 2200
+full_corpus,NORMALIZED_0014,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",888; 2200
+full_corpus,NORMALIZED_0014,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",888; 2200
+full_corpus,NORMALIZED_0015,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",889; 2201
+full_corpus,NORMALIZED_0018,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",892; 2125
+full_corpus,NORMALIZED_0019,subCharacteristic,2,2,True,False,"{""PE.TBE"": 1, ""PE.RUT; PE.TBE"": 1}",893; 2105
+full_corpus,NORMALIZED_0023,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",897; 2109
+full_corpus,NORMALIZED_0023,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+full_corpus,NORMALIZED_0023,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+full_corpus,NORMALIZED_0024,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",898; 2112
+full_corpus,NORMALIZED_0024,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",898; 2112
+full_corpus,NORMALIZED_0025,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",899; 2111
+full_corpus,NORMALIZED_0028,_OriginalClass_,2,2,True,False,"{""LF"": 1, ""US"": 1}",902; 2124
+full_corpus,NORMALIZED_0029,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",903; 2104
+full_corpus,NORMALIZED_0030,characteristic,2,2,False,True,"{"""": 1, ""PE"": 1}",904; 2106
+full_corpus,NORMALIZED_0030,subCharacteristic,2,2,False,True,"{"""": 1, ""PE.RUT"": 1}",904; 2106
+full_corpus,NORMALIZED_0030,requirementType,2,2,True,False,"{""CON"": 1, ""NFR"": 1}",904; 2106
+full_corpus,NORMALIZED_0030,constraintCategory,2,2,False,True,"{""Technical constraint"": 1, """": 1}",904; 2106
+full_corpus,NORMALIZED_0030,hasQualityProperty,2,2,True,False,"{""0"": 1, ""1"": 1}",904; 2106
+full_corpus,NORMALIZED_0031,isConforming,2,2,True,False,"{""0"": 1, ""1"": 1}",905; 2113
+full_corpus,NORMALIZED_0031,_OriginalClass_,2,2,True,False,"{""O"": 1, ""PE"": 1}",905; 2113
+full_corpus,NORMALIZED_0032,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",906; 2115
+full_corpus,NORMALIZED_0032,requirementType,2,2,True,False,"{""NFR"": 1, ""CON; NFR"": 1}",906; 2115
+full_corpus,NORMALIZED_0032,constraintCategory,2,2,False,True,"{"""": 1, ""External/Organizational constraint"": 1}",906; 2115
+full_corpus,NORMALIZED_0033,requirementType,2,2,True,False,"{""CON"": 1, ""CON; NFR"": 1}",907; 2129
+full_corpus,NORMALIZED_0034,subCharacteristic,2,2,True,False,"{""IC.ARE; IC.INC"": 1, ""IC.INC"": 1}",908; 2120
+full_corpus,NORMALIZED_0036,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",910; 2122
+full_corpus,NORMALIZED_0037,requirementType,2,2,True,False,"{""NFR"": 1, ""CON"": 1}",911; 2107
+full_corpus,NORMALIZED_0037,constraintCategory,2,2,False,True,"{"""": 1, ""Technical constraint"": 1}",911; 2107
+full_corpus,NORMALIZED_0039,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",913; 2108
+full_corpus,NORMALIZED_0039,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",913; 2108
+full_corpus,NORMALIZED_0039,_OriginalClass_,2,2,True,False,"{""US"": 1, ""SE"": 1}",913; 2108
+full_corpus,NORMALIZED_0039,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",913; 2108
+full_corpus,NORMALIZED_0041,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",915; 2170
+full_corpus,NORMALIZED_0047,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",922; 2169
+full_corpus,NORMALIZED_0048,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",923; 2178
+full_corpus,NORMALIZED_0049,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",924; 2214
+full_corpus,NORMALIZED_0049,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",924; 2214
+full_corpus,NORMALIZED_0049,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",924; 2214
+full_corpus,NORMALIZED_0051,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",927; 2189
+full_corpus,NORMALIZED_0055,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",932; 2168
+full_corpus,NORMALIZED_0058,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",935; 2212
+full_corpus,NORMALIZED_0058,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",935; 2212
+full_corpus,NORMALIZED_0058,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",935; 2212
+full_corpus,NORMALIZED_0058,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",935; 2212
+full_corpus,NORMALIZED_0059,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",936; 2167
+full_corpus,NORMALIZED_0060,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",937; 2215
+full_corpus,NORMALIZED_0060,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",937; 2215
+full_corpus,NORMALIZED_0060,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",937; 2215
+full_corpus,NORMALIZED_0061,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",938; 2209
+full_corpus,NORMALIZED_0063,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",940; 2207
+full_corpus,NORMALIZED_0063,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",940; 2207
+full_corpus,NORMALIZED_0063,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",940; 2207
+full_corpus,NORMALIZED_0064,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",941; 2206
+full_corpus,NORMALIZED_0065,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",943; 2211
+full_corpus,NORMALIZED_0068,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",946; 2188
+full_corpus,NORMALIZED_0070,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",948; 2163
+full_corpus,NORMALIZED_0070,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",948; 2163
+full_corpus,NORMALIZED_0074,characteristic,2,2,False,True,"{"""": 1, ""RE"": 1}",1127; 1146
+full_corpus,NORMALIZED_0074,subCharacteristic,2,2,False,True,"{"""": 1, ""RE.REC"": 1}",1127; 1146
+full_corpus,NORMALIZED_0074,_OriginalClass_,2,2,True,False,"{""F"": 1, ""SE"": 1}",1127; 1146
+full_corpus,NORMALIZED_0074,hasQualityProperty,2,2,True,False,"{""0"": 1, ""1"": 1}",1127; 1146
+full_corpus,NORMALIZED_0076,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",1464; 1585
+full_corpus,NORMALIZED_0076,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1464; 1585
+full_corpus,NORMALIZED_0077,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",1465; 1586
+full_corpus,NORMALIZED_0080,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",1468; 1577
+full_corpus,NORMALIZED_0080,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1468; 1577
+full_corpus,NORMALIZED_0081,characteristic,2,2,False,True,"{"""": 1, ""SE"": 1}",1469; 1578
+full_corpus,NORMALIZED_0081,subCharacteristic,2,2,False,True,"{"""": 1, ""SE.CON"": 1}",1469; 1578
+full_corpus,NORMALIZED_0081,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",1469; 1578
+full_corpus,NORMALIZED_0081,requirementType,2,2,True,False,"{""FR"": 1, ""NFR"": 1}",1469; 1578
+full_corpus,NORMALIZED_0081,hasQualityProperty,2,2,True,False,"{""0"": 1, ""1"": 1}",1469; 1578
+full_corpus,NORMALIZED_0084,characteristic,2,2,False,True,"{""RE"": 1, """": 1}",1474; 1573
+full_corpus,NORMALIZED_0084,subCharacteristic,2,2,False,True,"{""RE.FAU"": 1, """": 1}",1474; 1573
+full_corpus,NORMALIZED_0084,isConforming,2,2,False,True,"{""0"": 1, """": 1}",1474; 1573
+full_corpus,NORMALIZED_0084,isAtomic,2,2,False,True,"{""1"": 1, """": 1}",1474; 1573
+full_corpus,NORMALIZED_0084,isAmbiguous,2,2,False,True,"{""1"": 1, """": 1}",1474; 1573
+full_corpus,NORMALIZED_0084,requirementType,2,2,True,False,"{""NFR"": 1, ""NRQ"": 1}",1474; 1573
+full_corpus,NORMALIZED_0084,hasQualityProperty,2,2,False,True,"{""1"": 1, """": 1}",1474; 1573
+full_corpus,NORMALIZED_0087,characteristic,2,2,True,False,"{""RE"": 1, ""PE"": 1}",1481; 1568
+full_corpus,NORMALIZED_0087,subCharacteristic,2,2,True,False,"{""RE.AVA"": 1, ""PE.TBE"": 1}",1481; 1568
+primary,NORMALIZED_0001,isConforming,2,2,True,False,"{""1"": 1, ""0"": 1}",756; 2128
+primary,NORMALIZED_0003,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",876; 2116
+primary,NORMALIZED_0009,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",882; 2202
+primary,NORMALIZED_0011,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",885; 2197
+primary,NORMALIZED_0015,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",889; 2201
+primary,NORMALIZED_0019,subCharacteristic,2,2,True,False,"{""PE.TBE"": 1, ""PE.RUT; PE.TBE"": 1}",893; 2105
+primary,NORMALIZED_0023,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",897; 2109
+primary,NORMALIZED_0023,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+primary,NORMALIZED_0023,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+primary,NORMALIZED_0024,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",898; 2112
+primary,NORMALIZED_0024,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",898; 2112
+primary,NORMALIZED_0025,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",899; 2111
+primary,NORMALIZED_0029,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",903; 2104
+primary,NORMALIZED_0032,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",906; 2115
+primary,NORMALIZED_0032,requirementType,2,2,True,False,"{""NFR"": 1, ""CON; NFR"": 1}",906; 2115
+primary,NORMALIZED_0032,constraintCategory,2,2,False,True,"{"""": 1, ""External/Organizational constraint"": 1}",906; 2115
+primary,NORMALIZED_0033,requirementType,2,2,True,False,"{""CON"": 1, ""CON; NFR"": 1}",907; 2129
+primary,NORMALIZED_0034,subCharacteristic,2,2,True,False,"{""IC.ARE; IC.INC"": 1, ""IC.INC"": 1}",908; 2120
+primary,NORMALIZED_0036,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",910; 2122
+primary,NORMALIZED_0037,requirementType,2,2,True,False,"{""NFR"": 1, ""CON"": 1}",911; 2107
+primary,NORMALIZED_0037,constraintCategory,2,2,False,True,"{"""": 1, ""Technical constraint"": 1}",911; 2107
+primary,NORMALIZED_0059,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",936; 2167
+primary,NORMALIZED_0076,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",1464; 1585
+primary,NORMALIZED_0076,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1464; 1585
+primary,NORMALIZED_0080,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",1468; 1577
+primary,NORMALIZED_0080,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1468; 1577
+primary,NORMALIZED_0087,characteristic,2,2,True,False,"{""RE"": 1, ""PE"": 1}",1481; 1568
+primary,NORMALIZED_0087,subCharacteristic,2,2,True,False,"{""RE.AVA"": 1, ""PE.TBE"": 1}",1481; 1568
+alternative_defect,NORMALIZED_0001,isConforming,2,2,True,False,"{""1"": 1, ""0"": 1}",756; 2128
+alternative_defect,NORMALIZED_0003,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",876; 2116
+alternative_defect,NORMALIZED_0004,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",877; 2146
+alternative_defect,NORMALIZED_0007,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",880; 2161
+alternative_defect,NORMALIZED_0007,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",880; 2161
+alternative_defect,NORMALIZED_0007,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",880; 2161
+alternative_defect,NORMALIZED_0008,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",881; 2193
+alternative_defect,NORMALIZED_0009,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",882; 2202
+alternative_defect,NORMALIZED_0011,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",885; 2197
+alternative_defect,NORMALIZED_0013,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",887; 2199
+alternative_defect,NORMALIZED_0013,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",887; 2199
+alternative_defect,NORMALIZED_0013,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",887; 2199
+alternative_defect,NORMALIZED_0014,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",888; 2200
+alternative_defect,NORMALIZED_0014,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",888; 2200
+alternative_defect,NORMALIZED_0014,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",888; 2200
+alternative_defect,NORMALIZED_0014,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",888; 2200
+alternative_defect,NORMALIZED_0015,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",889; 2201
+alternative_defect,NORMALIZED_0018,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",892; 2125
+alternative_defect,NORMALIZED_0019,subCharacteristic,2,2,True,False,"{""PE.TBE"": 1, ""PE.RUT; PE.TBE"": 1}",893; 2105
+alternative_defect,NORMALIZED_0023,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",897; 2109
+alternative_defect,NORMALIZED_0023,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+alternative_defect,NORMALIZED_0023,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+alternative_defect,NORMALIZED_0024,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",898; 2112
+alternative_defect,NORMALIZED_0024,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",898; 2112
+alternative_defect,NORMALIZED_0025,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",899; 2111
+alternative_defect,NORMALIZED_0028,_OriginalClass_,2,2,True,False,"{""LF"": 1, ""US"": 1}",902; 2124
+alternative_defect,NORMALIZED_0029,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",903; 2104
+alternative_defect,NORMALIZED_0030,characteristic,2,2,False,True,"{"""": 1, ""PE"": 1}",904; 2106
+alternative_defect,NORMALIZED_0030,subCharacteristic,2,2,False,True,"{"""": 1, ""PE.RUT"": 1}",904; 2106
+alternative_defect,NORMALIZED_0030,requirementType,2,2,True,False,"{""CON"": 1, ""NFR"": 1}",904; 2106
+alternative_defect,NORMALIZED_0030,constraintCategory,2,2,False,True,"{""Technical constraint"": 1, """": 1}",904; 2106
+alternative_defect,NORMALIZED_0030,hasQualityProperty,2,2,True,False,"{""0"": 1, ""1"": 1}",904; 2106
+alternative_defect,NORMALIZED_0031,isConforming,2,2,True,False,"{""0"": 1, ""1"": 1}",905; 2113
+alternative_defect,NORMALIZED_0031,_OriginalClass_,2,2,True,False,"{""O"": 1, ""PE"": 1}",905; 2113
+alternative_defect,NORMALIZED_0032,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",906; 2115
+alternative_defect,NORMALIZED_0032,requirementType,2,2,True,False,"{""NFR"": 1, ""CON; NFR"": 1}",906; 2115
+alternative_defect,NORMALIZED_0032,constraintCategory,2,2,False,True,"{"""": 1, ""External/Organizational constraint"": 1}",906; 2115
+alternative_defect,NORMALIZED_0033,requirementType,2,2,True,False,"{""CON"": 1, ""CON; NFR"": 1}",907; 2129
+alternative_defect,NORMALIZED_0034,subCharacteristic,2,2,True,False,"{""IC.ARE; IC.INC"": 1, ""IC.INC"": 1}",908; 2120
+alternative_defect,NORMALIZED_0036,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",910; 2122
+alternative_defect,NORMALIZED_0037,requirementType,2,2,True,False,"{""NFR"": 1, ""CON"": 1}",911; 2107
+alternative_defect,NORMALIZED_0037,constraintCategory,2,2,False,True,"{"""": 1, ""Technical constraint"": 1}",911; 2107
+alternative_defect,NORMALIZED_0039,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",913; 2108
+alternative_defect,NORMALIZED_0039,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",913; 2108
+alternative_defect,NORMALIZED_0039,_OriginalClass_,2,2,True,False,"{""US"": 1, ""SE"": 1}",913; 2108
+alternative_defect,NORMALIZED_0039,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",913; 2108
+alternative_defect,NORMALIZED_0041,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",915; 2170
+alternative_defect,NORMALIZED_0047,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",922; 2169
+alternative_defect,NORMALIZED_0048,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",923; 2178
+alternative_defect,NORMALIZED_0049,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",924; 2214
+alternative_defect,NORMALIZED_0049,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",924; 2214
+alternative_defect,NORMALIZED_0049,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",924; 2214
+alternative_defect,NORMALIZED_0051,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",927; 2189
+alternative_defect,NORMALIZED_0055,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",932; 2168
+alternative_defect,NORMALIZED_0058,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",935; 2212
+alternative_defect,NORMALIZED_0058,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",935; 2212
+alternative_defect,NORMALIZED_0058,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",935; 2212
+alternative_defect,NORMALIZED_0058,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",935; 2212
+alternative_defect,NORMALIZED_0059,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",936; 2167
+alternative_defect,NORMALIZED_0060,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",937; 2215
+alternative_defect,NORMALIZED_0060,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",937; 2215
+alternative_defect,NORMALIZED_0060,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",937; 2215
+alternative_defect,NORMALIZED_0061,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",938; 2209
+alternative_defect,NORMALIZED_0063,characteristic,2,2,False,True,"{""FS"": 1, """": 1}",940; 2207
+alternative_defect,NORMALIZED_0063,subCharacteristic,2,2,False,True,"{""FS.APP"": 1, """": 1}",940; 2207
+alternative_defect,NORMALIZED_0063,hasQualityProperty,2,2,True,False,"{""1"": 1, ""0"": 1}",940; 2207
+alternative_defect,NORMALIZED_0064,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",941; 2206
+alternative_defect,NORMALIZED_0065,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",943; 2211
+alternative_defect,NORMALIZED_0068,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",946; 2188
+alternative_defect,NORMALIZED_0070,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",948; 2163
+alternative_defect,NORMALIZED_0070,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",948; 2163
+alternative_defect,NORMALIZED_0074,characteristic,2,2,False,True,"{"""": 1, ""RE"": 1}",1127; 1146
+alternative_defect,NORMALIZED_0074,subCharacteristic,2,2,False,True,"{"""": 1, ""RE.REC"": 1}",1127; 1146
+alternative_defect,NORMALIZED_0074,_OriginalClass_,2,2,True,False,"{""F"": 1, ""SE"": 1}",1127; 1146
+alternative_defect,NORMALIZED_0074,hasQualityProperty,2,2,True,False,"{""0"": 1, ""1"": 1}",1127; 1146
+alternative_defect,NORMALIZED_0076,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",1464; 1585
+alternative_defect,NORMALIZED_0076,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1464; 1585
+alternative_defect,NORMALIZED_0077,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",1465; 1586
+alternative_defect,NORMALIZED_0080,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",1468; 1577
+alternative_defect,NORMALIZED_0080,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1468; 1577
+alternative_defect,NORMALIZED_0081,characteristic,2,2,False,True,"{"""": 1, ""SE"": 1}",1469; 1578
+alternative_defect,NORMALIZED_0081,subCharacteristic,2,2,False,True,"{"""": 1, ""SE.CON"": 1}",1469; 1578
+alternative_defect,NORMALIZED_0081,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",1469; 1578
+alternative_defect,NORMALIZED_0081,requirementType,2,2,True,False,"{""FR"": 1, ""NFR"": 1}",1469; 1578
+alternative_defect,NORMALIZED_0081,hasQualityProperty,2,2,True,False,"{""0"": 1, ""1"": 1}",1469; 1578
+alternative_defect,NORMALIZED_0087,characteristic,2,2,True,False,"{""RE"": 1, ""PE"": 1}",1481; 1568
+alternative_defect,NORMALIZED_0087,subCharacteristic,2,2,True,False,"{""RE.AVA"": 1, ""PE.TBE"": 1}",1481; 1568
+pilot_inclusive,NORMALIZED_0001,isConforming,2,2,True,False,"{""1"": 1, ""0"": 1}",756; 2128
+pilot_inclusive,NORMALIZED_0003,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",876; 2116
+pilot_inclusive,NORMALIZED_0009,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",882; 2202
+pilot_inclusive,NORMALIZED_0011,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",885; 2197
+pilot_inclusive,NORMALIZED_0015,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",889; 2201
+pilot_inclusive,NORMALIZED_0019,subCharacteristic,2,2,True,False,"{""PE.TBE"": 1, ""PE.RUT; PE.TBE"": 1}",893; 2105
+pilot_inclusive,NORMALIZED_0023,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",897; 2109
+pilot_inclusive,NORMALIZED_0023,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+pilot_inclusive,NORMALIZED_0023,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",897; 2109
+pilot_inclusive,NORMALIZED_0024,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",898; 2112
+pilot_inclusive,NORMALIZED_0024,isAmbiguous,2,2,True,False,"{""1"": 1, ""0"": 1}",898; 2112
+pilot_inclusive,NORMALIZED_0025,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",899; 2111
+pilot_inclusive,NORMALIZED_0029,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",903; 2104
+pilot_inclusive,NORMALIZED_0032,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",906; 2115
+pilot_inclusive,NORMALIZED_0032,requirementType,2,2,True,False,"{""NFR"": 1, ""CON; NFR"": 1}",906; 2115
+pilot_inclusive,NORMALIZED_0032,constraintCategory,2,2,False,True,"{"""": 1, ""External/Organizational constraint"": 1}",906; 2115
+pilot_inclusive,NORMALIZED_0033,requirementType,2,2,True,False,"{""CON"": 1, ""CON; NFR"": 1}",907; 2129
+pilot_inclusive,NORMALIZED_0034,subCharacteristic,2,2,True,False,"{""IC.ARE; IC.INC"": 1, ""IC.INC"": 1}",908; 2120
+pilot_inclusive,NORMALIZED_0036,isAtomic,2,2,True,False,"{""1"": 1, ""0"": 1}",910; 2122
+pilot_inclusive,NORMALIZED_0037,requirementType,2,2,True,False,"{""NFR"": 1, ""CON"": 1}",911; 2107
+pilot_inclusive,NORMALIZED_0037,constraintCategory,2,2,False,True,"{"""": 1, ""Technical constraint"": 1}",911; 2107
+pilot_inclusive,NORMALIZED_0059,isAtomic,2,2,True,False,"{""0"": 1, ""1"": 1}",936; 2167
+pilot_inclusive,NORMALIZED_0076,subCharacteristic,2,2,True,False,"{""SE.CON"": 1, ""SE.INT"": 1}",1464; 1585
+pilot_inclusive,NORMALIZED_0076,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1464; 1585
+pilot_inclusive,NORMALIZED_0080,subCharacteristic,2,2,True,False,"{""SE.CON; SE.INT"": 1, ""SE.CON"": 1}",1468; 1577
+pilot_inclusive,NORMALIZED_0080,isAmbiguous,2,2,True,False,"{""0"": 1, ""1"": 1}",1468; 1577
+pilot_inclusive,NORMALIZED_0087,characteristic,2,2,True,False,"{""RE"": 1, ""PE"": 1}",1481; 1568
+pilot_inclusive,NORMALIZED_0087,subCharacteristic,2,2,True,False,"{""RE.AVA"": 1, ""PE.TBE"": 1}",1481; 1568

@@ -1,0 +1,7 @@
+method_id,method,risk_source,backoff_allowed,role
+S00,Nonselective fine-grained classifier,NONE,False,FULL_COVERAGE_REFERENCE
+S01,Entropy-based abstention,E00,False,UNCERTAINTY_BASELINE
+S02,Control-based abstention,E03,False,MATCHED_CONTROL
+S03,Defect-informed abstention,E04,False,DEFECT_INCREMENT
+S04,Control-based hierarchical back-off,E03,True,HIERARCHICAL_CONTROL
+S05,Defect-informed hierarchical back-off,E04,True,DSHC_CANDIDATE

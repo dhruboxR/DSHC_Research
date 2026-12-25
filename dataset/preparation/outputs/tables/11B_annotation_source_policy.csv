@@ -1,0 +1,7 @@
+annotation_source,role,decision,restriction
+Validated current released dataset,PRIMARY_REFERENCE,PRESERVE,Interpret results relative to the released annotation constructs.
+Original rater annotations,HISTORICAL_SENSITIVITY,RETAIN_SEPARATELY,Do not substitute original labels for released labels without a distinct experiment.
+Original consensus-preserved subset,SENSITIVITY_POPULATION,RETAIN,Historical agreement does not establish independently verified correctness.
+Unchanged text and preserved consensus,VERSION_STABILITY_SENSITIVITY,RETAIN,Selection may favor easier or more consistently annotated requirements.
+Expert ambiguity annotations,REFERENCE_VERSION_AUDIT,KEEP_SEPARATE,Do not combine incompatible reference versions into a single reliability estimate.
+Archived annotation codebook,SEMANTIC_DOCUMENTATION,CONDITIONAL_USE,Document the unmatched dataset checksum.

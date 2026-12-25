@@ -1,0 +1,32 @@
+field,role,operational_input,restriction
+requirementText,RAW_MODEL_INPUT,True,Preserve released text; fit learned preprocessing using training data only.
+requirementID,IDENTIFIER,False,Record alignment only.
+projectID,GROUPING_METADATA,False,Partition construction and grouped evaluation.
+characteristic,GOLD_CLASSIFICATION_TARGET,False,Gold parent labels must not be supplied to operational child classifiers.
+subCharacteristic,GOLD_CLASSIFICATION_TARGET,False,Supervision and evaluation only.
+hasQualityProperty,POPULATION_ELIGIBILITY,False,"Conditional task definition, not an inference-time feature."
+isConforming,RAW_DEFECT_ANNOTATION,False,Preserve raw values until semantic approval; gold annotations are not operational inputs.
+isAtomic,RAW_DEFECT_ANNOTATION,False,Preserve raw values until semantic approval; gold annotations are not operational inputs.
+isAmbiguous,RAW_DEFECT_ANNOTATION,False,Preserve raw values until semantic approval; gold annotations are not operational inputs.
+_OriginalClass_,GOLD_OR_SOURCE_METADATA,False,Diagnostic or sensitivity analysis only.
+requirementType,GOLD_OR_SOURCE_METADATA,False,Diagnostic or sensitivity analysis only.
+constraintCategory,GOLD_OR_SOURCE_METADATA,False,Diagnostic or sensitivity analysis only.
+pilotFlag,GOLD_OR_SOURCE_METADATA,False,Diagnostic or sensitivity analysis only.
+word_count,TEXT_DERIVED_CONTROL,True,Recompute from input text at inference.
+character_count,TEXT_DERIVED_CONTROL,True,Recompute from input text at inference.
+parent_cardinality,AUDIT_METADATA,False,Exclude from operational predictor inputs.
+child_cardinality,AUDIT_METADATA,False,Exclude from operational predictor inputs.
+historical_text_changed,AUDIT_METADATA,False,Exclude from operational predictor inputs.
+historical_text_unchanged,AUDIT_METADATA,False,Exclude from operational predictor inputs.
+normalized_duplicate_group,AUDIT_METADATA,False,Exclude from operational predictor inputs.
+has_normalized_duplicate,AUDIT_METADATA,False,Exclude from operational predictor inputs.
+has_duplicate_annotation_conflict,AUDIT_METADATA,False,Exclude from operational predictor inputs.
+audit_isConforming_original_disagreement,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isConforming_consensus_revised,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isConforming_agrees_both,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isAtomic_original_disagreement,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isAtomic_consensus_revised,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isAtomic_agrees_both,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isAmbiguous_original_disagreement,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isAmbiguous_consensus_revised,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.
+audit_isAmbiguous_agrees_both,HISTORICAL_ANNOTATION_AUDIT,False,Sensitivity analysis only.

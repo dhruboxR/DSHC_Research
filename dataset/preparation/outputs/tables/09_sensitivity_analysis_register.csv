@@ -1,0 +1,13 @@
+id,analysis,purpose,partition_policy
+SA01,Unchanged historical requirement text,Text-version sensitivity,Inherit existing partitions
+SA02,Original consensus-preserved annotations,Annotation-version sensitivity,Inherit existing partitions
+SA03,Exclude detected duplicate records,Duplicate weighting sensitivity,Inherit existing partitions
+SA04,Exclude task-specific conflicts,Annotation conflict sensitivity,Inherit existing partitions
+SA05,Pilot-inclusive population,Pilot annotation sensitivity,Inherit existing partitions
+SA06,Equal component weighting,Large-component influence,Unchanged
+SA07,Leave-one-component-out evaluation,Influential component diagnostics,Evaluation-only omission
+SA08,Training-supported label performance,Rare and unseen category diagnostics,Unchanged
+SA09,Alternative defect training population,Auxiliary training data sensitivity,Shared group boundaries
+SA10,Back-off and review cost sensitivity,Evaluation preference robustness,Unchanged
+SA11,Additional model seeds,Training stochasticity,Identical partitions
+SA12,Alternative defect variables,Defect-specific contribution,Identical partitions

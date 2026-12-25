@@ -1,0 +1,45 @@
+{
+  "available_actions": [
+    "FINE_GRAINED_PREDICTION",
+    "PARENT_BACKOFF",
+    "MIXED_HIERARCHICAL_PREDICTION",
+    "DEFER_FOR_REVIEW"
+  ],
+  "coverage_definition": "Automated nonempty decisions divided by all evaluation requirements.",
+  "specificity_definition": "Emitted child labels divided by all nonredundant emitted labels.",
+  "correct_child_recall_denominator": "All gold child labels, including those on deferred requirements.",
+  "risk_definition": "Mean omission-aware hierarchical loss among retained requirements.",
+  "review_cost": 0.5,
+  "review_cost_sensitivity": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "backoff_cost": 0.5,
+  "backoff_cost_sensitivity": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "matched_coverage_targets": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "illustrative_risk_targets": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "root_prediction_allowed": false,
+  "empty_automated_predictions_allowed": false,
+  "full_deferral_risk": "UNDEFINED",
+  "fixed_budget_ranking_evaluation": "Rank test predictions by frozen risk score without using test annotations; retain a prespecified number of records.",
+  "calibration_threshold_evaluation": "Select thresholds on reserved calibration predictions, freeze them and report actual achieved coverage and risk on test data.",
+  "formal_risk_guarantees": false,
+  "policy_selection_uses_test_labels": false,
+  "action_selection_algorithm_finalized": false
+}

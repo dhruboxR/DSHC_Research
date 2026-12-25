@@ -1,0 +1,27 @@
+test,status
+Perfect average precision,PASS
+Constant score average precision,PASS
+Perfect AUROC,PASS
+Perfect Brier score,PASS
+Single-class AP is undefined,PASS
+Paired AP improvement,PASS
+Paired AP bootstrap interval,PASS
+All synthetic bootstrap replicates valid,PASS
+Identical methods have zero effect,PASS
+Identical methods have zero-width interval,PASS
+Positive Brier reduction means improvement,PASS
+Bootstrap seed reproducibility,PASS
+Complete component resampling,PASS
+Outer fold stratification preserved,PASS
+Cross-stratum leakage component rejected,PASS
+Equal component weighting,PASS
+Unadjusted risk difference,PASS
+Holm multiple-comparison adjustment,PASS
+Fixed-budget coverage,PASS
+Fixed-budget hierarchical risk,PASS
+Infeasible coverage detected,PASS
+Positive selective risk reduction,PASS
+Paired selective bootstrap interval,PASS
+Perfect hierarchical micro-F1,PASS
+Empty hierarchical prediction micro-F1,PASS
+Hierarchical ancestor closure,PASS

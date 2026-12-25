@@ -1,0 +1,115 @@
+check,status,blocking
+All previous Phase 3 manifests available,PASS,True
+Historical artifact integrity,PASS,True
+All previous Phase 3 scripts and reports available,PASS,True
+full_corpus: expected record count,PASS,True
+full_corpus: expected project count,PASS,True
+full_corpus: unique identifiers,PASS,True
+primary: expected record count,PASS,True
+primary: expected project count,PASS,True
+primary: unique identifiers,PASS,True
+alternative_defect: expected record count,PASS,True
+alternative_defect: expected project count,PASS,True
+alternative_defect: unique identifiers,PASS,True
+pilot_inclusive: expected record count,PASS,True
+pilot_inclusive: expected project count,PASS,True
+pilot_inclusive: unique identifiers,PASS,True
+Primary population excludes pilot requirements,PASS,True
+Primary population has child annotations,PASS,True
+Primary population included in alternative defect data,PASS,True
+Primary population included in pilot-inclusive data,PASS,True
+Documented parent dimensions,PASS,True
+Documented child dimensions,PASS,True
+Incidence matrix dimensions,PASS,True
+Every child has exactly one parent,PASS,True
+Classification targets are binary,PASS,True
+Classification identifier alignment,PASS,True
+Defect identifier alignment,PASS,True
+Gold parent-child consistency,PASS,True
+No empty gold child annotations,PASS,True
+Documented unsupported category retained,PASS,True
+Multilabel child population reconciled,PASS,True
+Reversible provisional encoding: non_conformance,PASS,True
+Reversible provisional encoding: non_singularity,PASS,True
+Reversible provisional encoding: ambiguity_cue_present,PASS,True
+Outer assignment count,PASS,True
+Three outer folds available,PASS,True
+Outer assignment uniqueness,PASS,True
+Full-corpus leakage component count,PASS,True
+Outer assignments match validated leakage mapping,PASS,True
+Fold 1: complete corpus coverage,PASS,True
+Fold 1: project separation,PASS,True
+Fold 1: component separation,PASS,True
+Fold 2: complete corpus coverage,PASS,True
+Fold 2: project separation,PASS,True
+Fold 2: component separation,PASS,True
+Fold 3: complete corpus coverage,PASS,True
+Fold 3: project separation,PASS,True
+Fold 3: component separation,PASS,True
+Every primary requirement tested exactly once,PASS,True
+Primary evaluation component count,PASS,True
+Fold 1: normalized duplicate separation,PASS,True
+Fold 1: detected near-duplicate separation,PASS,True
+Fold 1: author reference group separation,PASS,True
+Fold 2: normalized duplicate separation,PASS,True
+Fold 2: detected near-duplicate separation,PASS,True
+Fold 2: author reference group separation,PASS,True
+Fold 3: normalized duplicate separation,PASS,True
+Fold 3: detected near-duplicate separation,PASS,True
+Fold 3: author reference group separation,PASS,True
+crossfit: assignment uniqueness,PASS,True
+crossfit: development boundary protection,PASS,True
+nested_tuning: assignment uniqueness,PASS,True
+nested_tuning: development boundary protection,PASS,True
+final_refit_tuning: assignment uniqueness,PASS,True
+final_refit_tuning: development boundary protection,PASS,True
+Total nested validation designs,PASS,True
+Nested tuning restricted to corresponding crossfit-fit data,PASS,True
+Primary OOF slot count,PASS,True
+Primary OOF slot uniqueness,PASS,True
+Primary OOF development coverage,PASS,True
+Primary text-control record count,PASS,True
+Text-control feature count,PASS,True
+Text feature identifiers aligned,PASS,True
+Text-control columns match specification,PASS,True
+Text-control features finite,PASS,True
+E03 baseline feature count,PASS,True
+E04 defect-informed feature count,PASS,True
+E04 differs only by predicted non-conformance,PASS,True
+E00: operational allowlist compliance,PASS,True
+E01: operational allowlist compliance,PASS,True
+E02: operational allowlist compliance,PASS,True
+E03: operational allowlist compliance,PASS,True
+E04: operational allowlist compliance,PASS,True
+E05: operational allowlist compliance,PASS,True
+E06: operational allowlist compliance,PASS,True
+E08: operational allowlist compliance,PASS,True
+E09: operational allowlist compliance,PASS,True
+Gold non-conformance isolated to oracle,PASS,True
+Reusable module available: dshc_evaluation_metrics.py,PASS,True
+Reusable module available: dshc_statistical_inference.py,PASS,True
+Reusable module available: dshc_selective_policy.py,PASS,True
+Integrated perfect child micro-F1,PASS,True
+Integrated hierarchical micro-F1,PASS,True
+Integrated parent back-off loss,PASS,True
+Integrated selective action utility,PASS,True
+Integrated matched-budget risk,PASS,True
+Historical validation results: hierarchical_loss,PASS,True
+Historical validation results: evaluation_metrics,PASS,True
+Historical validation results: statistical_inference,PASS,True
+Historical validation results: experimental_policy,PASS,True
+Primary error target consistency,PASS,True
+Primary error-detection metric consistency,PASS,True
+Primary error comparison consistency,PASS,True
+Primary selective comparison consistency,PASS,True
+Primary coverage consistency,PASS,True
+Back-off cost consistency,PASS,True
+Meta-model tuning remains prohibited,PASS,True
+Action-risk estimator tuning remains prohibited,PASS,True
+No formal risk guarantee claimed,PASS,True
+No empirical effect sizes claimed,PASS,True
+No empirical hypotheses tested,PASS,True
+Pretraining approval requirement count,PASS,True
+Source dataset remains unchanged,PASS,True
+No earlier manifest authorizes model training,PASS,True
+No earlier manifest reports model training,PASS,True

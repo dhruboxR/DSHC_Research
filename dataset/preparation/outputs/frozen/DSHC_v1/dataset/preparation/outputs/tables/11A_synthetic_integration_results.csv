@@ -1,0 +1,5 @@
+requirementID,action,eligible,risk_score,observed_loss,emitted_labels,retained
+1,FINE,True,0.1,0.0,C.CEX,True
+2,PARENT,True,0.4,0.5,C,True
+3,REVIEW,False,,,,False
+4,FINE,True,0.2,0.0,FL.ADA,True

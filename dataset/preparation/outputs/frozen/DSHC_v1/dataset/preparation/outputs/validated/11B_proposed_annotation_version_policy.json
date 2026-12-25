@@ -1,0 +1,69 @@
+{
+  "research_name": "DSHC",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "primary_annotation_source": "Validated current released dataset",
+  "source_policy": [
+    {
+      "annotation_source": "Validated current released dataset",
+      "role": "PRIMARY_REFERENCE",
+      "decision": "PRESERVE",
+      "restriction": "Interpret results relative to the released annotation constructs."
+    },
+    {
+      "annotation_source": "Original rater annotations",
+      "role": "HISTORICAL_SENSITIVITY",
+      "decision": "RETAIN_SEPARATELY",
+      "restriction": "Do not substitute original labels for released labels without a distinct experiment."
+    },
+    {
+      "annotation_source": "Original consensus-preserved subset",
+      "role": "SENSITIVITY_POPULATION",
+      "decision": "RETAIN",
+      "restriction": "Historical agreement does not establish independently verified correctness."
+    },
+    {
+      "annotation_source": "Unchanged text and preserved consensus",
+      "role": "VERSION_STABILITY_SENSITIVITY",
+      "decision": "RETAIN",
+      "restriction": "Selection may favor easier or more consistently annotated requirements."
+    },
+    {
+      "annotation_source": "Expert ambiguity annotations",
+      "role": "REFERENCE_VERSION_AUDIT",
+      "decision": "KEEP_SEPARATE",
+      "restriction": "Do not combine incompatible reference versions into a single reliability estimate."
+    },
+    {
+      "annotation_source": "Archived annotation codebook",
+      "role": "SEMANTIC_DOCUMENTATION",
+      "decision": "CONDITIONAL_USE",
+      "restriction": "Document the unmatched dataset checksum."
+    }
+  ],
+  "defect_policy": [
+    {
+      "target": "non_conformance",
+      "role": "PRIMARY_CANDIDATE",
+      "mandatory_sensitivity": "Unchanged text and preserved original consensus",
+      "restriction": "Primary use requires explicit polarity approval."
+    },
+    {
+      "target": "non_singularity",
+      "role": "SECONDARY_CONDITIONAL",
+      "mandatory_sensitivity": "Released versus consensus-preserved populations",
+      "restriction": "Extensive consensus revisions prevent direct transfer of original reliability estimates."
+    },
+    {
+      "target": "ambiguity_cue_present",
+      "role": "EXPLORATORY",
+      "mandatory_sensitivity": "Reference-version and preserved-consensus analysis",
+      "restriction": "Use ambiguity cue terminology and report annotation uncertainty."
+    }
+  ],
+  "original_rater_reliability_transferred_to_release": false,
+  "codebook_release_identity_established": false,
+  "historical_consensus_is_verified_ground_truth": false,
+  "annotation_values_modified": false,
+  "annotation_version_policy_finalized": false,
+  "binary_polarities_approved": false
+}

@@ -1,0 +1,11 @@
+id,rq,comparison,estimand,positive_effect_means,priority
+ST01,RQ1,Non-conformance versus child exact-set error,Adjusted marginal risk difference,Higher classification error probability associated with non-conformance,PRIMARY_CANDIDATE
+ST02,RQ1,Non-singularity versus child exact-set error,Adjusted marginal risk difference,Higher error probability associated with non-singularity,SECONDARY
+ST03,RQ1,Ambiguity cue versus child exact-set error,Adjusted marginal risk difference,Higher error probability associated with ambiguity cues,EXPLORATORY
+ST04,RQ2,E04 versus E03,Average precision difference,Improved error detection using predicted non-conformance,PRIMARY_CANDIDATE
+ST05,RQ2,E04 versus E03,AUROC difference,Improved discrimination,SECONDARY
+ST06,RQ2,E04 versus E03,Brier score reduction,Lower probabilistic prediction error,SECONDARY
+ST07,RQ3,S05 versus S04,Hierarchical risk reduction at 80% coverage,Lower risk attributable to defect information under matched back-off opportunities,PRIMARY_CANDIDATE
+ST08,RQ3,S03 versus S02,Risk reduction at 80% coverage without back-off,Improved abstention ranking,SECONDARY
+ST09,RQ3,S05 versus S04,AURC reduction over shared feasible coverage,Lower selective risk,SECONDARY
+ST10,RQ4,Joint versus independent learning,Child micro-F1 difference,Improved classification under joint learning,EXPLORATORY

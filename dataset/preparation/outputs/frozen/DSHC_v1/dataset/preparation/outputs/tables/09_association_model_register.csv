@@ -1,0 +1,4 @@
+model_id,description,covariates
+A01,Unadjusted association,['gold_non_conformance']
+A02,Primary adjusted association,"['gold_non_conformance', 'log1p_word_count', 'gold_child_cardinality', 'gold_child_mean_training_prevalence', 'gold_child_contains_training_absent_label', 'outer_fold_indicators']"
+A03,Additional linguistic adjustment,"['gold_non_conformance', 'log1p_word_count', 'gold_child_cardinality', 'gold_child_mean_training_prevalence', 'gold_child_contains_training_absent_label', 'contains_mandatory_modal', 'contains_and', 'contains_weak_modal', 'outer_fold_indicators']"
