@@ -1,0 +1,11 @@
+gate,description,status
+G01,Association datasets,PASS
+G02,Descriptive analysis,PASS
+G03,Covariate validation,PASS
+G04,Unadjusted association,PASS
+G05,Adjusted model implementation,PASS
+G06,Separation detection,PASS
+G07,Synthetic cluster inference,PASS
+G08,Sensitivity implementation,PASS
+G09,Development diagnostics,PASS
+G10,Negative findings preserved,PASS

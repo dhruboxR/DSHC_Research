@@ -1,0 +1,4 @@
+defect,folds,mean_fold_risk_present,mean_fold_risk_absent,mean_fold_risk_difference,minimum_fold_risk_difference,maximum_fold_risk_difference,positive_association_folds,negative_association_folds,zero_association_folds,undefined_risk_differences,interpretation_scope
+non_conformance,3,0.8626324525840264,0.8340108292300007,0.0286216233540257,0.004708819944162612,0.06848713119899552,3,0,0,0,Descriptive development only
+non_singularity,3,0.8817240096511001,0.8370200506757626,0.044703958975337445,-0.011396069755691185,0.08830567651327914,2,1,0,0,Descriptive development only
+ambiguity_cue_present,3,0.8466427803810022,0.8706351619395097,-0.02399238155850758,-0.07269902299001918,0.022698684962836002,1,2,0,0,Descriptive development only

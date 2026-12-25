@@ -1,0 +1,4 @@
+outer_fold,records,projects,leakage_components,classification_errors,correct_classifications,non_conformance_records,non_singularity_records,ambiguity_records,training_absent_gold_label_records,missing_values
+1,860,41,38,687,173,590,326,530,20,0
+2,934,46,40,791,143,588,348,635,22,0
+3,779,44,41,713,66,555,317,548,6,0

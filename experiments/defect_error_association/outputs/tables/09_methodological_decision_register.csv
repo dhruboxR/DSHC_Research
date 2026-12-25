@@ -1,0 +1,11 @@
+decision_id,decision,status
+MD01,Preserve A02 as the primary association model,APPROVED
+MD02,Report separated primary models as infeasible,APPROVED
+MD03,Preserve A03 as original adjustment sensitivity,APPROVED
+MD04,Retain A04 as exploratory penalized sensitivity,APPROVED
+MD05,Retain A05 as restricted-population sensitivity,APPROVED
+MD06,Preserve all negative development findings,APPROVED
+MD07,Preserve original research hypotheses,APPROVED
+MD08,Continue RQ2 independently of RQ1 feasibility,APPROVED
+MD09,Keep reserved calibration and outer test blocked,APPROVED
+MD10,Require final inference integration validation,APPROVED

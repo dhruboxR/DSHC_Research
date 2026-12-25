@@ -1,0 +1,597 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+Original frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development implementation authorized,PASS
+Reserved partitions and formal testing blocked,PASS
+Adjusted regression implementation completed,PASS
+Separation detection validated,PASS
+Three synthetic fold strata,PASS
+Thirty-six synthetic components,PASS
+Replicate 0: all folds retained,PASS
+Replicate 0/Fold 1: intact clusters,PASS
+Replicate 0/1_0: row integrity,PASS
+Replicate 0/1_10: row integrity,PASS
+Replicate 0/1_2: row integrity,PASS
+Replicate 0/1_3: row integrity,PASS
+Replicate 0/1_5: row integrity,PASS
+Replicate 0/1_7: row integrity,PASS
+Replicate 0/1_8: row integrity,PASS
+Replicate 0/Fold 2: intact clusters,PASS
+Replicate 0/2_1: row integrity,PASS
+Replicate 0/2_10: row integrity,PASS
+Replicate 0/2_11: row integrity,PASS
+Replicate 0/2_5: row integrity,PASS
+Replicate 0/2_6: row integrity,PASS
+Replicate 0/2_8: row integrity,PASS
+Replicate 0/2_9: row integrity,PASS
+Replicate 0/Fold 3: intact clusters,PASS
+Replicate 0/3_1: row integrity,PASS
+Replicate 0/3_11: row integrity,PASS
+Replicate 0/3_2: row integrity,PASS
+Replicate 0/3_3: row integrity,PASS
+Replicate 0/3_4: row integrity,PASS
+Replicate 0/3_5: row integrity,PASS
+Replicate 0/3_7: row integrity,PASS
+Replicate 1: all folds retained,PASS
+Replicate 1/Fold 1: intact clusters,PASS
+Replicate 1/1_0: row integrity,PASS
+Replicate 1/1_1: row integrity,PASS
+Replicate 1/1_10: row integrity,PASS
+Replicate 1/1_11: row integrity,PASS
+Replicate 1/1_3: row integrity,PASS
+Replicate 1/1_4: row integrity,PASS
+Replicate 1/1_5: row integrity,PASS
+Replicate 1/1_7: row integrity,PASS
+Replicate 1/1_8: row integrity,PASS
+Replicate 1/Fold 2: intact clusters,PASS
+Replicate 1/2_1: row integrity,PASS
+Replicate 1/2_10: row integrity,PASS
+Replicate 1/2_11: row integrity,PASS
+Replicate 1/2_2: row integrity,PASS
+Replicate 1/2_3: row integrity,PASS
+Replicate 1/2_5: row integrity,PASS
+Replicate 1/2_9: row integrity,PASS
+Replicate 1/Fold 3: intact clusters,PASS
+Replicate 1/3_10: row integrity,PASS
+Replicate 1/3_2: row integrity,PASS
+Replicate 1/3_3: row integrity,PASS
+Replicate 1/3_4: row integrity,PASS
+Replicate 1/3_5: row integrity,PASS
+Replicate 1/3_7: row integrity,PASS
+Replicate 1/3_8: row integrity,PASS
+Replicate 1/3_9: row integrity,PASS
+Replicate 2: all folds retained,PASS
+Replicate 2/Fold 1: intact clusters,PASS
+Replicate 2/1_0: row integrity,PASS
+Replicate 2/1_11: row integrity,PASS
+Replicate 2/1_2: row integrity,PASS
+Replicate 2/1_3: row integrity,PASS
+Replicate 2/1_4: row integrity,PASS
+Replicate 2/1_5: row integrity,PASS
+Replicate 2/1_6: row integrity,PASS
+Replicate 2/1_7: row integrity,PASS
+Replicate 2/1_8: row integrity,PASS
+Replicate 2/Fold 2: intact clusters,PASS
+Replicate 2/2_0: row integrity,PASS
+Replicate 2/2_1: row integrity,PASS
+Replicate 2/2_10: row integrity,PASS
+Replicate 2/2_11: row integrity,PASS
+Replicate 2/2_3: row integrity,PASS
+Replicate 2/2_4: row integrity,PASS
+Replicate 2/2_5: row integrity,PASS
+Replicate 2/2_6: row integrity,PASS
+Replicate 2/Fold 3: intact clusters,PASS
+Replicate 2/3_0: row integrity,PASS
+Replicate 2/3_1: row integrity,PASS
+Replicate 2/3_2: row integrity,PASS
+Replicate 2/3_3: row integrity,PASS
+Replicate 2/3_4: row integrity,PASS
+Replicate 2/3_5: row integrity,PASS
+Replicate 2/3_6: row integrity,PASS
+Replicate 2/3_9: row integrity,PASS
+Replicate 3: all folds retained,PASS
+Replicate 3/Fold 1: intact clusters,PASS
+Replicate 3/1_0: row integrity,PASS
+Replicate 3/1_2: row integrity,PASS
+Replicate 3/1_3: row integrity,PASS
+Replicate 3/1_4: row integrity,PASS
+Replicate 3/1_6: row integrity,PASS
+Replicate 3/1_7: row integrity,PASS
+Replicate 3/1_8: row integrity,PASS
+Replicate 3/1_9: row integrity,PASS
+Replicate 3/Fold 2: intact clusters,PASS
+Replicate 3/2_1: row integrity,PASS
+Replicate 3/2_10: row integrity,PASS
+Replicate 3/2_11: row integrity,PASS
+Replicate 3/2_3: row integrity,PASS
+Replicate 3/2_4: row integrity,PASS
+Replicate 3/2_6: row integrity,PASS
+Replicate 3/2_7: row integrity,PASS
+Replicate 3/2_8: row integrity,PASS
+Replicate 3/2_9: row integrity,PASS
+Replicate 3/Fold 3: intact clusters,PASS
+Replicate 3/3_0: row integrity,PASS
+Replicate 3/3_11: row integrity,PASS
+Replicate 3/3_2: row integrity,PASS
+Replicate 3/3_4: row integrity,PASS
+Replicate 3/3_5: row integrity,PASS
+Replicate 3/3_6: row integrity,PASS
+Replicate 4: all folds retained,PASS
+Replicate 4/Fold 1: intact clusters,PASS
+Replicate 4/1_1: row integrity,PASS
+Replicate 4/1_10: row integrity,PASS
+Replicate 4/1_11: row integrity,PASS
+Replicate 4/1_4: row integrity,PASS
+Replicate 4/1_5: row integrity,PASS
+Replicate 4/1_7: row integrity,PASS
+Replicate 4/1_8: row integrity,PASS
+Replicate 4/1_9: row integrity,PASS
+Replicate 4/Fold 2: intact clusters,PASS
+Replicate 4/2_0: row integrity,PASS
+Replicate 4/2_1: row integrity,PASS
+Replicate 4/2_11: row integrity,PASS
+Replicate 4/2_3: row integrity,PASS
+Replicate 4/2_6: row integrity,PASS
+Replicate 4/2_9: row integrity,PASS
+Replicate 4/Fold 3: intact clusters,PASS
+Replicate 4/3_0: row integrity,PASS
+Replicate 4/3_2: row integrity,PASS
+Replicate 4/3_3: row integrity,PASS
+Replicate 4/3_4: row integrity,PASS
+Replicate 4/3_5: row integrity,PASS
+Replicate 4/3_8: row integrity,PASS
+Replicate 4/3_9: row integrity,PASS
+Replicate 5: all folds retained,PASS
+Replicate 5/Fold 1: intact clusters,PASS
+Replicate 5/1_0: row integrity,PASS
+Replicate 5/1_10: row integrity,PASS
+Replicate 5/1_11: row integrity,PASS
+Replicate 5/1_4: row integrity,PASS
+Replicate 5/1_5: row integrity,PASS
+Replicate 5/1_7: row integrity,PASS
+Replicate 5/1_9: row integrity,PASS
+Replicate 5/Fold 2: intact clusters,PASS
+Replicate 5/2_0: row integrity,PASS
+Replicate 5/2_1: row integrity,PASS
+Replicate 5/2_10: row integrity,PASS
+Replicate 5/2_3: row integrity,PASS
+Replicate 5/2_4: row integrity,PASS
+Replicate 5/2_5: row integrity,PASS
+Replicate 5/2_6: row integrity,PASS
+Replicate 5/2_7: row integrity,PASS
+Replicate 5/2_9: row integrity,PASS
+Replicate 5/Fold 3: intact clusters,PASS
+Replicate 5/3_0: row integrity,PASS
+Replicate 5/3_1: row integrity,PASS
+Replicate 5/3_11: row integrity,PASS
+Replicate 5/3_2: row integrity,PASS
+Replicate 5/3_5: row integrity,PASS
+Replicate 5/3_7: row integrity,PASS
+Replicate 5/3_8: row integrity,PASS
+Replicate 6: all folds retained,PASS
+Replicate 6/Fold 1: intact clusters,PASS
+Replicate 6/1_0: row integrity,PASS
+Replicate 6/1_1: row integrity,PASS
+Replicate 6/1_11: row integrity,PASS
+Replicate 6/1_2: row integrity,PASS
+Replicate 6/1_4: row integrity,PASS
+Replicate 6/1_5: row integrity,PASS
+Replicate 6/1_6: row integrity,PASS
+Replicate 6/1_7: row integrity,PASS
+Replicate 6/1_9: row integrity,PASS
+Replicate 6/Fold 2: intact clusters,PASS
+Replicate 6/2_0: row integrity,PASS
+Replicate 6/2_1: row integrity,PASS
+Replicate 6/2_10: row integrity,PASS
+Replicate 6/2_11: row integrity,PASS
+Replicate 6/2_2: row integrity,PASS
+Replicate 6/2_3: row integrity,PASS
+Replicate 6/2_4: row integrity,PASS
+Replicate 6/2_9: row integrity,PASS
+Replicate 6/Fold 3: intact clusters,PASS
+Replicate 6/3_0: row integrity,PASS
+Replicate 6/3_1: row integrity,PASS
+Replicate 6/3_11: row integrity,PASS
+Replicate 6/3_2: row integrity,PASS
+Replicate 6/3_5: row integrity,PASS
+Replicate 6/3_6: row integrity,PASS
+Replicate 6/3_7: row integrity,PASS
+Replicate 6/3_8: row integrity,PASS
+Replicate 6/3_9: row integrity,PASS
+Replicate 7: all folds retained,PASS
+Replicate 7/Fold 1: intact clusters,PASS
+Replicate 7/1_10: row integrity,PASS
+Replicate 7/1_11: row integrity,PASS
+Replicate 7/1_2: row integrity,PASS
+Replicate 7/1_3: row integrity,PASS
+Replicate 7/1_4: row integrity,PASS
+Replicate 7/1_5: row integrity,PASS
+Replicate 7/1_6: row integrity,PASS
+Replicate 7/1_7: row integrity,PASS
+Replicate 7/1_9: row integrity,PASS
+Replicate 7/Fold 2: intact clusters,PASS
+Replicate 7/2_0: row integrity,PASS
+Replicate 7/2_10: row integrity,PASS
+Replicate 7/2_3: row integrity,PASS
+Replicate 7/2_4: row integrity,PASS
+Replicate 7/2_5: row integrity,PASS
+Replicate 7/2_6: row integrity,PASS
+Replicate 7/2_8: row integrity,PASS
+Replicate 7/2_9: row integrity,PASS
+Replicate 7/Fold 3: intact clusters,PASS
+Replicate 7/3_0: row integrity,PASS
+Replicate 7/3_1: row integrity,PASS
+Replicate 7/3_2: row integrity,PASS
+Replicate 7/3_4: row integrity,PASS
+Replicate 7/3_5: row integrity,PASS
+Replicate 7/3_6: row integrity,PASS
+Replicate 7/3_8: row integrity,PASS
+Replicate 8: all folds retained,PASS
+Replicate 8/Fold 1: intact clusters,PASS
+Replicate 8/1_0: row integrity,PASS
+Replicate 8/1_1: row integrity,PASS
+Replicate 8/1_10: row integrity,PASS
+Replicate 8/1_11: row integrity,PASS
+Replicate 8/1_2: row integrity,PASS
+Replicate 8/1_5: row integrity,PASS
+Replicate 8/1_7: row integrity,PASS
+Replicate 8/1_9: row integrity,PASS
+Replicate 8/Fold 2: intact clusters,PASS
+Replicate 8/2_0: row integrity,PASS
+Replicate 8/2_1: row integrity,PASS
+Replicate 8/2_10: row integrity,PASS
+Replicate 8/2_11: row integrity,PASS
+Replicate 8/2_2: row integrity,PASS
+Replicate 8/2_5: row integrity,PASS
+Replicate 8/2_6: row integrity,PASS
+Replicate 8/2_8: row integrity,PASS
+Replicate 8/Fold 3: intact clusters,PASS
+Replicate 8/3_1: row integrity,PASS
+Replicate 8/3_10: row integrity,PASS
+Replicate 8/3_11: row integrity,PASS
+Replicate 8/3_3: row integrity,PASS
+Replicate 8/3_4: row integrity,PASS
+Replicate 8/3_5: row integrity,PASS
+Replicate 8/3_7: row integrity,PASS
+Replicate 8/3_8: row integrity,PASS
+Replicate 9: all folds retained,PASS
+Replicate 9/Fold 1: intact clusters,PASS
+Replicate 9/1_0: row integrity,PASS
+Replicate 9/1_1: row integrity,PASS
+Replicate 9/1_10: row integrity,PASS
+Replicate 9/1_11: row integrity,PASS
+Replicate 9/1_2: row integrity,PASS
+Replicate 9/1_3: row integrity,PASS
+Replicate 9/1_4: row integrity,PASS
+Replicate 9/1_7: row integrity,PASS
+Replicate 9/1_9: row integrity,PASS
+Replicate 9/Fold 2: intact clusters,PASS
+Replicate 9/2_1: row integrity,PASS
+Replicate 9/2_10: row integrity,PASS
+Replicate 9/2_2: row integrity,PASS
+Replicate 9/2_3: row integrity,PASS
+Replicate 9/2_4: row integrity,PASS
+Replicate 9/2_6: row integrity,PASS
+Replicate 9/2_9: row integrity,PASS
+Replicate 9/Fold 3: intact clusters,PASS
+Replicate 9/3_0: row integrity,PASS
+Replicate 9/3_10: row integrity,PASS
+Replicate 9/3_11: row integrity,PASS
+Replicate 9/3_4: row integrity,PASS
+Replicate 9/3_7: row integrity,PASS
+Replicate 9/3_8: row integrity,PASS
+Replicate 9/3_9: row integrity,PASS
+Replicate 10: all folds retained,PASS
+Replicate 10/Fold 1: intact clusters,PASS
+Replicate 10/1_1: row integrity,PASS
+Replicate 10/1_10: row integrity,PASS
+Replicate 10/1_11: row integrity,PASS
+Replicate 10/1_3: row integrity,PASS
+Replicate 10/1_5: row integrity,PASS
+Replicate 10/1_6: row integrity,PASS
+Replicate 10/1_7: row integrity,PASS
+Replicate 10/1_8: row integrity,PASS
+Replicate 10/1_9: row integrity,PASS
+Replicate 10/Fold 2: intact clusters,PASS
+Replicate 10/2_0: row integrity,PASS
+Replicate 10/2_1: row integrity,PASS
+Replicate 10/2_10: row integrity,PASS
+Replicate 10/2_11: row integrity,PASS
+Replicate 10/2_2: row integrity,PASS
+Replicate 10/2_3: row integrity,PASS
+Replicate 10/2_4: row integrity,PASS
+Replicate 10/2_5: row integrity,PASS
+Replicate 10/2_6: row integrity,PASS
+Replicate 10/2_9: row integrity,PASS
+Replicate 10/Fold 3: intact clusters,PASS
+Replicate 10/3_0: row integrity,PASS
+Replicate 10/3_10: row integrity,PASS
+Replicate 10/3_2: row integrity,PASS
+Replicate 10/3_3: row integrity,PASS
+Replicate 10/3_4: row integrity,PASS
+Replicate 10/3_5: row integrity,PASS
+Replicate 10/3_6: row integrity,PASS
+Replicate 10/3_8: row integrity,PASS
+Replicate 11: all folds retained,PASS
+Replicate 11/Fold 1: intact clusters,PASS
+Replicate 11/1_0: row integrity,PASS
+Replicate 11/1_10: row integrity,PASS
+Replicate 11/1_11: row integrity,PASS
+Replicate 11/1_2: row integrity,PASS
+Replicate 11/1_5: row integrity,PASS
+Replicate 11/1_6: row integrity,PASS
+Replicate 11/1_7: row integrity,PASS
+Replicate 11/1_8: row integrity,PASS
+Replicate 11/1_9: row integrity,PASS
+Replicate 11/Fold 2: intact clusters,PASS
+Replicate 11/2_0: row integrity,PASS
+Replicate 11/2_10: row integrity,PASS
+Replicate 11/2_2: row integrity,PASS
+Replicate 11/2_3: row integrity,PASS
+Replicate 11/2_4: row integrity,PASS
+Replicate 11/2_5: row integrity,PASS
+Replicate 11/2_7: row integrity,PASS
+Replicate 11/2_8: row integrity,PASS
+Replicate 11/Fold 3: intact clusters,PASS
+Replicate 11/3_0: row integrity,PASS
+Replicate 11/3_1: row integrity,PASS
+Replicate 11/3_10: row integrity,PASS
+Replicate 11/3_11: row integrity,PASS
+Replicate 11/3_2: row integrity,PASS
+Replicate 11/3_4: row integrity,PASS
+Replicate 11/3_6: row integrity,PASS
+Replicate 12: all folds retained,PASS
+Replicate 12/Fold 1: intact clusters,PASS
+Replicate 12/1_1: row integrity,PASS
+Replicate 12/1_10: row integrity,PASS
+Replicate 12/1_11: row integrity,PASS
+Replicate 12/1_2: row integrity,PASS
+Replicate 12/1_3: row integrity,PASS
+Replicate 12/1_5: row integrity,PASS
+Replicate 12/1_7: row integrity,PASS
+Replicate 12/1_9: row integrity,PASS
+Replicate 12/Fold 2: intact clusters,PASS
+Replicate 12/2_1: row integrity,PASS
+Replicate 12/2_11: row integrity,PASS
+Replicate 12/2_2: row integrity,PASS
+Replicate 12/2_3: row integrity,PASS
+Replicate 12/2_4: row integrity,PASS
+Replicate 12/2_5: row integrity,PASS
+Replicate 12/2_8: row integrity,PASS
+Replicate 12/2_9: row integrity,PASS
+Replicate 12/Fold 3: intact clusters,PASS
+Replicate 12/3_0: row integrity,PASS
+Replicate 12/3_1: row integrity,PASS
+Replicate 12/3_10: row integrity,PASS
+Replicate 12/3_11: row integrity,PASS
+Replicate 12/3_4: row integrity,PASS
+Replicate 12/3_5: row integrity,PASS
+Replicate 12/3_7: row integrity,PASS
+Replicate 12/3_8: row integrity,PASS
+Replicate 13: all folds retained,PASS
+Replicate 13/Fold 1: intact clusters,PASS
+Replicate 13/1_11: row integrity,PASS
+Replicate 13/1_2: row integrity,PASS
+Replicate 13/1_3: row integrity,PASS
+Replicate 13/1_4: row integrity,PASS
+Replicate 13/1_5: row integrity,PASS
+Replicate 13/1_6: row integrity,PASS
+Replicate 13/Fold 2: intact clusters,PASS
+Replicate 13/2_0: row integrity,PASS
+Replicate 13/2_1: row integrity,PASS
+Replicate 13/2_11: row integrity,PASS
+Replicate 13/2_2: row integrity,PASS
+Replicate 13/2_3: row integrity,PASS
+Replicate 13/2_4: row integrity,PASS
+Replicate 13/2_5: row integrity,PASS
+Replicate 13/2_7: row integrity,PASS
+Replicate 13/2_8: row integrity,PASS
+Replicate 13/2_9: row integrity,PASS
+Replicate 13/Fold 3: intact clusters,PASS
+Replicate 13/3_0: row integrity,PASS
+Replicate 13/3_1: row integrity,PASS
+Replicate 13/3_10: row integrity,PASS
+Replicate 13/3_11: row integrity,PASS
+Replicate 13/3_3: row integrity,PASS
+Replicate 13/3_4: row integrity,PASS
+Replicate 13/3_8: row integrity,PASS
+Replicate 13/3_9: row integrity,PASS
+Replicate 14: all folds retained,PASS
+Replicate 14/Fold 1: intact clusters,PASS
+Replicate 14/1_0: row integrity,PASS
+Replicate 14/1_1: row integrity,PASS
+Replicate 14/1_10: row integrity,PASS
+Replicate 14/1_11: row integrity,PASS
+Replicate 14/1_2: row integrity,PASS
+Replicate 14/1_5: row integrity,PASS
+Replicate 14/1_6: row integrity,PASS
+Replicate 14/1_8: row integrity,PASS
+Replicate 14/1_9: row integrity,PASS
+Replicate 14/Fold 2: intact clusters,PASS
+Replicate 14/2_0: row integrity,PASS
+Replicate 14/2_10: row integrity,PASS
+Replicate 14/2_2: row integrity,PASS
+Replicate 14/2_3: row integrity,PASS
+Replicate 14/2_4: row integrity,PASS
+Replicate 14/2_7: row integrity,PASS
+Replicate 14/2_8: row integrity,PASS
+Replicate 14/2_9: row integrity,PASS
+Replicate 14/Fold 3: intact clusters,PASS
+Replicate 14/3_0: row integrity,PASS
+Replicate 14/3_10: row integrity,PASS
+Replicate 14/3_11: row integrity,PASS
+Replicate 14/3_4: row integrity,PASS
+Replicate 14/3_5: row integrity,PASS
+Replicate 14/3_7: row integrity,PASS
+Replicate 14/3_8: row integrity,PASS
+Replicate 15: all folds retained,PASS
+Replicate 15/Fold 1: intact clusters,PASS
+Replicate 15/1_0: row integrity,PASS
+Replicate 15/1_1: row integrity,PASS
+Replicate 15/1_3: row integrity,PASS
+Replicate 15/1_4: row integrity,PASS
+Replicate 15/1_5: row integrity,PASS
+Replicate 15/1_6: row integrity,PASS
+Replicate 15/1_7: row integrity,PASS
+Replicate 15/1_9: row integrity,PASS
+Replicate 15/Fold 2: intact clusters,PASS
+Replicate 15/2_0: row integrity,PASS
+Replicate 15/2_1: row integrity,PASS
+Replicate 15/2_10: row integrity,PASS
+Replicate 15/2_11: row integrity,PASS
+Replicate 15/2_2: row integrity,PASS
+Replicate 15/2_3: row integrity,PASS
+Replicate 15/2_5: row integrity,PASS
+Replicate 15/2_7: row integrity,PASS
+Replicate 15/2_8: row integrity,PASS
+Replicate 15/2_9: row integrity,PASS
+Replicate 15/Fold 3: intact clusters,PASS
+Replicate 15/3_1: row integrity,PASS
+Replicate 15/3_11: row integrity,PASS
+Replicate 15/3_3: row integrity,PASS
+Replicate 15/3_6: row integrity,PASS
+Replicate 15/3_7: row integrity,PASS
+Replicate 15/3_8: row integrity,PASS
+Replicate 15/3_9: row integrity,PASS
+Replicate 16: all folds retained,PASS
+Replicate 16/Fold 1: intact clusters,PASS
+Replicate 16/1_10: row integrity,PASS
+Replicate 16/1_11: row integrity,PASS
+Replicate 16/1_2: row integrity,PASS
+Replicate 16/1_3: row integrity,PASS
+Replicate 16/1_4: row integrity,PASS
+Replicate 16/1_6: row integrity,PASS
+Replicate 16/1_7: row integrity,PASS
+Replicate 16/1_8: row integrity,PASS
+Replicate 16/Fold 2: intact clusters,PASS
+Replicate 16/2_0: row integrity,PASS
+Replicate 16/2_1: row integrity,PASS
+Replicate 16/2_10: row integrity,PASS
+Replicate 16/2_11: row integrity,PASS
+Replicate 16/2_3: row integrity,PASS
+Replicate 16/2_4: row integrity,PASS
+Replicate 16/2_5: row integrity,PASS
+Replicate 16/2_6: row integrity,PASS
+Replicate 16/2_7: row integrity,PASS
+Replicate 16/Fold 3: intact clusters,PASS
+Replicate 16/3_0: row integrity,PASS
+Replicate 16/3_10: row integrity,PASS
+Replicate 16/3_11: row integrity,PASS
+Replicate 16/3_2: row integrity,PASS
+Replicate 16/3_3: row integrity,PASS
+Replicate 16/3_4: row integrity,PASS
+Replicate 16/3_6: row integrity,PASS
+Replicate 16/3_8: row integrity,PASS
+Replicate 16/3_9: row integrity,PASS
+Replicate 17: all folds retained,PASS
+Replicate 17/Fold 1: intact clusters,PASS
+Replicate 17/1_0: row integrity,PASS
+Replicate 17/1_10: row integrity,PASS
+Replicate 17/1_2: row integrity,PASS
+Replicate 17/1_3: row integrity,PASS
+Replicate 17/1_4: row integrity,PASS
+Replicate 17/1_8: row integrity,PASS
+Replicate 17/Fold 2: intact clusters,PASS
+Replicate 17/2_0: row integrity,PASS
+Replicate 17/2_10: row integrity,PASS
+Replicate 17/2_2: row integrity,PASS
+Replicate 17/2_3: row integrity,PASS
+Replicate 17/2_4: row integrity,PASS
+Replicate 17/2_5: row integrity,PASS
+Replicate 17/2_7: row integrity,PASS
+Replicate 17/2_8: row integrity,PASS
+Replicate 17/2_9: row integrity,PASS
+Replicate 17/Fold 3: intact clusters,PASS
+Replicate 17/3_1: row integrity,PASS
+Replicate 17/3_11: row integrity,PASS
+Replicate 17/3_2: row integrity,PASS
+Replicate 17/3_4: row integrity,PASS
+Replicate 17/3_6: row integrity,PASS
+Replicate 17/3_7: row integrity,PASS
+Replicate 17/3_8: row integrity,PASS
+Replicate 17/3_9: row integrity,PASS
+Replicate 18: all folds retained,PASS
+Replicate 18/Fold 1: intact clusters,PASS
+Replicate 18/1_1: row integrity,PASS
+Replicate 18/1_10: row integrity,PASS
+Replicate 18/1_11: row integrity,PASS
+Replicate 18/1_2: row integrity,PASS
+Replicate 18/1_3: row integrity,PASS
+Replicate 18/1_4: row integrity,PASS
+Replicate 18/1_6: row integrity,PASS
+Replicate 18/1_7: row integrity,PASS
+Replicate 18/1_8: row integrity,PASS
+Replicate 18/Fold 2: intact clusters,PASS
+Replicate 18/2_11: row integrity,PASS
+Replicate 18/2_2: row integrity,PASS
+Replicate 18/2_4: row integrity,PASS
+Replicate 18/2_6: row integrity,PASS
+Replicate 18/2_7: row integrity,PASS
+Replicate 18/2_8: row integrity,PASS
+Replicate 18/Fold 3: intact clusters,PASS
+Replicate 18/3_2: row integrity,PASS
+Replicate 18/3_3: row integrity,PASS
+Replicate 18/3_7: row integrity,PASS
+Replicate 18/3_8: row integrity,PASS
+Replicate 18/3_9: row integrity,PASS
+Replicate 19: all folds retained,PASS
+Replicate 19/Fold 1: intact clusters,PASS
+Replicate 19/1_1: row integrity,PASS
+Replicate 19/1_10: row integrity,PASS
+Replicate 19/1_4: row integrity,PASS
+Replicate 19/1_5: row integrity,PASS
+Replicate 19/1_6: row integrity,PASS
+Replicate 19/1_7: row integrity,PASS
+Replicate 19/Fold 2: intact clusters,PASS
+Replicate 19/2_0: row integrity,PASS
+Replicate 19/2_1: row integrity,PASS
+Replicate 19/2_2: row integrity,PASS
+Replicate 19/2_5: row integrity,PASS
+Replicate 19/2_6: row integrity,PASS
+Replicate 19/2_7: row integrity,PASS
+Replicate 19/Fold 3: intact clusters,PASS
+Replicate 19/3_0: row integrity,PASS
+Replicate 19/3_10: row integrity,PASS
+Replicate 19/3_11: row integrity,PASS
+Replicate 19/3_2: row integrity,PASS
+Replicate 19/3_3: row integrity,PASS
+Replicate 19/3_4: row integrity,PASS
+Replicate 19/3_5: row integrity,PASS
+Full synthetic bootstrap estimable,PASS
+All 10000 synthetic replicates valid,PASS
+Adjusted interval contains ordinary interval,PASS
+Synthetic adjusted bootstrap estimable,PASS
+Synthetic adjusted estimate finite,PASS
+Bootstrap reproducibility,PASS
+Infeasible point estimate handled,PASS
+Insufficient valid replicates rejected,PASS
+Cross-fold component contamination rejected,PASS
+Repeated evaluation identifiers rejected,PASS
+Structural error count reproduced,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

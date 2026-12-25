@@ -1,0 +1,32 @@
+
+========================================================================
+04 | FINAL UNADJUSTED ASSOCIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 336
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+A01 models fitted            : 9
+Estimable models             : 9
+Validation checks            : 85
+Failed validation checks     : 0
+
+UNADJUSTED DEVELOPMENT ASSOCIATIONS
+ outer_fold                defect   RD_pp     RR     OR
+          1       non_conformance  6.8487 1.0911 1.5070
+          1       non_singularity  5.7202 1.0736 1.4444
+          1 ambiguity_cue_present  2.2699 1.0289 1.1503
+          2       non_conformance  0.4709 1.0056 1.0369
+          2       non_singularity  8.8306 1.1085 2.1104
+          2 ambiguity_cue_present -7.2699 0.9189 0.5401
+          3       non_conformance  1.2669 1.0140 1.1724
+          3       non_singularity -1.1396 0.9876 0.8646
+          3 ambiguity_cue_present -2.1977 0.9764 0.7412
+
+RESEARCH STATUS
+A01 implementation           : COMPLETED
+Descriptive reconciliation   : PASS
+Adjusted models              : PENDING
+Statistical inference        : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

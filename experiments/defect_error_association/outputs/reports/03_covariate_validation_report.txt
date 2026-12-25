@@ -1,0 +1,35 @@
+
+========================================================================
+03 | FINAL COVARIATE VALIDATION SUMMARY
+========================================================================
+Inherited artifacts verified : 324
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+Adjustment covariates        : 7
+Balance diagnostics          : 63
+Regression design diagnostics: 27
+Rank-deficient designs       : 0
+Zero joint-support cells     : 0
+Figures generated            : 3
+Validation checks            : 79
+Failed validation checks     : 0
+
+PRIMARY DEFECT COVARIATE BALANCE (SMD)
+                                     Fold_1  Fold_2  Fold_3
+covariate                                                  
+log_word_count                       0.4457  0.4679  0.2495
+gold_child_cardinality               0.1762  0.0980  0.1296
+mean_gold_label_training_prevalence -0.3430 -0.0594 -0.0794
+any_training_absent_gold_label       0.0100 -0.0834 -0.0192
+contains_mandatory_modal            -1.1795 -0.9995 -1.3605
+contains_weak_modal                  0.6839  0.6463  0.7991
+contains_and                         0.2762  0.1472  0.1386
+
+RESEARCH STATUS
+Covariate validation         : COMPLETED
+Adjustment specifications    : REGISTERED
+Association model fitting    : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

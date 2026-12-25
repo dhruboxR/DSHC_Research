@@ -1,0 +1,47 @@
+{
+  "research_name": "DSHC",
+  "phase": 5,
+  "script": "05",
+  "created_at": "2026-12-12T19:03:44.418253+00:00",
+  "verified_inherited_artifacts": 341,
+  "frozen_artifacts_verified": 422,
+  "development_oof_slots": 2573,
+  "adjusted_model_attempts": 18,
+  "estimable_adjusted_models": 0,
+  "separated_models": 18,
+  "infeasible_models": 18,
+  "training_absent_gold_records": 48,
+  "adjusted_model_implementation_completed": true,
+  "separation_detection_validated": true,
+  "validation_checks": 44,
+  "all_validation_checks_passed": true,
+  "automatic_covariate_removal_performed": false,
+  "penalized_fallback_performed": false,
+  "statistical_inference_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/defect_error_association/scripts/dshc_adjusted_association.py",
+      "sha256": "59156edaaec7d21cde10d40d41755666bd41e5ccb2e3200edd92e43428ff462f"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/05_structural_separation_diagnostics.csv",
+      "sha256": "0d1039b6de5bf213f3262c8d1c247793259e0f66345bafe1e22fed43e3c7e2bb"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/05_adjusted_association_diagnostics.csv",
+      "sha256": "3dabbe4db5589894dc47875b0d911a46ab8946beafc7bf8f7a4b621db2befa82"
+    },
+    {
+      "path": "experiments/defect_error_association/configs/05_adjusted_regression_contract.json",
+      "sha256": "6de4f868b2d9c1e1258d4d3b80481d79efe135423426ae3a3cdd2e28e9e37923"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/05_adjusted_association_validation_checks.csv",
+      "sha256": "a699413fe16c31a1416161f43560d23a566e877525a3420d3e30d4eaa4866337"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+
+========================================================================
+02 | FINAL DESCRIPTIVE ASSOCIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 315
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+Descriptive comparisons      : 45
+Primary outcome comparisons  : 9
+Figures generated            : 4
+Validation checks            : 108
+Failed validation checks     : 0
+
+PRIMARY OUTCOME ASSOCIATIONS
+ outer_fold                defect  present_pct  absent_pct  RD_pp
+          1       non_conformance       82.034      75.185  6.849
+          1       non_singularity       83.436      77.715  5.720
+          1 ambiguity_cue_present       80.755      78.485  2.270
+          2       non_conformance       84.864      84.393  0.471
+          2       non_singularity       90.230      81.399  8.831
+          2 ambiguity_cue_present       82.362      89.632 -7.270
+          3       non_conformance       91.892      90.625  1.267
+          3       non_singularity       90.852      91.991 -1.140
+          3 ambiguity_cue_present       90.876      93.074 -2.198
+
+RESEARCH STATUS
+Descriptive analysis         : COMPLETED
+Adjusted association          : PENDING
+Association model fitting    : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

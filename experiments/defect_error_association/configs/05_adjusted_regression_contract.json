@@ -1,0 +1,41 @@
+{
+  "primary_model": "A02",
+  "sensitivity_model": "A03",
+  "primary_outcome": "child_exact_set_error",
+  "primary_exposure": "non_conformance",
+  "models": {
+    "A02": [
+      "log_word_count",
+      "gold_child_cardinality",
+      "mean_gold_label_training_prevalence",
+      "any_training_absent_gold_label",
+      "outer_fold"
+    ],
+    "A03": [
+      "log_word_count",
+      "gold_child_cardinality",
+      "mean_gold_label_training_prevalence",
+      "any_training_absent_gold_label",
+      "contains_mandatory_modal",
+      "contains_weak_modal",
+      "contains_and",
+      "outer_fold"
+    ]
+  },
+  "regression": "Unpenalized binary logistic regression",
+  "separation_detection": "Linear programming",
+  "complete_separation_policy": "Report infeasible",
+  "quasi_complete_separation_policy": "Report infeasible",
+  "rank_deficiency_policy": "Report infeasible",
+  "nonconvergence_policy": "Report infeasible",
+  "automatic_covariate_removal": false,
+  "automatic_penalized_fallback": false,
+  "marginal_risk_difference": "Mean predicted risk under exposure=1 minus exposure=0",
+  "development_fit_scope": "Separate within-fold diagnostic models",
+  "final_inference_fold_indicators_required": true,
+  "development_slots_treated_as_independent_population": false,
+  "formal_hypothesis_testing_performed": false,
+  "association_is_causal": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

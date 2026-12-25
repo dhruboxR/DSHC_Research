@@ -1,0 +1,24 @@
+{
+  "research_name": "DSHC",
+  "primary_hypothesis_changed": false,
+  "primary_model": "A02",
+  "primary_model_replaced": false,
+  "primary_analysis_if_separated": "Report infeasible",
+  "A03_role": "Original adjustment sensitivity",
+  "A04_role": "Exploratory penalized sensitivity",
+  "A05_role": "Restricted-population sensitivity",
+  "A04_reference_C": 1.0,
+  "A04_sensitivity_C": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selection_based_on_effect_direction": false,
+  "negative_development_findings_preserved": true,
+  "automatic_covariate_removal": false,
+  "primary_hypothesis_status": "UNTESTED",
+  "sensitivity_protocol_approved": false,
+  "formal_hypothesis_testing_performed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

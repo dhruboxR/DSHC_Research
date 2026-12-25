@@ -1,0 +1,33 @@
+
+========================================================================
+08 | FINAL DEVELOPMENT DIAGNOSTICS SUMMARY
+========================================================================
+Inherited artifacts verified : 358
+Frozen artifacts verified    : 422
+Separation diagnostics       : 27
+Regularization diagnostics   : 9
+Matched comparisons          : 9
+Primary direction reversals  : 2
+Figures generated            : 3
+Validation checks            : 74
+Failed validation checks     : 0
+
+PRIMARY ASSOCIATIONS (percentage points)
+ outer_fold  A01_rd  A04_rd  A05_rd
+          1  6.8487 -3.2341     NaN
+          2  0.4709 -1.7716 -1.8485
+          3  1.2669  0.7530     NaN
+
+SINGLE-PREDICTOR SEPARATION
+ outer_fold             predictors                    status
+          1 gold_child_cardinality QUASI_COMPLETE_SEPARATION
+          3 gold_child_cardinality QUASI_COMPLETE_SEPARATION
+
+RESEARCH STATUS
+Development diagnostics      : COMPLETED
+Original primary model       : PRESERVED
+Negative findings            : PRESERVED
+Sensitivity protocol approval: PENDING
+Formal hypothesis testing    : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

@@ -1,0 +1,42 @@
+{
+  "primary_outcome": "child_exact_set_error",
+  "primary_exposure": "non_conformance",
+  "secondary_exposure": "non_singularity",
+  "exploratory_exposure": "ambiguity_cue_present",
+  "models": {
+    "A01": [],
+    "A02": [
+      "log_word_count",
+      "gold_child_cardinality",
+      "mean_gold_label_training_prevalence",
+      "any_training_absent_gold_label",
+      "outer_fold"
+    ],
+    "A03": [
+      "log_word_count",
+      "gold_child_cardinality",
+      "mean_gold_label_training_prevalence",
+      "any_training_absent_gold_label",
+      "contains_mandatory_modal",
+      "contains_weak_modal",
+      "contains_and",
+      "outer_fold"
+    ]
+  },
+  "outer_fold_encoding": "Categorical indicators with a reference fold",
+  "primary_adjustment_model": "A02",
+  "sensitivity_adjustment_model": "A03",
+  "primary_estimand": "Adjusted marginal risk difference",
+  "gold_covariates_diagnostic_only": true,
+  "covariate_selection_based_on_observed_effects": false,
+  "automatic_covariate_removal_allowed": false,
+  "rank_deficiency_requires_feasibility_review": true,
+  "undefined_smd_policy": "Report missing",
+  "association_is_causal": false,
+  "development_diagnostics_only": true,
+  "independent_record_pooling_allowed": false,
+  "formal_hypothesis_testing_performed": false,
+  "association_models_fitted": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

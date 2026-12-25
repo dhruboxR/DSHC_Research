@@ -1,0 +1,80 @@
+check,status
+Workspace: scripts,PASS
+Workspace: configs,PASS
+Workspace: models,PASS
+Workspace: reports,PASS
+Workspace: tables,PASS
+Workspace: figures,PASS
+Workspace: validated,PASS
+Workspace: metrics,PASS
+Phase 4 script 00,PASS
+Unique manifest 00,PASS
+Phase 4 script 01,PASS
+Unique manifest 01,PASS
+Phase 4 script 02,PASS
+Unique manifest 02,PASS
+Phase 4 script 03,PASS
+Unique manifest 03,PASS
+Phase 4 script 04,PASS
+Unique manifest 04,PASS
+Phase 4 script 05,PASS
+Unique manifest 05,PASS
+Phase 4 script 06,PASS
+Unique manifest 06,PASS
+Phase 4 script 07,PASS
+Unique manifest 07,PASS
+Phase 4 script 08A,PASS
+Unique manifest 08A,PASS
+Phase 4 script 08B,PASS
+Unique manifest 08B,PASS
+Phase 4 script 08C,PASS
+Unique manifest 08C,PASS
+Phase 4 script 08D,PASS
+Unique manifest 08D,PASS
+Phase 4 script 08,PASS
+Unique manifest 08,PASS
+Phase 4 script 09,PASS
+Unique manifest 09,PASS
+Phase 4 script 10,PASS
+Unique manifest 10,PASS
+Phase 4 script 11,PASS
+Unique manifest 11,PASS
+Phase 4 script 12,PASS
+Unique manifest 12,PASS
+Phase 4 script 13A,PASS
+Unique manifest 13A,PASS
+Phase 4 script 13,PASS
+Unique manifest 13,PASS
+All Phase 4 scripts verified,PASS
+Phase 4 scientific closure approved,PASS
+Researcher approval recorded,PASS
+Phase 5 implementation authorized,PASS
+Primary classifier B02,PASS
+Primary defect predictor D02,PASS
+Reserved partitions blocked,PASS
+Original frozen release unchanged,PASS
+Frozen artifact count,PASS
+Fold 1: expected records,PASS
+Fold 1: metadata alignment,PASS
+Fold 1: unique requirement identifiers,PASS
+Fold 1: binary defect non_conformance,PASS
+Fold 1: binary defect non_singularity,PASS
+Fold 1: binary defect ambiguity_cue_present,PASS
+Fold 1: binary classification error,PASS
+Fold 2: expected records,PASS
+Fold 2: metadata alignment,PASS
+Fold 2: unique requirement identifiers,PASS
+Fold 2: binary defect non_conformance,PASS
+Fold 2: binary defect non_singularity,PASS
+Fold 2: binary defect ambiguity_cue_present,PASS
+Fold 2: binary classification error,PASS
+Fold 3: expected records,PASS
+Fold 3: metadata alignment,PASS
+Fold 3: unique requirement identifiers,PASS
+Fold 3: binary defect non_conformance,PASS
+Fold 3: binary defect non_singularity,PASS
+Fold 3: binary defect ambiguity_cue_present,PASS
+Fold 3: binary classification error,PASS
+Development slot count,PASS
+Frozen release manifest preserved,PASS
+Inherited artifacts preserved,PASS

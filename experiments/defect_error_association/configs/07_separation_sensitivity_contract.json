@@ -1,0 +1,44 @@
+{
+  "primary_model": "A02",
+  "primary_model_changed": false,
+  "primary_hypothesis_changed": false,
+  "A04": {
+    "role": "Development penalized sensitivity candidate",
+    "regression": "L2 logistic regression",
+    "controls": [
+      "log_word_count",
+      "gold_child_cardinality",
+      "mean_gold_label_training_prevalence",
+      "any_training_absent_gold_label",
+      "outer_fold"
+    ],
+    "scaling": "Standardization within analysis sample",
+    "reference_C": 1.0,
+    "sensitivity_C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "hyperparameter_selection": false,
+    "population": "Full eligible evaluation population"
+  },
+  "A05": {
+    "role": "Supported-label population sensitivity",
+    "regression": "Unpenalized logistic regression",
+    "controls": [
+      "log_word_count",
+      "gold_child_cardinality",
+      "mean_gold_label_training_prevalence",
+      "outer_fold"
+    ],
+    "restriction": "any_training_absent_gold_label == 0",
+    "constant_indicator_excluded": true,
+    "estimand_population_changed": true
+  },
+  "development_fit_scope": "Separate within-fold diagnostics",
+  "confirmatory_use_approved": false,
+  "sensitivity_protocol_review_required": true,
+  "formal_hypothesis_testing_performed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

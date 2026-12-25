@@ -1,0 +1,6 @@
+analysis,role,development_status
+A01,Unadjusted descriptive comparison,ESTIMABLE
+A02,Primary adjusted association,QUASI_COMPLETE_SEPARATION
+A03,Adjusted sensitivity,QUASI_COMPLETE_SEPARATION
+Penalized regression,Separate sensitivity candidate,PENDING_PROTOCOL_REVIEW
+Supported-label population,Restricted-population sensitivity,PENDING_IMPLEMENTATION

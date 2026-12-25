@@ -1,0 +1,53 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development diagnostics authorized,PASS
+Reserved partitions and formal testing blocked,PASS
+Structural separation documented,PASS
+Penalized model estimable,PASS
+Synthetic association direction preserved,PASS
+Penalization handles complete separation,PASS
+Fold 1: population,PASS
+Fold 1: population reconciliation,PASS
+Fold 1: supported-label restriction,PASS
+Fold 2: population,PASS
+Fold 2: population reconciliation,PASS
+Fold 2: supported-label restriction,PASS
+Fold 3: population,PASS
+Fold 3: population reconciliation,PASS
+Fold 3: supported-label restriction,PASS
+Expected sensitivity model attempts,PASS
+Expected penalized attempts,PASS
+Expected supported-label attempts,PASS
+Excluded records reconciled,PASS
+Supported-label slots reconciled,PASS
+Estimated risk differences valid,PASS
+Infeasible models have no estimate,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

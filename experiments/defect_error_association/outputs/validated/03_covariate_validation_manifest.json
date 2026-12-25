@@ -1,0 +1,73 @@
+{
+  "research_name": "DSHC",
+  "phase": 5,
+  "script": "03",
+  "created_at": "2026-12-12T19:00:40.142536+00:00",
+  "verified_inherited_artifacts": 324,
+  "frozen_artifacts_verified": 422,
+  "development_oof_slots": 2573,
+  "adjustment_covariates": 7,
+  "covariate_profiles": 21,
+  "balance_diagnostics": 63,
+  "design_diagnostics": 27,
+  "rank_deficient_designs": 0,
+  "figures_generated": 3,
+  "validation_checks": 79,
+  "all_validation_checks_passed": true,
+  "covariate_validation_completed": true,
+  "association_models_fitted": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_covariate_profiles.csv",
+      "sha256": "9f8751338e65bfe6a3e737e2291bb21a61ef937c71eecd991b2f2a2496ae19f0"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_binary_covariate_support.csv",
+      "sha256": "66eacaa2b81ad3a402118411f5e86b128da41c5cd5f2ab6eb52637ce27af5c19"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_defect_covariate_balance.csv",
+      "sha256": "b4a4b57ef41c6a5852d7c75164a7754afb4480849b89a5b6ed23ef777891539b"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_covariate_correlations.csv",
+      "sha256": "df31aa6c7ee5afe8d104f78afdc7bfdc4a7117209a1993a354e758d2f6c9715e"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_regression_design_diagnostics.csv",
+      "sha256": "8e1bcab280b5efb46e6b4a37529664fb837804235a21be5bf0fad822b9b828a2"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_joint_exposure_outcome_support.csv",
+      "sha256": "483b0e4e93a76f54f7e1ed4f960e96eda9e8d2132da1df1f15145e6de730fdbc"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/figures/03_non_conformance_covariate_balance.png",
+      "sha256": "8520b251b362ff69fa01b1dd8e211ff3caba89bba82eede83447c2f6e433c0fc"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/figures/03_requirement_length_by_non_conformance.png",
+      "sha256": "e8d4904ae00b55f4717af112816da667788e69f1d02dae020d91b428a49d661e"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/figures/03_covariate_correlation_matrices.png",
+      "sha256": "622d1548806994ecc959d663b20eae14d4eddf69a823aac645cf9bea2ef42d0d"
+    },
+    {
+      "path": "experiments/defect_error_association/configs/03_adjustment_covariate_contract.json",
+      "sha256": "8bb1ebfc54a1e3eb8e6da71c0f4fa3d4f19cb83130780da1870d60aecc292f34"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_covariate_index.csv",
+      "sha256": "2991c487f6a63407d468d030eb6ed7d4493f8f7759c760648d813f908843daa3"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/03_covariate_validation_checks.csv",
+      "sha256": "66749120a5d9bfe8b5f036b589a4c291cbee450a145f6ab19402b7d802b9aafa"
+    }
+  ]
+}

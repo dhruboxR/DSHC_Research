@@ -1,0 +1,35 @@
+
+========================================================================
+05 | FINAL ADJUSTED ASSOCIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 341
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+Adjusted model attempts      : 18
+Estimable adjusted models    : 0
+Separated models             : 18
+Infeasible models            : 18
+Validation checks            : 44
+Failed validation checks     : 0
+
+STRUCTURAL SEPARATION
+ outer_fold  training_absent_gold_records  errors  correct  components  all_training_absent_records_erroneous
+          1                            20      20        0           6                                   True
+          2                            22      22        0           8                                   True
+          3                             6       6        0           5                                   True
+
+MODEL STATUS
+model                    status  models
+  A02 QUASI_COMPLETE_SEPARATION       9
+  A03 QUASI_COMPLETE_SEPARATION       9
+
+RESEARCH STATUS
+Adjusted model implementation : COMPLETED
+Separation detection          : VALIDATED
+Covariates removed            : NO
+Penalized fallback            : NO
+Statistical inference         : NOT STARTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO

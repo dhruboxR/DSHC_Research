@@ -1,0 +1,36 @@
+
+========================================================================
+07 | FINAL SEPARATION SENSITIVITY SUMMARY
+========================================================================
+Inherited artifacts verified : 351
+Frozen artifacts verified    : 422
+Sensitivity model attempts   : 36
+Estimable models             : 30
+Infeasible models            : 6
+Supported development slots  : 2525
+Excluded development slots   : 48
+Validation checks            : 52
+Failed validation checks     : 0
+
+PRIMARY DEFECT SENSITIVITY
+ outer_fold model  records                    status   RD_pp
+          1   A04      860                 ESTIMABLE -3.2341
+          1   A05      840 QUASI_COMPLETE_SEPARATION     NaN
+          2   A04      934                 ESTIMABLE -1.7716
+          2   A05      912                 ESTIMABLE -1.8485
+          3   A04      779                 ESTIMABLE  0.7530
+          3   A05      773 QUASI_COMPLETE_SEPARATION     NaN
+
+MODEL STATUS
+model                    status  attempts
+  A04                 ESTIMABLE        27
+  A05                 ESTIMABLE         3
+  A05 QUASI_COMPLETE_SEPARATION         6
+
+RESEARCH STATUS
+Sensitivity implementation   : COMPLETED
+Original primary model       : PRESERVED
+Sensitivity protocol approval: PENDING
+Formal hypothesis testing    : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

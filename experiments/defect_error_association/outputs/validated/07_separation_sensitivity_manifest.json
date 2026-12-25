@@ -1,0 +1,54 @@
+{
+  "research_name": "DSHC",
+  "phase": 5,
+  "script": "07",
+  "created_at": "2026-12-12T19:06:49.661849+00:00",
+  "verified_inherited_artifacts": 351,
+  "frozen_artifacts_verified": 422,
+  "sensitivity_model_attempts": 36,
+  "estimable_models": 30,
+  "infeasible_models": 6,
+  "penalized_model_attempts": 27,
+  "supported_label_model_attempts": 9,
+  "supported_development_slots": 2525,
+  "excluded_development_slots": 48,
+  "validation_checks": 52,
+  "all_validation_checks_passed": true,
+  "sensitivity_analysis_implemented": true,
+  "primary_model_changed": false,
+  "confirmatory_sensitivity_use_approved": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/defect_error_association/scripts/dshc_sensitivity_association.py",
+      "sha256": "31a9664efdae823f8dd3fbf9c7603930e4edf1f81dcfe9e549ab494624dbc5d7"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/07_separation_sensitivity_results.csv",
+      "sha256": "a1153e70923dd37136d6896342502ba8c43da970746bae674a6108dddbc080ed"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/07_supported_population_profiles.csv",
+      "sha256": "a06d6e1cbc18cdaa349ac4556fa29f7135d0c9b4ffbabfdac3a92c9b9b33c2f7"
+    },
+    {
+      "path": "experiments/defect_error_association/configs/07_separation_sensitivity_contract.json",
+      "sha256": "e18a506b64c274fe047c4973176a6ee16f247c3c7ad80b48596547b8268c6fa0"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/07_primary_defect_sensitivity_summary.csv",
+      "sha256": "8969524cb7105578a74dbf074fabc566910b87d819228308e84dccff809083a3"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/07_sensitivity_model_status.csv",
+      "sha256": "ab356ce634b513a30ed80c22a7fa2c0c02cd9ddb7a51874f58fc77386bb5f304"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/07_sensitivity_validation_checks.csv",
+      "sha256": "558d776ef3a74aedc7a553c08636ab90a56be0f10106cb14700a53f49b2f609f"
+    }
+  ]
+}

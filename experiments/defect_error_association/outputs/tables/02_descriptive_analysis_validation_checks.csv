@@ -1,0 +1,109 @@
+check,status
+Inherited manifest: 00_baseline_workspace_initialization_manifest.json,PASS
+Inherited manifest: 01_frozen_dataset_loader_manifest.json,PASS
+Inherited manifest: 02_training_preprocessing_manifest.json,PASS
+Inherited manifest: 03_B01_prevalence_baseline_manifest.json,PASS
+Inherited manifest: 04_B02_logistic_baseline_manifest.json,PASS
+Inherited manifest: 05_defect_baselines_manifest.json,PASS
+Inherited manifest: 06_traditional_baseline_integration_manifest.json,PASS
+Inherited manifest: 07_transformer_feasibility_manifest.json,PASS
+Inherited manifest: 08A_transformer_collapse_diagnostics_manifest.json,PASS
+Inherited manifest: 08B_imbalance_weight_feasibility_manifest.json,PASS
+Inherited manifest: 08C_imbalance_pilot_manifest.json,PASS
+Inherited manifest: 08D_matched_transformer_assessment_manifest.json,PASS
+Inherited manifest: 08_distilbert_pilot_manifest.json,PASS
+Inherited manifest: 09_baseline_configuration_budget_review_manifest.json,PASS
+Inherited manifest: 10_scientific_baseline_approval_manifest.json,PASS
+Inherited manifest: 11_operational_prediction_features_manifest.json,PASS
+Inherited manifest: 12_feature_error_target_validation_manifest.json,PASS
+Inherited manifest: 13A_phase4_scientific_closure_manifest.json,PASS
+Inherited manifest: 13_phase4_readiness_manifest.json,PASS
+Inherited manifest: 00_phase5_workspace_manifest.json,PASS
+Inherited manifest: 01_association_dataset_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development association analysis authorized,PASS
+Reserved partitions remain blocked,PASS
+Formal hypothesis testing remains blocked,PASS
+Fold 1: expected population,PASS
+Fold 1: binary variable non_conformance,PASS
+Fold 1: binary variable non_singularity,PASS
+Fold 1: binary variable ambiguity_cue_present,PASS
+Fold 1: binary variable child_exact_set_error,PASS
+Fold 1: binary variable child_omission,PASS
+Fold 1: binary variable child_commission,PASS
+Fold 1: binary variable parent_exact_set_error,PASS
+Fold 1: binary variable empty_child_prediction,PASS
+Fold 2: expected population,PASS
+Fold 2: binary variable non_conformance,PASS
+Fold 2: binary variable non_singularity,PASS
+Fold 2: binary variable ambiguity_cue_present,PASS
+Fold 2: binary variable child_exact_set_error,PASS
+Fold 2: binary variable child_omission,PASS
+Fold 2: binary variable child_commission,PASS
+Fold 2: binary variable parent_exact_set_error,PASS
+Fold 2: binary variable empty_child_prediction,PASS
+Fold 3: expected population,PASS
+Fold 3: binary variable non_conformance,PASS
+Fold 3: binary variable non_singularity,PASS
+Fold 3: binary variable ambiguity_cue_present,PASS
+Fold 3: binary variable child_exact_set_error,PASS
+Fold 3: binary variable child_omission,PASS
+Fold 3: binary variable child_commission,PASS
+Fold 3: binary variable parent_exact_set_error,PASS
+Fold 3: binary variable empty_child_prediction,PASS
+All development slots available,PASS
+Fold 1/non_conformance/child_exact_set_error: contingency count,PASS
+Fold 1/non_conformance/child_omission: contingency count,PASS
+Fold 1/non_conformance/child_commission: contingency count,PASS
+Fold 1/non_conformance/parent_exact_set_error: contingency count,PASS
+Fold 1/non_conformance/empty_child_prediction: contingency count,PASS
+Fold 1/non_singularity/child_exact_set_error: contingency count,PASS
+Fold 1/non_singularity/child_omission: contingency count,PASS
+Fold 1/non_singularity/child_commission: contingency count,PASS
+Fold 1/non_singularity/parent_exact_set_error: contingency count,PASS
+Fold 1/non_singularity/empty_child_prediction: contingency count,PASS
+Fold 1/ambiguity_cue_present/child_exact_set_error: contingency count,PASS
+Fold 1/ambiguity_cue_present/child_omission: contingency count,PASS
+Fold 1/ambiguity_cue_present/child_commission: contingency count,PASS
+Fold 1/ambiguity_cue_present/parent_exact_set_error: contingency count,PASS
+Fold 1/ambiguity_cue_present/empty_child_prediction: contingency count,PASS
+Fold 2/non_conformance/child_exact_set_error: contingency count,PASS
+Fold 2/non_conformance/child_omission: contingency count,PASS
+Fold 2/non_conformance/child_commission: contingency count,PASS
+Fold 2/non_conformance/parent_exact_set_error: contingency count,PASS
+Fold 2/non_conformance/empty_child_prediction: contingency count,PASS
+Fold 2/non_singularity/child_exact_set_error: contingency count,PASS
+Fold 2/non_singularity/child_omission: contingency count,PASS
+Fold 2/non_singularity/child_commission: contingency count,PASS
+Fold 2/non_singularity/parent_exact_set_error: contingency count,PASS
+Fold 2/non_singularity/empty_child_prediction: contingency count,PASS
+Fold 2/ambiguity_cue_present/child_exact_set_error: contingency count,PASS
+Fold 2/ambiguity_cue_present/child_omission: contingency count,PASS
+Fold 2/ambiguity_cue_present/child_commission: contingency count,PASS
+Fold 2/ambiguity_cue_present/parent_exact_set_error: contingency count,PASS
+Fold 2/ambiguity_cue_present/empty_child_prediction: contingency count,PASS
+Fold 3/non_conformance/child_exact_set_error: contingency count,PASS
+Fold 3/non_conformance/child_omission: contingency count,PASS
+Fold 3/non_conformance/child_commission: contingency count,PASS
+Fold 3/non_conformance/parent_exact_set_error: contingency count,PASS
+Fold 3/non_conformance/empty_child_prediction: contingency count,PASS
+Fold 3/non_singularity/child_exact_set_error: contingency count,PASS
+Fold 3/non_singularity/child_omission: contingency count,PASS
+Fold 3/non_singularity/child_commission: contingency count,PASS
+Fold 3/non_singularity/parent_exact_set_error: contingency count,PASS
+Fold 3/non_singularity/empty_child_prediction: contingency count,PASS
+Fold 3/ambiguity_cue_present/child_exact_set_error: contingency count,PASS
+Fold 3/ambiguity_cue_present/child_omission: contingency count,PASS
+Fold 3/ambiguity_cue_present/child_commission: contingency count,PASS
+Fold 3/ambiguity_cue_present/parent_exact_set_error: contingency count,PASS
+Fold 3/ambiguity_cue_present/empty_child_prediction: contingency count,PASS
+Expected descriptive comparison count,PASS
+Defect overlap population reconciled,PASS
+Nine primary outcome comparisons,PASS
+Primary exposed and unexposed populations available,PASS
+Primary risk differences within valid range,PASS
+Primary risk differences reproduced,PASS
+Four figures generated,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

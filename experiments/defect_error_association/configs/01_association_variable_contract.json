@@ -1,0 +1,32 @@
+{
+  "research_question": "RQ1",
+  "classifier": "B02",
+  "population": "primary",
+  "primary_outcome": "child_exact_set_error",
+  "primary_exposure": "non_conformance",
+  "secondary_exposure": "non_singularity",
+  "exploratory_exposure": "ambiguity_cue_present",
+  "candidate_adjustment_covariates": [
+    "log_word_count",
+    "gold_child_cardinality",
+    "mean_gold_label_training_prevalence",
+    "any_training_absent_gold_label",
+    "outer_fold"
+  ],
+  "sensitivity_covariates": [
+    "contains_mandatory_modal",
+    "contains_weak_modal",
+    "contains_and"
+  ],
+  "primary_estimand": "Adjusted marginal risk difference",
+  "association_is_causal": false,
+  "training_frequency_source": "Corresponding crossfit fit",
+  "gold_annotations_diagnostic_only": true,
+  "operational_prediction_input_eligible": false,
+  "repeated_development_slots": true,
+  "independent_record_pooling_allowed": false,
+  "association_models_fitted": false,
+  "formal_hypothesis_testing_performed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

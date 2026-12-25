@@ -1,0 +1,308 @@
+check,status
+Inherited manifest: 00_baseline_workspace_initialization_manifest.json,PASS
+Inherited manifest: 01_frozen_dataset_loader_manifest.json,PASS
+Inherited manifest: 02_training_preprocessing_manifest.json,PASS
+Inherited manifest: 03_B01_prevalence_baseline_manifest.json,PASS
+Inherited manifest: 04_B02_logistic_baseline_manifest.json,PASS
+Inherited manifest: 05_defect_baselines_manifest.json,PASS
+Inherited manifest: 06_traditional_baseline_integration_manifest.json,PASS
+Inherited manifest: 07_transformer_feasibility_manifest.json,PASS
+Inherited manifest: 08A_transformer_collapse_diagnostics_manifest.json,PASS
+Inherited manifest: 08B_imbalance_weight_feasibility_manifest.json,PASS
+Inherited manifest: 08C_imbalance_pilot_manifest.json,PASS
+Inherited manifest: 08D_matched_transformer_assessment_manifest.json,PASS
+Inherited manifest: 08_distilbert_pilot_manifest.json,PASS
+Inherited manifest: 09_baseline_configuration_budget_review_manifest.json,PASS
+Inherited manifest: 10_scientific_baseline_approval_manifest.json,PASS
+Inherited manifest: 11_operational_prediction_features_manifest.json,PASS
+Inherited manifest: 12_feature_error_target_validation_manifest.json,PASS
+Inherited manifest: 13A_phase4_scientific_closure_manifest.json,PASS
+Inherited manifest: 13_phase4_readiness_manifest.json,PASS
+Inherited manifest: 00_phase5_workspace_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Association analysis authorized,PASS
+Gold operational features prohibited,PASS
+Reserved partitions remain blocked,PASS
+Formal hypothesis testing prohibited,PASS
+Required linguistic controls available,PASS
+Outer 1/Crossfit 1: metadata alignment,PASS
+Outer 1/Crossfit 1: loader alignment requirementID,PASS
+Outer 1/Crossfit 1: disjoint requirementID,PASS
+Outer 1/Crossfit 1: loader alignment projectID,PASS
+Outer 1/Crossfit 1: disjoint projectID,PASS
+Outer 1/Crossfit 1: loader alignment leakage_group,PASS
+Outer 1/Crossfit 1: disjoint leakage_group,PASS
+Outer 1/Crossfit 1: gold classification targets,PASS
+Outer 1/Crossfit 1: defect identifier alignment,PASS
+Outer 1/Crossfit 1: defect annotation non_conformance,PASS
+Outer 1/Crossfit 1: defect annotation non_singularity,PASS
+Outer 1/Crossfit 1: defect annotation ambiguity_cue_present,PASS
+Outer 1/Crossfit 1: valid probabilities,PASS
+Outer 1/Crossfit 1: error outcome reproduced,PASS
+Outer 1/Crossfit 1: training-only prevalence,PASS
+Outer 1/Crossfit 1: nonempty gold labels,PASS
+Outer 1/Crossfit 1: linguistic control word_count,PASS
+Outer 1/Crossfit 1: linguistic control character_count,PASS
+Outer 1/Crossfit 1: linguistic control contains_mandatory_modal,PASS
+Outer 1/Crossfit 1: linguistic control contains_weak_modal,PASS
+Outer 1/Crossfit 1: linguistic control contains_and,PASS
+Outer 1/Crossfit 1: finite association variables,PASS
+Outer 1/Crossfit 1: binary non_conformance,PASS
+Outer 1/Crossfit 1: binary non_singularity,PASS
+Outer 1/Crossfit 1: binary ambiguity_cue_present,PASS
+Outer 1/Crossfit 1: binary child_exact_set_error,PASS
+Outer 1/Crossfit 1: binary child_omission,PASS
+Outer 1/Crossfit 1: binary child_commission,PASS
+Outer 1/Crossfit 1: binary parent_exact_set_error,PASS
+Outer 1/Crossfit 1: binary empty_child_prediction,PASS
+Outer 1/Crossfit 2: metadata alignment,PASS
+Outer 1/Crossfit 2: loader alignment requirementID,PASS
+Outer 1/Crossfit 2: disjoint requirementID,PASS
+Outer 1/Crossfit 2: loader alignment projectID,PASS
+Outer 1/Crossfit 2: disjoint projectID,PASS
+Outer 1/Crossfit 2: loader alignment leakage_group,PASS
+Outer 1/Crossfit 2: disjoint leakage_group,PASS
+Outer 1/Crossfit 2: gold classification targets,PASS
+Outer 1/Crossfit 2: defect identifier alignment,PASS
+Outer 1/Crossfit 2: defect annotation non_conformance,PASS
+Outer 1/Crossfit 2: defect annotation non_singularity,PASS
+Outer 1/Crossfit 2: defect annotation ambiguity_cue_present,PASS
+Outer 1/Crossfit 2: valid probabilities,PASS
+Outer 1/Crossfit 2: error outcome reproduced,PASS
+Outer 1/Crossfit 2: training-only prevalence,PASS
+Outer 1/Crossfit 2: nonempty gold labels,PASS
+Outer 1/Crossfit 2: linguistic control word_count,PASS
+Outer 1/Crossfit 2: linguistic control character_count,PASS
+Outer 1/Crossfit 2: linguistic control contains_mandatory_modal,PASS
+Outer 1/Crossfit 2: linguistic control contains_weak_modal,PASS
+Outer 1/Crossfit 2: linguistic control contains_and,PASS
+Outer 1/Crossfit 2: finite association variables,PASS
+Outer 1/Crossfit 2: binary non_conformance,PASS
+Outer 1/Crossfit 2: binary non_singularity,PASS
+Outer 1/Crossfit 2: binary ambiguity_cue_present,PASS
+Outer 1/Crossfit 2: binary child_exact_set_error,PASS
+Outer 1/Crossfit 2: binary child_omission,PASS
+Outer 1/Crossfit 2: binary child_commission,PASS
+Outer 1/Crossfit 2: binary parent_exact_set_error,PASS
+Outer 1/Crossfit 2: binary empty_child_prediction,PASS
+Outer 1/Crossfit 3: metadata alignment,PASS
+Outer 1/Crossfit 3: loader alignment requirementID,PASS
+Outer 1/Crossfit 3: disjoint requirementID,PASS
+Outer 1/Crossfit 3: loader alignment projectID,PASS
+Outer 1/Crossfit 3: disjoint projectID,PASS
+Outer 1/Crossfit 3: loader alignment leakage_group,PASS
+Outer 1/Crossfit 3: disjoint leakage_group,PASS
+Outer 1/Crossfit 3: gold classification targets,PASS
+Outer 1/Crossfit 3: defect identifier alignment,PASS
+Outer 1/Crossfit 3: defect annotation non_conformance,PASS
+Outer 1/Crossfit 3: defect annotation non_singularity,PASS
+Outer 1/Crossfit 3: defect annotation ambiguity_cue_present,PASS
+Outer 1/Crossfit 3: valid probabilities,PASS
+Outer 1/Crossfit 3: error outcome reproduced,PASS
+Outer 1/Crossfit 3: training-only prevalence,PASS
+Outer 1/Crossfit 3: nonempty gold labels,PASS
+Outer 1/Crossfit 3: linguistic control word_count,PASS
+Outer 1/Crossfit 3: linguistic control character_count,PASS
+Outer 1/Crossfit 3: linguistic control contains_mandatory_modal,PASS
+Outer 1/Crossfit 3: linguistic control contains_weak_modal,PASS
+Outer 1/Crossfit 3: linguistic control contains_and,PASS
+Outer 1/Crossfit 3: finite association variables,PASS
+Outer 1/Crossfit 3: binary non_conformance,PASS
+Outer 1/Crossfit 3: binary non_singularity,PASS
+Outer 1/Crossfit 3: binary ambiguity_cue_present,PASS
+Outer 1/Crossfit 3: binary child_exact_set_error,PASS
+Outer 1/Crossfit 3: binary child_omission,PASS
+Outer 1/Crossfit 3: binary child_commission,PASS
+Outer 1/Crossfit 3: binary parent_exact_set_error,PASS
+Outer 1/Crossfit 3: binary empty_child_prediction,PASS
+Fold 1: complete association dataset,PASS
+Outer 2/Crossfit 1: metadata alignment,PASS
+Outer 2/Crossfit 1: loader alignment requirementID,PASS
+Outer 2/Crossfit 1: disjoint requirementID,PASS
+Outer 2/Crossfit 1: loader alignment projectID,PASS
+Outer 2/Crossfit 1: disjoint projectID,PASS
+Outer 2/Crossfit 1: loader alignment leakage_group,PASS
+Outer 2/Crossfit 1: disjoint leakage_group,PASS
+Outer 2/Crossfit 1: gold classification targets,PASS
+Outer 2/Crossfit 1: defect identifier alignment,PASS
+Outer 2/Crossfit 1: defect annotation non_conformance,PASS
+Outer 2/Crossfit 1: defect annotation non_singularity,PASS
+Outer 2/Crossfit 1: defect annotation ambiguity_cue_present,PASS
+Outer 2/Crossfit 1: valid probabilities,PASS
+Outer 2/Crossfit 1: error outcome reproduced,PASS
+Outer 2/Crossfit 1: training-only prevalence,PASS
+Outer 2/Crossfit 1: nonempty gold labels,PASS
+Outer 2/Crossfit 1: linguistic control word_count,PASS
+Outer 2/Crossfit 1: linguistic control character_count,PASS
+Outer 2/Crossfit 1: linguistic control contains_mandatory_modal,PASS
+Outer 2/Crossfit 1: linguistic control contains_weak_modal,PASS
+Outer 2/Crossfit 1: linguistic control contains_and,PASS
+Outer 2/Crossfit 1: finite association variables,PASS
+Outer 2/Crossfit 1: binary non_conformance,PASS
+Outer 2/Crossfit 1: binary non_singularity,PASS
+Outer 2/Crossfit 1: binary ambiguity_cue_present,PASS
+Outer 2/Crossfit 1: binary child_exact_set_error,PASS
+Outer 2/Crossfit 1: binary child_omission,PASS
+Outer 2/Crossfit 1: binary child_commission,PASS
+Outer 2/Crossfit 1: binary parent_exact_set_error,PASS
+Outer 2/Crossfit 1: binary empty_child_prediction,PASS
+Outer 2/Crossfit 2: metadata alignment,PASS
+Outer 2/Crossfit 2: loader alignment requirementID,PASS
+Outer 2/Crossfit 2: disjoint requirementID,PASS
+Outer 2/Crossfit 2: loader alignment projectID,PASS
+Outer 2/Crossfit 2: disjoint projectID,PASS
+Outer 2/Crossfit 2: loader alignment leakage_group,PASS
+Outer 2/Crossfit 2: disjoint leakage_group,PASS
+Outer 2/Crossfit 2: gold classification targets,PASS
+Outer 2/Crossfit 2: defect identifier alignment,PASS
+Outer 2/Crossfit 2: defect annotation non_conformance,PASS
+Outer 2/Crossfit 2: defect annotation non_singularity,PASS
+Outer 2/Crossfit 2: defect annotation ambiguity_cue_present,PASS
+Outer 2/Crossfit 2: valid probabilities,PASS
+Outer 2/Crossfit 2: error outcome reproduced,PASS
+Outer 2/Crossfit 2: training-only prevalence,PASS
+Outer 2/Crossfit 2: nonempty gold labels,PASS
+Outer 2/Crossfit 2: linguistic control word_count,PASS
+Outer 2/Crossfit 2: linguistic control character_count,PASS
+Outer 2/Crossfit 2: linguistic control contains_mandatory_modal,PASS
+Outer 2/Crossfit 2: linguistic control contains_weak_modal,PASS
+Outer 2/Crossfit 2: linguistic control contains_and,PASS
+Outer 2/Crossfit 2: finite association variables,PASS
+Outer 2/Crossfit 2: binary non_conformance,PASS
+Outer 2/Crossfit 2: binary non_singularity,PASS
+Outer 2/Crossfit 2: binary ambiguity_cue_present,PASS
+Outer 2/Crossfit 2: binary child_exact_set_error,PASS
+Outer 2/Crossfit 2: binary child_omission,PASS
+Outer 2/Crossfit 2: binary child_commission,PASS
+Outer 2/Crossfit 2: binary parent_exact_set_error,PASS
+Outer 2/Crossfit 2: binary empty_child_prediction,PASS
+Outer 2/Crossfit 3: metadata alignment,PASS
+Outer 2/Crossfit 3: loader alignment requirementID,PASS
+Outer 2/Crossfit 3: disjoint requirementID,PASS
+Outer 2/Crossfit 3: loader alignment projectID,PASS
+Outer 2/Crossfit 3: disjoint projectID,PASS
+Outer 2/Crossfit 3: loader alignment leakage_group,PASS
+Outer 2/Crossfit 3: disjoint leakage_group,PASS
+Outer 2/Crossfit 3: gold classification targets,PASS
+Outer 2/Crossfit 3: defect identifier alignment,PASS
+Outer 2/Crossfit 3: defect annotation non_conformance,PASS
+Outer 2/Crossfit 3: defect annotation non_singularity,PASS
+Outer 2/Crossfit 3: defect annotation ambiguity_cue_present,PASS
+Outer 2/Crossfit 3: valid probabilities,PASS
+Outer 2/Crossfit 3: error outcome reproduced,PASS
+Outer 2/Crossfit 3: training-only prevalence,PASS
+Outer 2/Crossfit 3: nonempty gold labels,PASS
+Outer 2/Crossfit 3: linguistic control word_count,PASS
+Outer 2/Crossfit 3: linguistic control character_count,PASS
+Outer 2/Crossfit 3: linguistic control contains_mandatory_modal,PASS
+Outer 2/Crossfit 3: linguistic control contains_weak_modal,PASS
+Outer 2/Crossfit 3: linguistic control contains_and,PASS
+Outer 2/Crossfit 3: finite association variables,PASS
+Outer 2/Crossfit 3: binary non_conformance,PASS
+Outer 2/Crossfit 3: binary non_singularity,PASS
+Outer 2/Crossfit 3: binary ambiguity_cue_present,PASS
+Outer 2/Crossfit 3: binary child_exact_set_error,PASS
+Outer 2/Crossfit 3: binary child_omission,PASS
+Outer 2/Crossfit 3: binary child_commission,PASS
+Outer 2/Crossfit 3: binary parent_exact_set_error,PASS
+Outer 2/Crossfit 3: binary empty_child_prediction,PASS
+Fold 2: complete association dataset,PASS
+Outer 3/Crossfit 1: metadata alignment,PASS
+Outer 3/Crossfit 1: loader alignment requirementID,PASS
+Outer 3/Crossfit 1: disjoint requirementID,PASS
+Outer 3/Crossfit 1: loader alignment projectID,PASS
+Outer 3/Crossfit 1: disjoint projectID,PASS
+Outer 3/Crossfit 1: loader alignment leakage_group,PASS
+Outer 3/Crossfit 1: disjoint leakage_group,PASS
+Outer 3/Crossfit 1: gold classification targets,PASS
+Outer 3/Crossfit 1: defect identifier alignment,PASS
+Outer 3/Crossfit 1: defect annotation non_conformance,PASS
+Outer 3/Crossfit 1: defect annotation non_singularity,PASS
+Outer 3/Crossfit 1: defect annotation ambiguity_cue_present,PASS
+Outer 3/Crossfit 1: valid probabilities,PASS
+Outer 3/Crossfit 1: error outcome reproduced,PASS
+Outer 3/Crossfit 1: training-only prevalence,PASS
+Outer 3/Crossfit 1: nonempty gold labels,PASS
+Outer 3/Crossfit 1: linguistic control word_count,PASS
+Outer 3/Crossfit 1: linguistic control character_count,PASS
+Outer 3/Crossfit 1: linguistic control contains_mandatory_modal,PASS
+Outer 3/Crossfit 1: linguistic control contains_weak_modal,PASS
+Outer 3/Crossfit 1: linguistic control contains_and,PASS
+Outer 3/Crossfit 1: finite association variables,PASS
+Outer 3/Crossfit 1: binary non_conformance,PASS
+Outer 3/Crossfit 1: binary non_singularity,PASS
+Outer 3/Crossfit 1: binary ambiguity_cue_present,PASS
+Outer 3/Crossfit 1: binary child_exact_set_error,PASS
+Outer 3/Crossfit 1: binary child_omission,PASS
+Outer 3/Crossfit 1: binary child_commission,PASS
+Outer 3/Crossfit 1: binary parent_exact_set_error,PASS
+Outer 3/Crossfit 1: binary empty_child_prediction,PASS
+Outer 3/Crossfit 2: metadata alignment,PASS
+Outer 3/Crossfit 2: loader alignment requirementID,PASS
+Outer 3/Crossfit 2: disjoint requirementID,PASS
+Outer 3/Crossfit 2: loader alignment projectID,PASS
+Outer 3/Crossfit 2: disjoint projectID,PASS
+Outer 3/Crossfit 2: loader alignment leakage_group,PASS
+Outer 3/Crossfit 2: disjoint leakage_group,PASS
+Outer 3/Crossfit 2: gold classification targets,PASS
+Outer 3/Crossfit 2: defect identifier alignment,PASS
+Outer 3/Crossfit 2: defect annotation non_conformance,PASS
+Outer 3/Crossfit 2: defect annotation non_singularity,PASS
+Outer 3/Crossfit 2: defect annotation ambiguity_cue_present,PASS
+Outer 3/Crossfit 2: valid probabilities,PASS
+Outer 3/Crossfit 2: error outcome reproduced,PASS
+Outer 3/Crossfit 2: training-only prevalence,PASS
+Outer 3/Crossfit 2: nonempty gold labels,PASS
+Outer 3/Crossfit 2: linguistic control word_count,PASS
+Outer 3/Crossfit 2: linguistic control character_count,PASS
+Outer 3/Crossfit 2: linguistic control contains_mandatory_modal,PASS
+Outer 3/Crossfit 2: linguistic control contains_weak_modal,PASS
+Outer 3/Crossfit 2: linguistic control contains_and,PASS
+Outer 3/Crossfit 2: finite association variables,PASS
+Outer 3/Crossfit 2: binary non_conformance,PASS
+Outer 3/Crossfit 2: binary non_singularity,PASS
+Outer 3/Crossfit 2: binary ambiguity_cue_present,PASS
+Outer 3/Crossfit 2: binary child_exact_set_error,PASS
+Outer 3/Crossfit 2: binary child_omission,PASS
+Outer 3/Crossfit 2: binary child_commission,PASS
+Outer 3/Crossfit 2: binary parent_exact_set_error,PASS
+Outer 3/Crossfit 2: binary empty_child_prediction,PASS
+Outer 3/Crossfit 3: metadata alignment,PASS
+Outer 3/Crossfit 3: loader alignment requirementID,PASS
+Outer 3/Crossfit 3: disjoint requirementID,PASS
+Outer 3/Crossfit 3: loader alignment projectID,PASS
+Outer 3/Crossfit 3: disjoint projectID,PASS
+Outer 3/Crossfit 3: loader alignment leakage_group,PASS
+Outer 3/Crossfit 3: disjoint leakage_group,PASS
+Outer 3/Crossfit 3: gold classification targets,PASS
+Outer 3/Crossfit 3: defect identifier alignment,PASS
+Outer 3/Crossfit 3: defect annotation non_conformance,PASS
+Outer 3/Crossfit 3: defect annotation non_singularity,PASS
+Outer 3/Crossfit 3: defect annotation ambiguity_cue_present,PASS
+Outer 3/Crossfit 3: valid probabilities,PASS
+Outer 3/Crossfit 3: error outcome reproduced,PASS
+Outer 3/Crossfit 3: training-only prevalence,PASS
+Outer 3/Crossfit 3: nonempty gold labels,PASS
+Outer 3/Crossfit 3: linguistic control word_count,PASS
+Outer 3/Crossfit 3: linguistic control character_count,PASS
+Outer 3/Crossfit 3: linguistic control contains_mandatory_modal,PASS
+Outer 3/Crossfit 3: linguistic control contains_weak_modal,PASS
+Outer 3/Crossfit 3: linguistic control contains_and,PASS
+Outer 3/Crossfit 3: finite association variables,PASS
+Outer 3/Crossfit 3: binary non_conformance,PASS
+Outer 3/Crossfit 3: binary non_singularity,PASS
+Outer 3/Crossfit 3: binary ambiguity_cue_present,PASS
+Outer 3/Crossfit 3: binary child_exact_set_error,PASS
+Outer 3/Crossfit 3: binary child_omission,PASS
+Outer 3/Crossfit 3: binary child_commission,PASS
+Outer 3/Crossfit 3: binary parent_exact_set_error,PASS
+Outer 3/Crossfit 3: binary empty_child_prediction,PASS
+Fold 3: complete association dataset,PASS
+All 2573 development slots reconstructed,PASS
+Unique outer-fold requirement slots,PASS
+Classification error count reconciled,PASS
+Correct classification count reconciled,PASS
+No missing association values,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

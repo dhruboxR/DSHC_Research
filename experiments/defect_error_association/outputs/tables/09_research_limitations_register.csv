@@ -1,0 +1,8 @@
+id,limitation,evidence,handling
+L01,Structural separation,48 of 48 training-absent slots erroneous,Preserve A02 and report infeasibility
+L02,Residual cardinality separation,Supported-label folds 1 and 3,Report A05 infeasibility
+L03,Adjusted direction instability,A04 reverses A01 direction in two folds,Preserve negative development evidence
+L04,Regularization dependence,"A04 uses fixed C values 0.1, 1 and 10",Exploratory sensitivity only
+L05,Repeated development observations,2573 OOF slots across overlapping populations,No independent-record inference
+L06,Inference validation scope,Synthetic bootstrap tests only,Reconcile final implementation before testing
+L07,Full adjusted bootstrap runtime unknown,Only 100 adjusted replicates benchmarked,Benchmark before final execution

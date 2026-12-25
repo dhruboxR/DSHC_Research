@@ -1,0 +1,418 @@
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+00 | WORKSPACE INITIALIZATION
+========================================================================
+
+========================================================================
+00 | FINAL PHASE 5 WORKSPACE SUMMARY
+========================================================================
+Phase 4 scripts verified      : 19
+Inherited artifacts verified  : 306
+Frozen artifacts verified     : 422
+Development OOF slots         : 2573
+Validation checks             : 79
+Failed validation checks      : 0
+
+RESEARCH STATUS
+Phase 4 scientific closure    : APPROVED
+Phase 5 workspace             : INITIALIZED
+Primary classifier            : B02
+Primary defect                : NON-CONFORMANCE
+Association dataset           : PENDING
+Association model fitting     : NOT STARTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+01 | ASSOCIATION DATASET CONSTRUCTION
+========================================================================
+
+========================================================================
+01 | FINAL ASSOCIATION DATASET SUMMARY
+========================================================================
+Inherited artifacts verified : 309
+Frozen artifacts verified    : 422
+Association datasets         : 3
+Development OOF slots        : 2573
+Classification error slots   : 2191
+Correct classification slots : 382
+Missing values               : 0
+Validation checks            : 307
+Failed validation checks     : 0
+
+FOLD PROFILES
+ outer_fold  records  projects  leakage_components  classification_errors  correct_classifications  non_conformance_records  non_singularity_records  ambiguity_records  training_absent_gold_label_records  missing_values
+          1      860        41                  38                    687                      173                      590                      326                530                                  20               0
+          2      934        46                  40                    791                      143                      588                      348                635                                  22               0
+          3      779        44                  41                    713                       66                      555                      317                548                                   6               0
+
+RESEARCH STATUS
+Association dataset          : CONSTRUCTED
+Gold annotations             : DIAGNOSTIC ONLY
+Training prevalence          : VALIDATED
+Association model fitting    : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+02 | DESCRIPTIVE DEFECT-ERROR ANALYSIS
+========================================================================
+
+========================================================================
+02 | FINAL DESCRIPTIVE ASSOCIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 315
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+Descriptive comparisons      : 45
+Primary outcome comparisons  : 9
+Figures generated            : 4
+Validation checks            : 108
+Failed validation checks     : 0
+
+PRIMARY OUTCOME ASSOCIATIONS
+ outer_fold                defect  present_pct  absent_pct  RD_pp
+          1       non_conformance       82.034      75.185  6.849
+          1       non_singularity       83.436      77.715  5.720
+          1 ambiguity_cue_present       80.755      78.485  2.270
+          2       non_conformance       84.864      84.393  0.471
+          2       non_singularity       90.230      81.399  8.831
+          2 ambiguity_cue_present       82.362      89.632 -7.270
+          3       non_conformance       91.892      90.625  1.267
+          3       non_singularity       90.852      91.991 -1.140
+          3 ambiguity_cue_present       90.876      93.074 -2.198
+
+RESEARCH STATUS
+Descriptive analysis         : COMPLETED
+Adjusted association          : PENDING
+Association model fitting    : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+03 | ADJUSTMENT COVARIATE VALIDATION
+========================================================================
+
+========================================================================
+03 | FINAL COVARIATE VALIDATION SUMMARY
+========================================================================
+Inherited artifacts verified : 324
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+Adjustment covariates        : 7
+Balance diagnostics          : 63
+Regression design diagnostics: 27
+Rank-deficient designs       : 0
+Zero joint-support cells     : 0
+Figures generated            : 3
+Validation checks            : 79
+Failed validation checks     : 0
+
+PRIMARY DEFECT COVARIATE BALANCE (SMD)
+                                     Fold_1  Fold_2  Fold_3
+covariate                                                  
+log_word_count                       0.4457  0.4679  0.2495
+gold_child_cardinality               0.1762  0.0980  0.1296
+mean_gold_label_training_prevalence -0.3430 -0.0594 -0.0794
+any_training_absent_gold_label       0.0100 -0.0834 -0.0192
+contains_mandatory_modal            -1.1795 -0.9995 -1.3605
+contains_weak_modal                  0.6839  0.6463  0.7991
+contains_and                         0.2762  0.1472  0.1386
+
+RESEARCH STATUS
+Covariate validation         : COMPLETED
+Adjustment specifications    : REGISTERED
+Association model fitting    : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+04 | UNADJUSTED ASSOCIATION MODEL
+========================================================================
+
+========================================================================
+04 | FINAL UNADJUSTED ASSOCIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 336
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+A01 models fitted            : 9
+Estimable models             : 9
+Validation checks            : 85
+Failed validation checks     : 0
+
+UNADJUSTED DEVELOPMENT ASSOCIATIONS
+ outer_fold                defect   RD_pp     RR     OR
+          1       non_conformance  6.8487 1.0911 1.5070
+          1       non_singularity  5.7202 1.0736 1.4444
+          1 ambiguity_cue_present  2.2699 1.0289 1.1503
+          2       non_conformance  0.4709 1.0056 1.0369
+          2       non_singularity  8.8306 1.1085 2.1104
+          2 ambiguity_cue_present -7.2699 0.9189 0.5401
+          3       non_conformance  1.2669 1.0140 1.1724
+          3       non_singularity -1.1396 0.9876 0.8646
+          3 ambiguity_cue_present -2.1977 0.9764 0.7412
+
+RESEARCH STATUS
+A01 implementation           : COMPLETED
+Descriptive reconciliation   : PASS
+Adjusted models              : PENDING
+Statistical inference        : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+05 | ADJUSTED ASSOCIATION MODEL
+========================================================================
+
+========================================================================
+05 | FINAL ADJUSTED ASSOCIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 341
+Frozen artifacts verified    : 422
+Development OOF slots        : 2573
+Adjusted model attempts      : 18
+Estimable adjusted models    : 0
+Separated models             : 18
+Infeasible models            : 18
+Validation checks            : 44
+Failed validation checks     : 0
+
+STRUCTURAL SEPARATION
+ outer_fold  training_absent_gold_records  errors  correct  components  all_training_absent_records_erroneous
+          1                            20      20        0           6                                   True
+          2                            22      22        0           8                                   True
+          3                             6       6        0           5                                   True
+
+MODEL STATUS
+model                    status  models
+  A02 QUASI_COMPLETE_SEPARATION       9
+  A03 QUASI_COMPLETE_SEPARATION       9
+
+RESEARCH STATUS
+Adjusted model implementation : COMPLETED
+Separation detection          : VALIDATED
+Covariates removed            : NO
+Penalized fallback            : NO
+Statistical inference         : NOT STARTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+06 | CLUSTER-AWARE STATISTICAL INFERENCE
+========================================================================
+
+========================================================================
+06 | FINAL CLUSTER INFERENCE SUMMARY
+========================================================================
+Inherited artifacts verified : 346
+Frozen artifacts verified    : 422
+Synthetic components         : 36
+Unadjusted bootstrap         : 10000/10000
+Adjusted bootstrap           : 100/100
+Validation checks            : 596
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Cluster bootstrap            : IMPLEMENTED
+Whole-component resampling   : VALIDATED
+Bootstrap reproducibility    : VALIDATED
+Structural separation        : CONFIRMED
+Primary adjusted analysis    : DEVELOPMENT INFEASIBLE
+Actual statistical inference : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+07 | SEPARATION-AWARE SENSITIVITY ANALYSIS
+========================================================================
+
+========================================================================
+07 | FINAL SEPARATION SENSITIVITY SUMMARY
+========================================================================
+Inherited artifacts verified : 351
+Frozen artifacts verified    : 422
+Sensitivity model attempts   : 36
+Estimable models             : 30
+Infeasible models            : 6
+Supported development slots  : 2525
+Excluded development slots   : 48
+Validation checks            : 52
+Failed validation checks     : 0
+
+PRIMARY DEFECT SENSITIVITY
+ outer_fold model  records                    status   RD_pp
+          1   A04      860                 ESTIMABLE -3.2341
+          1   A05      840 QUASI_COMPLETE_SEPARATION     NaN
+          2   A04      934                 ESTIMABLE -1.7716
+          2   A05      912                 ESTIMABLE -1.8485
+          3   A04      779                 ESTIMABLE  0.7530
+          3   A05      773 QUASI_COMPLETE_SEPARATION     NaN
+
+MODEL STATUS
+model                    status  attempts
+  A04                 ESTIMABLE        27
+  A05                 ESTIMABLE         3
+  A05 QUASI_COMPLETE_SEPARATION         6
+
+RESEARCH STATUS
+Sensitivity implementation   : COMPLETED
+Original primary model       : PRESERVED
+Sensitivity protocol approval: PENDING
+Formal hypothesis testing    : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+08 | DEVELOPMENT DIAGNOSTICS
+========================================================================
+
+========================================================================
+08 | FINAL DEVELOPMENT DIAGNOSTICS SUMMARY
+========================================================================
+Inherited artifacts verified : 358
+Frozen artifacts verified    : 422
+Separation diagnostics       : 27
+Regularization diagnostics   : 9
+Matched comparisons          : 9
+Primary direction reversals  : 2
+Figures generated            : 3
+Validation checks            : 74
+Failed validation checks     : 0
+
+PRIMARY ASSOCIATIONS (percentage points)
+ outer_fold  A01_rd  A04_rd  A05_rd
+          1  6.8487 -3.2341     NaN
+          2  0.4709 -1.7716 -1.8485
+          3  1.2669  0.7530     NaN
+
+SINGLE-PREDICTOR SEPARATION
+ outer_fold             predictors                    status
+          1 gold_child_cardinality QUASI_COMPLETE_SEPARATION
+          3 gold_child_cardinality QUASI_COMPLETE_SEPARATION
+
+RESEARCH STATUS
+Development diagnostics      : COMPLETED
+Original primary model       : PRESERVED
+Negative findings            : PRESERVED
+Sensitivity protocol approval: PENDING
+Formal hypothesis testing    : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+09 | FINAL READINESS AND SCIENTIFIC CLOSURE
+========================================================================
+
+========================================================================
+09 | FINAL PHASE 5 SCIENTIFIC CLOSURE SUMMARY
+========================================================================
+Inherited artifacts verified : 368
+Frozen artifacts verified    : 422
+Phase 5 planned scripts      : 10/10
+Technical readiness gates    : 10/10
+Validation checks            : 89
+Failed validation checks     : 0
+
+SCIENTIFIC FINDINGS
+A01 estimable models         : 9/9
+A02/A03 estimable models     : 0/18
+A04 estimable models         : 27/27
+A05 estimable models         : 3/9
+Structural error slots       : 48/48
+Primary direction reversals  : 2/3
+
+RESEARCH STATUS
+Phase 5 implementation       : COMPLETED
+Primary association model    : A02 PRESERVED
+Primary hypothesis H1        : UNTESTED
+Negative findings            : PRESERVED
+Sensitivity protocol         : PENDING
+Phase 5 scientific closure    : PENDING
+Phase 6 implementation        : BLOCKED
+Final inference integration   : PENDING
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 5 | DEFECT-ERROR ASSOCIATION
+09 | FINAL READINESS AND SCIENTIFIC CLOSURE
+========================================================================
+
+========================================================================
+09 | FINAL PHASE 5 SCIENTIFIC CLOSURE SUMMARY
+========================================================================
+Inherited artifacts verified : 368
+Frozen artifacts verified    : 422
+Phase 5 planned scripts      : 10/10
+Technical readiness gates    : 10/10
+Validation checks            : 89
+Failed validation checks     : 0
+
+SCIENTIFIC FINDINGS
+A01 estimable models         : 9/9
+A02/A03 estimable models     : 0/18
+A04 estimable models         : 27/27
+A05 estimable models         : 3/9
+Structural error slots       : 48/48
+Primary direction reversals  : 2/3
+
+RESEARCH STATUS
+Phase 5 implementation       : COMPLETED
+Primary association model    : A02 PRESERVED
+Primary hypothesis H1        : UNTESTED
+Negative findings            : PRESERVED
+Sensitivity protocol         : APPROVED (EXPLORATORY)
+Phase 5 scientific closure    : APPROVED
+Phase 6 implementation        : AUTHORIZED
+Final inference integration   : PENDING
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO

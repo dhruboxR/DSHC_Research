@@ -1,0 +1,24 @@
+{
+  "model": "A01",
+  "outcome": "child_exact_set_error",
+  "exposures": [
+    "non_conformance",
+    "non_singularity",
+    "ambiguity_cue_present"
+  ],
+  "regression": "Binary logistic regression",
+  "penalty": null,
+  "solver": "lbfgs",
+  "max_iter": 2000,
+  "tolerance": 1e-10,
+  "fit_intercept": true,
+  "covariates": [],
+  "development_fit_scope": "Within outer fold",
+  "primary_adjusted_estimand": "Marginal risk difference",
+  "zero_cell_policy": "Mark infeasible",
+  "continuity_correction": false,
+  "inference_performed": false,
+  "association_is_causal": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

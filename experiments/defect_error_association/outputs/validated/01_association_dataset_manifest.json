@@ -1,0 +1,46 @@
+{
+  "research_name": "DSHC",
+  "phase": 5,
+  "script": "01",
+  "created_at": "2026-12-12T18:57:39.794950+00:00",
+  "verified_inherited_artifacts": 309,
+  "frozen_artifacts_verified": 422,
+  "association_dataset_files": 3,
+  "development_oof_slots": 2573,
+  "classification_error_slots": 2191,
+  "correct_classification_slots": 382,
+  "validation_checks": 307,
+  "all_validation_checks_passed": true,
+  "association_dataset_constructed": true,
+  "association_models_fitted": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/defect_error_association/outputs/validated/fold_1/01_association_dataset.csv",
+      "sha256": "86bb469e06099983f0936a1c19f586b83822e579a972916828ea5bc3d835e559"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/validated/fold_2/01_association_dataset.csv",
+      "sha256": "498e8d7a978898f5888b142065dbd331fcca5f805b17f60c070d2082ccc0332f"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/validated/fold_3/01_association_dataset.csv",
+      "sha256": "b4f99e3c00255195061f7437488f8c8aba66a90fc3a2a2c664e93c59437e794e"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/01_association_dataset_profiles.csv",
+      "sha256": "59e559ab5bcf624f6fd8685005f1b7c4e8cf1f2e5b0b39a93661680aa1ce6a04"
+    },
+    {
+      "path": "experiments/defect_error_association/configs/01_association_variable_contract.json",
+      "sha256": "b38cd6d9a851460c6c5e17dbd94a8cb10aba5960a904db76b58309b08e97d3e9"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/01_association_dataset_validation_checks.csv",
+      "sha256": "bc1dade4c28bdf4462ffbd50af90b04b24bda9553155998697d5b8b54430a848"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+check,status
+Inherited manifest: 00_baseline_workspace_initialization_manifest.json,PASS
+Inherited manifest: 01_frozen_dataset_loader_manifest.json,PASS
+Inherited manifest: 02_training_preprocessing_manifest.json,PASS
+Inherited manifest: 03_B01_prevalence_baseline_manifest.json,PASS
+Inherited manifest: 04_B02_logistic_baseline_manifest.json,PASS
+Inherited manifest: 05_defect_baselines_manifest.json,PASS
+Inherited manifest: 06_traditional_baseline_integration_manifest.json,PASS
+Inherited manifest: 07_transformer_feasibility_manifest.json,PASS
+Inherited manifest: 08A_transformer_collapse_diagnostics_manifest.json,PASS
+Inherited manifest: 08B_imbalance_weight_feasibility_manifest.json,PASS
+Inherited manifest: 08C_imbalance_pilot_manifest.json,PASS
+Inherited manifest: 08D_matched_transformer_assessment_manifest.json,PASS
+Inherited manifest: 08_distilbert_pilot_manifest.json,PASS
+Inherited manifest: 09_baseline_configuration_budget_review_manifest.json,PASS
+Inherited manifest: 10_scientific_baseline_approval_manifest.json,PASS
+Inherited manifest: 11_operational_prediction_features_manifest.json,PASS
+Inherited manifest: 12_feature_error_target_validation_manifest.json,PASS
+Inherited manifest: 13A_phase4_scientific_closure_manifest.json,PASS
+Inherited manifest: 13_phase4_readiness_manifest.json,PASS
+Inherited manifest: 00_phase5_workspace_manifest.json,PASS
+Inherited manifest: 01_association_dataset_manifest.json,PASS
+Inherited manifest: 02_descriptive_defect_error_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development implementation authorized,PASS
+Reserved partitions remain blocked,PASS
+Formal hypothesis testing remains blocked,PASS
+Fold 1: expected population,PASS
+Fold 1: required covariates,PASS
+Fold 1: finite numerical values,PASS
+Fold 1: valid word counts,PASS
+Fold 1: log word count reconciled,PASS
+Fold 1: valid gold cardinality,PASS
+Fold 1: valid label prevalence,PASS
+Fold 1: binary any_training_absent_gold_label,PASS
+Fold 1: binary contains_mandatory_modal,PASS
+Fold 1: binary contains_weak_modal,PASS
+Fold 1: binary contains_and,PASS
+Fold 1: binary non_conformance,PASS
+Fold 1: binary non_singularity,PASS
+Fold 1: binary ambiguity_cue_present,PASS
+Fold 1: binary child_exact_set_error,PASS
+Fold 2: expected population,PASS
+Fold 2: required covariates,PASS
+Fold 2: finite numerical values,PASS
+Fold 2: valid word counts,PASS
+Fold 2: log word count reconciled,PASS
+Fold 2: valid gold cardinality,PASS
+Fold 2: valid label prevalence,PASS
+Fold 2: binary any_training_absent_gold_label,PASS
+Fold 2: binary contains_mandatory_modal,PASS
+Fold 2: binary contains_weak_modal,PASS
+Fold 2: binary contains_and,PASS
+Fold 2: binary non_conformance,PASS
+Fold 2: binary non_singularity,PASS
+Fold 2: binary ambiguity_cue_present,PASS
+Fold 2: binary child_exact_set_error,PASS
+Fold 3: expected population,PASS
+Fold 3: required covariates,PASS
+Fold 3: finite numerical values,PASS
+Fold 3: valid word counts,PASS
+Fold 3: log word count reconciled,PASS
+Fold 3: valid gold cardinality,PASS
+Fold 3: valid label prevalence,PASS
+Fold 3: binary any_training_absent_gold_label,PASS
+Fold 3: binary contains_mandatory_modal,PASS
+Fold 3: binary contains_weak_modal,PASS
+Fold 3: binary contains_and,PASS
+Fold 3: binary non_conformance,PASS
+Fold 3: binary non_singularity,PASS
+Fold 3: binary ambiguity_cue_present,PASS
+Fold 3: binary child_exact_set_error,PASS
+All development slots available,PASS
+Expected balance diagnostic count,PASS
+Expected design diagnostics,PASS
+Expected joint support profiles,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS
+Three diagnostic figures generated,PASS

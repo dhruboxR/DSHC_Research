@@ -1,0 +1,29 @@
+
+========================================================================
+01 | FINAL ASSOCIATION DATASET SUMMARY
+========================================================================
+Inherited artifacts verified : 309
+Frozen artifacts verified    : 422
+Association datasets         : 3
+Development OOF slots        : 2573
+Classification error slots   : 2191
+Correct classification slots : 382
+Missing values               : 0
+Validation checks            : 307
+Failed validation checks     : 0
+
+FOLD PROFILES
+ outer_fold  records  projects  leakage_components  classification_errors  correct_classifications  non_conformance_records  non_singularity_records  ambiguity_records  training_absent_gold_label_records  missing_values
+          1      860        41                  38                    687                      173                      590                      326                530                                  20               0
+          2      934        46                  40                    791                      143                      588                      348                635                                  22               0
+          3      779        44                  41                    713                       66                      555                      317                548                                   6               0
+
+RESEARCH STATUS
+Association dataset          : CONSTRUCTED
+Gold annotations             : DIAGNOSTIC ONLY
+Training prevalence          : VALIDATED
+Association model fitting    : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

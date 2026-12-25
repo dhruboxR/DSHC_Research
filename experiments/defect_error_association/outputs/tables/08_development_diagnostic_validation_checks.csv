@@ -1,0 +1,75 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+All eight preceding Phase 5 scripts,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development diagnostics authorized,PASS
+Formal testing and reserved partitions blocked,PASS
+Nine A01 models estimable,PASS
+Eighteen primary adjusted attempts separated,PASS
+Thirty-six sensitivity attempts,PASS
+All 27 penalized models estimable,PASS
+Supported-label feasibility reconciled,PASS
+Fold 1: population,PASS
+Fold 1/non_conformance: previous model unique,PASS
+Fold 1/non_conformance: separation reproduced,PASS
+Fold 1/non_singularity: previous model unique,PASS
+Fold 1/non_singularity: separation reproduced,PASS
+Fold 1/ambiguity_cue_present: previous model unique,PASS
+Fold 1/ambiguity_cue_present: separation reproduced,PASS
+Fold 2: population,PASS
+Fold 2/non_conformance: previous model unique,PASS
+Fold 2/non_conformance: separation reproduced,PASS
+Fold 2/non_singularity: previous model unique,PASS
+Fold 2/non_singularity: separation reproduced,PASS
+Fold 2/ambiguity_cue_present: previous model unique,PASS
+Fold 2/ambiguity_cue_present: separation reproduced,PASS
+Fold 3: population,PASS
+Fold 3/non_conformance: previous model unique,PASS
+Fold 3/non_conformance: separation reproduced,PASS
+Fold 3/non_singularity: previous model unique,PASS
+Fold 3/non_singularity: separation reproduced,PASS
+Fold 3/ambiguity_cue_present: previous model unique,PASS
+Fold 3/ambiguity_cue_present: separation reproduced,PASS
+Twenty-seven separation diagnostics,PASS
+Supported population reconciled,PASS
+Fold 1/ambiguity_cue_present: fixed C grid,PASS
+Fold 1/non_conformance: fixed C grid,PASS
+Fold 1/non_singularity: fixed C grid,PASS
+Fold 2/ambiguity_cue_present: fixed C grid,PASS
+Fold 2/non_conformance: fixed C grid,PASS
+Fold 2/non_singularity: fixed C grid,PASS
+Fold 3/ambiguity_cue_present: fixed C grid,PASS
+Fold 3/non_conformance: fixed C grid,PASS
+Fold 3/non_singularity: fixed C grid,PASS
+Nine matched development comparisons,PASS
+Primary defect direction reversals reproduced,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS
+Three diagnostic figures generated,PASS

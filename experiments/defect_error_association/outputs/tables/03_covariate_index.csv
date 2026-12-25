@@ -1,0 +1,8 @@
+index,covariate
+X1,log_word_count
+X2,gold_child_cardinality
+X3,mean_gold_label_training_prevalence
+X4,any_training_absent_gold_label
+X5,contains_mandatory_modal
+X6,contains_weak_modal
+X7,contains_and

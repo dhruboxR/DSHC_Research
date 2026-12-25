@@ -1,0 +1,31 @@
+{
+  "synthetic_records": 495,
+  "synthetic_components": 36,
+  "unadjusted_bootstrap": {
+    "point_estimate": 0.1073529411764706,
+    "valid_replicates": 10000,
+    "requested_replicates": 10000,
+    "valid_fraction": 1.0,
+    "status": "ESTIMABLE",
+    "confidence": 0.95,
+    "ci_lower": 0.032866848171237084,
+    "ci_upper": 0.1845238830099941,
+    "adjusted_confidence": 0.9833333333333333,
+    "adjusted_ci_lower": 0.016499990653145287,
+    "adjusted_ci_upper": 0.2012456862262062
+  },
+  "adjusted_bootstrap": {
+    "point_estimate": 0.10044630728368852,
+    "valid_replicates": 100,
+    "requested_replicates": 100,
+    "valid_fraction": 1.0,
+    "status": "ESTIMABLE",
+    "confidence": 0.95,
+    "ci_lower": 0.02708519365993464,
+    "ci_upper": 0.1752942406890142,
+    "adjusted_confidence": 0.9833333333333333,
+    "adjusted_ci_lower": 0.007478863640723721,
+    "adjusted_ci_upper": 0.1874648984550307
+  },
+  "actual_research_inference_performed": false
+}

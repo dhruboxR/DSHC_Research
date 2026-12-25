@@ -1,0 +1,65 @@
+{
+  "research_name": "DSHC",
+  "phase": 5,
+  "script": "08",
+  "created_at": "2026-12-12T19:08:21.410789+00:00",
+  "verified_inherited_artifacts": 358,
+  "frozen_artifacts_verified": 422,
+  "separation_diagnostics": 27,
+  "regularization_diagnostics": 9,
+  "matched_association_comparisons": 9,
+  "primary_direction_reversals": 2,
+  "figures_generated": 3,
+  "validation_checks": 74,
+  "all_validation_checks_passed": true,
+  "development_diagnostics_completed": true,
+  "primary_model_changed": false,
+  "negative_findings_preserved": true,
+  "sensitivity_protocol_approved": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/defect_error_association/outputs/tables/08_residual_separation_diagnostics.csv",
+      "sha256": "d2d56cf0fd666b4420f178e0d734a24dc63cfe03909db424569192b072a60a7a"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/08_supported_cardinality_error_profiles.csv",
+      "sha256": "89b4a4af4b3993bb0f957f0726460a8409385df1a2e64a302bf4e768bc2accd2"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/08_regularization_stability.csv",
+      "sha256": "61336558a6360578528de27dcc9f466353e6b1bd930465e20ef90c1d05e043fa"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/08_matched_association_comparison.csv",
+      "sha256": "8e8a52bd45fee38776072bd1922bf5f17ac40a03082507fe7218297625024201"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/figures/08_non_conformance_adjustment_comparison.png",
+      "sha256": "d67a29c6b3ba564d1f94d074ccd5eb3c5f286c94236b406d2f7e4da9fa926260"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/figures/08_regularization_sensitivity.png",
+      "sha256": "72a4427e04cf100fcdc1feeeca0938f2894a54f0af0168396f792284f90070ab"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/figures/08_association_model_feasibility.png",
+      "sha256": "3b660cc4fba75936acf91daffc3eeaf65e1284528ebe4e574cd2d07733bafff8"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/08_association_model_feasibility.csv",
+      "sha256": "f5b9e112954d83970fe753347679d48a6cac4f8d777df934ec33ea28303022a4"
+    },
+    {
+      "path": "experiments/defect_error_association/configs/08_methodological_decision_proposal.json",
+      "sha256": "6423f8a371fca40040e547a952dbe14c20a4a8a7f979cd7aacc40386d2da5a85"
+    },
+    {
+      "path": "experiments/defect_error_association/outputs/tables/08_development_diagnostic_validation_checks.csv",
+      "sha256": "6556ca8eaf3484d663359f0e94881e1d08a04b0c81e9952f77b4f41af76d6737"
+    }
+  ]
+}

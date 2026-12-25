@@ -1,0 +1,4 @@
+outer_fold,original_records,supported_records,excluded_records,excluded_errors,supported_errors,supported_correct,supported_components
+1,860,840,20,20,667,173,38
+2,934,912,22,22,769,143,40
+3,779,773,6,6,707,66,41

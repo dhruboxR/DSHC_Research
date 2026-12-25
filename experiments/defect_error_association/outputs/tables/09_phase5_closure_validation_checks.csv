@@ -1,0 +1,90 @@
+check,status
+Inherited manifest: 00_baseline_workspace_initialization_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/00,PASS
+Inherited manifest: 01_frozen_dataset_loader_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/01,PASS
+Inherited manifest: 02_training_preprocessing_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/02,PASS
+Inherited manifest: 03_B01_prevalence_baseline_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/03,PASS
+Inherited manifest: 04_B02_logistic_baseline_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/04,PASS
+Inherited manifest: 05_defect_baselines_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/05,PASS
+Inherited manifest: 06_traditional_baseline_integration_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/06,PASS
+Inherited manifest: 07_transformer_feasibility_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/07,PASS
+Inherited manifest: 08A_transformer_collapse_diagnostics_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/08A,PASS
+Inherited manifest: 08B_imbalance_weight_feasibility_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/08B,PASS
+Inherited manifest: 08C_imbalance_pilot_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/08C,PASS
+Inherited manifest: 08D_matched_transformer_assessment_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/08D,PASS
+Inherited manifest: 08_distilbert_pilot_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/08,PASS
+Inherited manifest: 09_baseline_configuration_budget_review_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/09,PASS
+Inherited manifest: 10_scientific_baseline_approval_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/10,PASS
+Inherited manifest: 11_operational_prediction_features_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/11,PASS
+Inherited manifest: 12_feature_error_target_validation_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/12,PASS
+Inherited manifest: 13A_phase4_scientific_closure_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/13A,PASS
+Inherited manifest: 13_phase4_readiness_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/baselines/outputs/validated/13,PASS
+Inherited manifest: 00_phase5_workspace_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/00,PASS
+Inherited manifest: 01_association_dataset_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/01,PASS
+Inherited manifest: 02_descriptive_defect_error_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/02,PASS
+Inherited manifest: 03_covariate_validation_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/03,PASS
+Inherited manifest: 04_unadjusted_association_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/04,PASS
+Inherited manifest: 05_adjusted_association_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/05,PASS
+Inherited manifest: 06_cluster_inference_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/06,PASS
+Inherited manifest: 07_separation_sensitivity_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/07,PASS
+Inherited manifest: 08_development_diagnostics_manifest.json,PASS
+Unique script: /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/defect_error_association/outputs/validated/08,PASS
+All nineteen Phase 4 scripts verified,PASS
+All nine preceding Phase 5 scripts verified,PASS
+Phase 4 scientific closure approved,PASS
+Frozen release unchanged,PASS
+All 422 frozen artifacts verified,PASS
+Reserved partitions and formal testing blocked,PASS
+All nine A01 models estimable,PASS
+All eighteen adjusted models separated,PASS
+Structural separation reproduced,PASS
+All twenty-seven A04 models estimable,PASS
+A05 feasibility reconciled,PASS
+Residual cardinality separation reproduced,PASS
+Primary association direction reversals,PASS
+Registered bootstrap replicate count,PASS
+Registered random seed,PASS
+Whole-component resampling,PASS
+Fold-stratified resampling,PASS
+Minimum valid replicate fraction,PASS
+Multiplicity-adjusted confidence level,PASS
+Practical risk difference threshold preserved,PASS
+Synthetic inference validated,PASS
+G01: Association datasets,PASS
+G02: Descriptive analysis,PASS
+G03: Covariate validation,PASS
+G04: Unadjusted association,PASS
+G05: Adjusted model implementation,PASS
+G06: Separation detection,PASS
+G07: Synthetic cluster inference,PASS
+G08: Sensitivity implementation,PASS
+G09: Development diagnostics,PASS
+G10: Negative findings preserved,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

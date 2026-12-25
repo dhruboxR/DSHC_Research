@@ -1,0 +1,20 @@
+{
+  "research_name": "DSHC",
+  "phase": 5,
+  "research_question": "RQ1",
+  "classifier": "B02",
+  "primary_defect": "non_conformance",
+  "secondary_defect": "non_singularity",
+  "exploratory_defect": "ambiguity_cue_present",
+  "primary_outcome": "child_exact_set_error",
+  "primary_estimand": "Adjusted marginal risk difference",
+  "association_is_causal": false,
+  "development_implementation_allowed": true,
+  "gold_defects_allowed_for_association_analysis": true,
+  "gold_defects_allowed_as_operational_inputs": false,
+  "pooling_development_slots_as_independent_records": false,
+  "formal_hypothesis_testing_allowed": false,
+  "reserved_calibration_access_allowed": false,
+  "outer_test_access_allowed": false,
+  "frozen_artifact_modification_allowed": false
+}
