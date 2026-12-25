@@ -1,0 +1,82 @@
+# ============================================================
+# DSHC RESEARCH
+# Git repository exclusions
+# ============================================================
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Python package build artifacts
+build/
+dist/
+*.egg-info/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files and local backups
+*.tmp
+*.temp
+*.bak
+*.bak_*
+*.orig
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials and private environment configuration
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+credentials.json
+secrets.json
+
+# Local machine-learning caches
+.cache/
+.huggingface/
+wandb/
+
+# ============================================================
+# RETAIN SCIENTIFIC ARTIFACTS
+#
+# Do not globally exclude:
+# - datasets
+# - model artifacts
+# - configurations
+# - evaluation outputs
+# - research logs
+# - prediction records
+# - CSV and JSON files
+# - publication figures
+# - SHA-256 manifests
+#
+# Large model checkpoints will be handled using Git LFS.
+# ============================================================
