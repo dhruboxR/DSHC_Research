@@ -1,0 +1,1410 @@
+check,passed
+Output does not exist: 06D_contextual_prediction_lock.json,True
+Output does not exist: 06D_heldout_contextual_inference_manifest.json,True
+Output does not exist: 06D_contextual_inference_profiles.csv,True
+Output does not exist: 06D_contextual_inference_validation_checks.csv,True
+Output does not exist: 06D_contextual_embeddings_outer_01.npy,True
+Output does not exist: 06D_contextual_metadata_outer_01.csv,True
+Output does not exist: 06D_contextual_predictions_outer_01.csv,True
+Output does not exist: 06D_contextual_embeddings_outer_02.npy,True
+Output does not exist: 06D_contextual_metadata_outer_02.csv,True
+Output does not exist: 06D_contextual_predictions_outer_02.csv,True
+Output does not exist: 06D_contextual_embeddings_outer_03.npy,True
+Output does not exist: 06D_contextual_metadata_outer_03.csv,True
+Output does not exist: 06D_contextual_predictions_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Original checksum: 06CA_artifact_reconciliation.json,True
+Reconciliation completed,True
+Inherited inventory recovered,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv,True
+Source exists: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Inherited artifact: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Source exists: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Inherited artifact: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source exists: experiments/baselines/scripts/dshc_logistic_baseline.py,True
+Inherited artifact: experiments/baselines/scripts/dshc_logistic_baseline.py,True
+Source exists: experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,True
+Inherited artifact: experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,True
+Source exists: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,True
+Inherited artifact: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,True
+Source exists: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,True
+Inherited artifact: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,True
+Source exists: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,True
+Inherited artifact: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Inherited artifact: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source exists: experiments/research_extension/configs/05B_final_classifier_refit_contract.json,True
+Inherited artifact: experiments/research_extension/configs/05B_final_classifier_refit_contract.json,True
+Source exists: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_01.joblib,True
+Inherited artifact: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_01.joblib,True
+Inherited artifact: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_02.joblib,True
+Inherited artifact: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_02.joblib,True
+Inherited artifact: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_03.joblib,True
+Inherited artifact: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_03.joblib,True
+Source exists: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_03.joblib,True
+Inherited artifact: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_03.joblib,True
+Source exists: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Inherited artifact: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Inherited artifact: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Inherited artifact: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json,True
+Source exists: experiments/research_extension/outputs/tables/05B_final_classifier_fit_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05B_final_classifier_fit_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05B_B02_reproduction_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05B_B02_reproduction_profiles.csv,True
+Source exists: experiments/research_extension/outputs/validated/05B_final_refit_validation_checks.csv,True
+Inherited artifact: experiments/research_extension/outputs/validated/05B_final_refit_validation_checks.csv,True
+Source exists: experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Source exists: experiments/research_extension/outputs/figures/05C_01_child_classification_performance.png,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_01_child_classification_performance.png,True
+Source exists: experiments/research_extension/outputs/figures/05C_01_child_classification_performance.pdf,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_01_child_classification_performance.pdf,True
+Source exists: experiments/research_extension/outputs/figures/05C_02_automation_coverage.png,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_02_automation_coverage.png,True
+Source exists: experiments/research_extension/outputs/figures/05C_02_automation_coverage.pdf,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_02_automation_coverage.pdf,True
+Source exists: experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.png,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.png,True
+Source exists: experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.pdf,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.pdf,True
+Source exists: experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.png,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.png,True
+Source exists: experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.pdf,True
+Inherited artifact: experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.pdf,True
+Source exists: experiments/research_extension/outputs/tables/05C_classification_performance.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_classification_performance.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_coverage_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_coverage_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_coverage_summary.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_coverage_summary.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_training_support_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_training_support_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_child_label_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_child_label_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_label_rarity_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_label_rarity_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_matched_classifier_comparisons.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_matched_classifier_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Source exists: experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv,True
+Inherited artifact: experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv,True
+Source exists: experiments/research_extension/outputs/validated/05C_classification_validation_checks.csv,True
+Inherited artifact: experiments/research_extension/outputs/validated/05C_classification_validation_checks.csv,True
+Source exists: experiments/research_extension/outputs/reports/05C_coverage_aware_classification_evaluation.md,True
+Inherited artifact: experiments/research_extension/outputs/reports/05C_coverage_aware_classification_evaluation.md,True
+Source exists: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Source exists: experiments/baselines/outputs/validated/07_transformer_feasibility_manifest.json,True
+Inherited artifact: experiments/baselines/outputs/validated/07_transformer_feasibility_manifest.json,True
+Source exists: experiments/baselines/outputs/validated/08D_matched_transformer_assessment_manifest.json,True
+Inherited artifact: experiments/baselines/outputs/validated/08D_matched_transformer_assessment_manifest.json,True
+Source exists: experiments/baselines/outputs/validated/08A_transformer_collapse_diagnostics_manifest.json,True
+Inherited artifact: experiments/baselines/outputs/validated/08A_transformer_collapse_diagnostics_manifest.json,True
+Source exists: experiments/baselines/outputs/validated/09_transformer_budget_assessment.json,True
+Inherited artifact: experiments/baselines/outputs/validated/09_transformer_budget_assessment.json,True
+Source exists: experiments/baselines/outputs/reports/08A_transformer_collapse_diagnostics_report.txt,True
+Inherited artifact: experiments/baselines/outputs/reports/08A_transformer_collapse_diagnostics_report.txt,True
+Source exists: experiments/baselines/outputs/reports/08D_matched_transformer_baseline_assessment_report.txt,True
+Inherited artifact: experiments/baselines/outputs/reports/08D_matched_transformer_baseline_assessment_report.txt,True
+Source exists: experiments/baselines/outputs/validated/07_checkpoint_manifest.json,True
+Inherited artifact: experiments/baselines/outputs/validated/07_checkpoint_manifest.json,True
+Source exists: experiments/robustness/configs/02A_threshold_selection_contract.json,True
+Inherited artifact: experiments/robustness/configs/02A_threshold_selection_contract.json,True
+Source exists: experiments/research_extension/outputs/tables/06A_historical_transformer_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06A_historical_transformer_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/06A_contextual_encoder_smoke_test.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06A_contextual_encoder_smoke_test.csv,True
+Source exists: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Inherited artifact: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source exists: experiments/research_extension/outputs/validated/06A_contextual_hardware_profile.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06A_contextual_hardware_profile.json,True
+Source exists: experiments/research_extension/outputs/validated/06A_contextual_encoder_validation_checks.csv,True
+Inherited artifact: experiments/research_extension/outputs/validated/06A_contextual_encoder_validation_checks.csv,True
+Source exists: experiments/research_extension/outputs/validated/06B_development_contextual_embedding_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06B_development_contextual_embedding_manifest.json,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Source exists: experiments/research_extension/outputs/tables/06B_development_embedding_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06B_development_embedding_profiles.csv,True
+Source exists: experiments/research_extension/outputs/validated/06B_embedding_validation_checks.csv,True
+Inherited artifact: experiments/research_extension/outputs/validated/06B_embedding_validation_checks.csv,True
+Source exists: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_manifest.json,True
+Original checksum: 06C_contextual_classifier_training_manifest.json,True
+Inherited inventory recovered,True
+Source exists: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06B_development_contextual_embedding_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06B_development_contextual_embedding_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Source exists: experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Source exists: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Inherited artifact: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source exists: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Inherited artifact: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Source exists: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Inherited artifact: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_threshold_tuning_results.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06C_contextual_threshold_tuning_results.csv,True
+Source exists: experiments/research_extension/outputs/tables/06C_selected_contextual_thresholds.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06C_selected_contextual_thresholds.csv,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_final_model_register.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06C_contextual_final_model_register.csv,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_fit_profiles.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06C_contextual_fit_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_convergence_warnings.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06C_contextual_convergence_warnings.csv,True
+Source exists: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_lock.json,True
+Inherited artifact: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/06C_contextual_training_validation_checks.csv,True
+Inherited artifact: experiments/research_extension/outputs/validated/06C_contextual_training_validation_checks.csv,True
+Source exists: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_lock.json,True
+Original checksum: 06C_contextual_classifier_training_lock.json,True
+Inherited inventory recovered,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Inherited artifact: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Inherited artifact: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Contextual classifiers locked,True
+Held-out extraction not performed during training,True
+Held-out predictions not generated during training,True
+Source exists: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Original checksum: 06A_contextual_encoder_preflight_manifest.json,True
+Registered source: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source exists: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source checksum: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source exists: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Original checksum: 06B_development_embedding_lock.json,True
+Inherited inventory recovered,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Inherited artifact: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Original checksum: phase10_06_scientific_closure_manifest.json,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json,True
+Original checksum: phase10_outer_test_prediction_manifest.json,True
+Registered source: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Source checksum: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Registered source: experiments/research_extension/outputs/tables/06C_contextual_final_model_register.csv,True
+Source exists: experiments/research_extension/outputs/tables/06C_contextual_final_model_register.csv,True
+Source checksum: experiments/research_extension/outputs/tables/06C_contextual_final_model_register.csv,True
+Twelve registered configurations,True
+Configuration identities,True
+Six contextual model bundles,True
+Exploratory configurations only,True
+Frozen regularization,True
+Frozen embedding dimensions,True
+Configuration register lock,True
+Fold 1 | Four configurations,True
+Fold 1 | Registered weighting,True
+Registered fixed threshold,True
+Fold 1 | Registered weighting,True
+Registered fixed threshold,True
+Fold 1 | Registered weighting,True
+Registered tuned threshold,True
+Fold 1 | Registered weighting,True
+Registered tuned threshold,True
+Fold 2 | Four configurations,True
+Fold 2 | Registered weighting,True
+Registered fixed threshold,True
+Fold 2 | Registered weighting,True
+Registered fixed threshold,True
+Fold 2 | Registered weighting,True
+Registered tuned threshold,True
+Fold 2 | Registered weighting,True
+Registered tuned threshold,True
+Fold 3 | Four configurations,True
+Fold 3 | Registered weighting,True
+Registered fixed threshold,True
+Fold 3 | Registered weighting,True
+Registered fixed threshold,True
+Fold 3 | Registered weighting,True
+Registered tuned threshold,True
+Fold 3 | Registered weighting,True
+Registered tuned threshold,True
+Unique frozen primary text source,True
+Registered source: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Source checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Unique frozen taxonomy,True
+Registered source: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+49 hierarchical target dimensions,True
+Nine parents and forty children,True
+Frozen text identities unique,True
+Primary population preserved,True
+Nonempty requirement texts,True
+Registered source: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Fold 1 | Held-out count,True
+Fold 1 | Held-out roles,True
+Fold 1 | Unique requirement identities,True
+Registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Fold 1 | Development count,True
+Fold 1 | Development/test isolation: requirementID,True
+Fold 1 | Development/test isolation: projectID,True
+Fold 1 | Development/test isolation: leakage_group,True
+Outer test fold isolation: 1/requirementID,True
+Outer test fold isolation: 1/projectID,True
+Outer test fold isolation: 1/leakage_group,True
+Fold 1 | Text project alignment,True
+Registered source: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Fold 2 | Held-out count,True
+Fold 2 | Held-out roles,True
+Fold 2 | Unique requirement identities,True
+Registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Fold 2 | Development count,True
+Fold 2 | Development/test isolation: requirementID,True
+Fold 2 | Development/test isolation: projectID,True
+Fold 2 | Development/test isolation: leakage_group,True
+Outer test fold isolation: 2/requirementID,True
+Outer test fold isolation: 2/projectID,True
+Outer test fold isolation: 2/leakage_group,True
+Fold 2 | Text project alignment,True
+Registered source: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Fold 3 | Held-out count,True
+Fold 3 | Held-out roles,True
+Fold 3 | Unique requirement identities,True
+Registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Fold 3 | Development count,True
+Fold 3 | Development/test isolation: requirementID,True
+Fold 3 | Development/test isolation: projectID,True
+Fold 3 | Development/test isolation: leakage_group,True
+Outer test fold isolation: 3/requirementID,True
+Outer test fold isolation: 3/projectID,True
+Outer test fold isolation: 3/leakage_group,True
+Fold 3 | Text project alignment,True
+Complete held-out population,True
+Exact primary population coverage,True
+Original checkpoint revision,True
+Training checkpoint revision preserved,True
+Encoder protocol preserved,True
+Checkpoint file available: config.json,True
+Checkpoint file size: config.json,True
+Checkpoint checksum: config.json,True
+Checkpoint file available: model.safetensors,True
+Checkpoint file size: model.safetensors,True
+Checkpoint checksum: model.safetensors,True
+Checkpoint file available: tokenizer.json,True
+Checkpoint file size: tokenizer.json,True
+Checkpoint checksum: tokenizer.json,True
+Checkpoint file available: tokenizer_config.json,True
+Checkpoint file size: tokenizer_config.json,True
+Checkpoint checksum: tokenizer_config.json,True
+Checkpoint file available: vocab.txt,True
+Checkpoint file size: vocab.txt,True
+Checkpoint checksum: vocab.txt,True
+CUDA available,True
+Frozen encoder parameters,True
+Encoder evaluation mode,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Fold 1 | Final embedding shape,True
+Fold 1 | Embedding dtype,True
+Fold 1 | L2 normalization,True
+Fold 1 | Valid effective token lengths,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Fold 1 | Repeated embedding consistency,True
+Unique model register entry,True
+Registered source: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Model register checksum,True
+Bundle outer fold,True
+Bundle weighting,True
+Bundle checkpoint revision,True
+Bundle encoder frozen,True
+Target schema preserved,True
+Bundle embedding dimensions,True
+Development training count,True
+Bundle regularization,True
+Bundle development identities: requirementID,True
+Bundle development identities: projectID,True
+Bundle development identities: leakage_group,True
+Trainability dimensions,True
+Prevalence dimensions,True
+Valid training prevalence,True
+Exact trainable model indices,True
+Binary class ordering: 0,True
+Binary class ordering: 1,True
+Binary class ordering: 2,True
+Binary class ordering: 3,True
+Binary class ordering: 4,True
+Binary class ordering: 5,True
+Binary class ordering: 6,True
+Binary class ordering: 7,True
+Binary class ordering: 8,True
+Binary class ordering: 9,True
+Binary class ordering: 10,True
+Binary class ordering: 11,True
+Binary class ordering: 12,True
+Binary class ordering: 14,True
+Binary class ordering: 15,True
+Binary class ordering: 16,True
+Binary class ordering: 17,True
+Binary class ordering: 18,True
+Binary class ordering: 19,True
+Binary class ordering: 20,True
+Binary class ordering: 21,True
+Binary class ordering: 22,True
+Binary class ordering: 23,True
+Binary class ordering: 24,True
+Binary class ordering: 25,True
+Binary class ordering: 26,True
+Binary class ordering: 27,True
+Binary class ordering: 28,True
+Binary class ordering: 29,True
+Binary class ordering: 30,True
+Binary class ordering: 31,True
+Binary class ordering: 32,True
+Binary class ordering: 33,True
+Binary class ordering: 34,True
+Binary class ordering: 35,True
+Binary class ordering: 36,True
+Binary class ordering: 37,True
+Binary class ordering: 38,True
+Binary class ordering: 39,True
+Binary class ordering: 40,True
+Binary class ordering: 41,True
+Binary class ordering: 42,True
+Binary class ordering: 43,True
+Binary class ordering: 44,True
+Binary class ordering: 45,True
+Binary class ordering: 46,True
+Binary class ordering: 47,True
+Finite classifier probabilities,True
+Valid probability range,True
+Constant target restoration,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Unique model register entry,True
+Registered source: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Model register checksum,True
+Bundle outer fold,True
+Bundle weighting,True
+Bundle checkpoint revision,True
+Bundle encoder frozen,True
+Target schema preserved,True
+Bundle embedding dimensions,True
+Development training count,True
+Bundle regularization,True
+Bundle development identities: requirementID,True
+Bundle development identities: projectID,True
+Bundle development identities: leakage_group,True
+Trainability dimensions,True
+Prevalence dimensions,True
+Valid training prevalence,True
+Exact trainable model indices,True
+Binary class ordering: 0,True
+Binary class ordering: 1,True
+Binary class ordering: 2,True
+Binary class ordering: 3,True
+Binary class ordering: 4,True
+Binary class ordering: 5,True
+Binary class ordering: 6,True
+Binary class ordering: 7,True
+Binary class ordering: 8,True
+Binary class ordering: 9,True
+Binary class ordering: 10,True
+Binary class ordering: 11,True
+Binary class ordering: 12,True
+Binary class ordering: 14,True
+Binary class ordering: 15,True
+Binary class ordering: 16,True
+Binary class ordering: 17,True
+Binary class ordering: 18,True
+Binary class ordering: 19,True
+Binary class ordering: 20,True
+Binary class ordering: 21,True
+Binary class ordering: 22,True
+Binary class ordering: 23,True
+Binary class ordering: 24,True
+Binary class ordering: 25,True
+Binary class ordering: 26,True
+Binary class ordering: 27,True
+Binary class ordering: 28,True
+Binary class ordering: 29,True
+Binary class ordering: 30,True
+Binary class ordering: 31,True
+Binary class ordering: 32,True
+Binary class ordering: 33,True
+Binary class ordering: 34,True
+Binary class ordering: 35,True
+Binary class ordering: 36,True
+Binary class ordering: 37,True
+Binary class ordering: 38,True
+Binary class ordering: 39,True
+Binary class ordering: 40,True
+Binary class ordering: 41,True
+Binary class ordering: 42,True
+Binary class ordering: 43,True
+Binary class ordering: 44,True
+Binary class ordering: 45,True
+Binary class ordering: 46,True
+Binary class ordering: 47,True
+Finite classifier probabilities,True
+Valid probability range,True
+Constant target restoration,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Unique configuration/requirement predictions,True
+Four complete prediction configurations,True
+Serialized embedding reproduction,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Fold 2 | Final embedding shape,True
+Fold 2 | Embedding dtype,True
+Fold 2 | L2 normalization,True
+Fold 2 | Valid effective token lengths,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Fold 2 | Repeated embedding consistency,True
+Unique model register entry,True
+Registered source: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Model register checksum,True
+Bundle outer fold,True
+Bundle weighting,True
+Bundle checkpoint revision,True
+Bundle encoder frozen,True
+Target schema preserved,True
+Bundle embedding dimensions,True
+Development training count,True
+Bundle regularization,True
+Bundle development identities: requirementID,True
+Bundle development identities: projectID,True
+Bundle development identities: leakage_group,True
+Trainability dimensions,True
+Prevalence dimensions,True
+Valid training prevalence,True
+Exact trainable model indices,True
+Binary class ordering: 0,True
+Binary class ordering: 1,True
+Binary class ordering: 2,True
+Binary class ordering: 3,True
+Binary class ordering: 4,True
+Binary class ordering: 5,True
+Binary class ordering: 6,True
+Binary class ordering: 7,True
+Binary class ordering: 8,True
+Binary class ordering: 9,True
+Binary class ordering: 10,True
+Binary class ordering: 11,True
+Binary class ordering: 12,True
+Binary class ordering: 13,True
+Binary class ordering: 14,True
+Binary class ordering: 15,True
+Binary class ordering: 16,True
+Binary class ordering: 17,True
+Binary class ordering: 18,True
+Binary class ordering: 19,True
+Binary class ordering: 20,True
+Binary class ordering: 21,True
+Binary class ordering: 22,True
+Binary class ordering: 23,True
+Binary class ordering: 24,True
+Binary class ordering: 25,True
+Binary class ordering: 26,True
+Binary class ordering: 27,True
+Binary class ordering: 28,True
+Binary class ordering: 29,True
+Binary class ordering: 30,True
+Binary class ordering: 31,True
+Binary class ordering: 32,True
+Binary class ordering: 33,True
+Binary class ordering: 34,True
+Binary class ordering: 35,True
+Binary class ordering: 36,True
+Binary class ordering: 37,True
+Binary class ordering: 38,True
+Binary class ordering: 39,True
+Binary class ordering: 40,True
+Binary class ordering: 41,True
+Binary class ordering: 42,True
+Binary class ordering: 43,True
+Binary class ordering: 44,True
+Binary class ordering: 45,True
+Binary class ordering: 46,True
+Binary class ordering: 47,True
+Finite classifier probabilities,True
+Valid probability range,True
+Constant target restoration,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Unique model register entry,True
+Registered source: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Model register checksum,True
+Bundle outer fold,True
+Bundle weighting,True
+Bundle checkpoint revision,True
+Bundle encoder frozen,True
+Target schema preserved,True
+Bundle embedding dimensions,True
+Development training count,True
+Bundle regularization,True
+Bundle development identities: requirementID,True
+Bundle development identities: projectID,True
+Bundle development identities: leakage_group,True
+Trainability dimensions,True
+Prevalence dimensions,True
+Valid training prevalence,True
+Exact trainable model indices,True
+Binary class ordering: 0,True
+Binary class ordering: 1,True
+Binary class ordering: 2,True
+Binary class ordering: 3,True
+Binary class ordering: 4,True
+Binary class ordering: 5,True
+Binary class ordering: 6,True
+Binary class ordering: 7,True
+Binary class ordering: 8,True
+Binary class ordering: 9,True
+Binary class ordering: 10,True
+Binary class ordering: 11,True
+Binary class ordering: 12,True
+Binary class ordering: 13,True
+Binary class ordering: 14,True
+Binary class ordering: 15,True
+Binary class ordering: 16,True
+Binary class ordering: 17,True
+Binary class ordering: 18,True
+Binary class ordering: 19,True
+Binary class ordering: 20,True
+Binary class ordering: 21,True
+Binary class ordering: 22,True
+Binary class ordering: 23,True
+Binary class ordering: 24,True
+Binary class ordering: 25,True
+Binary class ordering: 26,True
+Binary class ordering: 27,True
+Binary class ordering: 28,True
+Binary class ordering: 29,True
+Binary class ordering: 30,True
+Binary class ordering: 31,True
+Binary class ordering: 32,True
+Binary class ordering: 33,True
+Binary class ordering: 34,True
+Binary class ordering: 35,True
+Binary class ordering: 36,True
+Binary class ordering: 37,True
+Binary class ordering: 38,True
+Binary class ordering: 39,True
+Binary class ordering: 40,True
+Binary class ordering: 41,True
+Binary class ordering: 42,True
+Binary class ordering: 43,True
+Binary class ordering: 44,True
+Binary class ordering: 45,True
+Binary class ordering: 46,True
+Binary class ordering: 47,True
+Finite classifier probabilities,True
+Valid probability range,True
+Constant target restoration,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Unique configuration/requirement predictions,True
+Four complete prediction configurations,True
+Serialized embedding reproduction,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Fold 3 | Final embedding shape,True
+Fold 3 | Embedding dtype,True
+Fold 3 | L2 normalization,True
+Fold 3 | Valid effective token lengths,True
+Embedding batch dimensions,True
+Embedding batch finite,True
+Fold 3 | Repeated embedding consistency,True
+Unique model register entry,True
+Registered source: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Model register checksum,True
+Bundle outer fold,True
+Bundle weighting,True
+Bundle checkpoint revision,True
+Bundle encoder frozen,True
+Target schema preserved,True
+Bundle embedding dimensions,True
+Development training count,True
+Bundle regularization,True
+Bundle development identities: requirementID,True
+Bundle development identities: projectID,True
+Bundle development identities: leakage_group,True
+Trainability dimensions,True
+Prevalence dimensions,True
+Valid training prevalence,True
+Exact trainable model indices,True
+Binary class ordering: 0,True
+Binary class ordering: 1,True
+Binary class ordering: 2,True
+Binary class ordering: 3,True
+Binary class ordering: 4,True
+Binary class ordering: 5,True
+Binary class ordering: 6,True
+Binary class ordering: 7,True
+Binary class ordering: 9,True
+Binary class ordering: 10,True
+Binary class ordering: 11,True
+Binary class ordering: 12,True
+Binary class ordering: 13,True
+Binary class ordering: 14,True
+Binary class ordering: 15,True
+Binary class ordering: 16,True
+Binary class ordering: 17,True
+Binary class ordering: 18,True
+Binary class ordering: 19,True
+Binary class ordering: 20,True
+Binary class ordering: 21,True
+Binary class ordering: 22,True
+Binary class ordering: 23,True
+Binary class ordering: 24,True
+Binary class ordering: 25,True
+Binary class ordering: 26,True
+Binary class ordering: 27,True
+Binary class ordering: 28,True
+Binary class ordering: 29,True
+Binary class ordering: 30,True
+Binary class ordering: 31,True
+Binary class ordering: 32,True
+Binary class ordering: 33,True
+Binary class ordering: 34,True
+Binary class ordering: 35,True
+Binary class ordering: 36,True
+Binary class ordering: 37,True
+Binary class ordering: 38,True
+Binary class ordering: 39,True
+Binary class ordering: 40,True
+Binary class ordering: 41,True
+Binary class ordering: 42,True
+Binary class ordering: 43,True
+Finite classifier probabilities,True
+Valid probability range,True
+Constant target restoration,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Unique model register entry,True
+Registered source: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Model register checksum,True
+Bundle outer fold,True
+Bundle weighting,True
+Bundle checkpoint revision,True
+Bundle encoder frozen,True
+Target schema preserved,True
+Bundle embedding dimensions,True
+Development training count,True
+Bundle regularization,True
+Bundle development identities: requirementID,True
+Bundle development identities: projectID,True
+Bundle development identities: leakage_group,True
+Trainability dimensions,True
+Prevalence dimensions,True
+Valid training prevalence,True
+Exact trainable model indices,True
+Binary class ordering: 0,True
+Binary class ordering: 1,True
+Binary class ordering: 2,True
+Binary class ordering: 3,True
+Binary class ordering: 4,True
+Binary class ordering: 5,True
+Binary class ordering: 6,True
+Binary class ordering: 7,True
+Binary class ordering: 9,True
+Binary class ordering: 10,True
+Binary class ordering: 11,True
+Binary class ordering: 12,True
+Binary class ordering: 13,True
+Binary class ordering: 14,True
+Binary class ordering: 15,True
+Binary class ordering: 16,True
+Binary class ordering: 17,True
+Binary class ordering: 18,True
+Binary class ordering: 19,True
+Binary class ordering: 20,True
+Binary class ordering: 21,True
+Binary class ordering: 22,True
+Binary class ordering: 23,True
+Binary class ordering: 24,True
+Binary class ordering: 25,True
+Binary class ordering: 26,True
+Binary class ordering: 27,True
+Binary class ordering: 28,True
+Binary class ordering: 29,True
+Binary class ordering: 30,True
+Binary class ordering: 31,True
+Binary class ordering: 32,True
+Binary class ordering: 33,True
+Binary class ordering: 34,True
+Binary class ordering: 35,True
+Binary class ordering: 36,True
+Binary class ordering: 37,True
+Binary class ordering: 38,True
+Binary class ordering: 39,True
+Binary class ordering: 40,True
+Binary class ordering: 41,True
+Binary class ordering: 42,True
+Binary class ordering: 43,True
+Finite classifier probabilities,True
+Valid probability range,True
+Constant target restoration,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Operational output excludes gold columns,True
+Prediction record count,True
+Unique configuration/requirement predictions,True
+Four complete prediction configurations,True
+Serialized embedding reproduction,True
+Complete held-out prediction records,True
+Twelve inference profiles,True
+Nine locked inference artifacts,True
+Training lock remained unchanged,True
+Training manifest remained unchanged,True
+Source preserved: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Source preserved: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Source preserved: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Source preserved: experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json,True
+Source preserved: experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv,True
+Source preserved: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Source preserved: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source preserved: experiments/baselines/scripts/dshc_logistic_baseline.py,True
+Source preserved: experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,True
+Source preserved: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,True
+Source preserved: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,True
+Source preserved: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,True
+Source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source preserved: experiments/research_extension/configs/05B_final_classifier_refit_contract.json,True
+Source preserved: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_01.joblib,True
+Source preserved: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_01.joblib,True
+Source preserved: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_02.joblib,True
+Source preserved: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_02.joblib,True
+Source preserved: experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_03.joblib,True
+Source preserved: experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_03.joblib,True
+Source preserved: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source preserved: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source preserved: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source preserved: experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json,True
+Source preserved: experiments/research_extension/outputs/tables/05B_final_classifier_fit_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05B_B02_reproduction_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/validated/05B_final_refit_validation_checks.csv,True
+Source preserved: experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json,True
+Source preserved: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Source preserved: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Source preserved: experiments/research_extension/outputs/figures/05C_01_child_classification_performance.png,True
+Source preserved: experiments/research_extension/outputs/figures/05C_01_child_classification_performance.pdf,True
+Source preserved: experiments/research_extension/outputs/figures/05C_02_automation_coverage.png,True
+Source preserved: experiments/research_extension/outputs/figures/05C_02_automation_coverage.pdf,True
+Source preserved: experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.png,True
+Source preserved: experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.pdf,True
+Source preserved: experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.png,True
+Source preserved: experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.pdf,True
+Source preserved: experiments/research_extension/outputs/tables/05C_classification_performance.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05C_coverage_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05C_coverage_summary.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05C_training_support_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05C_child_label_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05C_label_rarity_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05C_matched_classifier_comparisons.csv,True
+Source preserved: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Source preserved: experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv,True
+Source preserved: experiments/research_extension/outputs/validated/05C_classification_validation_checks.csv,True
+Source preserved: experiments/research_extension/outputs/reports/05C_coverage_aware_classification_evaluation.md,True
+Source preserved: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Source preserved: experiments/baselines/outputs/validated/07_transformer_feasibility_manifest.json,True
+Source preserved: experiments/baselines/outputs/validated/08D_matched_transformer_assessment_manifest.json,True
+Source preserved: experiments/baselines/outputs/validated/08A_transformer_collapse_diagnostics_manifest.json,True
+Source preserved: experiments/baselines/outputs/validated/09_transformer_budget_assessment.json,True
+Source preserved: experiments/baselines/outputs/reports/08A_transformer_collapse_diagnostics_report.txt,True
+Source preserved: experiments/baselines/outputs/reports/08D_matched_transformer_baseline_assessment_report.txt,True
+Source preserved: experiments/baselines/outputs/validated/07_checkpoint_manifest.json,True
+Source preserved: experiments/robustness/configs/02A_threshold_selection_contract.json,True
+Source preserved: experiments/research_extension/outputs/tables/06A_historical_transformer_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/tables/06A_contextual_encoder_smoke_test.csv,True
+Source preserved: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source preserved: experiments/research_extension/outputs/validated/06A_contextual_hardware_profile.json,True
+Source preserved: experiments/research_extension/outputs/validated/06A_contextual_encoder_validation_checks.csv,True
+Source preserved: experiments/research_extension/outputs/validated/06B_development_contextual_embedding_manifest.json,True
+Source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source preserved: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Source preserved: experiments/research_extension/outputs/tables/06B_development_embedding_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/validated/06B_embedding_validation_checks.csv,True
+Source preserved: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_manifest.json,True
+Source preserved: experiments/research_extension/outputs/tables/06C_contextual_threshold_tuning_results.csv,True
+Source preserved: experiments/research_extension/outputs/tables/06C_selected_contextual_thresholds.csv,True
+Source preserved: experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv,True
+Source preserved: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Source preserved: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Source preserved: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Source preserved: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Source preserved: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Source preserved: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Source preserved: experiments/research_extension/outputs/tables/06C_contextual_final_model_register.csv,True
+Source preserved: experiments/research_extension/outputs/tables/06C_contextual_fit_profiles.csv,True
+Source preserved: experiments/research_extension/outputs/tables/06C_contextual_convergence_warnings.csv,True
+Source preserved: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_lock.json,True
+Source preserved: experiments/research_extension/outputs/validated/06C_contextual_training_validation_checks.csv,True
+Source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True

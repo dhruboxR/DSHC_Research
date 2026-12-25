@@ -1,0 +1,115 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "08E",
+  "created_at": "2026-12-24T18:03:50.724210+00:00",
+  "analysis_role": "EXPLORATORY",
+  "classifier_configurations": 8,
+  "heldout_requirements": 1726,
+  "leakage_components": 75,
+  "action_candidate_records": 13808,
+  "policy_jobs": 480,
+  "decision_records": 276160,
+  "fold_selective_profiles": 480,
+  "pooled_selective_profiles": 160,
+  "matched_comparison_profiles": 80,
+  "fold_loss_sensitivity_profiles": 4320,
+  "pooled_loss_sensitivity_profiles": 1440,
+  "coverage_80_feasible_configurations": [
+    "R-B02",
+    "R-B03",
+    "X06_B05",
+    "X06_BT",
+    "X06_UT"
+  ],
+  "original_B02_results_reproduced": true,
+  "gold_outcomes_loaded_after_decision_lock": true,
+  "bootstrap_inference_completed": false,
+  "formal_risk_guarantee": false,
+  "original_phase10_preserved": true,
+  "additional_model_training": false,
+  "frozen_artifacts_modified": false,
+  "decision_lock_sha256": "53e87d5ab9a909532f07806c6dab2658e19e7a90e7c5f8cd31920662298ecae7",
+  "validation_checks": 73050,
+  "failed_validation_checks": 0,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+    "experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json": "bb19fdb9d578b15f7baf0ea2959264f312f9bb774763958c5148eebd98e08188",
+    "experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json": "d5f200cc7930fd40deebf6f87914460b5cde909880380c320d1391c33dec71de",
+    "experiments/research_extension/outputs/validated/08A_traditional_action_risk_manifest.json": "81a7431472e6c3bd6ec8c63491158f69db7a567498d6e53294a36390650c5bd1",
+    "experiments/research_extension/outputs/validated/08A_traditional_action_risk_prediction_lock.json": "9e53bb079f0ac6f8fb10442dc36734595fbd479dff14f0b6b7d2c1a2c9676f58",
+    "experiments/research_extension/outputs/validated/08B_contextual_hierarchical_loss_manifest.json": "1a85f8526601f05ebaa01918333edcc1c9cd710016c96435c29acce7457c7611",
+    "experiments/research_extension/outputs/validated/08D_contextual_action_risk_inference_manifest.json": "2bc9e24cd2a41a3367307e5294448c488a8c2251654c66bb3d766998c5c7c414",
+    "experiments/research_extension/outputs/validated/08D_contextual_action_risk_prediction_lock.json": "ec540982b8eb265718b501fd5ff4ed72fafde2d81d175508da9ebe9993b182e2",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_evaluation_metrics.py": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45",
+    "experiments/research_extension/outputs/predictions/action_risk/traditional/08A_action_risk_outer_01.csv": "0e54bd98bc4deeeff4fc1a20c4f74e47805cb6400594a17d03af8a50a5630cf4",
+    "experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_01.csv": "deaf25461503189b9c8ace2ea84e37e28d2d4bb10f9ab94a0c39b5deb800ceda",
+    "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv": "811704379518ca0d591bd4f6ca0eca8dc58b2c9ca4a3d5ce9a8eb2e2b8be0815",
+    "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv": "de0be0059c0356ec297236d79f5b2a66f4bacc512c6f5a6711c601b1bff6f2dc",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv": "a4543e680c71246258070c23fd29af5e86e15aa16a922ff8589d9b4109c56a23",
+    "experiments/research_extension/outputs/predictions/action_risk/traditional/08A_action_risk_outer_02.csv": "f825fa940a09a37937fa802a3f51be8b970f378380e982ba1764cde2715c9329",
+    "experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_02.csv": "03b8eb7f3396f1afe0456a74c5531a591d6163d37baa3616ea7b51e06c29906d",
+    "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv": "7f6dd4c7581fa8f7e1f61da4951806bfbf1e17dd1ee90666dd678d2d054310bd",
+    "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv": "8a28b1f48c561f226cb26083ded1af478b26091f8972d3d177791316e2334e51",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv": "59be16e1b468e995739226d8386b976e58cf7d80d5a75d57f50e9d6881fdbda3",
+    "experiments/research_extension/outputs/predictions/action_risk/traditional/08A_action_risk_outer_03.csv": "ac4f05df11c60a69dc2243802fd8cc8dc564a41181ebbe74e174fbd13e3f5d3d",
+    "experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_03.csv": "a60fb24f32f027575d6f124accbfdee968ab0dfa440f19f37ae4d613088fde1f",
+    "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv": "ac6b75d52729cf0cd1b13c5a80b01761ee5a31e37c3bf2f20ae801243b18e310",
+    "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv": "74baa9d38e47b42023926295fc96c3ee306b830c3dc793db0db49673e9ef22d6",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv": "94c4b5362bcb092d78886e04b2c6fe5e355e31ecb0c999aa4b26f7cc42789c7a",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv": "f88b652750eda4ec7a127e3e7ed642862c9554713166a62316933cc6763d33a0",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv": "5a6d1f608badf0052b289942cab7cff5a587d6cdaef63e27bd51ea8bd89b2e92",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv": "aabc6a65dad08b64f55e5adcfccf10fd37d1fd17e75be6f501ae5695b69eef95"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_01.csv",
+      "sha256": "bd2d413c19a673180541312ffb229119ef5dba78adb73b7db56a5787d7757afb"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_02.csv",
+      "sha256": "4e60ecc41c3537b76bfc365ad1611d5eca35778683fef6740ac0ab09da478873"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_03.csv",
+      "sha256": "30dcf6db46f08bcffd4ae611e3bde30101c2a047c5a98012a46c020a0e981bb2"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08E_selective_policy_jobs.csv",
+      "sha256": "4f414ab2d17e007e9205544fa5a157072bc8836e7c3f7caa7f10d79f83b73948"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/08E_selective_decision_lock.json",
+      "sha256": "53e87d5ab9a909532f07806c6dab2658e19e7a90e7c5f8cd31920662298ecae7"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/08E_evaluated_action_candidates.csv",
+      "sha256": "da7ab07f96f828184124353bcd4702fdcaf18fc2dce95dd86bc73f58d655fc7e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08E_fold_selective_metrics.csv",
+      "sha256": "bda54c41b2025929377c4b772077b91a0467efcc3ccc6e87d159b4d80515d79c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv",
+      "sha256": "1963ac0b02503d52b4431f3fe00e3311c6072508a1414b62b384dfc0f16c439e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv",
+      "sha256": "4ff17fb0a1539a33e090654d2a65122c584aecf41e893860423bc9a70e966930"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08E_fold_loss_sensitivity.csv",
+      "sha256": "90e26a6b1a70b3268d9a650ea7b7deac68a76da31b4ef159a8eb72500437bbbc"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08E_pooled_loss_sensitivity.csv",
+      "sha256": "34889f4f6ac1811f8bfac8d1ec2e579bf17b1e6100ab168eafdfea5efe3c7ea8"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/08E_selective_evaluation_validation_checks.csv",
+      "sha256": "3637690e194c3a4db10674a0b5dd5970e625b8f9289e450e43850fb2549dba58"
+    }
+  ]
+}

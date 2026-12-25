@@ -1,0 +1,12 @@
+{
+  "additional_training_this_step": false,
+  "fresh_independent_validation_required": true,
+  "gold_labels_used_for_diagnostics_only": true,
+  "objective": "Investigate classification failures and identify limitations affecting selective hierarchical automation.",
+  "original_closure_sha256": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+  "original_hypotheses_changed": false,
+  "original_phase10_preserved": true,
+  "phase": 11,
+  "research_name": "DSHC",
+  "research_role": "POST_TEST_EXPLORATORY_EXTENSION"
+}

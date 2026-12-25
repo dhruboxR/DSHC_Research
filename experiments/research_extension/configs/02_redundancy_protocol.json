@@ -1,0 +1,19 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "analysis": "DEFECT_INFORMATION_REDUNDANCY",
+  "research_role": "POST_TEST_EXPLORATORY",
+  "risk_strata_edges": [
+    0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1
+  ],
+  "defect_score_split": 0.5,
+  "single_class_ranking_metrics": "UNDEFINED",
+  "correlations_are_causal_evidence": false,
+  "additional_model_training": false,
+  "original_primary_results_changed": false
+}

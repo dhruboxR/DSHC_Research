@@ -1,0 +1,811 @@
+check,passed
+No existing 07C output: validated,True
+No existing 07C output: tables,True
+No existing 07C output: development_oof,True
+Original alternative-defect manifest recovered,True
+Source exists: experiments/research_extension/outputs/validated/07B_contextual_oof_prediction_lock.json,True
+Manifest checksum: 07B_contextual_oof_prediction_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/07B_contextual_development_crossfitting_manifest.json,True
+Manifest checksum: 07B_contextual_development_crossfitting_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Manifest checksum: 07A_traditional_downstream_manifest.json,True
+Source exists: experiments/robustness/outputs/validated/07A_robustness_error_estimator_manifest.json,True
+Manifest checksum: 07A_robustness_error_estimator_manifest.json,True
+Source exists: experiments/robustness/outputs/validated/06A_threshold_aware_features_manifest.json,True
+Manifest checksum: 06A_threshold_aware_features_manifest.json,True
+Source exists: experiments/robustness/outputs/validated/11_phase8_scientific_closure_manifest.json,True
+Manifest checksum: 11_phase8_scientific_closure_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Manifest checksum: 06CA_artifact_reconciliation.json,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Manifest checksum: phase10_06_scientific_closure_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/04_alternative_defect_manifest.json,True
+Manifest checksum: 04_alternative_defect_manifest.json,True
+Contextual OOF predictions locked,True
+Complete contextual OOF population,True
+Crossfit holdout excluded from own training,True
+Unique registered checksum: experiments/baselines/scripts/dshc_operational_features.py,True
+Source exists: experiments/baselines/scripts/dshc_operational_features.py,True
+Artifact verified: experiments/baselines/scripts/dshc_operational_features.py,True
+Unique registered checksum: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source exists: experiments/baselines/scripts/dshc_canonical_features.py,True
+Artifact verified: experiments/baselines/scripts/dshc_canonical_features.py,True
+Unique registered checksum: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Source exists: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Artifact verified: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Unique registered checksum: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Source exists: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Artifact verified: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Original target dimensions,True
+Original linguistic features,True
+Original feature threshold,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Artifact verified: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Original estimator identity,True
+Original feature dimensions,True
+Gold features prohibited,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Artifact verified: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Original estimator identity,True
+Original feature dimensions,True
+Gold features prohibited,True
+Matched canonical feature schemas,True
+Exact incremental defect feature,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Artifact verified: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Original estimator identity,True
+Original feature dimensions,True
+Gold features prohibited,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Artifact verified: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Original estimator identity,True
+Original feature dimensions,True
+Gold features prohibited,True
+Matched canonical feature schemas,True
+Exact incremental defect feature,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Artifact verified: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Original estimator identity,True
+Original feature dimensions,True
+Gold features prohibited,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Artifact verified: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Original estimator identity,True
+Original feature dimensions,True
+Gold features prohibited,True
+Matched canonical feature schemas,True
+Exact incremental defect feature,True
+Canonical schema preserved across folds,True
+Unique registered checksum: experiments/baselines/outputs/predictions/05_defect_development_oof_predictions.csv,True
+Source exists: experiments/baselines/outputs/predictions/05_defect_development_oof_predictions.csv,True
+Artifact verified: experiments/baselines/outputs/predictions/05_defect_development_oof_predictions.csv,True
+Original non-conformance OOF records,True
+Unique defect OOF identities,True
+Valid predicted defect probabilities,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_01.csv,True
+Artifact verified: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_01.csv,True
+Fold 1 | Expected OOF records,True
+Development-only prediction role,True
+Complete contextual configurations,True
+No gold columns in prediction file,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_02.csv,True
+Artifact verified: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_02.csv,True
+Fold 2 | Expected OOF records,True
+Development-only prediction role,True
+Complete contextual configurations,True
+No gold columns in prediction file,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_03.csv,True
+Artifact verified: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_03.csv,True
+Fold 3 | Expected OOF records,True
+Development-only prediction role,True
+Complete contextual configurations,True
+No gold columns in prediction file,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Development crossfit holdout role,True
+Unique contextual holdout identities,True
+Complete original crossfit holdout,True
+Contextual holdout metadata aligned,True
+D02 matched holdout membership,True
+Exact D02 contextual partition alignment,True
+Single locked crossfit threshold,True
+Locked binary prediction reproduction,True
+Original linguistic input dimensions,True
+Identical conventional feature values,True
+Exact D02 defect feature recovery,True
+Binary development classification targets,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Canonical feature matrix row count,True
+Feature matrix columns unique,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Complete outer-development feature matrix,True
+Unique outer-development feature identities,True
+Finite canonical features,True
+Matched E03/E04 outcome and metadata values,True
+Matched conventional feature matrices,True
+24 complete feature matrices,True
+72 crossfit feature construction profiles,True
+"20,584 complete feature records",True
+"10,292 unique downstream outcome records",True
+Original threshold restored,True
+Inherited artifact preserved: experiments/research_extension/outputs/validated/07B_contextual_oof_prediction_lock.json,True
+Inherited artifact preserved: experiments/research_extension/outputs/validated/07B_contextual_development_crossfitting_manifest.json,True
+Inherited artifact preserved: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Inherited artifact preserved: experiments/robustness/outputs/validated/07A_robustness_error_estimator_manifest.json,True
+Inherited artifact preserved: experiments/robustness/outputs/validated/06A_threshold_aware_features_manifest.json,True
+Inherited artifact preserved: experiments/robustness/outputs/validated/11_phase8_scientific_closure_manifest.json,True
+Inherited artifact preserved: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Inherited artifact preserved: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Inherited artifact preserved: experiments/research_extension/outputs/validated/04_alternative_defect_manifest.json,True
+Inherited artifact preserved: experiments/baselines/scripts/dshc_operational_features.py,True
+Inherited artifact preserved: experiments/baselines/scripts/dshc_canonical_features.py,True
+Inherited artifact preserved: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Inherited artifact preserved: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Inherited artifact preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Inherited artifact preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Inherited artifact preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Inherited artifact preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Inherited artifact preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Inherited artifact preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Inherited artifact preserved: experiments/baselines/outputs/predictions/05_defect_development_oof_predictions.csv,True
+Inherited artifact preserved: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_01.csv,True
+Inherited artifact preserved: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_02.csv,True
+Inherited artifact preserved: experiments/research_extension/outputs/predictions/contextual/development_oof/07B_contextual_oof_predictions_outer_03.csv,True

@@ -1,0 +1,1152 @@
+check,passed
+Manifest does not exist,True
+Prediction lock does not exist,True
+Fold 1 output does not exist,True
+Fold 2 output does not exist,True
+Fold 3 output does not exist,True
+Source available: experiments/robustness/outputs/validated/08A_robustness_action_risk_manifest.json,True
+Source verified: experiments/robustness/outputs/validated/08A_robustness_action_risk_manifest.json,True
+Manifest inventory recovered: 08A_robustness_action_risk_manifest.json,True
+Source available: experiments/robustness/outputs/validated/08_action_risk_protocol_manifest.json,True
+Source verified: experiments/robustness/outputs/validated/08_action_risk_protocol_manifest.json,True
+Manifest inventory recovered: 08_action_risk_protocol_manifest.json,True
+Source available: experiments/robustness/outputs/validated/11_phase8_scientific_closure_manifest.json,True
+Source verified: experiments/robustness/outputs/validated/11_phase8_scientific_closure_manifest.json,True
+Manifest inventory recovered: 11_phase8_scientific_closure_manifest.json,True
+Source available: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Source verified: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Manifest inventory recovered: phase10_06_scientific_closure_manifest.json,True
+Source available: experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json,True
+Source verified: experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json,True
+Manifest inventory recovered: 05B_classifier_prediction_lock.json,True
+Source available: experiments/research_extension/outputs/validated/07E_comparative_defect_error_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/07E_comparative_defect_error_manifest.json,True
+Manifest inventory recovered: 07E_comparative_defect_error_manifest.json,True
+Source available: experiments/baselines/scripts/dshc_operational_features.py,True
+Source verified: experiments/baselines/scripts/dshc_operational_features.py,True
+Source available: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source verified: experiments/baselines/scripts/dshc_canonical_features.py,True
+Original operational threshold preserved,True
+Unique frozen source: 03_hierarchical_taxonomy.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source available: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Hierarchy dimensions preserved,True
+Unique frozen source: 07_text_feature_definition.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source available: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Linguistic dimensions preserved,True
+Unique frozen source: 07_primary_text_control_features.csv,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Source available: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Linguistic IDs unique,True
+Unique registered checksum: experiments/robustness/outputs/tables/08A_action_risk_model_registry.csv,True
+Source available: experiments/robustness/outputs/tables/08A_action_risk_model_registry.csv,True
+Source verified: experiments/robustness/outputs/tables/08A_action_risk_model_registry.csv,True
+All 48 registered model jobs available,True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_01.joblib,True
+"Registry model hash: ('B02', 1, 'AR01')",True
+"Model identity: ('B02', 1, 'AR01')",True
+"Model action: ('B02', 1, 'AR01')",True
+"Model dimensions: ('B02', 1, 'AR01')",True
+"No prohibited model features: ('B02', 1, 'AR01')",True
+"Ridge model status: ('B02', 1, 'AR01')",True
+"Original model authorization unchanged: ('B02', 1, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_01.joblib,True
+"Registry model hash: ('B02', 1, 'AR03')",True
+"Model identity: ('B02', 1, 'AR03')",True
+"Model action: ('B02', 1, 'AR03')",True
+"Model dimensions: ('B02', 1, 'AR03')",True
+"No prohibited model features: ('B02', 1, 'AR03')",True
+"Ridge model status: ('B02', 1, 'AR03')",True
+"Original model authorization unchanged: ('B02', 1, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_01.joblib,True
+"Registry model hash: ('B02', 1, 'AR02')",True
+"Model identity: ('B02', 1, 'AR02')",True
+"Model action: ('B02', 1, 'AR02')",True
+"Model dimensions: ('B02', 1, 'AR02')",True
+"No prohibited model features: ('B02', 1, 'AR02')",True
+"Ridge model status: ('B02', 1, 'AR02')",True
+"Original model authorization unchanged: ('B02', 1, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_01.joblib,True
+"Registry model hash: ('B02', 1, 'AR04')",True
+"Model identity: ('B02', 1, 'AR04')",True
+"Model action: ('B02', 1, 'AR04')",True
+"Model dimensions: ('B02', 1, 'AR04')",True
+"No prohibited model features: ('B02', 1, 'AR04')",True
+"Ridge model status: ('B02', 1, 'AR04')",True
+"Original model authorization unchanged: ('B02', 1, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_02.joblib,True
+"Registry model hash: ('B02', 2, 'AR01')",True
+"Model identity: ('B02', 2, 'AR01')",True
+"Model action: ('B02', 2, 'AR01')",True
+"Model dimensions: ('B02', 2, 'AR01')",True
+"No prohibited model features: ('B02', 2, 'AR01')",True
+"Ridge model status: ('B02', 2, 'AR01')",True
+"Original model authorization unchanged: ('B02', 2, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_02.joblib,True
+"Registry model hash: ('B02', 2, 'AR03')",True
+"Model identity: ('B02', 2, 'AR03')",True
+"Model action: ('B02', 2, 'AR03')",True
+"Model dimensions: ('B02', 2, 'AR03')",True
+"No prohibited model features: ('B02', 2, 'AR03')",True
+"Ridge model status: ('B02', 2, 'AR03')",True
+"Original model authorization unchanged: ('B02', 2, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_02.joblib,True
+"Registry model hash: ('B02', 2, 'AR02')",True
+"Model identity: ('B02', 2, 'AR02')",True
+"Model action: ('B02', 2, 'AR02')",True
+"Model dimensions: ('B02', 2, 'AR02')",True
+"No prohibited model features: ('B02', 2, 'AR02')",True
+"Ridge model status: ('B02', 2, 'AR02')",True
+"Original model authorization unchanged: ('B02', 2, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_02.joblib,True
+"Registry model hash: ('B02', 2, 'AR04')",True
+"Model identity: ('B02', 2, 'AR04')",True
+"Model action: ('B02', 2, 'AR04')",True
+"Model dimensions: ('B02', 2, 'AR04')",True
+"No prohibited model features: ('B02', 2, 'AR04')",True
+"Ridge model status: ('B02', 2, 'AR04')",True
+"Original model authorization unchanged: ('B02', 2, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_03.joblib,True
+"Registry model hash: ('B02', 3, 'AR01')",True
+"Model identity: ('B02', 3, 'AR01')",True
+"Model action: ('B02', 3, 'AR01')",True
+"Model dimensions: ('B02', 3, 'AR01')",True
+"No prohibited model features: ('B02', 3, 'AR01')",True
+"Ridge model status: ('B02', 3, 'AR01')",True
+"Original model authorization unchanged: ('B02', 3, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_03.joblib,True
+"Registry model hash: ('B02', 3, 'AR03')",True
+"Model identity: ('B02', 3, 'AR03')",True
+"Model action: ('B02', 3, 'AR03')",True
+"Model dimensions: ('B02', 3, 'AR03')",True
+"No prohibited model features: ('B02', 3, 'AR03')",True
+"Ridge model status: ('B02', 3, 'AR03')",True
+"Original model authorization unchanged: ('B02', 3, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_03.joblib,True
+"Registry model hash: ('B02', 3, 'AR02')",True
+"Model identity: ('B02', 3, 'AR02')",True
+"Model action: ('B02', 3, 'AR02')",True
+"Model dimensions: ('B02', 3, 'AR02')",True
+"No prohibited model features: ('B02', 3, 'AR02')",True
+"Ridge model status: ('B02', 3, 'AR02')",True
+"Original model authorization unchanged: ('B02', 3, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_03.joblib,True
+"Registry model hash: ('B02', 3, 'AR04')",True
+"Model identity: ('B02', 3, 'AR04')",True
+"Model action: ('B02', 3, 'AR04')",True
+"Model dimensions: ('B02', 3, 'AR04')",True
+"No prohibited model features: ('B02', 3, 'AR04')",True
+"Ridge model status: ('B02', 3, 'AR04')",True
+"Original model authorization unchanged: ('B02', 3, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_01.joblib,True
+"Registry model hash: ('R-B01', 1, 'AR01')",True
+"Model identity: ('R-B01', 1, 'AR01')",True
+"Model action: ('R-B01', 1, 'AR01')",True
+"Model dimensions: ('R-B01', 1, 'AR01')",True
+"No prohibited model features: ('R-B01', 1, 'AR01')",True
+"Ridge model status: ('R-B01', 1, 'AR01')",True
+"Original model authorization unchanged: ('R-B01', 1, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_01.joblib,True
+"Registry model hash: ('R-B01', 1, 'AR03')",True
+"Model identity: ('R-B01', 1, 'AR03')",True
+"Model action: ('R-B01', 1, 'AR03')",True
+"Model dimensions: ('R-B01', 1, 'AR03')",True
+"No prohibited model features: ('R-B01', 1, 'AR03')",True
+"Ridge model status: ('R-B01', 1, 'AR03')",True
+"Original model authorization unchanged: ('R-B01', 1, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_01.joblib,True
+"Registry model hash: ('R-B01', 1, 'AR02')",True
+"Model identity: ('R-B01', 1, 'AR02')",True
+"Model action: ('R-B01', 1, 'AR02')",True
+"Model dimensions: ('R-B01', 1, 'AR02')",True
+"No prohibited model features: ('R-B01', 1, 'AR02')",True
+"Ridge model status: ('R-B01', 1, 'AR02')",True
+"Original model authorization unchanged: ('R-B01', 1, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_01.joblib,True
+"Registry model hash: ('R-B01', 1, 'AR04')",True
+"Model identity: ('R-B01', 1, 'AR04')",True
+"Model action: ('R-B01', 1, 'AR04')",True
+"Model dimensions: ('R-B01', 1, 'AR04')",True
+"No prohibited model features: ('R-B01', 1, 'AR04')",True
+"Ridge model status: ('R-B01', 1, 'AR04')",True
+"Original model authorization unchanged: ('R-B01', 1, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_02.joblib,True
+"Registry model hash: ('R-B01', 2, 'AR01')",True
+"Model identity: ('R-B01', 2, 'AR01')",True
+"Model action: ('R-B01', 2, 'AR01')",True
+"Model dimensions: ('R-B01', 2, 'AR01')",True
+"No prohibited model features: ('R-B01', 2, 'AR01')",True
+"Ridge model status: ('R-B01', 2, 'AR01')",True
+"Original model authorization unchanged: ('R-B01', 2, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_02.joblib,True
+"Registry model hash: ('R-B01', 2, 'AR03')",True
+"Model identity: ('R-B01', 2, 'AR03')",True
+"Model action: ('R-B01', 2, 'AR03')",True
+"Model dimensions: ('R-B01', 2, 'AR03')",True
+"No prohibited model features: ('R-B01', 2, 'AR03')",True
+"Ridge model status: ('R-B01', 2, 'AR03')",True
+"Original model authorization unchanged: ('R-B01', 2, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_02.joblib,True
+"Registry model hash: ('R-B01', 2, 'AR02')",True
+"Model identity: ('R-B01', 2, 'AR02')",True
+"Model action: ('R-B01', 2, 'AR02')",True
+"Model dimensions: ('R-B01', 2, 'AR02')",True
+"No prohibited model features: ('R-B01', 2, 'AR02')",True
+"Ridge model status: ('R-B01', 2, 'AR02')",True
+"Original model authorization unchanged: ('R-B01', 2, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_02.joblib,True
+"Registry model hash: ('R-B01', 2, 'AR04')",True
+"Model identity: ('R-B01', 2, 'AR04')",True
+"Model action: ('R-B01', 2, 'AR04')",True
+"Model dimensions: ('R-B01', 2, 'AR04')",True
+"No prohibited model features: ('R-B01', 2, 'AR04')",True
+"Ridge model status: ('R-B01', 2, 'AR04')",True
+"Original model authorization unchanged: ('R-B01', 2, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_03.joblib,True
+"Registry model hash: ('R-B01', 3, 'AR01')",True
+"Model identity: ('R-B01', 3, 'AR01')",True
+"Model action: ('R-B01', 3, 'AR01')",True
+"Model dimensions: ('R-B01', 3, 'AR01')",True
+"No prohibited model features: ('R-B01', 3, 'AR01')",True
+"Ridge model status: ('R-B01', 3, 'AR01')",True
+"Original model authorization unchanged: ('R-B01', 3, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_03.joblib,True
+"Registry model hash: ('R-B01', 3, 'AR03')",True
+"Model identity: ('R-B01', 3, 'AR03')",True
+"Model action: ('R-B01', 3, 'AR03')",True
+"Model dimensions: ('R-B01', 3, 'AR03')",True
+"No prohibited model features: ('R-B01', 3, 'AR03')",True
+"Ridge model status: ('R-B01', 3, 'AR03')",True
+"Original model authorization unchanged: ('R-B01', 3, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_03.joblib,True
+"Registry model hash: ('R-B01', 3, 'AR02')",True
+"Model identity: ('R-B01', 3, 'AR02')",True
+"Model action: ('R-B01', 3, 'AR02')",True
+"Model dimensions: ('R-B01', 3, 'AR02')",True
+"No prohibited model features: ('R-B01', 3, 'AR02')",True
+"Ridge model status: ('R-B01', 3, 'AR02')",True
+"Original model authorization unchanged: ('R-B01', 3, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_03.joblib,True
+"Registry model hash: ('R-B01', 3, 'AR04')",True
+"Model identity: ('R-B01', 3, 'AR04')",True
+"Model action: ('R-B01', 3, 'AR04')",True
+"Model dimensions: ('R-B01', 3, 'AR04')",True
+"No prohibited model features: ('R-B01', 3, 'AR04')",True
+"Ridge model status: ('R-B01', 3, 'AR04')",True
+"Original model authorization unchanged: ('R-B01', 3, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_01.joblib,True
+"Registry model hash: ('R-B02', 1, 'AR01')",True
+"Model identity: ('R-B02', 1, 'AR01')",True
+"Model action: ('R-B02', 1, 'AR01')",True
+"Model dimensions: ('R-B02', 1, 'AR01')",True
+"No prohibited model features: ('R-B02', 1, 'AR01')",True
+"Ridge model status: ('R-B02', 1, 'AR01')",True
+"Original model authorization unchanged: ('R-B02', 1, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_01.joblib,True
+"Registry model hash: ('R-B02', 1, 'AR03')",True
+"Model identity: ('R-B02', 1, 'AR03')",True
+"Model action: ('R-B02', 1, 'AR03')",True
+"Model dimensions: ('R-B02', 1, 'AR03')",True
+"No prohibited model features: ('R-B02', 1, 'AR03')",True
+"Ridge model status: ('R-B02', 1, 'AR03')",True
+"Original model authorization unchanged: ('R-B02', 1, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_01.joblib,True
+"Registry model hash: ('R-B02', 1, 'AR02')",True
+"Model identity: ('R-B02', 1, 'AR02')",True
+"Model action: ('R-B02', 1, 'AR02')",True
+"Model dimensions: ('R-B02', 1, 'AR02')",True
+"No prohibited model features: ('R-B02', 1, 'AR02')",True
+"Ridge model status: ('R-B02', 1, 'AR02')",True
+"Original model authorization unchanged: ('R-B02', 1, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_01.joblib,True
+"Registry model hash: ('R-B02', 1, 'AR04')",True
+"Model identity: ('R-B02', 1, 'AR04')",True
+"Model action: ('R-B02', 1, 'AR04')",True
+"Model dimensions: ('R-B02', 1, 'AR04')",True
+"No prohibited model features: ('R-B02', 1, 'AR04')",True
+"Ridge model status: ('R-B02', 1, 'AR04')",True
+"Original model authorization unchanged: ('R-B02', 1, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_02.joblib,True
+"Registry model hash: ('R-B02', 2, 'AR01')",True
+"Model identity: ('R-B02', 2, 'AR01')",True
+"Model action: ('R-B02', 2, 'AR01')",True
+"Model dimensions: ('R-B02', 2, 'AR01')",True
+"No prohibited model features: ('R-B02', 2, 'AR01')",True
+"Ridge model status: ('R-B02', 2, 'AR01')",True
+"Original model authorization unchanged: ('R-B02', 2, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_02.joblib,True
+"Registry model hash: ('R-B02', 2, 'AR03')",True
+"Model identity: ('R-B02', 2, 'AR03')",True
+"Model action: ('R-B02', 2, 'AR03')",True
+"Model dimensions: ('R-B02', 2, 'AR03')",True
+"No prohibited model features: ('R-B02', 2, 'AR03')",True
+"Ridge model status: ('R-B02', 2, 'AR03')",True
+"Original model authorization unchanged: ('R-B02', 2, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_02.joblib,True
+"Registry model hash: ('R-B02', 2, 'AR02')",True
+"Model identity: ('R-B02', 2, 'AR02')",True
+"Model action: ('R-B02', 2, 'AR02')",True
+"Model dimensions: ('R-B02', 2, 'AR02')",True
+"No prohibited model features: ('R-B02', 2, 'AR02')",True
+"Ridge model status: ('R-B02', 2, 'AR02')",True
+"Original model authorization unchanged: ('R-B02', 2, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_02.joblib,True
+"Registry model hash: ('R-B02', 2, 'AR04')",True
+"Model identity: ('R-B02', 2, 'AR04')",True
+"Model action: ('R-B02', 2, 'AR04')",True
+"Model dimensions: ('R-B02', 2, 'AR04')",True
+"No prohibited model features: ('R-B02', 2, 'AR04')",True
+"Ridge model status: ('R-B02', 2, 'AR04')",True
+"Original model authorization unchanged: ('R-B02', 2, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_03.joblib,True
+"Registry model hash: ('R-B02', 3, 'AR01')",True
+"Model identity: ('R-B02', 3, 'AR01')",True
+"Model action: ('R-B02', 3, 'AR01')",True
+"Model dimensions: ('R-B02', 3, 'AR01')",True
+"No prohibited model features: ('R-B02', 3, 'AR01')",True
+"Ridge model status: ('R-B02', 3, 'AR01')",True
+"Original model authorization unchanged: ('R-B02', 3, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_03.joblib,True
+"Registry model hash: ('R-B02', 3, 'AR03')",True
+"Model identity: ('R-B02', 3, 'AR03')",True
+"Model action: ('R-B02', 3, 'AR03')",True
+"Model dimensions: ('R-B02', 3, 'AR03')",True
+"No prohibited model features: ('R-B02', 3, 'AR03')",True
+"Ridge model status: ('R-B02', 3, 'AR03')",True
+"Original model authorization unchanged: ('R-B02', 3, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_03.joblib,True
+"Registry model hash: ('R-B02', 3, 'AR02')",True
+"Model identity: ('R-B02', 3, 'AR02')",True
+"Model action: ('R-B02', 3, 'AR02')",True
+"Model dimensions: ('R-B02', 3, 'AR02')",True
+"No prohibited model features: ('R-B02', 3, 'AR02')",True
+"Ridge model status: ('R-B02', 3, 'AR02')",True
+"Original model authorization unchanged: ('R-B02', 3, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_03.joblib,True
+"Registry model hash: ('R-B02', 3, 'AR04')",True
+"Model identity: ('R-B02', 3, 'AR04')",True
+"Model action: ('R-B02', 3, 'AR04')",True
+"Model dimensions: ('R-B02', 3, 'AR04')",True
+"No prohibited model features: ('R-B02', 3, 'AR04')",True
+"Ridge model status: ('R-B02', 3, 'AR04')",True
+"Original model authorization unchanged: ('R-B02', 3, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_01.joblib,True
+"Registry model hash: ('R-B03', 1, 'AR01')",True
+"Model identity: ('R-B03', 1, 'AR01')",True
+"Model action: ('R-B03', 1, 'AR01')",True
+"Model dimensions: ('R-B03', 1, 'AR01')",True
+"No prohibited model features: ('R-B03', 1, 'AR01')",True
+"Ridge model status: ('R-B03', 1, 'AR01')",True
+"Original model authorization unchanged: ('R-B03', 1, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_01.joblib,True
+"Registry model hash: ('R-B03', 1, 'AR03')",True
+"Model identity: ('R-B03', 1, 'AR03')",True
+"Model action: ('R-B03', 1, 'AR03')",True
+"Model dimensions: ('R-B03', 1, 'AR03')",True
+"No prohibited model features: ('R-B03', 1, 'AR03')",True
+"Ridge model status: ('R-B03', 1, 'AR03')",True
+"Original model authorization unchanged: ('R-B03', 1, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_01.joblib,True
+"Registry model hash: ('R-B03', 1, 'AR02')",True
+"Model identity: ('R-B03', 1, 'AR02')",True
+"Model action: ('R-B03', 1, 'AR02')",True
+"Model dimensions: ('R-B03', 1, 'AR02')",True
+"No prohibited model features: ('R-B03', 1, 'AR02')",True
+"Ridge model status: ('R-B03', 1, 'AR02')",True
+"Original model authorization unchanged: ('R-B03', 1, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_01.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_01.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_01.joblib,True
+"Registry model hash: ('R-B03', 1, 'AR04')",True
+"Model identity: ('R-B03', 1, 'AR04')",True
+"Model action: ('R-B03', 1, 'AR04')",True
+"Model dimensions: ('R-B03', 1, 'AR04')",True
+"No prohibited model features: ('R-B03', 1, 'AR04')",True
+"Ridge model status: ('R-B03', 1, 'AR04')",True
+"Original model authorization unchanged: ('R-B03', 1, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_02.joblib,True
+"Registry model hash: ('R-B03', 2, 'AR01')",True
+"Model identity: ('R-B03', 2, 'AR01')",True
+"Model action: ('R-B03', 2, 'AR01')",True
+"Model dimensions: ('R-B03', 2, 'AR01')",True
+"No prohibited model features: ('R-B03', 2, 'AR01')",True
+"Ridge model status: ('R-B03', 2, 'AR01')",True
+"Original model authorization unchanged: ('R-B03', 2, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_02.joblib,True
+"Registry model hash: ('R-B03', 2, 'AR03')",True
+"Model identity: ('R-B03', 2, 'AR03')",True
+"Model action: ('R-B03', 2, 'AR03')",True
+"Model dimensions: ('R-B03', 2, 'AR03')",True
+"No prohibited model features: ('R-B03', 2, 'AR03')",True
+"Ridge model status: ('R-B03', 2, 'AR03')",True
+"Original model authorization unchanged: ('R-B03', 2, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_02.joblib,True
+"Registry model hash: ('R-B03', 2, 'AR02')",True
+"Model identity: ('R-B03', 2, 'AR02')",True
+"Model action: ('R-B03', 2, 'AR02')",True
+"Model dimensions: ('R-B03', 2, 'AR02')",True
+"No prohibited model features: ('R-B03', 2, 'AR02')",True
+"Ridge model status: ('R-B03', 2, 'AR02')",True
+"Original model authorization unchanged: ('R-B03', 2, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_02.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_02.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_02.joblib,True
+"Registry model hash: ('R-B03', 2, 'AR04')",True
+"Model identity: ('R-B03', 2, 'AR04')",True
+"Model action: ('R-B03', 2, 'AR04')",True
+"Model dimensions: ('R-B03', 2, 'AR04')",True
+"No prohibited model features: ('R-B03', 2, 'AR04')",True
+"Ridge model status: ('R-B03', 2, 'AR04')",True
+"Original model authorization unchanged: ('R-B03', 2, 'AR04')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_03.joblib,True
+"Registry model hash: ('R-B03', 3, 'AR01')",True
+"Model identity: ('R-B03', 3, 'AR01')",True
+"Model action: ('R-B03', 3, 'AR01')",True
+"Model dimensions: ('R-B03', 3, 'AR01')",True
+"No prohibited model features: ('R-B03', 3, 'AR01')",True
+"Ridge model status: ('R-B03', 3, 'AR01')",True
+"Original model authorization unchanged: ('R-B03', 3, 'AR01')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_03.joblib,True
+"Registry model hash: ('R-B03', 3, 'AR03')",True
+"Model identity: ('R-B03', 3, 'AR03')",True
+"Model action: ('R-B03', 3, 'AR03')",True
+"Model dimensions: ('R-B03', 3, 'AR03')",True
+"No prohibited model features: ('R-B03', 3, 'AR03')",True
+"Ridge model status: ('R-B03', 3, 'AR03')",True
+"Original model authorization unchanged: ('R-B03', 3, 'AR03')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_03.joblib,True
+"Registry model hash: ('R-B03', 3, 'AR02')",True
+"Model identity: ('R-B03', 3, 'AR02')",True
+"Model action: ('R-B03', 3, 'AR02')",True
+"Model dimensions: ('R-B03', 3, 'AR02')",True
+"No prohibited model features: ('R-B03', 3, 'AR02')",True
+"Ridge model status: ('R-B03', 3, 'AR02')",True
+"Original model authorization unchanged: ('R-B03', 3, 'AR02')",True
+Unique registered checksum: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_03.joblib,True
+Source available: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_03.joblib,True
+Source verified: experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_03.joblib,True
+"Registry model hash: ('R-B03', 3, 'AR04')",True
+"Model identity: ('R-B03', 3, 'AR04')",True
+"Model action: ('R-B03', 3, 'AR04')",True
+"Model dimensions: ('R-B03', 3, 'AR04')",True
+"No prohibited model features: ('R-B03', 3, 'AR04')",True
+"Ridge model status: ('R-B03', 3, 'AR04')",True
+"Original model authorization unchanged: ('R-B03', 3, 'AR04')",True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source verified: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source available: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source verified: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+No gold columns in classifier predictions,True
+Original clipped risk column: AR01,True
+Original raw risk column: AR01,True
+Original clipped risk column: AR02,True
+Original raw risk column: AR02,True
+Original clipped risk column: AR03,True
+Original raw risk column: AR03,True
+Original clipped risk column: AR04,True
+Original raw risk column: AR04,True
+Fold 1 original population,True
+Fold 1 held-out identity,True
+Outer test folds disjoint,True
+Four configurations registered,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Original B02 fine eligibility reproduced,True
+Original B02 parent eligibility reproduced,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 1/AR01,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 1/AR02,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 1/AR03,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 1/AR04,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source verified: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source available: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source verified: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+No gold columns in classifier predictions,True
+Original clipped risk column: AR01,True
+Original raw risk column: AR01,True
+Original clipped risk column: AR02,True
+Original raw risk column: AR02,True
+Original clipped risk column: AR03,True
+Original raw risk column: AR03,True
+Original clipped risk column: AR04,True
+Original raw risk column: AR04,True
+Fold 2 original population,True
+Fold 2 held-out identity,True
+Outer test folds disjoint,True
+Four configurations registered,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Original B02 fine eligibility reproduced,True
+Original B02 parent eligibility reproduced,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 2/AR01,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 2/AR02,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 2/AR03,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 2/AR04,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source verified: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source available: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source verified: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+No gold columns in classifier predictions,True
+Original clipped risk column: AR01,True
+Original raw risk column: AR01,True
+Original clipped risk column: AR02,True
+Original raw risk column: AR02,True
+Original clipped risk column: AR03,True
+Original raw risk column: AR03,True
+Original clipped risk column: AR04,True
+Original raw risk column: AR04,True
+Fold 3 original population,True
+Fold 3 held-out identity,True
+Outer test folds disjoint,True
+Four configurations registered,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Original B02 fine eligibility reproduced,True
+Original B02 parent eligibility reproduced,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 3/AR01,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 3/AR02,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 3/AR03,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+B02 risk reproduction: fold 3/AR04,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory held-out role,True
+Classifier fold identity,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference requirement IDs unique,True
+Source requirement IDs unique,True
+Source population matches reference,True
+Single registered classification threshold,True
+Classification threshold valid,True
+Boolean encoding valid,True
+Classifier array dimensions,True
+Valid classifier probabilities,True
+Valid training prevalence,True
+Threshold predictions reproduced,True
+Valid defect probabilities,True
+Threshold restored,True
+Shared conventional features identical,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Exploratory inference approved,True
+Action model identity preserved,True
+Exact feature order preserved,True
+Valid risk inference inputs,True
+Eligible action risks finite,True
+Ineligible risks undefined,True
+Complete held-out population,True
+All action-risk model profiles produced,True
+All original B02 risk reproductions passed,True
+Complete four-configuration predictions,True
+Unique configuration/fold/requirement identity,True
+No gold outcomes in exported predictions,True
+Persistent prediction checksum verified,True
+Persistent prediction checksum verified,True
+Persistent prediction checksum verified,True

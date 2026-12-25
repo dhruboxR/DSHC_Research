@@ -1,0 +1,119 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "05C",
+  "created_at": "2026-12-20T19:08:17.133829+00:00",
+  "analysis_role": "EXPLORATORY",
+  "heldout_requirements": 1726,
+  "evaluated_prediction_records": 6904,
+  "classifier_configurations": 4,
+  "classification_profiles": 32,
+  "coverage_profiles": 16,
+  "child_label_profiles": 160,
+  "rarity_profiles": 20,
+  "bootstrap_profiles": 18,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "leakage_components": 75,
+  "figures_generated": 4,
+  "thresholds_changed_after_prediction": false,
+  "additional_model_training": false,
+  "original_primary_classifier_preserved": true,
+  "alternative_primary_classifier_selected": false,
+  "original_phase10_preserved": true,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1332,
+  "failed_validation_checks": 0,
+  "execution_seconds": 3.4426302359997862,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+    "experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json": "999acf31a634db1c40aa06037bbab6b56347c9144513d675db6c23dd952f43b4",
+    "experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json": "bb19fdb9d578b15f7baf0ea2959264f312f9bb774763958c5148eebd98e08188",
+    "experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json": "8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61",
+    "experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv": "dc387c994754f1ee88ad5cf8e10f5fe6053a8b0d021bafe714005ec5c1a2e09c",
+    "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv": "811704379518ca0d591bd4f6ca0eca8dc58b2c9ca4a3d5ce9a8eb2e2b8be0815",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv": "f88b652750eda4ec7a127e3e7ed642862c9554713166a62316933cc6763d33a0",
+    "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv": "7f6dd4c7581fa8f7e1f61da4951806bfbf1e17dd1ee90666dd678d2d054310bd",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv": "5a6d1f608badf0052b289942cab7cff5a587d6cdaef63e27bd51ea8bd89b2e92",
+    "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv": "ac6b75d52729cf0cd1b13c5a80b01761ee5a31e37c3bf2f20ae801243b18e310",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv": "aabc6a65dad08b64f55e5adcfccf10fd37d1fd17e75be6f501ae5695b69eef95"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_01_child_classification_performance.png",
+      "sha256": "d9177ae5905f87fd1fe6647c03fe44df9d869480dc61f895156596e28d8d0e22"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_01_child_classification_performance.pdf",
+      "sha256": "ce5eb8980d2c3f775bcf6e91c2c2c0632b335450033769b281bf6872a70c7931"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_02_automation_coverage.png",
+      "sha256": "36d9563366cab256eaa6d731ad0ec6a4124264731b9d8fa11c197e00c7cdfff2"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_02_automation_coverage.pdf",
+      "sha256": "6783df3b353d17d3c3a9f72a2fb13bd46e15c20055a59edbbf6a5a8e6acbf26f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.png",
+      "sha256": "1ca3caae9059ea35460a04d8e2e6bf44bfcfa0e3646aa92230c043244a787ecd"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_03_empty_prediction_reduction.pdf",
+      "sha256": "9099af36ba74d6a7ee5df2aaff4bc0a32673f85c5b34c6dfd279b1ac42b62d51"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.png",
+      "sha256": "8b78c96b7b2d7782b1c9665660871a4e9e106ebeb2dade96066abef38ef995ea"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/05C_04_rare_label_recognition.pdf",
+      "sha256": "aadd2399607351ac5411cd3a76017c5b480b10b7a73bb299ec319b0b3578f837"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_classification_performance.csv",
+      "sha256": "c7464eccc6f039a909054cff99efb78615f559ea27ba7ff02b70926800e80653"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_coverage_profiles.csv",
+      "sha256": "3228b8315632ff60a34ff327238f9188fe0670f77eaa5e71026c48eb8c5d8528"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_coverage_summary.csv",
+      "sha256": "1c09f48be3f8100ed79aad7604a1d2b167a8b1ef8118da8e44e99776c8825186"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_training_support_profiles.csv",
+      "sha256": "44aee9afa8f0f48f6da86c1294138d986090457e5fb26028ffe40d1fa65ab791"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_child_label_profiles.csv",
+      "sha256": "b6e201c8f7d2776bda4f0e3977c4a4d3cfbb0a28c7458e4f7d5fe8b80d319956"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_label_rarity_profiles.csv",
+      "sha256": "b105ee68256486c652fe7b31c2f2da7469aba9f5c43a497dcb5aece04a88567e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_matched_classifier_comparisons.csv",
+      "sha256": "3d60208bb7bd9d68547361e2d348d7ba5c9a31918389fc7680e512c630029c7f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv",
+      "sha256": "52848c812c7295d201f47927f51b1afe204f81e53f534b692ffba86eb515047b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv",
+      "sha256": "244ca5a7e8bf40babf502b67ca395633584df177adc493bd9b9a47c0963a18c8"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/05C_classification_validation_checks.csv",
+      "sha256": "ee53b10320c85eefb7b9845aa13f9a412b2f6206fe5729e09ff434ac291d76c7"
+    },
+    {
+      "path": "experiments/research_extension/outputs/reports/05C_coverage_aware_classification_evaluation.md",
+      "sha256": "1b5c97337f557ec202e181870b527d7bd9621628f4b222bc6f4f9e7917b7d600"
+    }
+  ]
+}

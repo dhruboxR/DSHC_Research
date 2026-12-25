@@ -1,0 +1,31 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "05B",
+  "status": "PREDICTIONS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "heldout_requirements": 1726,
+  "classifier_configurations": 4,
+  "prediction_records": 6904,
+  "completed_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "threshold_register_sha256": "dc387c994754f1ee88ad5cf8e10f5fe6053a8b0d021bafe714005ec5c1a2e09c",
+  "gold_outcomes_loaded": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv",
+      "sha256": "811704379518ca0d591bd4f6ca0eca8dc58b2c9ca4a3d5ce9a8eb2e2b8be0815"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv",
+      "sha256": "7f6dd4c7581fa8f7e1f61da4951806bfbf1e17dd1ee90666dd678d2d054310bd"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv",
+      "sha256": "ac6b75d52729cf0cd1b13c5a80b01761ee5a31e37c3bf2f20ae801243b18e310"
+    }
+  ]
+}

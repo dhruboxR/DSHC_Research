@@ -1,0 +1,7 @@
+outer_fold,estimator,defect_feature,standardized_coefficient,oracle_only
+1,E04,predicted_non_conformance_probability,-0.12682638224973222,False
+1,E07,gold_non_conformance,-0.211624207811052,True
+2,E04,predicted_non_conformance_probability,0.7354306031049409,False
+2,E07,gold_non_conformance,-0.0184092330172393,True
+3,E04,predicted_non_conformance_probability,-0.033487336047683246,False
+3,E07,gold_non_conformance,-0.9171740293520658,True

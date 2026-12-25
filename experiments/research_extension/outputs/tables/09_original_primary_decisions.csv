@@ -1,0 +1,4 @@
+hypothesis,primary_question,original_status,original_decision,phase11_decision,analysis_role
+H1,Adjusted defect-error association,QUASI_COMPLETE_SEPARATION,NOT_ESTIMABLE,UNCHANGED,ORIGINAL_CONFIRMATORY
+H2,Incremental error detection AP,ESTIMABLE,REGISTERED_SUCCESS_CRITERIA_NOT_MET,UNCHANGED,ORIGINAL_CONFIRMATORY
+H3,Hierarchical risk at 80% coverage,PRIMARY_COVERAGE_INFEASIBLE,NOT_ESTIMABLE,UNCHANGED,ORIGINAL_CONFIRMATORY

@@ -1,0 +1,410 @@
+check,passed
+Integration not previously completed,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Source integrity: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Unique verified manifest: 01,True
+Source exists: experiments/research_extension/outputs/validated/01_failure_analysis_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/01_failure_analysis_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/01_child_label_failure_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/01_child_label_failure_profiles.csv,True
+Unique table: 01_child_label_failure_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/01_failure_type_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/01_failure_type_profiles.csv,True
+Unique table: 01_failure_type_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/01_label_rarity_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/01_label_rarity_profiles.csv,True
+Unique table: 01_label_rarity_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/01_training_support_failures.csv,True
+Source integrity: experiments/research_extension/outputs/tables/01_training_support_failures.csv,True
+Unique table: 01_training_support_failures.csv,True
+Unique verified manifest: 02,True
+Source exists: experiments/research_extension/outputs/validated/02_redundancy_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/02_redundancy_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/02_conditional_risk_strata.csv,True
+Source integrity: experiments/research_extension/outputs/tables/02_conditional_risk_strata.csv,True
+Unique table: 02_conditional_risk_strata.csv,True
+Source exists: experiments/research_extension/outputs/tables/02_incremental_error_detection_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/02_incremental_error_detection_profiles.csv,True
+Unique table: 02_incremental_error_detection_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/02_prediction_availability_performance.csv,True
+Source integrity: experiments/research_extension/outputs/tables/02_prediction_availability_performance.csv,True
+Unique table: 02_prediction_availability_performance.csv,True
+Source exists: experiments/research_extension/outputs/tables/02_score_correlation_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/02_score_correlation_profiles.csv,True
+Unique table: 02_score_correlation_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/02_score_source_register.csv,True
+Source integrity: experiments/research_extension/outputs/tables/02_score_source_register.csv,True
+Unique table: 02_score_source_register.csv,True
+Unique verified manifest: 03,True
+Source exists: experiments/research_extension/outputs/validated/03_gold_defect_oracle_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/03_gold_defect_oracle_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/03_defect_coefficient_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/03_defect_coefficient_profiles.csv,True
+Unique table: 03_defect_coefficient_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/03_oracle_bootstrap_intervals.csv,True
+Source integrity: experiments/research_extension/outputs/tables/03_oracle_bootstrap_intervals.csv,True
+Unique table: 03_oracle_bootstrap_intervals.csv,True
+Source exists: experiments/research_extension/outputs/tables/03_oracle_incremental_comparisons.csv,True
+Source integrity: experiments/research_extension/outputs/tables/03_oracle_incremental_comparisons.csv,True
+Unique table: 03_oracle_incremental_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/03_oracle_performance_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/03_oracle_performance_profiles.csv,True
+Unique table: 03_oracle_performance_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/03_score_reproduction_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/03_score_reproduction_profiles.csv,True
+Unique table: 03_score_reproduction_profiles.csv,True
+Unique verified manifest: 04,True
+Source exists: experiments/research_extension/outputs/validated/04_alternative_defect_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/04_alternative_defect_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/04_bootstrap_intervals.csv,True
+Source integrity: experiments/research_extension/outputs/tables/04_bootstrap_intervals.csv,True
+Unique table: 04_bootstrap_intervals.csv,True
+Source exists: experiments/research_extension/outputs/tables/04_defect_coefficients.csv,True
+Source integrity: experiments/research_extension/outputs/tables/04_defect_coefficients.csv,True
+Unique table: 04_defect_coefficients.csv,True
+Source exists: experiments/research_extension/outputs/tables/04_defect_prediction_performance.csv,True
+Source integrity: experiments/research_extension/outputs/tables/04_defect_prediction_performance.csv,True
+Unique table: 04_defect_prediction_performance.csv,True
+Source exists: experiments/research_extension/outputs/tables/04_error_detection_performance.csv,True
+Source integrity: experiments/research_extension/outputs/tables/04_error_detection_performance.csv,True
+Unique table: 04_error_detection_performance.csv,True
+Source exists: experiments/research_extension/outputs/tables/04_matched_error_comparisons.csv,True
+Source integrity: experiments/research_extension/outputs/tables/04_matched_error_comparisons.csv,True
+Unique table: 04_matched_error_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/04_original_score_reproduction.csv,True
+Source integrity: experiments/research_extension/outputs/tables/04_original_score_reproduction.csv,True
+Unique table: 04_original_score_reproduction.csv,True
+Source exists: experiments/research_extension/outputs/tables/04_training_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/04_training_profiles.csv,True
+Unique table: 04_training_profiles.csv,True
+Unique verified manifest: 05A,True
+Source exists: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/05A_convergence_warnings.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05A_convergence_warnings.csv,True
+Unique table: 05A_convergence_warnings.csv,True
+Source exists: experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv,True
+Unique table: 05A_final_classifier_configuration_register.csv,True
+Source exists: experiments/research_extension/outputs/tables/05A_final_refit_threshold_tuning_results.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05A_final_refit_threshold_tuning_results.csv,True
+Unique table: 05A_final_refit_threshold_tuning_results.csv,True
+Source exists: experiments/research_extension/outputs/tables/05A_selected_final_thresholds.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05A_selected_final_thresholds.csv,True
+Unique table: 05A_selected_final_thresholds.csv,True
+Source exists: experiments/research_extension/outputs/tables/05A_tuning_fit_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05A_tuning_fit_profiles.csv,True
+Unique table: 05A_tuning_fit_profiles.csv,True
+Unique verified manifest: 05C,True
+Source exists: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/05C_child_label_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_child_label_profiles.csv,True
+Unique table: 05C_child_label_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_classification_performance.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_classification_performance.csv,True
+Unique table: 05C_classification_performance.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Unique table: 05C_classifier_bootstrap_intervals.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_coverage_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_coverage_profiles.csv,True
+Unique table: 05C_coverage_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_coverage_summary.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_coverage_summary.csv,True
+Unique table: 05C_coverage_summary.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_label_rarity_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_label_rarity_profiles.csv,True
+Unique table: 05C_label_rarity_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_matched_classifier_comparisons.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_matched_classifier_comparisons.csv,True
+Unique table: 05C_matched_classifier_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/05C_training_support_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/05C_training_support_profiles.csv,True
+Unique table: 05C_training_support_profiles.csv,True
+Unique verified manifest: 06E,True
+Source exists: experiments/research_extension/outputs/validated/06E_comparative_classification_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/06E_comparative_classification_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/06E_child_label_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_child_label_profiles.csv,True
+Unique table: 06E_child_label_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/06E_classification_performance.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_classification_performance.csv,True
+Unique table: 06E_classification_performance.csv,True
+Source exists: experiments/research_extension/outputs/tables/06E_coverage_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_coverage_profiles.csv,True
+Unique table: 06E_coverage_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/06E_coverage_summary.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_coverage_summary.csv,True
+Unique table: 06E_coverage_summary.csv,True
+Source exists: experiments/research_extension/outputs/tables/06E_historical_metric_reproduction.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_historical_metric_reproduction.csv,True
+Unique table: 06E_historical_metric_reproduction.csv,True
+Source exists: experiments/research_extension/outputs/tables/06E_matched_comparisons.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_matched_comparisons.csv,True
+Unique table: 06E_matched_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv,True
+Unique table: 06E_paired_bootstrap_intervals.csv,True
+Source exists: experiments/research_extension/outputs/tables/06E_rare_label_recall.csv,True
+Source integrity: experiments/research_extension/outputs/tables/06E_rare_label_recall.csv,True
+Unique table: 06E_rare_label_recall.csv,True
+Unique verified manifest: 07E,True
+Source exists: experiments/research_extension/outputs/validated/07E_comparative_defect_error_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/07E_comparative_defect_error_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/07E_comparative_error_performance.csv,True
+Source integrity: experiments/research_extension/outputs/tables/07E_comparative_error_performance.csv,True
+Unique table: 07E_comparative_error_performance.csv,True
+Source exists: experiments/research_extension/outputs/tables/07E_contextual_error_inference_profiles.csv,True
+Source integrity: experiments/research_extension/outputs/tables/07E_contextual_error_inference_profiles.csv,True
+Unique table: 07E_contextual_error_inference_profiles.csv,True
+Source exists: experiments/research_extension/outputs/tables/07E_matched_error_comparisons.csv,True
+Source integrity: experiments/research_extension/outputs/tables/07E_matched_error_comparisons.csv,True
+Unique table: 07E_matched_error_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/07E_paired_defect_bootstrap.csv,True
+Source integrity: experiments/research_extension/outputs/tables/07E_paired_defect_bootstrap.csv,True
+Unique table: 07E_paired_defect_bootstrap.csv,True
+Source exists: experiments/research_extension/outputs/tables/07E_representation_defect_increment.csv,True
+Source integrity: experiments/research_extension/outputs/tables/07E_representation_defect_increment.csv,True
+Unique table: 07E_representation_defect_increment.csv,True
+Unique verified manifest: 08E,True
+Source exists: experiments/research_extension/outputs/validated/08E_comparative_selective_evaluation_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/08E_comparative_selective_evaluation_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/08E_fold_loss_sensitivity.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08E_fold_loss_sensitivity.csv,True
+Unique table: 08E_fold_loss_sensitivity.csv,True
+Source exists: experiments/research_extension/outputs/tables/08E_fold_selective_metrics.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08E_fold_selective_metrics.csv,True
+Unique table: 08E_fold_selective_metrics.csv,True
+Source exists: experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv,True
+Unique table: 08E_matched_selective_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/08E_pooled_loss_sensitivity.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08E_pooled_loss_sensitivity.csv,True
+Unique table: 08E_pooled_loss_sensitivity.csv,True
+Source exists: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Unique table: 08E_pooled_selective_metrics.csv,True
+Source exists: experiments/research_extension/outputs/tables/08E_selective_policy_jobs.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08E_selective_policy_jobs.csv,True
+Unique table: 08E_selective_policy_jobs.csv,True
+Unique verified manifest: 08F,True
+Source exists: experiments/research_extension/outputs/validated/08F_selective_statistical_evaluation_manifest.json,True
+Source integrity: experiments/research_extension/outputs/validated/08F_selective_statistical_evaluation_manifest.json,True
+Source exists: experiments/research_extension/outputs/tables/08F_common_range_aurc.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08F_common_range_aurc.csv,True
+Unique table: 08F_common_range_aurc.csv,True
+Source exists: experiments/research_extension/outputs/tables/08F_coverage80_scientific_assessment.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08F_coverage80_scientific_assessment.csv,True
+Unique table: 08F_coverage80_scientific_assessment.csv,True
+Source exists: experiments/research_extension/outputs/tables/08F_paired_selective_bootstrap.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08F_paired_selective_bootstrap.csv,True
+Unique table: 08F_paired_selective_bootstrap.csv,True
+Source exists: experiments/research_extension/outputs/tables/08F_representation_selective_bootstrap.csv,True
+Source integrity: experiments/research_extension/outputs/tables/08F_representation_selective_bootstrap.csv,True
+Unique table: 08F_representation_selective_bootstrap.csv,True
+All ten extension manifests verified,True
+All 57 registered result tables verified,True
+Registered result table: 01_failure_type_profiles.csv,True
+Selection column available: scope,True
+Failure decomposition population,True
+Selection column available: failure_type,True
+Unique profile: {'failure_type': 'EXACT_MATCH'},True
+Selection column available: failure_type,True
+Unique profile: {'failure_type': 'EMPTY_PREDICTION'},True
+Original exact-set error count,True
+Original empty prediction count,True
+Registered result table: 01_child_label_failure_profiles.csv,True
+Forty child categories,True
+Gold child occurrence count,True
+Missed gold occurrence count,True
+Supported omission reconciliation,True
+Registered result table: 06E_classification_performance.csv,True
+Selection column available: scope,True
+Selection column available: level,True
+Registered result table: 06E_coverage_summary.csv,True
+Eight configurations: pooled child classification,True
+Eight configurations: automation eligibility,True
+Complete classification population,True
+Complete coverage population,True
+Valid Boolean field: coverage_80_feasible_all_folds,True
+Coverage ceiling arithmetic,True
+Selection column available: configuration,True
+Unique profile: {'configuration': 'B02'},True
+Selection column available: configuration,True
+Unique profile: {'configuration': 'R-B02'},True
+Selection column available: configuration,True
+Unique profile: {'configuration': 'X06_UT'},True
+Five configurations feasible at 80 percent,True
+Original B02 empty prediction rate,True
+Registered result table: 05A_selected_final_thresholds.csv,True
+Six development threshold selections,True
+Registered result table: 05C_classifier_bootstrap_intervals.csv,True
+Registered result table: 06E_paired_bootstrap_intervals.csv,True
+Selection column available: reference,True
+Selection column available: comparison,True
+Selection column available: metric,True
+"Unique profile: {'reference': 'B02', 'comparison': 'R-B02', 'metric': 'child_micro_f1_gain'}",True
+Selection column available: reference,True
+Selection column available: comparison,True
+Selection column available: metric,True
+"Unique profile: {'reference': 'R-B02', 'comparison': 'X06_UT', 'metric': 'child_micro_f1_gain'}",True
+Threshold gain reproduced,True
+Representation gain reproduced,True
+Threshold improvement interval available,True
+Contextual improvement interval available,True
+Selection column available: metric,True
+Registered result table: 06E_rare_label_recall.csv,True
+Rare-label profiles available,True
+Selection column available: training_prevalence_band,True
+Training-absent labels not recovered,True
+Registered result table: 02_score_correlation_profiles.csv,True
+Selection column available: scope,True
+Selection column available: score_1,True
+Selection column available: score_2,True
+"Unique profile: {'scope': 'POOLED', 'score_1': 'E03', 'score_2': 'E04'}",True
+High original estimator score correlation,True
+Registered result table: 03_oracle_bootstrap_intervals.csv,True
+Registered result table: 04_bootstrap_intervals.csv,True
+No positive oracle or alternative AP interval,True
+Selection column available: scope,True
+Selection column available: reference,True
+Selection column available: comparison,True
+"Unique profile: {'scope': 'POOLED', 'reference': 'E03', 'comparison': 'E07'}",True
+Registered result table: 07E_matched_error_comparisons.csv,True
+Registered result table: 07E_paired_defect_bootstrap.csv,True
+Sixteen main defect comparisons,True
+Defect AP difference arithmetic,True
+Defect bootstrap point reproduction,True
+Valid Boolean field: interval_available,True
+Selection column available: scope,True
+Selection column available: scope,True
+Eight configurations: pooled error evaluation,True
+Eight configurations: nonempty error evaluation,True
+Six negative pooled AP differences,True
+No positive defect AP interval,True
+Registered result table: 07E_representation_defect_increment.csv,True
+Four matched representation comparisons,True
+Representation defect increment intervals include zero,True
+Registered result table: 08E_matched_selective_comparisons.csv,True
+Selection column available: coverage_target,True
+Registered result table: 08F_coverage80_scientific_assessment.csv,True
+Eight configurations: 80 percent selective outcomes,True
+Eight configurations: 80 percent statistical inference,True
+Valid Boolean field: selection_valid,True
+Valid Boolean field: selection_valid,True
+Coverage feasibility reproduced,True
+Selective point estimates reproduced,True
+Five feasible selective configurations,True
+Matched retained population,True
+Exact matched coverage,True
+Selective risk reduction arithmetic,True
+Original practical risk threshold not met,True
+All available 80 percent intervals include zero,True
+Valid Boolean field: confirmatory_claim,True
+No confirmatory claims,True
+Registered result table: 08F_representation_selective_bootstrap.csv,True
+Selection column available: coverage_target,True
+Eight matched representation risk comparisons,True
+Selection column available: traditional_configuration,True
+Selection column available: contextual_configuration,True
+Selection column available: policy,True
+"Unique profile: {'traditional_configuration': 'R-B02', 'contextual_configuration': 'X06_UT', 'policy': 'S04'}",True
+Selection column available: configuration,True
+Unique profile: {'configuration': 'R-B02'},True
+Selection column available: configuration,True
+Unique profile: {'configuration': 'X06_UT'},True
+Contextual hierarchical risk difference reproduced,True
+Positive contextual risk reduction interval,True
+Registered result table: 08F_common_range_aurc.csv,True
+Eight configurations: common-range AURC,True
+Selection column available: status,True
+Available AURC intervals include zero,True
+Fourteen integrated scientific findings,True
+Sixteen documented limitations,True
+Output overwrite prohibited: 09_classification_failure_summary.csv,True
+Output overwrite prohibited: 09_comparative_classifier_summary.csv,True
+Output overwrite prohibited: 09_classification_bootstrap_summary.csv,True
+Output overwrite prohibited: 09_development_threshold_summary.csv,True
+Output overwrite prohibited: 09_rare_label_summary.csv,True
+Output overwrite prohibited: 09_oracle_alternative_defect_summary.csv,True
+Output overwrite prohibited: 09_comparative_defect_summary.csv,True
+Output overwrite prohibited: 09_representation_defect_summary.csv,True
+Output overwrite prohibited: 09_selective_coverage80_summary.csv,True
+Output overwrite prohibited: 09_representation_risk_summary.csv,True
+Output overwrite prohibited: 09_common_range_aurc_summary.csv,True
+Output overwrite prohibited: 09_original_primary_decisions.csv,True
+Output overwrite prohibited: 09_integrated_scientific_findings.csv,True
+Output overwrite prohibited: 09_research_limitations.csv,True
+Output overwrite prohibited: 09_integrated_extended_findings_report.txt,True
+Output overwrite prohibited: 09_integrated_validation_checks.csv,True
+Output overwrite prohibited: 09_integrated_extended_findings_manifest.json,True
+Final source integrity: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/validated/01_failure_analysis_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/01_child_label_failure_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/01_failure_type_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/01_label_rarity_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/01_training_support_failures.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/02_redundancy_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/02_conditional_risk_strata.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/02_incremental_error_detection_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/02_prediction_availability_performance.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/02_score_correlation_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/02_score_source_register.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/03_gold_defect_oracle_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/03_defect_coefficient_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/03_oracle_bootstrap_intervals.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/03_oracle_incremental_comparisons.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/03_oracle_performance_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/03_score_reproduction_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/04_alternative_defect_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/04_bootstrap_intervals.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/04_defect_coefficients.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/04_defect_prediction_performance.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/04_error_detection_performance.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/04_matched_error_comparisons.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/04_original_score_reproduction.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/04_training_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/05A_convergence_warnings.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05A_final_refit_threshold_tuning_results.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05A_selected_final_thresholds.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05A_tuning_fit_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_child_label_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_classification_performance.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_coverage_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_coverage_summary.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_label_rarity_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_matched_classifier_comparisons.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/05C_training_support_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/06E_comparative_classification_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_child_label_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_classification_performance.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_coverage_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_coverage_summary.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_historical_metric_reproduction.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_matched_comparisons.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/06E_rare_label_recall.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/07E_comparative_defect_error_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/07E_comparative_error_performance.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/07E_contextual_error_inference_profiles.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/07E_matched_error_comparisons.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/07E_paired_defect_bootstrap.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/07E_representation_defect_increment.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/08E_comparative_selective_evaluation_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/08E_fold_loss_sensitivity.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08E_fold_selective_metrics.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08E_pooled_loss_sensitivity.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08E_selective_policy_jobs.csv,True
+Final source integrity: experiments/research_extension/outputs/validated/08F_selective_statistical_evaluation_manifest.json,True
+Final source integrity: experiments/research_extension/outputs/tables/08F_common_range_aurc.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08F_coverage80_scientific_assessment.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08F_paired_selective_bootstrap.csv,True
+Final source integrity: experiments/research_extension/outputs/tables/08F_representation_selective_bootstrap.csv,True
+Final source integrity: experiments/research_extension/scripts/09_integrated_extended_findings.py,True

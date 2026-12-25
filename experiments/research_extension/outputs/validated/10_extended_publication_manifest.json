@@ -1,0 +1,144 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "10_extended_publication_artifacts.py",
+  "created_at": "2026-12-24T18:28:48.511016+00:00",
+  "analysis_role": "EXPLORATORY",
+  "integrated_manifest_sha256": "51dfd02ce1107270c06aa5f84876a03899d4adfe3c45de339ca40cce96af8be3",
+  "heldout_requirements": 1726,
+  "leakage_components": 75,
+  "classifier_configurations": 8,
+  "publication_figures": 8,
+  "png_files": 8,
+  "pdf_files": 8,
+  "publication_tables": 6,
+  "publication_artifacts": 22,
+  "png_resolution_dpi": 600,
+  "pdf_format": "VECTOR_FIGURES",
+  "figure_directory": "experiments/research_extension/outputs/figures/publication",
+  "original_phase10_preserved": true,
+  "original_primary_decisions_changed": false,
+  "additional_model_training_performed": false,
+  "confirmatory_claims_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 207,
+  "failed_validation_checks": 0,
+  "source_artifacts": {
+    "experiments/research_extension/outputs/validated/09_integrated_extended_findings_manifest.json": "51dfd02ce1107270c06aa5f84876a03899d4adfe3c45de339ca40cce96af8be3",
+    "experiments/research_extension/outputs/tables/09_classification_failure_summary.csv": "afe22c8c87d9f208510db085a63c4a6bb7f970d80a9f50868eab4bcdbf51bb22",
+    "experiments/research_extension/outputs/tables/09_comparative_classifier_summary.csv": "ad7e35103e9e161840f418a3f2bf49413c925602265ae730a056e5ab56106e96",
+    "experiments/research_extension/outputs/tables/09_classification_bootstrap_summary.csv": "f5558f182230d100018481cae973b8b56d5cef50407ed31744b3499ea0a906ff",
+    "experiments/research_extension/outputs/tables/09_development_threshold_summary.csv": "bdd3d2abdd9d1876fff7a8b9dde8b9d54001fdef9142d21d5d1071c44a0e5beb",
+    "experiments/research_extension/outputs/tables/09_rare_label_summary.csv": "53ae2e64ec512d04991672a04d1ba6f424a48cdda9526e631d424bd8adc3f01a",
+    "experiments/research_extension/outputs/tables/09_oracle_alternative_defect_summary.csv": "da58f364d1fcf74fa9d1c9c8cf59097d1209bed624b51dec868514a1566340eb",
+    "experiments/research_extension/outputs/tables/09_comparative_defect_summary.csv": "2c114ae9f38ed9a9376494954f828349081ecaec14c209fc69d59401ccab6fea",
+    "experiments/research_extension/outputs/tables/09_representation_defect_summary.csv": "1b04520dfaaf0c38c65c0475249a856b62d84263684c2f78d1a92b27d3f61aec",
+    "experiments/research_extension/outputs/tables/09_selective_coverage80_summary.csv": "554cff635bc37d6c7b2201bdb988e742223ca799fb791cce7946e122828278dd",
+    "experiments/research_extension/outputs/tables/09_representation_risk_summary.csv": "8e3e285089f44053d13aaab4316d34bb846e2a5411501d0e2a9646879e6e0848",
+    "experiments/research_extension/outputs/tables/09_common_range_aurc_summary.csv": "e727c2c22acb9995f4608f6d88ed652589b5deee4b1a2411eb8dc7390456bd5b",
+    "experiments/research_extension/outputs/tables/09_original_primary_decisions.csv": "a6d403a3519e440aca143b8dcde161ce9936b3dabd574e6a74a8f92def690f22",
+    "experiments/research_extension/outputs/tables/09_integrated_scientific_findings.csv": "62c7687c1c73a6cdaf617421335b073efdc3f49de42feca62061acf2cddc03ce",
+    "experiments/research_extension/outputs/tables/09_research_limitations.csv": "8fc8d1c82cf5481311a1ae83fe5bdab7f0a4911689c2481fcee7df1e8bacfbd3",
+    "experiments/research_extension/outputs/reports/09_integrated_extended_findings_report.txt": "df53a1bded04055f14d8ffc102b5794e0a50121eac12a0b38687309f815234df",
+    "experiments/research_extension/outputs/validated/09_integrated_validation_checks.csv": "b61b05e26bf713542daf20b542cf023d3918c3ad8d7eecd9e2aefb30d461a282",
+    "experiments/research_extension/outputs/tables/01_failure_type_profiles.csv": "4fac6d38b73de91f19f498cc5725770a6766a87de3b93bb56374d0a66d296ca6",
+    "experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv": "52848c812c7295d201f47927f51b1afe204f81e53f534b692ffba86eb515047b",
+    "experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv": "1ee657f38ef5d31d085c040ee56a56dcf436edfa7975e0d4eb74eaa10976a2b3",
+    "experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv": "1963ac0b02503d52b4431f3fe00e3311c6072508a1414b62b384dfc0f16c439e",
+    "experiments/research_extension/scripts/10_extended_publication_artifacts.py": "5f6ae96fea532a893a003e9342b74ad1f6c145cd518536a39be1a3f6c02aa379"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_01_classification_failure_decomposition.png",
+      "sha256": "9d4fbf072c8aee2c96f75d8fdb776cab900b459503e31aff2d8e884a90daec16"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_01_classification_failure_decomposition.pdf",
+      "sha256": "7aae4446f05f8d124a83e2afb7990d736727058c784532ecd0895c0a01e5ef60"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_02_classification_and_coverage.png",
+      "sha256": "b20d89cfa046a9a5d23a5466a4205bd78ad72a1200aed585dcfb4606fc0c44d9"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_02_classification_and_coverage.pdf",
+      "sha256": "990b0592c406be08197dae14bb49c98babbb815efe6ef5404504d96358a38e01"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_03_threshold_representation_contribution.png",
+      "sha256": "652632a13438bd186e2efffce32b0782ba19bc8056d780773795b0ec48df27ec"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_03_threshold_representation_contribution.pdf",
+      "sha256": "5ac729f093210f2fc6e604c7b81fab63eaba021a4d29eff9d05a9e8c2354a880"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_04_rare_label_recall.png",
+      "sha256": "1d67154673e5048236f9089952b5f9c57946cb6c02c1edb9a5bf0f0dea9cc109"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_04_rare_label_recall.pdf",
+      "sha256": "382340c54f860422e95ea50d91263f3b49af8e1a186235e7a1abc514baa91895"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_05_defect_increment_forest.png",
+      "sha256": "0ab981cb919f1f8966195eca3bc761e001aa6d4bfe393be1359e0508d9e93075"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_05_defect_increment_forest.pdf",
+      "sha256": "a7fe5cf686041fd36e3333652eca16d9bd9995a251973b89dfc95a0e5968b4c6"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_06_oracle_alternative_defects.png",
+      "sha256": "397c964abe6047114ee40356ba5456632b160795aa7313dae0f2bd09fa3cff74"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_06_oracle_alternative_defects.pdf",
+      "sha256": "e1c222195088d75ef96a7fa757e07468756fb557edf2dce2501354d126485b2f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_07_comparative_coverage_risk.png",
+      "sha256": "48df5e81d433d8e2cbdf453033eadbcd398e732fc73140f6c17ff2de9ca7d2c5"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_07_comparative_coverage_risk.pdf",
+      "sha256": "a3b647cfe009dd4fa530ee789b8f1a232d56a612d19e5f0b596fca0794080d85"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_08_hierarchical_risk_inference.png",
+      "sha256": "57deb715e972030ed47a6587269f306fb2a48269e72f1c970f5e273108501af1"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/publication/10_08_hierarchical_risk_inference.pdf",
+      "sha256": "06c67395cb434d52740625483babe3e160d8e58f383b0317a0766dee7deeb4ea"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/10_table01_classification_performance.csv",
+      "sha256": "5b81b976ae146c798feaf5bd01322e7b2e4955ccab13a407cfe9bac867e3cbdf"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/10_table02_classification_contributions.csv",
+      "sha256": "62e6e38f1aa5f2dd8f79f8f7e5ef7b0d945b8543b6dfff5ff9a472a120463240"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/10_table03_defect_increment.csv",
+      "sha256": "aa22be795ceea6e65d61cb486f3df93f7e7dd239b98c0d15ad1f66d2f3b5d5a3"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/10_table04_selective_80_percent.csv",
+      "sha256": "703725ebff14d8ed2418313b6fbd6e47197549027bc731a17b80f90b75ddf9a6"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/10_table05_representation_risk.csv",
+      "sha256": "8e3e285089f44053d13aaab4316d34bb846e2a5411501d0e2a9646879e6e0848"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/10_table06_common_range_aurc.csv",
+      "sha256": "e727c2c22acb9995f4608f6d88ed652589b5deee4b1a2411eb8dc7390456bd5b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/10_publication_validation_checks.csv",
+      "sha256": "78b519a2318358aec6fe1bbfac46a9be04f7186af257638c0983bd0a2da79637"
+    }
+  ]
+}

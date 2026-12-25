@@ -1,0 +1,16 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_total_memory_mib": 5772.8125,
+  "gpu_initial_free_memory_mib": 5671.0,
+  "system_available_memory_mib": 2205.5546875,
+  "package_versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4"
+  },
+  "smoke_test_peak_allocated_mib": 328.91015625,
+  "smoke_test_peak_reserved_mib": 380.0,
+  "full_epoch_feasibility_established": false
+}

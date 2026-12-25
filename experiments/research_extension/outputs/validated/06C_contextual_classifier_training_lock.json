@@ -1,0 +1,45 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06C",
+  "status": "CONTEXTUAL_CLASSIFIERS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "embedding_lock_sha256": "fdf384331380bccea3d784fc2baacb45c85470fb04032c10ddd742a7bced35ff",
+  "configuration_register_sha256": "eca8075ea55feff74156d485337bbca36bc3bd98c9544f6e670f4a65c9bb25ca",
+  "selected_thresholds": 6,
+  "classifier_configurations": 12,
+  "serialized_classifier_bundles": 6,
+  "heldout_embeddings_extracted": false,
+  "heldout_predictions_generated": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv",
+      "sha256": "eca8075ea55feff74156d485337bbca36bc3bd98c9544f6e670f4a65c9bb25ca"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib",
+      "sha256": "baf3d3a2f87fcdc4eeb3267125cc0b65d21ae7711e0fd3857b5143bb3053c421"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib",
+      "sha256": "d15677e10686d4fccdde443290556de6b90c7382a589ff85dc594bd1ff0b8e91"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib",
+      "sha256": "110a12202828cb2727127dc4443fcfffe7601de2a1346c85bd70bcd1ae3f345f"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib",
+      "sha256": "9f37ef65e7c505a1dcd367f7eb264c8506550eba8b044e23fa61d11872537684"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib",
+      "sha256": "bd0344661d7e05d78182da7fa09a75de7f12cdf4b61c3df4d25fabb4c481e1c3"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib",
+      "sha256": "688dd975d2927533c13e547b3f434a5eb73eaddd9ac1f4924d254559144021bb"
+    }
+  ]
+}

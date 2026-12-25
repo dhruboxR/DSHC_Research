@@ -1,0 +1,63 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06D",
+  "status": "CONTEXTUAL_PREDICTIONS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "training_lock_sha256": "fb06966ee2504baed3a640d6f14f43e49f7c253025651d6c1c4e3e7b6ad3d6cd",
+  "training_manifest_sha256": "012023f1ddc27c7f7ee73d737c042867bd148de2dfc0ad751ccf3d5d783a56bb",
+  "completed_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "heldout_requirements": 1726,
+  "classifier_configurations": 4,
+  "prediction_records": 6904,
+  "embedding_dimensions": 768,
+  "target_dimensions": 49,
+  "gold_outcomes_loaded": false,
+  "heldout_performance_evaluated": false,
+  "additional_model_training": false,
+  "thresholds_changed": false,
+  "primary_classifier_changed": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_01.npy",
+      "sha256": "b7082d29940f0843224649eb357a94d51562aced34ab2bc55b6ee91d656724de"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_01.csv",
+      "sha256": "49b17f643e3c45e8d4eaa528e676f55966d6e58e498ec29fc69013d077204860"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv",
+      "sha256": "de0be0059c0356ec297236d79f5b2a66f4bacc512c6f5a6711c601b1bff6f2dc"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_02.npy",
+      "sha256": "78e3fd4356e0cdab4f428969eb840ad0a21c35ada86f7fa9632a4253caa7fd66"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_02.csv",
+      "sha256": "09b864e693a091cf8a4dfac87a2c2f94303ec226f48a3012da0f8368fd81efa4"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv",
+      "sha256": "8a28b1f48c561f226cb26083ded1af478b26091f8972d3d177791316e2334e51"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_03.npy",
+      "sha256": "75aa38fbff59a3d3f3fc9ecac44900cbc5df14a46a45d8414b2cc6b3281f06ae"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_03.csv",
+      "sha256": "ceb7d64f55feede7760af4f7cc46c692f5d447a476b9bfc207239cbe387f9bf3"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv",
+      "sha256": "74baa9d38e47b42023926295fc96c3ee306b830c3dc793db0db49673e9ef22d6"
+    }
+  ]
+}

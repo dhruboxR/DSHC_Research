@@ -1,0 +1,78 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06B",
+  "analysis_role": "EXPLORATORY",
+  "created_at": "2026-12-20T19:25:05.237844+00:00",
+  "model_id": "distilbert/distilbert-base-uncased",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "development_folds": 3,
+  "development_slots": 2573,
+  "embedding_dimensions": 768,
+  "embedding_dtype": "float32",
+  "embedding_matrices": 3,
+  "embedding_metadata_files": 3,
+  "embedding_lock_sha256": "fdf384331380bccea3d784fc2baacb45c85470fb04032c10ddd742a7bced35ff",
+  "encoder_trainable": false,
+  "classifier_training_performed": false,
+  "heldout_embeddings_extracted": false,
+  "reserved_calibration_selected": false,
+  "gold_features_exported": false,
+  "model_downloads_performed": false,
+  "peak_allocated_vram_mib": 328.91015625,
+  "peak_reserved_vram_mib": 380.0,
+  "maximum_repeat_difference": 0.0,
+  "validation_checks": 853,
+  "failed_validation_checks": 0,
+  "execution_seconds": 17.247888020000573,
+  "frozen_artifacts_modified": false,
+  "source_artifacts": {
+    "experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json": "5cd9814a25d9e3aebb5fc441cef3e57ca1e6be80a6c38f3a460adb9861a728fe",
+    "experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json": "add12d8cdb3bde8e08640d37982f9bfbd40be2e1b322c29e7d53cd1012e57cf4",
+    "experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json": "999acf31a634db1c40aa06037bbab6b56347c9144513d675db6c23dd952f43b4",
+    "experiments/research_extension/configs/06A_contextual_encoder_contract.json": "356ca7e6392994e9d0dc8227bef10867351c38a8dabbf9a30d6ee3d35fc346ee",
+    "experiments/baselines/scripts/dshc_dataset_loader.py": "cd96c6dd8ade1435e2972e7b92b477d27b82f2ba1124835c8ded9e72b8ab6712",
+    "experiments/research_extension/configs/05B_final_classifier_refit_contract.json": "372968e7c6e5c2de747f5926640f53432ffd8fc9644317d6dc7cceb1378366c1",
+    "experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv": "073252e2ab3b663b6b337ebafae7c6fa91e3dddfd38b6dee4f2bb0cc3ab2eedf",
+    "experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv": "4128e15900a17f968a7bc67fb900ec7f80f53cc8ce37521aac2ebab823d2c3cb",
+    "experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv": "baba294df62b96ad79185ca616773135468786a483cd4113bfdf2816b977406a"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy",
+      "sha256": "041134487504c1f3670e6348e5b38c3bef876c0a0b2a94551d2a90f10c789aea"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv",
+      "sha256": "44d4bb7d0f0d83ebdb004bb9c7f0157bb864a5f4f212153df9115569ca631e55"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy",
+      "sha256": "5950a7accd606175de9a57a26ad9ffdcaec4a3aab449b409a1e42440125f5631"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv",
+      "sha256": "3a0e16bbdcead8441bd985aa21cbaaba1d6bf8597725b26090287751ac16535c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy",
+      "sha256": "2d83cb37a24a7445468939027eac8573113f9887c06272498d7054e05b15e0c6"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv",
+      "sha256": "56377fff213829a5a4ff3e71a739edc42a72fbe9da110a3cae0d010cbe432f79"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06B_development_embedding_lock.json",
+      "sha256": "fdf384331380bccea3d784fc2baacb45c85470fb04032c10ddd742a7bced35ff"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06B_development_embedding_profiles.csv",
+      "sha256": "71e28ec5af722e5edaaa343169a61983b06b0dab504a78a9235af12b0905de2f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06B_embedding_validation_checks.csv",
+      "sha256": "97407882666a53aada61441b042ef79324f52a4d060fb3422577aee58efa089d"
+    }
+  ]
+}

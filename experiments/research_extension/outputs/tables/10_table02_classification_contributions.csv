@@ -1,0 +1,6 @@
+reference,comparison,experiment,metric,point_estimate,ci95_lower,ci95_upper,valid_replicates,analysis_role,multiplicity_adjusted
+B02,R-B02,Threshold tuning,child_micro_f1_gain,0.24665570187118774,0.21201485054974537,0.28503334730870045,10000,EXPLORATORY,False
+B02,X06_U05,Contextual representation,child_micro_f1_gain,0.1446285043650392,0.08966283315355288,0.1999214598757793,10000,EXPLORATORY,False
+R-B01,X06_B05,Contextual representation,child_micro_f1_gain,0.05556104581138088,0.010164528410008568,0.10103751556908808,10000,EXPLORATORY,False
+R-B02,X06_UT,Contextual representation,child_micro_f1_gain,0.029232310861214805,0.008961941863121154,0.05247626252516677,10000,EXPLORATORY,False
+R-B03,X06_BT,Contextual representation,child_micro_f1_gain,-0.004841617542638343,-0.04079727696949699,0.02973089181093391,10000,EXPLORATORY,False

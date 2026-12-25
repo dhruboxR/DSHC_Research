@@ -1,0 +1,208 @@
+check,passed
+Publication generation not previously completed,True
+Artifact exists: experiments/research_extension/outputs/validated/09_integrated_extended_findings_manifest.json,True
+Artifact verified: experiments/research_extension/outputs/validated/09_integrated_extended_findings_manifest.json,True
+Integrated population preserved,True
+Integrated leakage components preserved,True
+Original Phase 10 preserved,True
+No confirmatory extension claims,True
+Integrated validation successful,True
+Artifact exists: experiments/research_extension/outputs/tables/09_classification_failure_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_classification_failure_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_comparative_classifier_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_comparative_classifier_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_classification_bootstrap_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_classification_bootstrap_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_development_threshold_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_development_threshold_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_rare_label_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_rare_label_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_oracle_alternative_defect_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_oracle_alternative_defect_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_comparative_defect_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_comparative_defect_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_representation_defect_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_representation_defect_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_selective_coverage80_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_selective_coverage80_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_representation_risk_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_representation_risk_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_common_range_aurc_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_common_range_aurc_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_original_primary_decisions.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_original_primary_decisions.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_integrated_scientific_findings.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_integrated_scientific_findings.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_research_limitations.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_research_limitations.csv,True
+Artifact exists: experiments/research_extension/outputs/reports/09_integrated_extended_findings_report.txt,True
+Artifact verified: experiments/research_extension/outputs/reports/09_integrated_extended_findings_report.txt,True
+Artifact exists: experiments/research_extension/outputs/validated/09_integrated_validation_checks.csv,True
+Artifact verified: experiments/research_extension/outputs/validated/09_integrated_validation_checks.csv,True
+Fourteen integrated result tables,True
+Registered table: 09_comparative_classifier_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_comparative_classifier_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_comparative_classifier_summary.csv,True
+Complete classifier configurations,True
+Registered table: 01_failure_type_profiles.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/01_failure_type_profiles.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/01_failure_type_profiles.csv,True
+Registered table: 05C_classifier_bootstrap_intervals.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Registered table: 06E_paired_bootstrap_intervals.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv,True
+Registered table: 09_rare_label_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_rare_label_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_rare_label_summary.csv,True
+Registered table: 09_comparative_defect_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_comparative_defect_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_comparative_defect_summary.csv,True
+Registered table: 09_oracle_alternative_defect_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_oracle_alternative_defect_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_oracle_alternative_defect_summary.csv,True
+Registered table: 09_selective_coverage80_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_selective_coverage80_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_selective_coverage80_summary.csv,True
+Complete classifier configurations,True
+Registered table: 09_representation_risk_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_representation_risk_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_representation_risk_summary.csv,True
+Registered table: 09_common_range_aurc_summary.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/09_common_range_aurc_summary.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/09_common_range_aurc_summary.csv,True
+Complete classifier configurations,True
+Registered table: 08E_pooled_selective_metrics.csv,True
+Artifact exists: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Artifact verified: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Valid Boolean: selection_valid,True
+Valid Boolean: selection_valid,True
+Five feasible configurations at 80 percent,True
+Complete selective curve profiles,True
+Failure population preserved,True
+Sixteen defect comparison profiles,True
+"Unique result: {'reference': 'B02', 'comparison': 'R-B02', 'metric': 'child_micro_f1_gain'}",True
+"Unique result: {'reference': 'B02', 'comparison': 'X06_U05', 'metric': 'child_micro_f1_gain'}",True
+"Unique result: {'reference': 'R-B01', 'comparison': 'X06_B05', 'metric': 'child_micro_f1_gain'}",True
+"Unique result: {'reference': 'R-B02', 'comparison': 'X06_UT', 'metric': 'child_micro_f1_gain'}",True
+"Unique result: {'reference': 'R-B03', 'comparison': 'X06_BT', 'metric': 'child_micro_f1_gain'}",True
+Publication output available: 10_01_classification_failure_decomposition.png,True
+Publication output available: 10_01_classification_failure_decomposition.pdf,True
+Publication output available: 10_02_classification_and_coverage.png,True
+Publication output available: 10_02_classification_and_coverage.pdf,True
+Publication output available: 10_03_threshold_representation_contribution.png,True
+Publication output available: 10_03_threshold_representation_contribution.pdf,True
+Publication output available: 10_04_rare_label_recall.png,True
+Publication output available: 10_04_rare_label_recall.pdf,True
+Publication output available: 10_05_defect_increment_forest.png,True
+Publication output available: 10_05_defect_increment_forest.pdf,True
+Publication output available: 10_06_oracle_alternative_defects.png,True
+Publication output available: 10_06_oracle_alternative_defects.pdf,True
+Publication output available: 10_07_comparative_coverage_risk.png,True
+Publication output available: 10_07_comparative_coverage_risk.pdf,True
+Publication output available: 10_08_hierarchical_risk_inference.png,True
+Publication output available: 10_08_hierarchical_risk_inference.pdf,True
+Publication output available: 10_table01_classification_performance.csv,True
+Publication output available: 10_table02_classification_contributions.csv,True
+Publication output available: 10_table03_defect_increment.csv,True
+Publication output available: 10_table04_selective_80_percent.csv,True
+Publication output available: 10_table05_representation_risk.csv,True
+Publication output available: 10_table06_common_range_aurc.csv,True
+Publication output available: 10_publication_validation_checks.csv,True
+Publication output available: 10_extended_publication_manifest.json,True
+Figure overwrite prohibited: 10_01_classification_failure_decomposition.png,True
+Figure generated: 10_01_classification_failure_decomposition.png,True
+Figure format verified: 10_01_classification_failure_decomposition.png,True
+Figure overwrite prohibited: 10_01_classification_failure_decomposition.pdf,True
+Figure generated: 10_01_classification_failure_decomposition.pdf,True
+Figure format verified: 10_01_classification_failure_decomposition.pdf,True
+Figure overwrite prohibited: 10_02_classification_and_coverage.png,True
+Figure generated: 10_02_classification_and_coverage.png,True
+Figure format verified: 10_02_classification_and_coverage.png,True
+Figure overwrite prohibited: 10_02_classification_and_coverage.pdf,True
+Figure generated: 10_02_classification_and_coverage.pdf,True
+Figure format verified: 10_02_classification_and_coverage.pdf,True
+Figure overwrite prohibited: 10_03_threshold_representation_contribution.png,True
+Figure generated: 10_03_threshold_representation_contribution.png,True
+Figure format verified: 10_03_threshold_representation_contribution.png,True
+Figure overwrite prohibited: 10_03_threshold_representation_contribution.pdf,True
+Figure generated: 10_03_threshold_representation_contribution.pdf,True
+Figure format verified: 10_03_threshold_representation_contribution.pdf,True
+Rare-label matrix dimensions,True
+Rare-label recall values valid,True
+Figure overwrite prohibited: 10_04_rare_label_recall.png,True
+Figure generated: 10_04_rare_label_recall.png,True
+Figure format verified: 10_04_rare_label_recall.png,True
+Figure overwrite prohibited: 10_04_rare_label_recall.pdf,True
+Figure generated: 10_04_rare_label_recall.pdf,True
+Figure format verified: 10_04_rare_label_recall.pdf,True
+Complete classifier configurations,True
+Complete classifier configurations,True
+Figure overwrite prohibited: 10_05_defect_increment_forest.png,True
+Figure generated: 10_05_defect_increment_forest.png,True
+Figure format verified: 10_05_defect_increment_forest.png,True
+Figure overwrite prohibited: 10_05_defect_increment_forest.pdf,True
+Figure generated: 10_05_defect_increment_forest.pdf,True
+Figure format verified: 10_05_defect_increment_forest.pdf,True
+Figure overwrite prohibited: 10_06_oracle_alternative_defects.png,True
+Figure generated: 10_06_oracle_alternative_defects.png,True
+Figure format verified: 10_06_oracle_alternative_defects.png,True
+Figure overwrite prohibited: 10_06_oracle_alternative_defects.pdf,True
+Figure generated: 10_06_oracle_alternative_defects.pdf,True
+Figure format verified: 10_06_oracle_alternative_defects.pdf,True
+Feasible curve: B02/S04,True
+Feasible curve: B02/S05,True
+Feasible curve: R-B01/S04,True
+Feasible curve: R-B01/S05,True
+Feasible curve: R-B02/S04,True
+Feasible curve: R-B02/S05,True
+Feasible curve: R-B03/S04,True
+Feasible curve: R-B03/S05,True
+Feasible curve: X06_U05/S04,True
+Feasible curve: X06_U05/S05,True
+Feasible curve: X06_B05/S04,True
+Feasible curve: X06_B05/S05,True
+Feasible curve: X06_UT/S04,True
+Feasible curve: X06_UT/S05,True
+Feasible curve: X06_BT/S04,True
+Feasible curve: X06_BT/S05,True
+Figure overwrite prohibited: 10_07_comparative_coverage_risk.png,True
+Figure generated: 10_07_comparative_coverage_risk.png,True
+Figure format verified: 10_07_comparative_coverage_risk.png,True
+Figure overwrite prohibited: 10_07_comparative_coverage_risk.pdf,True
+Figure generated: 10_07_comparative_coverage_risk.pdf,True
+Figure format verified: 10_07_comparative_coverage_risk.pdf,True
+Four estimable representation comparisons,True
+Figure overwrite prohibited: 10_08_hierarchical_risk_inference.png,True
+Figure generated: 10_08_hierarchical_risk_inference.png,True
+Figure format verified: 10_08_hierarchical_risk_inference.png,True
+Figure overwrite prohibited: 10_08_hierarchical_risk_inference.pdf,True
+Figure generated: 10_08_hierarchical_risk_inference.pdf,True
+Figure format verified: 10_08_hierarchical_risk_inference.pdf,True
+Eight high-resolution PNG figures,True
+Eight vector PDF figures,True
+Six publication result tables,True
+Twenty-two publication artifacts,True
+Final inherited integrity: experiments/research_extension/outputs/validated/09_integrated_extended_findings_manifest.json,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_classification_failure_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_comparative_classifier_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_classification_bootstrap_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_development_threshold_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_rare_label_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_oracle_alternative_defect_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_comparative_defect_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_representation_defect_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_selective_coverage80_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_representation_risk_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_common_range_aurc_summary.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_original_primary_decisions.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_integrated_scientific_findings.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/09_research_limitations.csv,True
+Final inherited integrity: experiments/research_extension/outputs/reports/09_integrated_extended_findings_report.txt,True
+Final inherited integrity: experiments/research_extension/outputs/validated/09_integrated_validation_checks.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/01_failure_type_profiles.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/05C_classifier_bootstrap_intervals.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv,True
+Final inherited integrity: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Final inherited integrity: experiments/research_extension/scripts/10_extended_publication_artifacts.py,True

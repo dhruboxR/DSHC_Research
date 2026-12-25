@@ -1,0 +1,185 @@
+check,passed
+No existing 06E outputs: validated,True
+No existing 06E outputs: tables,True
+No existing 06E outputs: figures,True
+Source exists: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Original checksum: 05C_coverage_aware_evaluation_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Original checksum: 06CA_artifact_reconciliation.json,True
+Source exists: experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json,True
+Original checksum: 06D_contextual_prediction_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/06D_heldout_contextual_inference_manifest.json,True
+Original checksum: 06D_heldout_contextual_inference_manifest.json,True
+Historical provenance reconciled,True
+Contextual predictions locked,True
+No outcome evaluation before lock,True
+Prediction lock completeness,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_01.npy,True
+Locked contextual artifact: 06D_contextual_embeddings_outer_01.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_01.csv,True
+Locked contextual artifact: 06D_contextual_metadata_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Locked contextual artifact: 06D_contextual_predictions_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_02.npy,True
+Locked contextual artifact: 06D_contextual_embeddings_outer_02.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_02.csv,True
+Locked contextual artifact: 06D_contextual_metadata_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Locked contextual artifact: 06D_contextual_predictions_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_03.npy,True
+Locked contextual artifact: 06D_contextual_embeddings_outer_03.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_03.csv,True
+Locked contextual artifact: 06D_contextual_metadata_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Locked contextual artifact: 06D_contextual_predictions_outer_03.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Original checksum: phase10_06_scientific_closure_manifest.json,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Original checksum: phase10_outer_test_outcome_manifest.json,True
+Unique frozen taxonomy,True
+Registered artifact: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Artifact integrity: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Original taxonomy dimensions,True
+Registered artifact: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Original gold count: fold 1,True
+Original gold fold: 1,True
+Registered artifact: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Original gold count: fold 2,True
+Original gold fold: 2,True
+Registered artifact: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Original gold count: fold 3,True
+Original gold fold: 3,True
+Unique original held-out requirements,True
+Binary original gold targets,True
+Registered artifact: experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv,True
+Source exists: experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv,True
+Artifact integrity: experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv,True
+Traditional prediction records,True
+Registered artifact: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Artifact integrity: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Contextual predictions: fold 1,True
+Registered artifact: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Artifact integrity: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Contextual predictions: fold 2,True
+Registered artifact: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Artifact integrity: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Contextual predictions: fold 3,True
+Contextual prediction records,True
+Traditional configuration identities,True
+Contextual configuration identities,True
+B02 | Record count,True
+B02 | Identity alignment,True
+B02 | Original gold reproduction,True
+B02 | Valid probabilities,True
+B02 | Valid prevalence,True
+B02 | Binary predictions,True
+B02 | Binary trainability,True
+B02 | Locked threshold reproduction,True
+R-B01 | Record count,True
+R-B01 | Identity alignment,True
+R-B01 | Original gold reproduction,True
+R-B01 | Valid probabilities,True
+R-B01 | Valid prevalence,True
+R-B01 | Binary predictions,True
+R-B01 | Binary trainability,True
+R-B01 | Locked threshold reproduction,True
+R-B02 | Record count,True
+R-B02 | Identity alignment,True
+R-B02 | Original gold reproduction,True
+R-B02 | Valid probabilities,True
+R-B02 | Valid prevalence,True
+R-B02 | Binary predictions,True
+R-B02 | Binary trainability,True
+R-B02 | Locked threshold reproduction,True
+R-B03 | Record count,True
+R-B03 | Identity alignment,True
+R-B03 | Original gold reproduction,True
+R-B03 | Valid probabilities,True
+R-B03 | Valid prevalence,True
+R-B03 | Binary predictions,True
+R-B03 | Binary trainability,True
+R-B03 | Locked threshold reproduction,True
+X06_U05 | Record count,True
+X06_U05 | Identity alignment,True
+X06_U05 | Valid probabilities,True
+X06_U05 | Valid prevalence,True
+X06_U05 | Binary predictions,True
+X06_U05 | Binary trainability,True
+X06_U05 | Locked threshold reproduction,True
+X06_B05 | Record count,True
+X06_B05 | Identity alignment,True
+X06_B05 | Valid probabilities,True
+X06_B05 | Valid prevalence,True
+X06_B05 | Binary predictions,True
+X06_B05 | Binary trainability,True
+X06_B05 | Locked threshold reproduction,True
+X06_UT | Record count,True
+X06_UT | Identity alignment,True
+X06_UT | Valid probabilities,True
+X06_UT | Valid prevalence,True
+X06_UT | Binary predictions,True
+X06_UT | Binary trainability,True
+X06_UT | Locked threshold reproduction,True
+X06_BT | Record count,True
+X06_BT | Identity alignment,True
+X06_BT | Valid probabilities,True
+X06_BT | Valid prevalence,True
+X06_BT | Binary predictions,True
+X06_BT | Binary trainability,True
+X06_BT | Locked threshold reproduction,True
+Complete eight-configuration evaluation,True
+Historical reproduction: B02/micro_f1,True
+Historical reproduction: B02/macro_f1,True
+Historical reproduction: B02/exact_set_accuracy,True
+Historical reproduction: B02/empty_prediction_rate,True
+Historical reproduction: R-B01/micro_f1,True
+Historical reproduction: R-B01/macro_f1,True
+Historical reproduction: R-B01/exact_set_accuracy,True
+Historical reproduction: R-B01/empty_prediction_rate,True
+Historical reproduction: R-B02/micro_f1,True
+Historical reproduction: R-B02/macro_f1,True
+Historical reproduction: R-B02/exact_set_accuracy,True
+Historical reproduction: R-B02/empty_prediction_rate,True
+Historical reproduction: R-B03/micro_f1,True
+Historical reproduction: R-B03/macro_f1,True
+Historical reproduction: R-B03/exact_set_accuracy,True
+Historical reproduction: R-B03/empty_prediction_rate,True
+Original held-out component count,True
+Fold 1 | Bootstrap component counts preserved,True
+Fold 2 | Bootstrap component counts preserved,True
+Fold 3 | Bootstrap component counts preserved,True
+Complete paired bootstrap profiles,True
+Matched representation interval,True
+Matched representation interval,True
+Matched representation interval,True
+Matched representation interval,True
+Original source preserved: experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06D_heldout_contextual_inference_manifest.json,True
+Original source preserved: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_01.npy,True
+Original source preserved: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_01.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Original source preserved: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_02.npy,True
+Original source preserved: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_02.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Original source preserved: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_03.npy,True
+Original source preserved: experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_03.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Original source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Original source preserved: experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv,True

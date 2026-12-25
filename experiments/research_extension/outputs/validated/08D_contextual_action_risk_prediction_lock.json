@@ -1,0 +1,32 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "status": "PREDICTIONS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "configurations": [
+    "X06_U05",
+    "X06_B05",
+    "X06_UT",
+    "X06_BT"
+  ],
+  "models_executed": 48,
+  "heldout_requirements": 1726,
+  "prediction_records": 6904,
+  "action_risk_slots": 27616,
+  "gold_outcomes_loaded": false,
+  "additional_model_training": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_01.csv",
+      "sha256": "deaf25461503189b9c8ace2ea84e37e28d2d4bb10f9ab94a0c39b5deb800ceda"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_02.csv",
+      "sha256": "03b8eb7f3396f1afe0456a74c5531a591d6163d37baa3616ea7b51e06c29906d"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_03.csv",
+      "sha256": "a60fb24f32f027575d6f124accbfdee968ab0dfa440f19f37ae4d613088fde1f"
+    }
+  ]
+}

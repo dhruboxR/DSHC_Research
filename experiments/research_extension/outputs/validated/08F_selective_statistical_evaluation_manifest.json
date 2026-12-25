@@ -1,0 +1,77 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "08F",
+  "created_at": "2026-12-24T18:15:07.355688+00:00",
+  "analysis_role": "EXPLORATORY",
+  "classifier_configurations": 8,
+  "heldout_requirements": 1726,
+  "leakage_components": 75,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "confidence_level": 0.95,
+  "minimum_valid_fraction": 0.95,
+  "paired_cluster_resampling": true,
+  "outer_fold_stratification": true,
+  "coverage_budget_reapplied_per_replicate": true,
+  "identical_draws_across_configurations": true,
+  "paired_selective_profiles": 320,
+  "representation_comparison_profiles": 80,
+  "common_range_aurc_profiles": 8,
+  "aurc_convention": "Unnormalized trapezoidal area on feasible registered target coverage grid",
+  "publication_figures": 2,
+  "multiplicity_adjusted_confirmatory_claims": false,
+  "additional_model_training": false,
+  "original_phase10_preserved": true,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 563,
+  "failed_validation_checks": 0,
+  "source_artifacts": {
+    "experiments/research_extension/outputs/validated/08E_comparative_selective_evaluation_manifest.json": "41b3a6f682d04f8c4923d80fc2b478c5d8aace04c3a936389e43fba248063728",
+    "experiments/research_extension/outputs/validated/08E_selective_decision_lock.json": "53e87d5ab9a909532f07806c6dab2658e19e7a90e7c5f8cd31920662298ecae7",
+    "experiments/research_extension/outputs/validated/08E_evaluated_action_candidates.csv": "da7ab07f96f828184124353bcd4702fdcaf18fc2dce95dd86bc73f58d655fc7e",
+    "experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv": "1963ac0b02503d52b4431f3fe00e3311c6072508a1414b62b384dfc0f16c439e",
+    "experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv": "4ff17fb0a1539a33e090654d2a65122c584aecf41e893860423bc9a70e966930",
+    "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_01.csv": "bd2d413c19a673180541312ffb229119ef5dba78adb73b7db56a5787d7757afb",
+    "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_02.csv": "4e60ecc41c3537b76bfc365ad1611d5eca35778683fef6740ac0ab09da478873",
+    "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_03.csv": "30dcf6db46f08bcffd4ae611e3bde30101c2a047c5a98012a46c020a0e981bb2"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/tables/08F_paired_selective_bootstrap.csv",
+      "sha256": "f4e031cfa85539b3123c0476ed770770bed4b69e2033618ad2b7e160e8364325"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08F_representation_selective_bootstrap.csv",
+      "sha256": "cc3bc480f69df41a680613566df52ab25ab9fc96d27691bbb0183a6fb8af2b8d"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08F_common_range_aurc.csv",
+      "sha256": "e727c2c22acb9995f4608f6d88ed652589b5deee4b1a2411eb8dc7390456bd5b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08F_coverage80_scientific_assessment.csv",
+      "sha256": "4d128e5b8df3983bd1bc3a85f6d993299129396fed433a818dd6ed6a5d9f1847"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/08F_01_comparative_coverage_risk.png",
+      "sha256": "199863cc0278adf3251776bc428472fea528115d534bdee9c6538f723f91db93"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/08F_01_comparative_coverage_risk.pdf",
+      "sha256": "c9450467526e47004a449f926a54e19377c2d13762a8935920fbde01ea0b393c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/08F_02_defect_risk_reduction_80.png",
+      "sha256": "aff675dd12a334037ec02f0b8eecf8d1e8e6f1110e20da4e3ba6c5d073a741d0"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/08F_02_defect_risk_reduction_80.pdf",
+      "sha256": "f3f28f9617436f617ebd0e0109e7c50fd6f203aad10402dadc6b418cc8961091"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/08F_statistical_validation_checks.csv",
+      "sha256": "181f53aa92c08454cc364647b85298dae4830e2ccf819649bbdcb3d263a5c608"
+    }
+  ]
+}

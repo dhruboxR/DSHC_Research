@@ -1,0 +1,87 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "05A",
+  "created_at": "2026-12-20T19:00:53.670735+00:00",
+  "research_role": "EXPLORATORY",
+  "outer_folds": 3,
+  "final_refit_tuning_folds": 3,
+  "weighting_configurations": 2,
+  "threshold_grid_size": 17,
+  "classifier_fits": 18,
+  "binary_logistic_fits": 794,
+  "threshold_evaluations": 306,
+  "selected_thresholds": 6,
+  "final_classifier_configurations": 12,
+  "convergence_warnings": 0,
+  "outer_test_content_loaded": false,
+  "reserved_calibration_content_loaded": false,
+  "outer_test_predictions_generated": false,
+  "final_classifiers_refitted": false,
+  "primary_classifier_changed": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 3161,
+  "failed_validation_checks": 0,
+  "execution_seconds": 6.534527893999893,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+    "experiments/research_extension/outputs/validated/04_alternative_defect_manifest.json": "e399d1d76cf14562117759cb2e410a077e97416193e617f8be73c62d11d09cc1",
+    "experiments/robustness/outputs/validated/03E_full_traditional_robustness_manifest.json": "933a70fa78d8e75474be56c8a0fb3813291314c53146a45243e1060c337ca074",
+    "experiments/baselines/outputs/validated/04_B02_logistic_baseline_manifest.json": "ff4a29f4b5b3bc9a17f6d6af937f00978657ad06c76c293b50afdeaea5095ccf",
+    "experiments/robustness/outputs/validated/02A_robustness_protocol_manifest.json": "0549fbd1ecf5bc82adb5ae4ef2071a277301090c3ed9c1609869704c98244822",
+    "experiments/robustness/outputs/validated/03D_full_traditional_robustness_protocol_manifest.json": "e2427af555d8763bc1ddf93cfa71a565e11d77cb54eb8827a99547e3406c806a",
+    "experiments/robustness/configs/02A_threshold_selection_contract.json": "bddf80af09f9a1d2263c58d5cf2aecaa12e2f9a70c500b3c6f5318311d0eb78c",
+    "experiments/baselines/outputs/tables/04_B02_final_refit_register.csv": "c0cf587a9e0ca7d3532e505a9d699ff99532bee95871b91758260c7f274389e0",
+    "experiments/baselines/models/B02/04_B02_outer_01_final.joblib": "091ab21c5b223ea280c038f7fc9786696d5dc0d9d56f39276f28b5b90067254c",
+    "experiments/baselines/models/B02/04_B02_outer_02_final.joblib": "489d9b406de3ed90d0bdb66d79bad77936ec468744da4b9aab5d8f0003f6987a",
+    "experiments/baselines/models/B02/04_B02_outer_03_final.joblib": "7f8e5ea9ab617db1af7eca68ddb9795264a6c0e3f54494f9a02e177f91295055",
+    "experiments/baselines/outputs/validated/01_frozen_dataset_loader_manifest.json": "db7d8b9120974c8f64734d34e13bfa21155b1e90eeca118fd36d6ca04f44a235",
+    "experiments/baselines/outputs/validated/02_training_preprocessing_manifest.json": "860c5d5f0cbc9eac806c8e493398b6948d19bb03e5d87be933796d2a754695ef",
+    "experiments/robustness/outputs/validated/03A_classifier_source_evidence.json": "c8c2e9227c5e6bd4a7e96e38a4b1e4017a8767c95e836bc8e0e0bf8e8e7bba0d",
+    "experiments/independent_evaluation/configs/02A_reconciled_final_base_model_contract.json": "ec7bb3cfc4cfbbaea3962ce439138e8e4d92bf3e8d534a7269ced0361e252049",
+    "experiments/independent_evaluation/configs/02B_base_model_inference_contract.json": "91414a8c5609c25e40b0d9e0e9df5dc2aad991667c196fd4b1955ae3bffbf0a3",
+    "experiments/independent_evaluation/configs/02C_partition_bound_inference_contract.json": "30dcc0779d92b8228da309301835a0e267d5d1bd386cbbee2945aa19eb385006",
+    "experiments/independent_evaluation/configs/02_final_base_model_contract.json": "1e5098095ed58682d742e1c424173f1d9fd4116d8accc597297ee2a3492c25f9",
+    "experiments/independent_evaluation/configs/09_end_to_end_synthetic_validation_contract.json": "f85023fa8be0133dc351021b17468b305e87cc909b89f1567ca28a1dc36dd6c3",
+    "experiments/independent_evaluation/configs/11_final_readiness_contract.json": "ed4a8ddadce036152c4de7fb5d7331206f9d42595ac4cf7854c545b825967592",
+    "experiments/independent_evaluation/outputs/validated/02B_guarded_base_model_inference_manifest.json": "4462e73644688fa4c42d176e603fa2c4396a36bcdb07a78e828b69c008440b5b",
+    "experiments/independent_evaluation/outputs/validated/02C_partition_bound_inference_manifest.json": "311cdcae3b5e720e7d0e80238d5a3b6bfbf4362db3c0214100118e4816c1372f",
+    "experiments/independent_evaluation/outputs/validated/02_independent_base_model_manifest.json": "eccde33d0218ef6573019b1bef292ec68d3e0da5208556659c9ff16845c37572",
+    "experiments/baselines/scripts/dshc_dataset_loader.py": "cd96c6dd8ade1435e2972e7b92b477d27b82f2ba1124835c8ded9e72b8ab6712",
+    "experiments/baselines/scripts/dshc_training_preprocessing.py": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84",
+    "experiments/baselines/scripts/dshc_logistic_baseline.py": "8054c2588fedca5913574381a909ead593a850a5a65de411377d52c8a889e74f",
+    "experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv": "073252e2ab3b663b6b337ebafae7c6fa91e3dddfd38b6dee4f2bb0cc3ab2eedf",
+    "experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv": "4128e15900a17f968a7bc67fb900ec7f80f53cc8ce37521aac2ebab823d2c3cb",
+    "experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv": "baba294df62b96ad79185ca616773135468786a483cd4113bfdf2816b977406a"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/configs/05A_final_refit_tuning_contract.json",
+      "sha256": "88cfcdabc328d4ec7177633b8997de952902eaee306a6b845ffa1231e0bfe89a"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05A_final_refit_threshold_tuning_results.csv",
+      "sha256": "ac23cc037ceec3099e25a13abcbcc52585e922ee1c736eef84f6a1fa7b3d4580"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05A_selected_final_thresholds.csv",
+      "sha256": "bdd3d2abdd9d1876fff7a8b9dde8b9d54001fdef9142d21d5d1071c44a0e5beb"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv",
+      "sha256": "dc387c994754f1ee88ad5cf8e10f5fe6053a8b0d021bafe714005ec5c1a2e09c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05A_tuning_fit_profiles.csv",
+      "sha256": "b9c560a40bc30f22cbe94c3a22879589470ea5f90a4957e623024b38c232b028"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05A_convergence_warnings.csv",
+      "sha256": "35fbbea5bddb652af1ec3bba18be834fc013b37ddd0bb5f282a58e42fff3c789"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/05A_threshold_tuning_validation_checks.csv",
+      "sha256": "08371962cdf9ff28164959a609b12437b741c6bef79076e32daa8ff2933bfae4"
+    }
+  ]
+}

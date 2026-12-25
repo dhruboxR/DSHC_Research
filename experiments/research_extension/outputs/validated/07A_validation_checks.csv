@@ -1,0 +1,784 @@
+check,passed
+No existing 07A outputs: validated,True
+No existing 07A outputs: tables,True
+No existing 07A outputs: figures,True
+No existing 07A outputs: traditional,True
+Source available: experiments/robustness/outputs/validated/07A_robustness_error_estimator_manifest.json,True
+Manifest checksum: 07A_robustness_error_estimator_manifest.json,True
+Source available: experiments/robustness/outputs/validated/11_phase8_scientific_closure_manifest.json,True
+Manifest checksum: 11_phase8_scientific_closure_manifest.json,True
+Source available: experiments/robustness/outputs/validated/06A_threshold_aware_features_manifest.json,True
+Manifest checksum: 06A_threshold_aware_features_manifest.json,True
+Source available: experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json,True
+Manifest checksum: 05B_classifier_prediction_lock.json,True
+Source available: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Manifest checksum: 06CA_artifact_reconciliation.json,True
+Source available: experiments/research_extension/outputs/validated/06E_comparative_classification_manifest.json,True
+Manifest checksum: 06E_comparative_classification_manifest.json,True
+Source available: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Manifest checksum: phase10_06_scientific_closure_manifest.json,True
+Source available: experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json,True
+Manifest checksum: phase10_outer_test_prediction_manifest.json,True
+Source available: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Manifest checksum: phase10_outer_test_outcome_manifest.json,True
+Historical 05B provenance reconciled,True
+Original 24 downstream models registered,True
+Original downstream validation passed,True
+Unique registered checksum: experiments/baselines/scripts/dshc_operational_features.py,True
+Source available: experiments/baselines/scripts/dshc_operational_features.py,True
+Source integrity: experiments/baselines/scripts/dshc_operational_features.py,True
+Unique registered checksum: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source available: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source integrity: experiments/baselines/scripts/dshc_canonical_features.py,True
+Unique registered checksum: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Source available: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Source integrity: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Unique frozen source: 03_hierarchical_taxonomy.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source available: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source integrity: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Original target dimensions,True
+Unique frozen source: 07_text_feature_definition.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source available: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source integrity: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Original linguistic feature dimensions,True
+Unique frozen source: 07_primary_text_control_features.csv,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Source available: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Source integrity: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Linguistic identities unique,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source available: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source integrity: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Fold 1 | Held-out population,True
+Fold 1 | Disjoint requirement identities,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source integrity: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Four traditional classifier configurations,True
+Traditional prediction count,True
+Finite frozen linguistic inputs,True
+Valid original defect probabilities,True
+B02/1 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+B02/E03/1 reproduction,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+B02/E04/1 reproduction,True
+R-B01/1 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+R-B02/1 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+R-B03/1 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_01.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_01.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Complete fold error prediction records,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source available: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source integrity: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Fold 2 | Held-out population,True
+Fold 2 | Disjoint requirement identities,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source integrity: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Four traditional classifier configurations,True
+Traditional prediction count,True
+Finite frozen linguistic inputs,True
+Valid original defect probabilities,True
+B02/2 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+B02/E03/2 reproduction,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+B02/E04/2 reproduction,True
+R-B01/2 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+R-B02/2 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+R-B03/2 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_02.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_02.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Complete fold error prediction records,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source available: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source integrity: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Fold 3 | Held-out population,True
+Fold 3 | Disjoint requirement identities,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source integrity: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Four traditional classifier configurations,True
+Traditional prediction count,True
+Finite frozen linguistic inputs,True
+Valid original defect probabilities,True
+B02/3 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+B02/E03/3 reproduction,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+B02/E04/3 reproduction,True
+R-B01/3 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+R-B02/3 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+R-B03/3 | Identity alignment,True
+Held-out prediction role,True
+One locked threshold per fold,True
+Original classification threshold reproduced,True
+Finite classification probabilities,True
+Valid classification probability range,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_03.joblib,True
+Source available: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_03.joblib,True
+Original estimator class,True
+Estimator identity,True
+Estimator outer fold,True
+Fitted estimator,True
+Non-oracle estimator,True
+Original feature dimensions,True
+No gold operational features,True
+Binary error probability class ordering,True
+Matched conventional feature schema,True
+Defect feature appended exactly once,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+Valid locked classifier threshold,True
+Identical shared operational features,True
+Original defect probabilities preserved,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Inference fold bound to original model,True
+Exact ordered model feature schema,True
+Finite operational feature values,True
+Original feature count,True
+Finite error scores,True
+Valid error probability range,True
+Complete fold error prediction records,True
+All 24 original error models reused,True
+All six B02 score reproductions,True
+Complete original held-out population,True
+Persistent prediction lock integrity,True
+Unique registered checksum: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Source available: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Source integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Source integrity: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Persistent prediction lock integrity,True
+Unique registered checksum: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Source available: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Source integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Source integrity: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Persistent prediction lock integrity,True
+Unique registered checksum: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Source available: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Source integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source available: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Source integrity: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Outcome identity alignment,True
+Binary evaluation gold labels,True
+Empty child predictions reproduced,True
+Complete evaluated prediction population,True
+Original B02 E03 AP reproduced,True
+Original B02 E04 AP reproduced,True
+75 original leakage components,True
+Prediction lock preserved after evaluation,True
+Original source preserved: experiments/robustness/outputs/validated/07A_robustness_error_estimator_manifest.json,True
+Original source preserved: experiments/robustness/outputs/validated/11_phase8_scientific_closure_manifest.json,True
+Original source preserved: experiments/robustness/outputs/validated/06A_threshold_aware_features_manifest.json,True
+Original source preserved: experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06E_comparative_classification_manifest.json,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Original source preserved: experiments/baselines/scripts/dshc_operational_features.py,True
+Original source preserved: experiments/baselines/scripts/dshc_canonical_features.py,True
+Original source preserved: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Original source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Original source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Original source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv,True
+Original source preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_01.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_01.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_01.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_01.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_01.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_01.joblib,True
+Original source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv,True
+Original source preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_02.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_02.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_02.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_02.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_02.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_02.joblib,True
+Original source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv,True
+Original source preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B01/E03/07A_E03_outer_03.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B01/E04/07A_E04_outer_03.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B02/E03/07A_E03_outer_03.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B02/E04/07A_E04_outer_03.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B03/E03/07A_E03_outer_03.joblib,True
+Original source preserved: experiments/robustness/models/error_estimators/R-B03/E04/07A_E04_outer_03.joblib,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True

@@ -1,0 +1,10 @@
+outer_fold,estimator,training_records,training_errors,feature_dimensions,fit_status,training_role
+1,X04_NS,860,687,156,FITTED,development_oof
+1,X04_AC,860,687,156,FITTED,development_oof
+1,X04_ALL,860,687,158,FITTED,development_oof
+2,X04_NS,934,791,156,FITTED,development_oof
+2,X04_AC,934,791,156,FITTED,development_oof
+2,X04_ALL,934,791,158,FITTED,development_oof
+3,X04_NS,779,713,156,FITTED,development_oof
+3,X04_AC,779,713,156,FITTED,development_oof
+3,X04_ALL,779,713,158,FITTED,development_oof

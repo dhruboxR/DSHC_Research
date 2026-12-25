@@ -1,0 +1,55 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "status": "SELECTIVE_DECISIONS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03",
+    "X06_U05",
+    "X06_B05",
+    "X06_UT",
+    "X06_BT"
+  ],
+  "policies": [
+    "S04",
+    "S05"
+  ],
+  "coverage_grid": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "primary_reference_coverage": 0.8,
+  "policy_jobs": 480,
+  "decision_records": 276160,
+  "gold_outcomes_loaded": false,
+  "additional_model_training": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_01.csv",
+      "sha256": "bd2d413c19a673180541312ffb229119ef5dba78adb73b7db56a5787d7757afb"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_02.csv",
+      "sha256": "4e60ecc41c3537b76bfc365ad1611d5eca35778683fef6740ac0ab09da478873"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_03.csv",
+      "sha256": "30dcf6db46f08bcffd4ae611e3bde30101c2a047c5a98012a46c020a0e981bb2"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08E_selective_policy_jobs.csv",
+      "sha256": "4f414ab2d17e007e9205544fa5a157072bc8836e7c3f7caa7f10d79f83b73948"
+    }
+  ]
+}

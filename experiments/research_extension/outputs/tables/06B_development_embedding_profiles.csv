@@ -1,0 +1,4 @@
+outer_fold,records,embedding_dimensions,embedding_dtype,mean_token_length,maximum_effective_token_length,records_at_maximum_length,mean_embedding_norm,maximum_repeat_difference,execution_seconds,encoder_trainable
+1,860,768,float32,30.836046511627906,224,0,1.0,0.0,4.296662858000673,False
+2,934,768,float32,30.69164882226981,224,0,1.0,0.0,4.401816759999747,False
+3,779,768,float32,31.994865211810012,179,0,1.0,0.0,3.6735817359995053,False

@@ -1,0 +1,19 @@
+{
+  "status": "PREDICTIONS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "records": 1726,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/predictions/04_alternative_defects_outer_01.csv",
+      "sha256": "3baea12484c48b806af22eb5463f06f803b6018c822ac2c1dae5cf877fd69b95"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/04_alternative_defects_outer_02.csv",
+      "sha256": "96eaf8811fb6f9a8de141e2f72357029c64aa0a4d0745e4c435e698b252bc695"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/04_alternative_defects_outer_03.csv",
+      "sha256": "adfbf3f3bfa3f1230a4977d1ecf4913c406ccfa3c7ef2311d30675b11b19ed72"
+    }
+  ]
+}

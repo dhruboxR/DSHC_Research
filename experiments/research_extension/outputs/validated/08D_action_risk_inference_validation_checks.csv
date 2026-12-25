@@ -1,0 +1,1239 @@
+check,passed
+Output does not already exist: experiments/research_extension/outputs/validated/08D_contextual_action_risk_inference_manifest.json,True
+Output does not already exist: experiments/research_extension/outputs/validated/08D_contextual_action_risk_prediction_lock.json,True
+Output does not already exist: experiments/research_extension/outputs/tables/08D_contextual_action_risk_profiles.csv,True
+Output does not already exist: experiments/research_extension/outputs/tables/08D_contextual_action_coverage_profiles.csv,True
+Output does not already exist: experiments/research_extension/outputs/tables/08D_contextual_matched_risk_diagnostics.csv,True
+Output does not already exist: experiments/research_extension/outputs/validated/08D_action_risk_inference_validation_checks.csv,True
+Output does not already exist: experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_01.csv,True
+Output does not already exist: experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_02.csv,True
+Output does not already exist: experiments/research_extension/outputs/predictions/action_risk/contextual/08D_action_risk_outer_03.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Source verified: experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json,True
+Manifest inventory recovered: phase10_06_scientific_closure_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06D_heldout_contextual_inference_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/06D_heldout_contextual_inference_manifest.json,True
+Manifest inventory recovered: 06D_heldout_contextual_inference_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json,True
+Source verified: experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json,True
+Manifest inventory recovered: 06D_contextual_prediction_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/07E_comparative_defect_error_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/07E_comparative_defect_error_manifest.json,True
+Manifest inventory recovered: 07E_comparative_defect_error_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07E_contextual_error_prediction_lock.json,True
+Source verified: experiments/research_extension/outputs/validated/07E_contextual_error_prediction_lock.json,True
+Manifest inventory recovered: 07E_contextual_error_prediction_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/08A_traditional_action_risk_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/08A_traditional_action_risk_manifest.json,True
+Manifest inventory recovered: 08A_traditional_action_risk_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/08C_contextual_action_risk_training_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/08C_contextual_action_risk_training_manifest.json,True
+Manifest inventory recovered: 08C_contextual_action_risk_training_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/08C_contextual_action_risk_training_lock.json,True
+Source verified: experiments/research_extension/outputs/validated/08C_contextual_action_risk_training_lock.json,True
+Manifest inventory recovered: 08C_contextual_action_risk_training_lock.json,True
+Contextual action-risk models locked,True
+Original development-only training preserved,True
+Original Ridge alpha preserved,True
+Source exists: experiments/baselines/scripts/dshc_operational_features.py,True
+Source verified: experiments/baselines/scripts/dshc_operational_features.py,True
+Source exists: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source verified: experiments/baselines/scripts/dshc_canonical_features.py,True
+Original feature threshold,True
+Unique frozen source: 03_hierarchical_taxonomy.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Original hierarchical dimensions,True
+Unique frozen source: 07_text_feature_definition.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Original linguistic dimensions,True
+Unique frozen source: 07_primary_text_control_features.csv,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Unique linguistic feature IDs,True
+Unique registered checksum: experiments/research_extension/outputs/tables/08C_contextual_action_risk_model_registry.csv,True
+Source exists: experiments/research_extension/outputs/tables/08C_contextual_action_risk_model_registry.csv,True
+Source verified: experiments/research_extension/outputs/tables/08C_contextual_action_risk_model_registry.csv,True
+Complete 48 contextual action-risk jobs,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 1, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 1, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 1, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 1, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 1, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 1, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 1, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 1, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 1, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 1, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 1, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 1, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 1, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 1, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 1, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_01.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_01.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 1, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 2, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 2, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 2, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 2, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 2, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 2, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 2, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 2, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 2, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 2, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 2, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 2, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 2, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 2, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 2, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_02.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_02.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 2, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 3, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 3, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 3, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_U05', 3, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 3, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 3, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 3, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_B05', 3, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 3, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 3, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 3, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_UT', 3, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 3, 'AR01')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 3, 'AR02')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 3, 'AR03')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_03.joblib,True
+Source verified: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_03.joblib,True
+Serialized model checksum,True
+"Contextual model identity: ('X06_BT', 3, 'AR04')",True
+Action-risk feature schema,True
+No prohibited operational inputs,True
+Original model guard preserved,True
+Development-trained Ridge bundle,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Source verified: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source verified: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_01.csv,True
+Source verified: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_01.csv,True
+Complete fold prediction populations,True
+Complete contextual configuration population,True
+No gold inputs in contextual predictions,True
+Held-out partition identity,True
+Outer test requirement populations disjoint,True
+Outer test leakage components disjoint,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Source verified: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source verified: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_02.csv,True
+Source verified: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_02.csv,True
+Complete fold prediction populations,True
+Complete contextual configuration population,True
+No gold inputs in contextual predictions,True
+Held-out partition identity,True
+Outer test requirement populations disjoint,True
+Outer test leakage components disjoint,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Source verified: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source verified: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_03.csv,True
+Source verified: experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_03.csv,True
+Complete fold prediction populations,True
+Complete contextual configuration population,True
+No gold inputs in contextual predictions,True
+Held-out partition identity,True
+Outer test requirement populations disjoint,True
+Outer test leakage components disjoint,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Held-out contextual inference role,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Aligned metadata: projectID,True
+Aligned metadata: leakage_group,True
+Aligned metadata: outer_fold,True
+Original defect probabilities reproduced,True
+Reference IDs unique,True
+Source IDs unique,True
+Requirement populations identical,True
+Single contextual fold threshold,True
+Valid binary encoding,True
+Valid binary encoding,True
+Complete contextual classifier dimensions,True
+Finite probability values within range,True
+Finite probability values within range,True
+Finite probability values within range,True
+Contextual classification threshold reproduced,True
+Valid held-out linguistic features,True
+Original operational threshold restored,True
+Matched conventional features,True
+Original contextual fine eligibility reproduced,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Exploratory numerical inference approved,True
+Prediction model identity preserved,True
+Exact model feature schema,True
+Complete prediction input dimensions,True
+Eligible action risk finite,True
+Eligible clipped risks within range,True
+Ineligible risks undefined,True
+Complete held-out requirement population,True
+Complete contextual action-risk predictions,True
+All action-risk models executed,True
+Complete matched risk diagnostics,True
+Unique held-out configuration identity,True
+No gold outcome columns exported,True
+X06_U05: fine eligibility reproduced,True
+X06_U05: automation eligibility reproduced,True
+X06_B05: fine eligibility reproduced,True
+X06_B05: automation eligibility reproduced,True
+X06_UT: fine eligibility reproduced,True
+X06_UT: automation eligibility reproduced,True
+X06_BT: fine eligibility reproduced,True
+X06_BT: automation eligibility reproduced,True
+Persistent prediction checksum verified,True
+Persistent prediction checksum verified,True
+Persistent prediction checksum verified,True

@@ -1,0 +1,595 @@
+check,passed
+No previous 07E outputs: validated,True
+No previous 07E outputs: tables,True
+No previous 07E outputs: figures,True
+No previous 07E outputs: contextual,True
+Source exists: experiments/research_extension/outputs/validated/07D_contextual_error_estimator_training_lock.json,True
+Original manifest checksum: 07D_contextual_error_estimator_training_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/07D_contextual_error_estimator_training_manifest.json,True
+Original manifest checksum: 07D_contextual_error_estimator_training_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json,True
+Original manifest checksum: 07C_contextual_operational_features_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json,True
+Original manifest checksum: 06D_contextual_prediction_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/06D_heldout_contextual_inference_manifest.json,True
+Original manifest checksum: 06D_heldout_contextual_inference_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07A_traditional_error_prediction_lock.json,True
+Original manifest checksum: 07A_traditional_error_prediction_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Original manifest checksum: 07A_traditional_downstream_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06E_comparative_classification_manifest.json,True
+Original manifest checksum: 06E_comparative_classification_manifest.json,True
+Source exists: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Original manifest checksum: phase10_outer_test_outcome_manifest.json,True
+Contextual error estimators locked,True
+24 contextual downstream models,True
+Development-only downstream model training,True
+Unique registered checksum: experiments/baselines/scripts/dshc_operational_features.py,True
+Source exists: experiments/baselines/scripts/dshc_operational_features.py,True
+Artifact integrity: experiments/baselines/scripts/dshc_operational_features.py,True
+Unique registered checksum: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source exists: experiments/baselines/scripts/dshc_canonical_features.py,True
+Artifact integrity: experiments/baselines/scripts/dshc_canonical_features.py,True
+Unique registered checksum: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Source exists: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Artifact integrity: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Unique frozen artifact: 03_hierarchical_taxonomy.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Artifact integrity: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Unique frozen artifact: 07_text_feature_definition.json,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Artifact integrity: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Original operational input dimensions,True
+Unique frozen artifact: 07_primary_text_control_features.csv,True
+Unique registered checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Source exists: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Artifact integrity: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Original linguistic IDs unique,True
+Unique registered checksum: experiments/research_extension/outputs/tables/07D_contextual_error_model_register.csv,True
+Source exists: experiments/research_extension/outputs/tables/07D_contextual_error_model_register.csv,True
+Artifact integrity: experiments/research_extension/outputs/tables/07D_contextual_error_model_register.csv,True
+24 registered contextual error models,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Original held-out fold identities,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Artifact integrity: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Four complete contextual configurations,True
+No gold columns in contextual prediction artifact,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_01.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_01.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Complete fold downstream predictions,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Original held-out fold identities,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Artifact integrity: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Four complete contextual configurations,True
+No gold columns in contextual prediction artifact,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_02.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_02.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Complete fold downstream predictions,True
+Unique registered checksum: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Source exists: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Original held-out fold identities,True
+Unique registered checksum: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Artifact integrity: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Four complete contextual configurations,True
+No gold columns in contextual prediction artifact,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Exact contextual prediction identities,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Unique contextual error model registration,True
+Unique registered checksum: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_03.joblib,True
+Artifact integrity: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_03.joblib,True
+Registered model checksum,True
+Original error estimator interface,True
+Expected error estimator feature count,True
+Binary error class ordering,True
+Matched E03/E04 schemas,True
+Matched scaling: mean_,True
+Matched scaling: scale_,True
+Matched scaling: var_,True
+One locked classification threshold,True
+Locked classification prediction reproduction,True
+Matched conventional features,True
+Defect feature reproduced,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Estimator inference fold verified,True
+Canonical feature order,True
+Finite operational input matrix,True
+Valid contextual error probabilities,True
+Complete fold downstream predictions,True
+24 contextual estimators reused,True
+Persistent contextual error score integrity,True
+Unique registered checksum: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Persistent contextual error score integrity,True
+Unique registered checksum: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Persistent contextual error score integrity,True
+Unique registered checksum: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Source exists: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Artifact integrity: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Gold and classification identities aligned,True
+Empty prediction status reproduced,True
+Unique registered checksum: experiments/research_extension/outputs/validated/07A_evaluated_error_predictions.csv,True
+Source exists: experiments/research_extension/outputs/validated/07A_evaluated_error_predictions.csv,True
+Artifact integrity: experiments/research_extension/outputs/validated/07A_evaluated_error_predictions.csv,True
+Original traditional evaluation records,True
+Contextual evaluation records,True
+Complete comparative evaluation population,True
+All configurations evaluated on identical records,True
+All configurations evaluated on identical records,True
+All configurations evaluated on identical records,True
+All configurations evaluated on identical records,True
+All configurations evaluated on identical records,True
+All configurations evaluated on identical records,True
+All configurations evaluated on identical records,True
+All configurations evaluated on identical records,True
+Unique registered checksum: experiments/research_extension/outputs/tables/07A_matched_error_comparisons.csv,True
+Source exists: experiments/research_extension/outputs/tables/07A_matched_error_comparisons.csv,True
+Artifact integrity: experiments/research_extension/outputs/tables/07A_matched_error_comparisons.csv,True
+All 24 traditional comparison profiles reproduced,True
+Traditional metric reproduction: E03_AP,True
+Traditional metric reproduction: E04_AP,True
+Traditional metric reproduction: AP_gain,True
+Traditional metric reproduction: AUROC_gain,True
+Traditional metric reproduction: Brier_reduction,True
+Original leakage component count,True
+Prediction lock preserved after evaluation,True
+Original source preserved: experiments/research_extension/outputs/validated/07D_contextual_error_estimator_training_lock.json,True
+Original source preserved: experiments/research_extension/outputs/validated/07D_contextual_error_estimator_training_manifest.json,True
+Original source preserved: experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06D_heldout_contextual_inference_manifest.json,True
+Original source preserved: experiments/research_extension/outputs/validated/07A_traditional_error_prediction_lock.json,True
+Original source preserved: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Original source preserved: experiments/research_extension/outputs/validated/06E_comparative_classification_manifest.json,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json,True
+Original source preserved: experiments/baselines/scripts/dshc_operational_features.py,True
+Original source preserved: experiments/baselines/scripts/dshc_canonical_features.py,True
+Original source preserved: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Original source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Original source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Original source preserved: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Original source preserved: experiments/research_extension/outputs/tables/07D_contextual_error_model_register.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_01.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_01.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_01.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_01.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_01.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_01.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_01.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_01.joblib,True
+Original source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_02.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_02.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_02.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_02.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_02.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_02.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_02.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_02.joblib,True
+Original source preserved: experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv,True
+Original source preserved: experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_03.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_03.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_03.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_03.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_03.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_03.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_03.joblib,True
+Original source preserved: experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_03.joblib,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv,True
+Original source preserved: experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv,True
+Original source preserved: experiments/research_extension/outputs/validated/07A_evaluated_error_predictions.csv,True
+Original source preserved: experiments/research_extension/outputs/tables/07A_matched_error_comparisons.csv,True
+96 comparative performance profiles,True
+48 matched comparison profiles,True
+16 paired defect bootstrap profiles,True

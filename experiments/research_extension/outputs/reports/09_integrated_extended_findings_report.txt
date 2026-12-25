@@ -1,0 +1,134 @@
+========================================================================
+DSHC RESEARCH
+PHASE 11 | EXTENDED DSHC RESEARCH
+09 | INTEGRATED EXTENDED SCIENTIFIC FINDINGS
+========================================================================
+
+EVALUATION POPULATION
+
+Held-out requirements: 1726
+Leakage components: 75
+Classifier configurations: 8
+Outer evaluation folds: 3
+Registered bootstrap replicates: 10000
+
+ORIGINAL SCIENTIFIC EVALUATION
+
+The original Phase 10 primary specification and scientific decisions
+are preserved.
+
+H1: NOT ESTIMABLE (quasi-complete separation).
+H2: REGISTERED SUCCESS CRITERIA NOT MET.
+H3: NOT ESTIMABLE (primary coverage infeasible).
+
+No original primary hypothesis is replaced by Phase 11 evidence.
+
+CLASSIFICATION FAILURE ANALYSIS
+
+Original exact-set errors: 1393
+Empty predictions: 1265
+Empty predictions among errors: 90.81%
+Gold child occurrences: 1939
+Missed gold occurrences: 1586
+Supported gold occurrences missed: 1563
+
+THRESHOLD AND CONTEXTUAL REPRESENTATION
+
+Original B02 child micro-F1:
+    0.293677
+
+Threshold-tuned R-B02 child micro-F1:
+    0.540333
+
+Threshold-tuned X06_UT child micro-F1:
+    0.569565
+
+B02 to R-B02 improvement:
+    0.246656
+
+95% exploratory paired interval:
+    [0.212015,
+     0.285033]
+
+R-B02 to X06_UT improvement:
+    0.029232
+
+95% exploratory paired interval:
+    [0.008962,
+     0.052476]
+
+AUTOMATION COVERAGE
+
+Original B02 eligibility ceiling:
+    43.34%
+
+R-B02 eligibility ceiling:
+    98.55%
+
+X06_UT eligibility ceiling:
+    98.61%
+
+Configurations feasible at 80% coverage:
+    5/8
+
+Eligibility does not imply correctness or acceptable automation risk.
+
+DEFECT-INFORMED ERROR PREDICTION
+
+Negative pooled AP changes:
+    6/8
+
+Positive unadjusted AP intervals:
+    0/16
+
+Original E03/E04 Pearson correlation:
+    0.997834
+
+Gold defect oracle and alternative defect evaluations did not
+establish consistent incremental predictive improvement.
+
+SELECTIVE HIERARCHICAL EVALUATION
+
+Matched 80% target retains 1382 requirements.
+
+R-B02 S04 hierarchical risk:
+    0.531826
+
+X06_UT S04 hierarchical risk:
+    0.456934
+
+Absolute hierarchical risk reduction:
+    0.074891
+
+Relative hierarchical risk reduction:
+    14.08%
+
+95% exploratory paired interval:
+    [0.040724,
+     0.108419]
+
+No feasible configuration met the original 0.02 practical
+defect-informed risk-reduction target at 80% coverage.
+
+SCIENTIFIC INTERPRETATION
+
+Development-selected classification thresholds and frozen contextual
+representations substantially improved observed classification and
+automation eligibility.
+
+Predicted non-conformance did not demonstrate consistent incremental
+benefit across the evaluated error estimators or selective policies.
+
+The results do not establish equivalence, universal defect
+irrelevance, a formal risk guarantee or external generalizability.
+
+RESEARCH ROLE
+
+Phase 10: Original confirmatory evaluation.
+Phase 11: Exploratory extension on the existing held-out population.
+
+No confirmatory claim is authorized for the extension.
+No alternative configuration is selected as a new primary model.
+No additional model training is performed by this integration.
+
+========================================================================

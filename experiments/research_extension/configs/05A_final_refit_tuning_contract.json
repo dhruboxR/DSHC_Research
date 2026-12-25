@@ -1,0 +1,71 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "05A",
+  "research_role": "EXPLORATORY",
+  "classifier_representation": "TF-IDF",
+  "regularization_by_fold": {
+    "1": 10.0,
+    "2": 10.0,
+    "3": 10.0
+  },
+  "class_weighting": {
+    "UNWEIGHTED": null,
+    "BALANCED": "balanced"
+  },
+  "threshold_grid": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "threshold_priority": [
+    0.5,
+    0.55,
+    0.45,
+    0.6,
+    0.4,
+    0.65,
+    0.35,
+    0.7,
+    0.3,
+    0.75,
+    0.25,
+    0.8,
+    0.2,
+    0.85,
+    0.15,
+    0.9,
+    0.1
+  ],
+  "metric_tie_tolerance": 1e-12,
+  "selection_metric": "mean_child_micro_f1",
+  "selection_aggregation": "unweighted_mean_across_3_tuning_folds",
+  "stage": "final_refit_tuning",
+  "fit_role": "refit_tuning_fit",
+  "validation_role": "refit_tuning_validation",
+  "tuning_folds": [
+    1,
+    2,
+    3
+  ],
+  "planned_classifier_fits": 18,
+  "random_state": 42,
+  "outer_test_threshold_tuning": false,
+  "reserved_calibration_used": false,
+  "primary_classifier_changed": false,
+  "primary_hypotheses_revised": false
+}

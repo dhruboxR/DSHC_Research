@@ -1,0 +1,134 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06E",
+  "created_at": "2026-12-20T19:43:26.390855+00:00",
+  "analysis_role": "EXPLORATORY",
+  "heldout_requirements": 1726,
+  "leakage_components": 75,
+  "classifier_configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03",
+    "X06_U05",
+    "X06_B05",
+    "X06_UT",
+    "X06_BT"
+  ],
+  "evaluated_prediction_records": 13808,
+  "classification_profiles": 64,
+  "coverage_profiles": 32,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "bootstrap_profiles": 98,
+  "bootstrap_confidence_level": 0.95,
+  "bootstrap_multiplicity_adjusted": false,
+  "bootstrap_interpretation": "Conditional paired fold-stratified cluster bootstrap for locked predictions; does not include classifier retraining uncertainty",
+  "gold_outcomes_loaded": true,
+  "heldout_performance_evaluated": true,
+  "additional_model_training": false,
+  "thresholds_changed": false,
+  "alternative_primary_selection_performed": false,
+  "original_phase10_preserved": true,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 184,
+  "failed_validation_checks": 0,
+  "execution_seconds": 4.343728478999765,
+  "source_artifacts": {
+    "experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json": "977191e3345a5916dad2ebb7ac35c2c37049a655c277174f241514370c1fef2d",
+    "experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json": "6fed0cc76ce77b103d2f55bf013b5ae0cf72a91812fb76790ecceefa9715ca78",
+    "experiments/research_extension/outputs/validated/06D_contextual_prediction_lock.json": "d5f200cc7930fd40deebf6f87914460b5cde909880380c320d1391c33dec71de",
+    "experiments/research_extension/outputs/validated/06D_heldout_contextual_inference_manifest.json": "d2f08b7484f063eb9e84e169b22abee245ee2902a7dfacce1f5adfc55a9cbeb5",
+    "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_01.npy": "b7082d29940f0843224649eb357a94d51562aced34ab2bc55b6ee91d656724de",
+    "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_01.csv": "49b17f643e3c45e8d4eaa528e676f55966d6e58e498ec29fc69013d077204860",
+    "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_01.csv": "de0be0059c0356ec297236d79f5b2a66f4bacc512c6f5a6711c601b1bff6f2dc",
+    "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_02.npy": "78e3fd4356e0cdab4f428969eb840ad0a21c35ada86f7fa9632a4253caa7fd66",
+    "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_02.csv": "09b864e693a091cf8a4dfac87a2c2f94303ec226f48a3012da0f8368fd81efa4",
+    "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_02.csv": "8a28b1f48c561f226cb26083ded1af478b26091f8972d3d177791316e2334e51",
+    "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_embeddings_outer_03.npy": "75aa38fbff59a3d3f3fc9ecac44900cbc5df14a46a45d8414b2cc6b3281f06ae",
+    "experiments/research_extension/outputs/embeddings/contextual/heldout/06D_contextual_metadata_outer_03.csv": "ceb7d64f55feede7760af4f7cc46c692f5d447a476b9bfc207239cbe387f9bf3",
+    "experiments/research_extension/outputs/predictions/contextual/06D_contextual_predictions_outer_03.csv": "74baa9d38e47b42023926295fc96c3ee306b830c3dc793db0db49673e9ef22d6",
+    "experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+    "experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json": "8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv": "f88b652750eda4ec7a127e3e7ed642862c9554713166a62316933cc6763d33a0",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv": "5a6d1f608badf0052b289942cab7cff5a587d6cdaef63e27bd51ea8bd89b2e92",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv": "aabc6a65dad08b64f55e5adcfccf10fd37d1fd17e75be6f501ae5695b69eef95",
+    "experiments/research_extension/outputs/validated/05C_evaluated_classifier_predictions.csv": "244ca5a7e8bf40babf502b67ca395633584df177adc493bd9b9a47c0963a18c8"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_01_classification_comparison.png",
+      "sha256": "4747008b0d1b382832d4546b244de6f19198fbbb6ec67fa0f628444b247f6d0a"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_01_classification_comparison.pdf",
+      "sha256": "448774135ea7bb5eb78b3ad59ce8fa22749a553b1d822e178c6d6434b7fba22a"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_02_coverage_feasibility.png",
+      "sha256": "b32951108060348dcca10268f296bbf3ccaaf8ada0ac6e07c86baf38a0e078b3"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_02_coverage_feasibility.pdf",
+      "sha256": "0f0218f2dd8f8cfac158f61ccc5afdd30c5d225931a37f2b26da5a9f72cbb62c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_03_rare_label_recall.png",
+      "sha256": "85ab48fe39058749e558626f7fdc61ed289be0c03d9dc13e1d763481ce7eae8d"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_03_rare_label_recall.pdf",
+      "sha256": "bd688b5f1579d4b639fe88d449c2376a0a1629b2b66172b8b8949c9c1151ee25"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_04_matched_representation_comparison.png",
+      "sha256": "74068f8cc95eda4e0cc4a05bf5c06298b7f171b4853715419924b2c15ee1a961"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/06E_04_matched_representation_comparison.pdf",
+      "sha256": "855795c6ea30315cf5e40b57ff0b2b2d0cba3211745b1ec7f2e2fe9fa60e64a0"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_classification_performance.csv",
+      "sha256": "85d57afad335b83c86ab45304bf98a1f3808a0369f416d66401867182cb46180"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_coverage_profiles.csv",
+      "sha256": "0c6d22cdd5ce94bb9c47be7ea1a6b622f78a7bb28f95e022183d38f2b60f71e2"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_coverage_summary.csv",
+      "sha256": "08dd0d544413841c2dc0588a1b08b5ce41d3ef03e9e199bbf07076e9dd2ac14b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_child_label_profiles.csv",
+      "sha256": "37882b6f54ea2d8d0db2b1ecf56a6c9f6f7b8986af2239ce4a7e6275fe16b21b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_rare_label_recall.csv",
+      "sha256": "53ae2e64ec512d04991672a04d1ba6f424a48cdda9526e631d424bd8adc3f01a"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_matched_comparisons.csv",
+      "sha256": "d716dab3e4f888b4ff7e2d4af2823162bddb1abf3767b799db345911ca3cf63e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_paired_bootstrap_intervals.csv",
+      "sha256": "1ee657f38ef5d31d085c040ee56a56dcf436edfa7975e0d4eb74eaa10976a2b3"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06E_historical_metric_reproduction.csv",
+      "sha256": "c4340f0f6d42357d5e88d34ffc6e05f47f20c9902b0066657ad2529a66573235"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06E_evaluated_classifier_predictions.csv",
+      "sha256": "acd77ca2920fbb56c447cef979e3f00dd022be385eb2f00a3d0f338346ef9574"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06E_validation_checks.csv",
+      "sha256": "6ef88f6ae31815c85c056d1a34623122beaa7c567b07f1dc68076d8a5cf16e25"
+    }
+  ]
+}

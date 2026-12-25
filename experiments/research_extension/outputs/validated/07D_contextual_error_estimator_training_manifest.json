@@ -1,0 +1,192 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "07D",
+  "created_at": "2026-12-24T14:17:07.031482+00:00",
+  "analysis_role": "EXPLORATORY",
+  "development_slots": 2573,
+  "classifier_configurations": 4,
+  "model_fits": 24,
+  "serialized_models": 24,
+  "matched_estimator_pairs": 12,
+  "diagnostic_scores": 20584,
+  "training_lock_sha256": "a39b7a59bab883191ab3f6d0dc3f0c04fb784a4ab324d27aa2d5b3297403b74d",
+  "maximum_serialization_difference": 0.0,
+  "hyperparameter_tuning_performed": false,
+  "matched_feature_scaling_validated": true,
+  "heldout_predictions_generated": false,
+  "independent_evaluation_performed": false,
+  "primary_classifier_changed": false,
+  "primary_hypotheses_revised": false,
+  "original_phase10_preserved": true,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 729,
+  "failed_validation_checks": 0,
+  "execution_seconds": 1.2519593719998738,
+  "source_artifacts": {
+    "experiments/research_extension/outputs/validated/07C_contextual_feature_matrix_lock.json": "53c4dd41f0e1807562bfb7fdc26a82474de0efe17149ed87f0ec92f6ff06dd79",
+    "experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json": "c3acfca1a929a27d36448ce139e2ac135b1a65a59e40d1e0b8f577f7b86c2e80",
+    "experiments/research_extension/outputs/validated/07B_contextual_development_crossfitting_manifest.json": "cf5875f01e36163e9498de48a3101fe9f30146f219e6909e080c0a2fd0b9d3b9",
+    "experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json": "07cf8ad2850cf93109aefbaf22143b1845c0387dcf5032b921e50b3f330605c9",
+    "experiments/robustness/outputs/validated/07A_robustness_error_estimator_manifest.json": "d163a311296950797e1cfc201bf9c58561996718a12ee7e52ee23b32e20e6a0b",
+    "experiments/error_prediction/scripts/dshc_error_estimator.py": "aae193a91d3b2dcaa3be79b2a9865fec758e57af7a288d76139cb9b2dc70fd4d",
+    "experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv": "c2bf785b1846ec0c03e859062accee1ae7855f625f95cca52f08827fa7af11ba",
+    "experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json": "b010a663e2b51d47b6c298f99276abbea83cfa1ad7d921391914ce5c74d53566",
+    "experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib": "52916e1b7634f538455c351f7fe063b540d923a71110ae784046a9b1a8b69577",
+    "experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib": "af5c812d6e5c9afa528baa49b30d1b5b9d4b0382e1ba9cd8a441559530c881fd",
+    "experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib": "28b3a52e0de9b033075972211c3c46ac8a68ccd8847da506e83ceaefde5f8e52",
+    "experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib": "d5704d1d596c42490c7c278d18a63e10e63a47c26dd8c1d034a49fc1096794c8",
+    "experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib": "e51adcedbefbbd1841d30fdc19d21918b15a95c5371c0cb0b59d14e9ba418687",
+    "experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib": "25a4e7035426730da7b19acaf525be2cae655b58400b4398e3e704400190c00b",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv": "7afa4b4913c8779851bfd95b1bff3eb8674d23cfa6b0ef2cdcec57fabbb3add6",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv": "a603d6646a44d3f0c14be0acffd54faa69841caff54107d418051c5603d40606",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv": "5b87f0e5ed3c8ead873b6b91d3cdc43376f33dd30c7fe9ae61a5ebd28747f53e",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv": "83101643afe5615effce1c21c6b0a218515e585ecd92bea0974effb2902d2c38",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv": "50b9fcd4e630f1706d1af061ed7003481883ef148ad3648c07d347652cd7933b",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv": "9d8a0dff9e254d6445327cc40e599ce08fe68b76d20ddc8556def39d6bab67fe",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv": "5e91d08a7dd4c9bb390e58a1fbb5306f51c48c088d949ad3e533569b834f9acc",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv": "622ef6edc31fd97a4f2568e4ab0c0bd664ecf59f28d45e55c1bd5cc9ec5c2e5a",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv": "4a19fcfd9a7f4f5b199d7382a86eb1fd07a13a8eac725b5af94cc54ddf9d40c8",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv": "5a392d89aba22960a3c90aae2342cd3fb3ffeec2e877c960f23a8627c6507421",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv": "966308dd5e5d4fcec2cf24c94810d2ddce35de87aba606c28d1c8fefcfc10dcc",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv": "0ea57dbfe82c0361b8d25056730c9199165dbb84495aa9e0c6ccea92667ed73c",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv": "ee6a3d5279c124f9a12dd70966f344d89f00ccbf21978e82b7fea75f4aa482ed",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv": "bff8c4bed5651185671b3cf3de93da0eca64f6b5ca002c36873399845e4f1d4c",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv": "3dc786c7709e0865910098ee8e04494988440adab4a6edb13c959980266e5376",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv": "42970d83f872dd222be03dbbdfab0a39b313d90357db56650a0dee1619b6fa4f",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv": "77002c6d09521a6a7cce6dccd7ae10d78698f8440519cf4d23cab9d6053ef4c9",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv": "78836a0fceca4bea2c933b5291a55149c9dbc74e37027e3cc8ab629cf9449309",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv": "9b076be7e9fc26cb1174783de6ec3db4507f61eb8e37b9d4f2fa1c4009c95210",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv": "94ce859e71fce4ba76f0f249a1c1d92a3301b63bcac24ea6712bc1b49dc201af",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv": "5957cc138950c4756ad282eb58be2e09158b3e6b47cf40e040fb9145e0be10ba",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv": "56e15d3cbd2b8ab1c8c7323703822d6b6153d5f5920663e726527c923fe05b67",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv": "f2bf3b45374ec4b47480bcbe5ba31b3e4de396d7520541b56a88db69bd65d735",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv": "fb5f158352872673ba0764092a0f1ed86c9916747cd4d502a591b5af10a504d9"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_01.joblib",
+      "sha256": "6e507440f7adc39c07e3b19ba6d75b4e4d87cbfe6fc92714941287b3f25a7b26"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_01.joblib",
+      "sha256": "d5fb0c3ffa0ddb790b401eda9cda3417e4b393459a91001fbf5cbf5f4b5f7b87"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_02.joblib",
+      "sha256": "2647bd7798e5d4973bfeca6fc8a85498539d93285d3025e871df2897e3e99db1"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_02.joblib",
+      "sha256": "c7e7ed76b3c7f6bb9ff6b9e8f1f01a0a88cca9ed35843fb88292801085eb94ae"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_U05/E03/07D_E03_outer_03.joblib",
+      "sha256": "31d204afd4a9143489dca8faccfbded203050f32a7018ab74ef41b783026ce95"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_U05/E04/07D_E04_outer_03.joblib",
+      "sha256": "699893aee5aec126d3b7781781594ef74105b1cd7c221490bd65cb9062a247e4"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_01.joblib",
+      "sha256": "235dc95f140abcb676840c744d56649076466c7e09126a5fdf3ded1f17793e5b"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_01.joblib",
+      "sha256": "429ccc7f9fe61339c6531f22311bab8ebac73ae6fccef88925cf7ca0fb905298"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_02.joblib",
+      "sha256": "3be7145ae8de11f0029da0d65631ff8d82b135507eaff8553ce5310cc4504c5c"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_02.joblib",
+      "sha256": "0faad548055e1dfdc2909fb1988022166b9dce3b1e0fed223e47c338dccde4d7"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_B05/E03/07D_E03_outer_03.joblib",
+      "sha256": "70624aecb98bef5d338040895ded0054b17d7c2f5228bcf4356093faec6fd54e"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_B05/E04/07D_E04_outer_03.joblib",
+      "sha256": "07fa9170bcd32999b03e274b72f4b1d3ed45bed6a24c60011a4d881ae33e6bfc"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_01.joblib",
+      "sha256": "210b2a9841a4ccd4ef7dc342459cc55648a4f2574d9136b3d97907daa8e5c963"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_01.joblib",
+      "sha256": "2ab094159e218109bcdad1964f4498703e536ec6d637ff4e14ce29bbf693632a"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_02.joblib",
+      "sha256": "ab104adfde1ff8cc77f9732d02003ab4da8063c94b3b5aabe89108da16823f95"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_02.joblib",
+      "sha256": "25ac934470b6aad70cbd67bf38e88fb51930d443fe08011db1afda8a605c2e0e"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_UT/E03/07D_E03_outer_03.joblib",
+      "sha256": "46947670d4bc2e39626d53d0bb545d91f0f0c6afb1beb6b04b0b1499062a6e5f"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_UT/E04/07D_E04_outer_03.joblib",
+      "sha256": "1850c5970d548d115b3c9be90a33c507f26539bb3f19b90d3a3082bef4a88162"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_01.joblib",
+      "sha256": "324b1de9ca6fa60bd6802fa8622ed0e86b75d42607ceeac05a2279ed6df431ad"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_01.joblib",
+      "sha256": "7c46338b60f6a08b939aa944dbd7a6176ff74f2fb38e4fa9dc194811600ef715"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_02.joblib",
+      "sha256": "d77c8ed862819f843a3428a7316eff39fb7f73dfd539301d6809e8279876155d"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_02.joblib",
+      "sha256": "e8778a31584b491a491c60a8be7f9f009992dfda7a8245f5e6fb1f3e2ac4f17a"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_BT/E03/07D_E03_outer_03.joblib",
+      "sha256": "97f090ef1cf2f558a94db4262bb99e73189cf477bad78b1c4600a46c05859090"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_error_estimators/X06_BT/E04/07D_E04_outer_03.joblib",
+      "sha256": "e0a4177aeb99370b87d470958ba7ebf7cee88c4c9cb8790f7e187b15e2fbc1ce"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/07D_contextual_error_training_profiles.csv",
+      "sha256": "c18d4ee588f682a487079d225a8989c9e0f278edb8fa7c93ba3efea67743316b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/07D_contextual_matched_estimator_profiles.csv",
+      "sha256": "a85daaab495b1e32815b22b522b3fa9c9f9ce15b85673575a814ed3f9bc5ef37"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/07D_contextual_error_estimator_coefficients.csv",
+      "sha256": "81b9b3de5f8cb3cbd3d42ab6a6065c30ecc4c745a439e12b3d48015fbc151289"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/07D_contextual_error_model_register.csv",
+      "sha256": "d57d9aa51e6fc74b2febb0a365e65ee7aab2b7d3dd3cbf7c463f546a33d88c0f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/07D_contextual_error_training_diagnostics.csv",
+      "sha256": "7dd676eb294a5a5afef2d0d12330b22010975c9abc98f293931463b21c7fddfb"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/07D_contextual_error_estimator_training_lock.json",
+      "sha256": "a39b7a59bab883191ab3f6d0dc3f0c04fb784a4ab324d27aa2d5b3297403b74d"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/07D_contextual_error_training_validation_checks.csv",
+      "sha256": "106b4d2e5bbeb60cf9981637e9c7f50b2c1f07733a6aac64da4b1dc612629979"
+    }
+  ]
+}

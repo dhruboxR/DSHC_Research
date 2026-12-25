@@ -1,0 +1,45 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06B",
+  "status": "DEVELOPMENT_EMBEDDINGS_LOCKED",
+  "model_id": "distilbert/distilbert-base-uncased",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "development_slots": 2573,
+  "embedding_dimensions": 768,
+  "role": "train",
+  "completed_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "encoder_trainable": false,
+  "gold_features_exported": false,
+  "heldout_embeddings_extracted": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy",
+      "sha256": "041134487504c1f3670e6348e5b38c3bef876c0a0b2a94551d2a90f10c789aea"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv",
+      "sha256": "44d4bb7d0f0d83ebdb004bb9c7f0157bb864a5f4f212153df9115569ca631e55"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy",
+      "sha256": "5950a7accd606175de9a57a26ad9ffdcaec4a3aab449b409a1e42440125f5631"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv",
+      "sha256": "3a0e16bbdcead8441bd985aa21cbaaba1d6bf8597725b26090287751ac16535c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy",
+      "sha256": "2d83cb37a24a7445468939027eac8573113f9887c06272498d7054e05b15e0c6"
+    },
+    {
+      "path": "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv",
+      "sha256": "56377fff213829a5a4ff3e71a739edc42a72fbe9da110a3cae0d010cbe432f79"
+    }
+  ]
+}

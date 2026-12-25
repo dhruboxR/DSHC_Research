@@ -1,0 +1,730 @@
+check,passed
+No existing 07D outputs: validated,True
+No existing 07D outputs: tables,True
+No existing 07D outputs: contextual_error_estimators,True
+Source exists: experiments/research_extension/outputs/validated/07C_contextual_feature_matrix_lock.json,True
+Original checksum: 07C_contextual_feature_matrix_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json,True
+Original checksum: 07C_contextual_operational_features_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07B_contextual_development_crossfitting_manifest.json,True
+Original checksum: 07B_contextual_development_crossfitting_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Original checksum: 07A_traditional_downstream_manifest.json,True
+Source exists: experiments/robustness/outputs/validated/07A_robustness_error_estimator_manifest.json,True
+Original checksum: 07A_robustness_error_estimator_manifest.json,True
+Development contextual feature matrices locked,True
+Complete matched feature matrices,True
+Development OOF classification features,True
+Development OOF defect features,True
+No gold operational features,True
+Source exists: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Original error estimator source checksum,True
+Unique registered checksum: experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv,True
+Source exists: experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv,True
+Source integrity: experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv,True
+Unique registered checksum: experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json,True
+Source exists: experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json,True
+Source integrity: experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json,True
+24 registered feature matrices,True
+Original E03 feature dimensions,True
+Original E04 feature dimensions,True
+Matched feature schemas,True
+Defect probability appended once,True
+Downstream outcome excluded from features,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Original estimator identity,True
+Original feature ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Original estimator identity,True
+Original feature ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Original estimator identity,True
+Original feature ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Original estimator identity,True
+Original feature ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Original estimator identity,True
+Original feature ordering,True
+Unique registered checksum: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Source exists: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Source integrity: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Original estimator identity,True
+Original feature ordering,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Unique registered training job,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv,True
+Source integrity: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv,True
+Feature register checksum,True
+Expected outer-development records,True
+Correct contextual configuration,True
+Correct outer fold,True
+Development OOF training scope,True
+All three crossfit partitions present,True
+One development prediction per requirement,True
+Exact canonical feature ordering,True
+Finite operational features,True
+Both downstream outcome classes available,True
+Locked error count reproduced,True
+Matched E03/E04 training identities,True
+Matched E03/E04 outcomes,True
+Matched conventional training features,True
+Exactly 24 approved training jobs,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Model fit budget available,True
+Contextual error estimator fitted,True
+Exact original estimator hyperparameters,True
+Binary downstream class ordering,True
+No convergence warnings,True
+Finite fitted coefficients,True
+Valid diagnostic scores,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+Matched feature scaling: mean_,True
+Matched feature scaling: scale_,True
+Matched feature scaling: var_,True
+24 contextual estimators fitted,True
+12 matched estimator comparisons,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+Serialized estimator score reproduction,True
+"20,584 development diagnostic scores",True
+All diagnostics excluded from independent evaluation,True
+Inherited source preserved: experiments/research_extension/outputs/validated/07C_contextual_feature_matrix_lock.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/07B_contextual_development_crossfitting_manifest.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Inherited source preserved: experiments/robustness/outputs/validated/07A_robustness_error_estimator_manifest.json,True
+Inherited source preserved: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Inherited source preserved: experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv,True
+Inherited source preserved: experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json,True
+Inherited source preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_01.joblib,True
+Inherited source preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_01.joblib,True
+Inherited source preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_02.joblib,True
+Inherited source preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_02.joblib,True
+Inherited source preserved: experiments/robustness/models/error_estimators/B02/E03/07A_E03_outer_03.joblib,True
+Inherited source preserved: experiments/robustness/models/error_estimators/B02/E04/07A_E04_outer_03.joblib,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv,True
+Inherited source preserved: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv,True

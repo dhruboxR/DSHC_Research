@@ -1,0 +1,13 @@
+outer_fold,model_id,eligible_records,maximum_absolute_difference,reproduced
+1,AR01,108,0.0,True
+1,AR02,200,0.0,True
+1,AR03,108,0.0,True
+1,AR04,200,0.0,True
+2,AR01,117,0.0,True
+2,AR02,210,0.0,True
+2,AR03,117,0.0,True
+2,AR04,210,0.0,True
+3,AR01,236,0.0,True
+3,AR02,338,0.0,True
+3,AR03,236,0.0,True
+3,AR04,338,0.0,True

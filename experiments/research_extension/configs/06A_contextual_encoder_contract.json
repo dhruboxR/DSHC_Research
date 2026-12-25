@@ -1,0 +1,129 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06A",
+  "analysis_role": "EXPLORATORY",
+  "model_id": "distilbert/distilbert-base-uncased",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "local_checkpoint_path": "/home/dhrubo_roy/.cache/huggingface/hub/models--distilbert--distilbert-base-uncased/snapshots/12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "checkpoint_files": [
+    {
+      "filename": "config.json",
+      "size_bytes": 483,
+      "sha256": "69c94b0222d5d1f4b0ad027ca7416cdafb98378cbbb8305d0bf47c9365c60c83"
+    },
+    {
+      "filename": "model.safetensors",
+      "size_bytes": 267954768,
+      "sha256": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063"
+    },
+    {
+      "filename": "tokenizer.json",
+      "size_bytes": 466062,
+      "sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98"
+    },
+    {
+      "filename": "tokenizer_config.json",
+      "size_bytes": 48,
+      "sha256": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10"
+    },
+    {
+      "filename": "vocab.txt",
+      "size_bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  ],
+  "encoder_trainable": false,
+  "encoder_mode": "eval",
+  "encoder_precision": "float32",
+  "maximum_sequence_length": 256,
+  "batch_size": 8,
+  "embedding_dimensions": 768,
+  "pooling": "attention_masked_mean",
+  "special_tokens_included_in_pooling": true,
+  "normalization": "L2",
+  "learned_embedding_normalization": false,
+  "classifier": "one_binary_logistic_model_per_target",
+  "regularization_C": 10.0,
+  "solver": "lbfgs",
+  "max_iter": 2000,
+  "classifier_random_state": 42,
+  "constant_target_restoration": true,
+  "target_dimensions": 49,
+  "parent_dimensions": 9,
+  "child_dimensions": 40,
+  "weighting": {
+    "UNWEIGHTED": null,
+    "BALANCED": "balanced"
+  },
+  "configurations": {
+    "X06_U05": {
+      "weighting": "UNWEIGHTED",
+      "threshold": 0.5
+    },
+    "X06_B05": {
+      "weighting": "BALANCED",
+      "threshold": 0.5
+    },
+    "X06_UT": {
+      "weighting": "UNWEIGHTED",
+      "threshold": "DEVELOPMENT_TUNED"
+    },
+    "X06_BT": {
+      "weighting": "BALANCED",
+      "threshold": "DEVELOPMENT_TUNED"
+    }
+  },
+  "threshold_grid": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9
+  ],
+  "threshold_priority": [
+    0.5,
+    0.55,
+    0.45,
+    0.6,
+    0.4,
+    0.65,
+    0.35,
+    0.7,
+    0.3,
+    0.75,
+    0.25,
+    0.8,
+    0.2,
+    0.85,
+    0.15,
+    0.9,
+    0.1
+  ],
+  "threshold_tie_tolerance": 1e-12,
+  "selection_metric": "mean_child_micro_f1",
+  "selection_aggregation": "mean_across_three_tuning_folds",
+  "outer_folds": 3,
+  "development_only_tuning": true,
+  "planned_tuning_classifier_fits": 18,
+  "planned_final_classifier_fits": 6,
+  "development_embeddings_extracted_first": true,
+  "heldout_embeddings_after_tuning_lock": true,
+  "gold_operational_inputs": false,
+  "pretrained_model_downloads_allowed": false,
+  "end_to_end_fine_tuning_authorized": false,
+  "primary_classifier_changed": false,
+  "original_hypotheses_revised": false
+}

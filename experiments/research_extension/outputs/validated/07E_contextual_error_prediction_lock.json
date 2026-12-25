@@ -1,0 +1,28 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "07E",
+  "status": "CONTEXTUAL_ERROR_PREDICTIONS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "heldout_requirements": 1726,
+  "contextual_configurations": 4,
+  "models_reused": 24,
+  "prediction_records": 6904,
+  "error_probability_scores": 13808,
+  "gold_outcomes_loaded": false,
+  "additional_model_training": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_01.csv",
+      "sha256": "3b47d82e56ffb3165bbb1852c82804fcb69e152447ef2e3f6af7ec88eceb099c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_02.csv",
+      "sha256": "71f5d61de5461da5b71b634b4a8d445063c7ed3675ac49db944e8a9c63a534f5"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/downstream/contextual/07E_contextual_error_predictions_outer_03.csv",
+      "sha256": "b9185476e459a66e1bf0db1da07325026303252f4ee6aa9fbf4d23c9a53211f0"
+    }
+  ]
+}

@@ -1,0 +1,4223 @@
+check,passed
+No previous 07B artifacts: validated,True
+No previous 07B artifacts: tables,True
+No previous 07B artifacts: development_oof,True
+No previous 07B artifacts: contextual_crossfit,True
+Source exists: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Original manifest checksum: 06A_contextual_encoder_preflight_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Original manifest checksum: 06B_development_embedding_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_lock.json,True
+Original manifest checksum: 06C_contextual_classifier_training_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_manifest.json,True
+Original manifest checksum: 06C_contextual_classifier_training_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Original manifest checksum: 06CA_artifact_reconciliation.json,True
+Source exists: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Original manifest checksum: 07A_traditional_downstream_manifest.json,True
+Unique registered source: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source exists: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Source checksum: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Original contextual training lock,True
+Traditional downstream evaluation completed,True
+Original contextual protocol preserved,True
+Unique registered source: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Source exists: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Source checksum: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Unique registered source: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source exists: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source checksum: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Original hierarchical target schema,True
+Unique registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Unique registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Fold 1 | Original embedding shape,True
+Fold 1 | Original embedding dtype,True
+Fold 1 | Finite embeddings,True
+Fold 1 | L2 normalized embeddings,True
+Fold 1 | Metadata alignment,True
+Fold 1 | Exact development membership,True
+Unique registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Unique registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Fold 2 | Original embedding shape,True
+Fold 2 | Original embedding dtype,True
+Fold 2 | Finite embeddings,True
+Fold 2 | L2 normalized embeddings,True
+Fold 2 | Metadata alignment,True
+Fold 2 | Exact development membership,True
+Unique registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Unique registered source: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Source checksum: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Fold 3 | Original embedding shape,True
+Fold 3 | Original embedding dtype,True
+Fold 3 | Finite embeddings,True
+Fold 3 | L2 normalized embeddings,True
+Fold 3 | Metadata alignment,True
+Fold 3 | Exact development membership,True
+Unique registered source: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Original classifier bundle identity,True
+Original target ordering,True
+Original trainable models available,True
+Contract classifier parameters,True
+Consistent original classifier hyperparameters,True
+Unfitted classifier template,True
+Unique registered source: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Original classifier bundle identity,True
+Original target ordering,True
+Original trainable models available,True
+Contract classifier parameters,True
+Consistent original classifier hyperparameters,True
+Unfitted classifier template,True
+Unique registered source: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Original classifier bundle identity,True
+Original target ordering,True
+Original trainable models available,True
+Contract classifier parameters,True
+Consistent original classifier hyperparameters,True
+Unfitted classifier template,True
+Unique registered source: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Original classifier bundle identity,True
+Original target ordering,True
+Original trainable models available,True
+Contract classifier parameters,True
+Consistent original classifier hyperparameters,True
+Unfitted classifier template,True
+Unique registered source: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Original classifier bundle identity,True
+Original target ordering,True
+Original trainable models available,True
+Contract classifier parameters,True
+Consistent original classifier hyperparameters,True
+Unfitted classifier template,True
+Unique registered source: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Source exists: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Source checksum: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True
+Original classifier bundle identity,True
+Original target ordering,True
+Original trainable models available,True
+Contract classifier parameters,True
+Consistent original classifier hyperparameters,True
+Unfitted classifier template,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Fold 1 | Complete development OOF coverage,True
+Fold 1 | Four complete configurations,True
+Unique OOF configuration and requirement,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Fold 2 | Complete development OOF coverage,True
+Fold 2 | Four complete configurations,True
+Unique OOF configuration and requirement,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Unique crossfit holdout membership,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Partition coverage,True
+Partition isolation: requirementID,True
+Partition isolation: projectID,True
+Partition isolation: leakage_group,True
+Fit and holdout target dimensions,True
+Nested validation membership unique,True
+No crossfit holdout in nested tuning,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Complete nested validation population,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Three nested scores per threshold,True
+Requested records inside development,True
+Embedding project and component alignment,True
+Binary development targets,True
+Training support dimensions,True
+Training prevalence reproduction,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Binary classifier class ordering,True
+Exact training support,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+No gold columns in OOF predictions,True
+No gold columns in OOF predictions,True
+Fold 3 | Complete development OOF coverage,True
+Fold 3 | Four complete configurations,True
+Unique OOF configuration and requirement,True
+72 total classifier fits,True
+918 nested threshold evaluations,True
+18 selected nested thresholds,True
+18 crossfit model bundles,True
+"10,292 complete development prediction records",True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Crossfit model output not previously saved,True
+Numerical prediction dimensions,True
+Valid numerical prediction probabilities,True
+Crossfit model serialization reproduction,True
+Inherited source preserved: experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/06B_development_embedding_lock.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_lock.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/06C_contextual_classifier_training_manifest.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json,True
+Inherited source preserved: experiments/research_extension/outputs/validated/07A_traditional_downstream_manifest.json,True
+Inherited source preserved: experiments/research_extension/configs/06A_contextual_encoder_contract.json,True
+Inherited source preserved: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Inherited source preserved: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Inherited source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy,True
+Inherited source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv,True
+Inherited source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy,True
+Inherited source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv,True
+Inherited source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy,True
+Inherited source preserved: experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv,True
+Inherited source preserved: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib,True
+Inherited source preserved: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib,True
+Inherited source preserved: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib,True
+Inherited source preserved: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib,True
+Inherited source preserved: experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib,True
+Inherited source preserved: experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib,True

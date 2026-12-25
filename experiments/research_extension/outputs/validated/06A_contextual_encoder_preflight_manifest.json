@@ -1,0 +1,60 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06A",
+  "created_at": "2026-12-20T19:15:36.070747+00:00",
+  "analysis_role": "EXPLORATORY",
+  "model_id": "distilbert/distilbert-base-uncased",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "checkpoint_files_verified": 5,
+  "encoder_parameters": 66362880,
+  "trainable_encoder_parameters": 0,
+  "synthetic_records": 8,
+  "embedding_dimensions": 768,
+  "synthetic_inference_validated": true,
+  "empirical_embeddings_extracted": false,
+  "research_classifier_training": false,
+  "model_downloads_performed": false,
+  "heldout_content_loaded": false,
+  "gold_outcomes_loaded": false,
+  "end_to_end_fine_tuning_authorized": false,
+  "original_phase10_preserved": true,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1168,
+  "failed_validation_checks": 0,
+  "execution_seconds": 5.5263268880003125,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+    "experiments/research_extension/outputs/validated/05C_coverage_aware_evaluation_manifest.json": "977191e3345a5916dad2ebb7ac35c2c37049a655c277174f241514370c1fef2d",
+    "experiments/baselines/outputs/validated/07_transformer_feasibility_manifest.json": "656d300dfd0111625c59de556fae7de72c3d8a44c8d47bf91b623732f8895d70",
+    "experiments/baselines/outputs/validated/08D_matched_transformer_assessment_manifest.json": "bba82d77d0daf1e373de9d0d46b163cb34b4c9f1b167239b9c02ec7d49471b4e",
+    "experiments/baselines/outputs/validated/08A_transformer_collapse_diagnostics_manifest.json": "b6f72a61b91e2d1c39042b6028ef7e0778690adc060cf99c2e5a3eb8abdc27e6",
+    "experiments/baselines/outputs/validated/09_transformer_budget_assessment.json": "b769dd7af4a940502dcf0fa990b67bceac1183d1b10691286930feaa3d5480fb",
+    "experiments/baselines/outputs/reports/08A_transformer_collapse_diagnostics_report.txt": "75cef5a647a2ab5ccb809d518fae9181f47c800973da40edb76265908b171938",
+    "experiments/baselines/outputs/reports/08D_matched_transformer_baseline_assessment_report.txt": "514a7f945b534897075eeac3aace10ddbf3f299faf67de64f82c7ef660ce34e4",
+    "experiments/baselines/outputs/validated/07_checkpoint_manifest.json": "61ba788d6ceac5854473c200100d1e0b0faa5c4b5c5dbaca37c7bb51c90e6789",
+    "experiments/robustness/configs/02A_threshold_selection_contract.json": "bddf80af09f9a1d2263c58d5cf2aecaa12e2f9a70c500b3c6f5318311d0eb78c"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/tables/06A_historical_transformer_profiles.csv",
+      "sha256": "ded05f6b9d670a8194b7569faf5b81930ba4ab790e55fa51cd16a7c841fc3b85"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06A_contextual_encoder_smoke_test.csv",
+      "sha256": "fdfff1a6f5ad1a8013c895caccce9fc104fb208577b23e623e35f526e5fbd569"
+    },
+    {
+      "path": "experiments/research_extension/configs/06A_contextual_encoder_contract.json",
+      "sha256": "356ca7e6392994e9d0dc8227bef10867351c38a8dabbf9a30d6ee3d35fc346ee"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06A_contextual_hardware_profile.json",
+      "sha256": "74df479156675355d0788e9065911c297c78b08d1e9e317f7039bba0671ad3f7"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06A_contextual_encoder_validation_checks.csv",
+      "sha256": "cb6d9b187e82464d0f74c56cc247884a3a877b147d130b8bd11bea8ffc53dd2a"
+    }
+  ]
+}

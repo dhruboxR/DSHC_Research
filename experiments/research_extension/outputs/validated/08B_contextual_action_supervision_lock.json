@@ -1,0 +1,37 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "status": "ACTION_SUPERVISION_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "training_role": "development_oof",
+  "configurations": [
+    "X06_U05",
+    "X06_B05",
+    "X06_UT",
+    "X06_BT"
+  ],
+  "development_slots": 2573,
+  "supervision_records": 10292,
+  "action_loss_slots": 20584,
+  "backoff_cost": 0.5,
+  "minimum_records": 50,
+  "minimum_components": 10,
+  "development_gold_used_as_supervision": true,
+  "gold_operational_features": false,
+  "heldout_supervision_requested": false,
+  "additional_model_training": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_01.csv",
+      "sha256": "2614d999fc2381ed0481983a54e40a35fcab8e68bf371c830651fb5f5e48ad84"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_02.csv",
+      "sha256": "fbf8a3ccc91365f255938b44eb29148c660eddfc38259065dd9c7e7016962c86"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_03.csv",
+      "sha256": "3d63e43b3738a4cd3bb54824940130bd406d9adc8860c56c799ee4afdbf809ce"
+    }
+  ]
+}

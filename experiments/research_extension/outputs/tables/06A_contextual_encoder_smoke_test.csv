@@ -1,0 +1,2 @@
+model_id,revision,synthetic_records,batch_size,sequence_length,embedding_dimensions,precision,encoder_parameters,trainable_encoder_parameters,model_loading_seconds,batch_inference_seconds,peak_allocated_vram_mib,peak_reserved_vram_mib,repeat_maximum_difference,status
+distilbert/distilbert-base-uncased,12040accade4e8a0f71eabdb258fecc2e7e948be,8,8,256,768,float32,66362880,0,1.9360418409996782,0.03465809799990893,328.91015625,380.0,0.0,PASS

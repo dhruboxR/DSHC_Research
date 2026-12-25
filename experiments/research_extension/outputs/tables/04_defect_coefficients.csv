@@ -1,0 +1,16 @@
+outer_fold,estimator,feature,standardized_coefficient
+1,X04_NS,predicted_non_singularity_probability,0.018862664069182966
+1,X04_AC,predicted_ambiguity_cue_present_probability,-0.6141055624748002
+1,X04_ALL,predicted_non_conformance_probability,-0.27611075454005335
+1,X04_ALL,predicted_non_singularity_probability,-0.005821416462883808
+1,X04_ALL,predicted_ambiguity_cue_present_probability,-0.6667490682616958
+2,X04_NS,predicted_non_singularity_probability,-0.2402770277145031
+2,X04_AC,predicted_ambiguity_cue_present_probability,0.22967622985689595
+2,X04_ALL,predicted_non_conformance_probability,0.8076200083383731
+2,X04_ALL,predicted_non_singularity_probability,-0.36759048016244505
+2,X04_ALL,predicted_ambiguity_cue_present_probability,0.18773820091916132
+3,X04_NS,predicted_non_singularity_probability,0.5691613403549294
+3,X04_AC,predicted_ambiguity_cue_present_probability,-0.0398592714957126
+3,X04_ALL,predicted_non_conformance_probability,-0.1608345623745442
+3,X04_ALL,predicted_non_singularity_probability,0.6085713511258126
+3,X04_ALL,predicted_ambiguity_cue_present_probability,-0.08885342459360163

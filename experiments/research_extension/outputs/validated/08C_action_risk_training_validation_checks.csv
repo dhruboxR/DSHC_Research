@@ -1,0 +1,1436 @@
+check,passed
+Output does not already exist: experiments/research_extension/outputs/validated/08C_contextual_action_risk_training_manifest.json,True
+Output does not already exist: experiments/research_extension/outputs/validated/08C_contextual_action_risk_training_lock.json,True
+Output does not already exist: experiments/research_extension/outputs/tables/08C_contextual_action_risk_model_registry.csv,True
+Output does not already exist: experiments/research_extension/outputs/tables/08C_contextual_action_risk_training_profiles.csv,True
+Output does not already exist: experiments/research_extension/outputs/tables/08C_contextual_action_risk_coefficients.csv,True
+Output does not already exist: experiments/research_extension/outputs/tables/08C_contextual_action_risk_scaling_profiles.csv,True
+Output does not already exist: experiments/research_extension/outputs/tables/08C_contextual_action_risk_serialization.csv,True
+Output does not already exist: experiments/research_extension/outputs/predictions/action_risk/08C_contextual_action_risk_diagnostic_scores.csv,True
+Output does not already exist: experiments/research_extension/outputs/validated/08C_action_risk_training_validation_checks.csv,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_01.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_02.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_03.joblib,True
+Output does not already exist: experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_03.joblib,True
+Source exists: experiments/robustness/outputs/validated/08A_robustness_action_risk_manifest.json,True
+Source verified: experiments/robustness/outputs/validated/08A_robustness_action_risk_manifest.json,True
+Manifest inventory recovered: 08A_robustness_action_risk_manifest.json,True
+Source exists: experiments/robustness/outputs/validated/08_action_risk_protocol_manifest.json,True
+Source verified: experiments/robustness/outputs/validated/08_action_risk_protocol_manifest.json,True
+Manifest inventory recovered: 08_action_risk_protocol_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json,True
+Manifest inventory recovered: 07C_contextual_operational_features_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/07C_contextual_feature_matrix_lock.json,True
+Source verified: experiments/research_extension/outputs/validated/07C_contextual_feature_matrix_lock.json,True
+Manifest inventory recovered: 07C_contextual_feature_matrix_lock.json,True
+Source exists: experiments/research_extension/outputs/validated/08B_contextual_hierarchical_loss_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/08B_contextual_hierarchical_loss_manifest.json,True
+Manifest inventory recovered: 08B_contextual_hierarchical_loss_manifest.json,True
+Source exists: experiments/research_extension/outputs/validated/08B_contextual_action_supervision_lock.json,True
+Source verified: experiments/research_extension/outputs/validated/08B_contextual_action_supervision_lock.json,True
+Manifest inventory recovered: 08B_contextual_action_supervision_lock.json,True
+Development supervision locked,True
+Original loss protocol preserved,True
+Gold operational features prohibited,True
+Unique registered checksum: experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json,True
+Source exists: experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json,True
+Source verified: experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json,True
+E03 feature schema,True
+No gold or realized-loss operational inputs,True
+E04 feature schema,True
+No gold or realized-loss operational inputs,True
+Matched feature sets,True
+Unique registered checksum: experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv,True
+Source exists: experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv,True
+Source verified: experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv,True
+Unique registered checksum: experiments/research_extension/outputs/tables/08B_contextual_action_support.csv,True
+Source exists: experiments/research_extension/outputs/tables/08B_contextual_action_support.csv,True
+Source verified: experiments/research_extension/outputs/tables/08B_contextual_action_support.csv,True
+Complete 24 feature matrix register,True
+Complete 24 action-support profiles,True
+All registered action profiles Ridge-ready,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_01.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_01.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_01.csv,True
+Development-only supervision,True
+Complete development supervision fold,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_02.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_02.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_02.csv,True
+Development-only supervision,True
+Complete development supervision fold,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_03.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_03.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_03.csv,True
+Development-only supervision,True
+Complete development supervision fold,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Unique configuration supervision identities,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Unique registered feature matrix,True
+Unique registered checksum: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv,True
+Source exists: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv,True
+Source verified: experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv,True
+Feature register checksum matched,True
+Original ordered feature schema retained,True
+Feature sample count,True
+Development OOF role preserved,True
+Feature matrix row identity unique,True
+Complete feature and supervision alignment,True
+Classification thresholds aligned,True
+Valid binary encoding,True
+Development error supervision reproduced,True
+Finite operational feature values,True
+Conventional features exactly matched,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Development training explicitly approved,True
+Action-risk training dimensions,True
+Eligible losses valid,True
+Ineligible losses undefined,True
+Valid training leakage components,True
+Original minimum training support,True
+Eligible loss is nonconstant,True
+Unique inherited support profile,True
+Original eligible support reproduced,True
+Finite fitted coefficients,True
+StandardScaler fitted on eligible records only,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+All 48 registered estimators fitted,True
+Complete model coefficient population,True
+Complete development diagnostic score slots,True
+In-sample diagnostics prohibited as policy inputs,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+Diagnostic feature schema,True
+Eligible diagnostic risks finite,True
+Ineligible diagnostic risks undefined,True
+Serialized raw risks reproduced,True
+Serialized clipped risks reproduced,True
+All serialized models verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True
+Persistent model checksum verified,True

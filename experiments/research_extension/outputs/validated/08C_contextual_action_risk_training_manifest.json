@@ -1,0 +1,289 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "08C",
+  "created_at": "2026-12-24T17:52:35.985985+00:00",
+  "analysis_role": "EXPLORATORY",
+  "training_role": "development_oof",
+  "development_slots": 2573,
+  "classifier_configurations": 4,
+  "action_risk_models_trained": 48,
+  "ridge_alpha": 1.0,
+  "coefficient_records": 7464,
+  "diagnostic_score_slots": 41168,
+  "serialized_models": 48,
+  "maximum_serialization_difference": 0.0,
+  "heldout_features_loaded": false,
+  "heldout_outcomes_loaded": false,
+  "independent_prediction_authorized": false,
+  "original_phase10_preserved": true,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1435,
+  "failed_validation_checks": 0,
+  "execution_seconds": 2.122925996000049,
+  "training_lock_sha256": "6e3c95160ea387d7650f5051692ce706cfa2e1e8fe706b2716b103151c802a66",
+  "source_artifacts": {
+    "experiments/robustness/outputs/validated/08A_robustness_action_risk_manifest.json": "295f52d8791abd58117f8bf0873c2446b8bbc39f4985529fcc08e89bdfd69414",
+    "experiments/robustness/outputs/validated/08_action_risk_protocol_manifest.json": "c3690284ee2d741752189e487514553b35c809fea85867cf7281500b0c4543e3",
+    "experiments/research_extension/outputs/validated/07C_contextual_operational_features_manifest.json": "c3acfca1a929a27d36448ce139e2ac135b1a65a59e40d1e0b8f577f7b86c2e80",
+    "experiments/research_extension/outputs/validated/07C_contextual_feature_matrix_lock.json": "53c4dd41f0e1807562bfb7fdc26a82474de0efe17149ed87f0ec92f6ff06dd79",
+    "experiments/research_extension/outputs/validated/08B_contextual_hierarchical_loss_manifest.json": "1a85f8526601f05ebaa01918333edcc1c9cd710016c96435c29acce7457c7611",
+    "experiments/research_extension/outputs/validated/08B_contextual_action_supervision_lock.json": "34f22ebc869007cd132982e272f3dcdec4cd42a18ef2061823f55bac6eea6942",
+    "experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json": "b010a663e2b51d47b6c298f99276abbea83cfa1ad7d921391914ce5c74d53566",
+    "experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv": "c2bf785b1846ec0c03e859062accee1ae7855f625f95cca52f08827fa7af11ba",
+    "experiments/research_extension/outputs/tables/08B_contextual_action_support.csv": "62142e597f14e70d9e03d69a5c902b9c6d6010926c5a0cf57bed9396528e0635",
+    "experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_01.csv": "2614d999fc2381ed0481983a54e40a35fcab8e68bf371c830651fb5f5e48ad84",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv": "7afa4b4913c8779851bfd95b1bff3eb8674d23cfa6b0ef2cdcec57fabbb3add6",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv": "a603d6646a44d3f0c14be0acffd54faa69841caff54107d418051c5603d40606",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv": "5e91d08a7dd4c9bb390e58a1fbb5306f51c48c088d949ad3e533569b834f9acc",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv": "622ef6edc31fd97a4f2568e4ab0c0bd664ecf59f28d45e55c1bd5cc9ec5c2e5a",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv": "ee6a3d5279c124f9a12dd70966f344d89f00ccbf21978e82b7fea75f4aa482ed",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv": "bff8c4bed5651185671b3cf3de93da0eca64f6b5ca002c36873399845e4f1d4c",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv": "9b076be7e9fc26cb1174783de6ec3db4507f61eb8e37b9d4f2fa1c4009c95210",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv": "94ce859e71fce4ba76f0f249a1c1d92a3301b63bcac24ea6712bc1b49dc201af",
+    "experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_02.csv": "fbf8a3ccc91365f255938b44eb29148c660eddfc38259065dd9c7e7016962c86",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv": "5b87f0e5ed3c8ead873b6b91d3cdc43376f33dd30c7fe9ae61a5ebd28747f53e",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv": "83101643afe5615effce1c21c6b0a218515e585ecd92bea0974effb2902d2c38",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv": "4a19fcfd9a7f4f5b199d7382a86eb1fd07a13a8eac725b5af94cc54ddf9d40c8",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv": "5a392d89aba22960a3c90aae2342cd3fb3ffeec2e877c960f23a8627c6507421",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv": "3dc786c7709e0865910098ee8e04494988440adab4a6edb13c959980266e5376",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv": "42970d83f872dd222be03dbbdfab0a39b313d90357db56650a0dee1619b6fa4f",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv": "5957cc138950c4756ad282eb58be2e09158b3e6b47cf40e040fb9145e0be10ba",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv": "56e15d3cbd2b8ab1c8c7323703822d6b6153d5f5920663e726527c923fe05b67",
+    "experiments/research_extension/outputs/features/contextual/action_supervision/08B_action_supervision_outer_03.csv": "3d63e43b3738a4cd3bb54824940130bd406d9adc8860c56c799ee4afdbf809ce",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv": "50b9fcd4e630f1706d1af061ed7003481883ef148ad3648c07d347652cd7933b",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv": "9d8a0dff9e254d6445327cc40e599ce08fe68b76d20ddc8556def39d6bab67fe",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv": "966308dd5e5d4fcec2cf24c94810d2ddce35de87aba606c28d1c8fefcfc10dcc",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv": "0ea57dbfe82c0361b8d25056730c9199165dbb84495aa9e0c6ccea92667ed73c",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv": "77002c6d09521a6a7cce6dccd7ae10d78698f8440519cf4d23cab9d6053ef4c9",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv": "78836a0fceca4bea2c933b5291a55149c9dbc74e37027e3cc8ab629cf9449309",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv": "f2bf3b45374ec4b47480bcbe5ba31b3e4de396d7520541b56a88db69bd65d735",
+    "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv": "fb5f158352872673ba0764092a0f1ed86c9916747cd4d502a591b5af10a504d9"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_01.joblib",
+      "sha256": "969dca30fc1c0cb7a8d09717bebac05f4b33e3ce6bb8d52c32cf49dbbcb31553"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_01.joblib",
+      "sha256": "d97d9ecce21632fe7c1cc93005ed32914bef7f35e93bbac1093448e4753e2ecd"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_01.joblib",
+      "sha256": "b9694721e1ad9eac11d4269ea90632701d69022134ec7746df58a94a9da4655f"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_01.joblib",
+      "sha256": "e1cbe31e92d5bb13df354d41da039cf7e8094ae48bb895633031d349950ca828"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_01.joblib",
+      "sha256": "6c5e3e5ac75fa9ecb8f954369b14fb146ede1fe3b5f4aad7b05392861d02f7e2"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_01.joblib",
+      "sha256": "025c85b1a4ce00948c2ab142126f572e6da0f92d83999775b412df62d6d8b359"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_01.joblib",
+      "sha256": "63c4ed0c138083dbc12ead81f8c249d938337caccd62c9cba8861d0a80f7f9aa"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_01.joblib",
+      "sha256": "1a9cd7fc9f14a7a4b27c401cb331b09c9b4c2f0b53e6d0978f9d23a9401a3995"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_01.joblib",
+      "sha256": "7fbb404990dfc79194e76a28844ce93f381f2303db29834079f805057fdd2f7b"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_01.joblib",
+      "sha256": "850516c561793f8c6b5074e489ed8776610c683c6922cefe298b98cb3cc51868"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_01.joblib",
+      "sha256": "d4310321584ac95ccce145e9fa18af8b3fa637195dc0ed82fb8e47f222e14a79"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_01.joblib",
+      "sha256": "6bc0c4428374e280ed9b1b6dbd17a4d5e470f6bb39fd3e64fb2f4c5b770d046e"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_01.joblib",
+      "sha256": "9ec5ded9358d36d45a224cc6129266ce698fc040ee31f61f67c7a2ea79292fe8"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_01.joblib",
+      "sha256": "5ea6c1d6d7ae6964584330c0a79184e1ab0dff9e6d444b6be7fe3fac09630d68"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_01.joblib",
+      "sha256": "4b98fc0b275412c333cbf42ebc38e3b454376105070e15138ad789f506877fe1"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_01.joblib",
+      "sha256": "6fcab8fece40c70b7bb4b1ec513108b06e6792de9dc36c8616c114b5c1e3d7a5"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_02.joblib",
+      "sha256": "9f686d4eb1afd3b5d247be50a222efe3e5e17ea1ad81812e84d1d52ba960e13b"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_02.joblib",
+      "sha256": "9457d4dd6898153ca9418c04da79f7c4ae67559067c773466fd238a5376a52cc"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_02.joblib",
+      "sha256": "1d981df8bd233a520f8556bea95e9722b5771d6af6fac98230729f6012eff18a"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_02.joblib",
+      "sha256": "c3324f9a3192749bbe3b095b0ba2c130e431ca7e005de846af39a225b5156e2b"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_02.joblib",
+      "sha256": "a6163cbdf888ae243ef6262456fc1ddd472d78cfc0d59b7e3b423afba0c2aad7"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_02.joblib",
+      "sha256": "ee9cfa61f4ec2bc9e5cd56c54be683e4139d92d8ad2dc304f6fcbc282ee553bd"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_02.joblib",
+      "sha256": "b2f95bacbfff1618eb9cec5f1f8aad312d33b0929f052371c38da34d3cc6c7a8"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_02.joblib",
+      "sha256": "1fab4edade7e6ae11d3441284d1f1ca19c66d1928e761b504463550d82e0957d"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_02.joblib",
+      "sha256": "9bc2ebeed05086891c16f74d9ce5fc8d425981a0c81fb2b57aa2f0d103e677f0"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_02.joblib",
+      "sha256": "70cf71501dee55be8f05b95525cec6a01868eb68921a4719af43587cbdacf3b5"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_02.joblib",
+      "sha256": "dddc05c481fea90ba749bae7ca7d2f4e98930d4b39aad24a2a018bdf43b1e5a0"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_02.joblib",
+      "sha256": "e403a79cebc0911feb6ff9517930f6fb8ed04bd67b5427c15e5e6a1c6e194c85"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_02.joblib",
+      "sha256": "5e2f75979e3d68f24ef8f73a9ac21cdf31a7c42d07e52b8c1d90fd77aedbab81"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_02.joblib",
+      "sha256": "1fe2541733529e95f4b95908b99927073e728d371bed5b7264eba50c66a37252"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_02.joblib",
+      "sha256": "64e1786dea02bb0e0d6f4483adf758c898f1b41eb1b8eb742110f1e3010daaee"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_02.joblib",
+      "sha256": "611ae52917173c3cc45d671e41864f8d22619957f74e338136a8f2cca2530d4a"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR01/08C_AR01_outer_03.joblib",
+      "sha256": "645de07f9925bc7c9c6ca7173bb9df6f0e9cdaa448192eb8b19860c60c94f0ba"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR02/08C_AR02_outer_03.joblib",
+      "sha256": "db31795b5572cae7e30f9e605feb458454c9e9ed0236e2272d277be91d9c58ce"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR03/08C_AR03_outer_03.joblib",
+      "sha256": "2da51d100a2e406caad893c40aefb3335843ab8cdba1e2a67c143a337689d149"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_U05/AR04/08C_AR04_outer_03.joblib",
+      "sha256": "34eae6ddc34c85129268ec0d07664c55a4f1aab392d8e0699bf615a97e4641de"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR01/08C_AR01_outer_03.joblib",
+      "sha256": "106a5a0ac9f582e245d6b0da84e282012ca8adcad18088a52d26cec86a77d922"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR02/08C_AR02_outer_03.joblib",
+      "sha256": "d66d698da9a479fca1540bc2f051e042c324f150bdfdbd48a6e1e8589adb141b"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR03/08C_AR03_outer_03.joblib",
+      "sha256": "7a9be91a1005267b18381211a641cb6820a53f48a271605b94626d193b57c39c"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_B05/AR04/08C_AR04_outer_03.joblib",
+      "sha256": "125b5e4b46467f3b584aabf6522f13651c7949c63cf131053f5e36fab63b1a11"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR01/08C_AR01_outer_03.joblib",
+      "sha256": "4e304d67abae9dc0a9e972f5051b86ca6ca71ec33d47f26f46ce018489a0581e"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR02/08C_AR02_outer_03.joblib",
+      "sha256": "169fc4630e27e79e046a3b562ec457b871ac07b3d7b98f9999ac07e30d72b084"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR03/08C_AR03_outer_03.joblib",
+      "sha256": "d871b39fffd849624d07eb47eadb118a7eb561e2f903914ac28208dcf18a4872"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_UT/AR04/08C_AR04_outer_03.joblib",
+      "sha256": "b3329f72fda45acf0bc98389321551febb4c382a6c01a696f5e40abbf0a9c56b"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR01/08C_AR01_outer_03.joblib",
+      "sha256": "e633b72a452bb2df38a0a51d1c7f92838623bc077062badb115ed52a8c465a95"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR02/08C_AR02_outer_03.joblib",
+      "sha256": "7cff160525ff7c4e5f549ac02d1d6b8ab279e50348a76dc15cb4f00405a7ba61"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR03/08C_AR03_outer_03.joblib",
+      "sha256": "a785660986177663c056ed1b3ec23e5346dddd634a85680b226f9806760ed7cd"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_action_risk/X06_BT/AR04/08C_AR04_outer_03.joblib",
+      "sha256": "f57db7f44cafced105cda9da0640599993eede04d8aca11b5fb2d5fb330853c5"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08C_contextual_action_risk_model_registry.csv",
+      "sha256": "204b32061d262651481ed78a25fbd103dcfabda7b3ed531e6f52c3fe3b41b927"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08C_contextual_action_risk_training_profiles.csv",
+      "sha256": "9343a84e5d9c6cc8d6619db4b994a9655b337b2de8101bbeaad27b1cfe7ed018"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08C_contextual_action_risk_coefficients.csv",
+      "sha256": "ca08146c6eadace6bcc2944820a3b4b07e08172a0cfecc8a6d8cb9e1bf539f35"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08C_contextual_action_risk_scaling_profiles.csv",
+      "sha256": "23fbb2f15c6b2cd1bdd3e69ae8038884d82f1c97f4fe04b97e1983df2f36b349"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/08C_contextual_action_risk_serialization.csv",
+      "sha256": "008a1f17ec1a29f57a8c1f36356864431b64d391ba55fe18e4aa389cedee388d"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/action_risk/08C_contextual_action_risk_diagnostic_scores.csv",
+      "sha256": "5cfeffae4a1ca00c63690147f4fe0ace256424ac2b67e416a4b4ea434b98019b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/08C_contextual_action_risk_training_lock.json",
+      "sha256": "6e3c95160ea387d7650f5051692ce706cfa2e1e8fe706b2716b103151c802a66"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/08C_action_risk_training_validation_checks.csv",
+      "sha256": "4420f22afd367873138fee7394a9bcbe311e3b12db211f29d7e4054a382ce873"
+    }
+  ]
+}

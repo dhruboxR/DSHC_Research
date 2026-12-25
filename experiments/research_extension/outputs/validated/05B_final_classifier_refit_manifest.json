@@ -1,0 +1,102 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "05B",
+  "created_at": "2026-12-20T19:28:11.742871+00:00",
+  "analysis_role": "EXPLORATORY",
+  "classifier_refits": 6,
+  "binary_logistic_fits": 276,
+  "serialized_classifier_bundles": 6,
+  "original_B02_reproductions": 3,
+  "maximum_B02_probability_difference": 0.0,
+  "classifier_configurations": 4,
+  "development_slots": 2573,
+  "heldout_requirements": 1726,
+  "prediction_records": 6904,
+  "locked_prediction_artifacts": 3,
+  "prediction_lock_sha256": "bb19fdb9d578b15f7baf0ea2959264f312f9bb774763958c5148eebd98e08188",
+  "gold_outcomes_loaded": false,
+  "heldout_performance_evaluated": false,
+  "thresholds_changed": false,
+  "primary_classifier_changed": false,
+  "frozen_artifacts_modified": false,
+  "original_phase10_preserved": true,
+  "validation_checks": 2185,
+  "failed_validation_checks": 0,
+  "execution_seconds": 3.7925521220004157,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+    "experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json": "add12d8cdb3bde8e08640d37982f9bfbd40be2e1b322c29e7d53cd1012e57cf4",
+    "experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json": "44fb3cccfa406f029fdd96ee48fff15087eabaf30bce22934f8887d0f7779c73",
+    "experiments/research_extension/outputs/tables/05A_final_classifier_configuration_register.csv": "dc387c994754f1ee88ad5cf8e10f5fe6053a8b0d021bafe714005ec5c1a2e09c",
+    "experiments/baselines/scripts/dshc_dataset_loader.py": "cd96c6dd8ade1435e2972e7b92b477d27b82f2ba1124835c8ded9e72b8ab6712",
+    "experiments/baselines/scripts/dshc_training_preprocessing.py": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84",
+    "experiments/baselines/scripts/dshc_logistic_baseline.py": "8054c2588fedca5913574381a909ead593a850a5a65de411377d52c8a889e74f",
+    "experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py": "2610e6cb6cf268f4dffc97eb3604ecce061547121b2c5c0fd5492fb525c37989",
+    "experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv": "073252e2ab3b663b6b337ebafae7c6fa91e3dddfd38b6dee4f2bb0cc3ab2eedf",
+    "experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv": "4128e15900a17f968a7bc67fb900ec7f80f53cc8ce37521aac2ebab823d2c3cb",
+    "experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv": "baba294df62b96ad79185ca616773135468786a483cd4113bfdf2816b977406a",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_population_candidate.csv": "8454f5a1b70a4d057f130f54593bc459c1aef88dcde97fbae1d5ff7511601c5e",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv": "a4543e680c71246258070c23fd29af5e86e15aa16a922ff8589d9b4109c56a23",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv": "59be16e1b468e995739226d8386b976e58cf7d80d5a75d57f50e9d6881fdbda3",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv": "94c4b5362bcb092d78886e04b2c6fe5e355e31ecb0c999aa4b26f7cc42789c7a"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/configs/05B_final_classifier_refit_contract.json",
+      "sha256": "372968e7c6e5c2de747f5926640f53432ffd8fc9644317d6dc7cceb1378366c1"
+    },
+    {
+      "path": "experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_01.joblib",
+      "sha256": "7c6487a57df655447a7bee1da41f3d3fe75045bbf8ee04025dc409945b6efdcf"
+    },
+    {
+      "path": "experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_01.joblib",
+      "sha256": "e60ea64cea5b04e20e37ebae232c94d2100cb4367c93bfe6352736b47d003eb4"
+    },
+    {
+      "path": "experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_02.joblib",
+      "sha256": "484723a25983176a060f3d6eeaa2b7e8a75ee60da6d94e42f67cc632426fce3f"
+    },
+    {
+      "path": "experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_02.joblib",
+      "sha256": "539edca3705a17f6d60d39015dd26d3e746dc2c36021818ab86de6cf302c313b"
+    },
+    {
+      "path": "experiments/research_extension/models/coverage_aware/UNWEIGHTED/05B_UNWEIGHTED_outer_03.joblib",
+      "sha256": "14fd80b0605d7f0a11329a9a4bea8d5bc279061868c2248ba6bd95ce5227d089"
+    },
+    {
+      "path": "experiments/research_extension/models/coverage_aware/BALANCED/05B_BALANCED_outer_03.joblib",
+      "sha256": "4abb56cb55a817e7b5debf9ae3ed2bafacee7ff79d76f673293860fd428fb89e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_01.csv",
+      "sha256": "811704379518ca0d591bd4f6ca0eca8dc58b2c9ca4a3d5ce9a8eb2e2b8be0815"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_02.csv",
+      "sha256": "7f6dd4c7581fa8f7e1f61da4951806bfbf1e17dd1ee90666dd678d2d054310bd"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/coverage_aware/05B_classifier_predictions_outer_03.csv",
+      "sha256": "ac6b75d52729cf0cd1b13c5a80b01761ee5a31e37c3bf2f20ae801243b18e310"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/05B_classifier_prediction_lock.json",
+      "sha256": "bb19fdb9d578b15f7baf0ea2959264f312f9bb774763958c5148eebd98e08188"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05B_final_classifier_fit_profiles.csv",
+      "sha256": "02c12cf1b6aa2888acd556e99348908cf768910aa078915d1db2c84de83b861d"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/05B_B02_reproduction_profiles.csv",
+      "sha256": "7167c47560e829f664bf1d2ac521b51d007ea6750f3e4021c0e771d749fb1da3"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/05B_final_refit_validation_checks.csv",
+      "sha256": "5c3923123ba2468464556b2e9ac06cc0b52cdebee149a5f3f88dd08a3077c282"
+    }
+  ]
+}

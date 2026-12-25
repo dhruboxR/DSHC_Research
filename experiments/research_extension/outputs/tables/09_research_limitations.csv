@@ -1,0 +1,17 @@
+limitation_id,category,limitation,future_research
+L01,External validity,The evaluation uses one dataset and one registered primary population.,Independent multi-dataset validation.
+L02,Exploratory evaluation,Phase 11 reuses a previously evaluated held-out population.,Evaluate registered extensions on new unseen data.
+L03,Multiple comparisons,Extension intervals are exploratory and generally not multiplicity adjusted.,Register a limited confirmatory comparison family.
+L04,Class imbalance,Rare child labels remain difficult to predict.,Investigate independently evaluated rare-label methods.
+L05,Training-absent labels,All evaluated classifiers missed training-absent gold labels.,Investigate methods supporting previously unseen labels.
+L06,Association model separation,The original adjusted H1 association was not estimable.,Evaluate a separately registered suitable association model.
+L07,Defect representation,Available defect annotations cover a limited set of constructs.,Investigate additional independently justified defect variables.
+L08,Oracle availability,Gold defect annotations are unavailable as operational inputs.,Retain oracle results as diagnostic comparisons only.
+L09,Contextual encoder,The contextual extension uses one frozen DistilBERT checkpoint.,Evaluate additional encoders on new data.
+L10,Model selection,Multiple configurations exhibit different metric trade-offs.,Avoid declaring a new primary classifier using these results.
+L11,Coverage interpretation,"Eligibility measures possible automation, not reliable or safe automation.",Assess risk and review requirements at deployed coverage.
+L12,Risk guarantees,Empirical selective-risk estimates do not establish a formal guarantee.,Study an independently validated risk-control framework.
+L13,Cost assumptions,Hierarchical backoff and review costs are specified analytical values.,Validate cost assumptions with requirements practitioners.
+L14,Bootstrap interpretation,"Cluster intervals are conditional on the existing models, population and outer-fold structure.",Study retraining variability and independent datasets.
+L15,AURC comparability,Common feasible integration ranges differ between classifiers.,Compare AURC only on identical coverage ranges.
+L16,Artifact provenance,The historical 05B manifest was regenerated and reconciled in 06CA; original model byte identity was not established.,Preserve the original prediction locks and reconciliation record.

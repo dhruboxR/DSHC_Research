@@ -1,0 +1,112 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "03",
+  "created_at": "2026-12-20T18:45:26.043783+00:00",
+  "analysis_role": "EXPLORATORY",
+  "heldout_requirements": 1726,
+  "leakage_components": 75,
+  "oracle_models_reused": 3,
+  "operational_models_reused": 6,
+  "locked_score_reproductions": 6,
+  "performance_profiles": 27,
+  "paired_comparisons": 27,
+  "bootstrap_profiles": 6,
+  "bootstrap_replicates": 10000,
+  "figures_generated": 2,
+  "additional_model_training": false,
+  "oracle_operationally_eligible": false,
+  "original_phase10_preserved": true,
+  "primary_hypotheses_revised": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1524,
+  "failed_validation_checks": 0,
+  "execution_seconds": 3.8276245790000303,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/phase10_06_scientific_closure_manifest.json": "2968afebc1fc318c4548d101d42b08ccb3bdffc7a6bae5338d262a3a16699e12",
+    "experiments/independent_evaluation/outputs/validated/phase10_outer_test_prediction_manifest.json": "44fb3cccfa406f029fdd96ee48fff15087eabaf30bce22934f8887d0f7779c73",
+    "experiments/independent_evaluation/outputs/validated/phase10_outer_test_outcome_manifest.json": "8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61",
+    "experiments/research_extension/outputs/validated/02_redundancy_manifest.json": "84c8f665707e51d200ae037ef718fa4f83a55ca86779ccd672c4e946eb38ac66",
+    "experiments/error_prediction/outputs/validated/06_oracle_standalone_estimators_manifest.json": "ab0378b804beadf2b2965aa9cc098f0c347de2b8941ad9cee53c1b3f7854d25f",
+    "experiments/error_prediction/outputs/validated/04_primary_error_estimators_manifest.json": "105ad8bf6f9b3b5a6cdbbb23181cccdcf83ea511380d1c316dfee9b05149c9df",
+    "experiments/baselines/configs/13A_canonical_feature_contract.json": "c72ab52b34844ba63f006ff82cb4ff9eef9b1c3b7b31ccf92ce92852c10fbc07",
+    "experiments/baselines/scripts/dshc_operational_features.py": "64c8197e8f7ece7c2db6944dac588720f0710dbefffb2237916333bb4a8dd116",
+    "experiments/baselines/scripts/dshc_canonical_features.py": "2d3b6af67cafe9540a77534bf2e5f08f443b40c382c75580b28fd376f496f10d",
+    "experiments/error_prediction/scripts/dshc_error_estimator.py": "aae193a91d3b2dcaa3be79b2a9865fec758e57af7a288d76139cb9b2dc70fd4d",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json": "71990dfcc4a1c8330cda7171627a3ccf7f2baef487f1e2c1f095e3463caefec7",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv": "a68ca34227a12d21ace2e8762105b0689f4507fb3b6ada50e73242869459314f",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv": "a4543e680c71246258070c23fd29af5e86e15aa16a922ff8589d9b4109c56a23",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv": "f88b652750eda4ec7a127e3e7ed642862c9554713166a62316933cc6763d33a0",
+    "experiments/error_prediction/outputs/validated/oracle_only/fold_1/06_E07_training_features.csv": "0b68375953470f3c4bbcc4a28d87747186c6dd64c98f393a31a17b1fbf1c6138",
+    "experiments/error_prediction/models/E03/04_E03_outer_01.joblib": "90ae3d4bbf5260bd94d625b610ed21ed17c1f16c7b29579d417c8b6b7c453ad7",
+    "experiments/error_prediction/models/E04/04_E04_outer_01.joblib": "96b0da966b377cb4a0952f2199e486f40a6fc8031f74f5de02f4657d2bfbe2c2",
+    "experiments/error_prediction/models/oracle_only/E07/06_E07_outer_01.joblib": "c688cfcb9a09d5fe1aaff1b9a4194626e6514e094ebe68e5b5af044a5eb06c44",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv": "59be16e1b468e995739226d8386b976e58cf7d80d5a75d57f50e9d6881fdbda3",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv": "5a6d1f608badf0052b289942cab7cff5a587d6cdaef63e27bd51ea8bd89b2e92",
+    "experiments/error_prediction/outputs/validated/oracle_only/fold_2/06_E07_training_features.csv": "afb1feb324aeef59e91538991507c1e6c0300fec835c88f3be757b4af0f9d021",
+    "experiments/error_prediction/models/E03/04_E03_outer_02.joblib": "098f063b63c076c2b793010eec9e91addef18771ab0dee860f7e074dad407d43",
+    "experiments/error_prediction/models/E04/04_E04_outer_02.joblib": "d43d8e4047cf96162ce8268ad1bbb536675c88e2ed9e1755264c030fb6de4518",
+    "experiments/error_prediction/models/oracle_only/E07/06_E07_outer_02.joblib": "c6ef453c20805685a86ce8ed5ebd17406872b2976c935a73bebd849ddc5f4e30",
+    "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv": "94c4b5362bcb092d78886e04b2c6fe5e355e31ecb0c999aa4b26f7cc42789c7a",
+    "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv": "aabc6a65dad08b64f55e5adcfccf10fd37d1fd17e75be6f501ae5695b69eef95",
+    "experiments/error_prediction/outputs/validated/oracle_only/fold_3/06_E07_training_features.csv": "e7ae6285beaddf5eb35b88115bcf13b49e1d5ab0942e658f562457c41098d6e4",
+    "experiments/error_prediction/models/E03/04_E03_outer_03.joblib": "6b93d5c7b531f9d30e826062aaf13d3141001329c2cc52b8a985c9f8a9603b9d",
+    "experiments/error_prediction/models/E04/04_E04_outer_03.joblib": "b05ebbbe407b551309430f67fcd4a4ade2d274a247f09c637dd0bdbd34a8915e",
+    "experiments/error_prediction/models/oracle_only/E07/06_E07_outer_03.joblib": "bad45b7c6472c328736939cf35a0b9db1f4a3bf42e983bccb5cf850f76c5a16c"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/figures/03_01_oracle_error_detection_performance.png",
+      "sha256": "c3936397c1832e6544024626337d62b21480d031d2e1377893df6a6c2146f23c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/03_01_oracle_error_detection_performance.pdf",
+      "sha256": "272585166855266733d3f985629a82fdf25811f5f8c81d1bad141e6618bf83df"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/03_02_oracle_incremental_performance.png",
+      "sha256": "cb9e35167fa1ea3f4b534426339ee5bde334e7a8877d76597616a703b427972f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/figures/03_02_oracle_incremental_performance.pdf",
+      "sha256": "b941a877b9bcc20083b6c1011f8c594bb25d834b7b4b91d16a8e49d14bfa1b1f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/03_oracle_performance_profiles.csv",
+      "sha256": "04426506af6509935a1c2deeb1a619756657234b2db6b0ec4db164ff6d7d954f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/03_oracle_incremental_comparisons.csv",
+      "sha256": "186ca305b330dd5b9a91125bec817ef0fac8d289da2b6ffed1c257409d9aa2ab"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/03_oracle_bootstrap_intervals.csv",
+      "sha256": "84cd99f305bce2d398ab117a4e497a55ff5eeec6e97a5e8d855002c6f1b11cb7"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/03_score_reproduction_profiles.csv",
+      "sha256": "907ce7e4b6c71710e79f49c14caa9e037e22bbd74ab9333cda6750f7450b106b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/03_defect_coefficient_profiles.csv",
+      "sha256": "0af79b5667b7e053f12e5327a873ceba158029cdef33770353b0ea275994b53e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/oracle_only/03_E07_exploratory_heldout_scores.csv",
+      "sha256": "f7146646903e5a3c6e177181048a5ff8dc2065ef30cfc59f99fb0ec17dcf32ec"
+    },
+    {
+      "path": "experiments/research_extension/configs/03_gold_defect_oracle_contract.json",
+      "sha256": "fffa3e43a37503d3e31ba359d91483a00644d4d7201c7a6de9b42790ed8adcf8"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/03_oracle_validation_checks.csv",
+      "sha256": "441195a08dfc54dcc2d5b3abbb7ed65ef830919a465028a6289d07fd6b5fd370"
+    },
+    {
+      "path": "experiments/research_extension/outputs/reports/03_gold_defect_oracle_evaluation.md",
+      "sha256": "5f3fd07b3d7e3b1082b8a37281c7ca503e163cfbec0eeb95192a2f26007e59c4"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "07C",
+  "status": "CONTEXTUAL_DEVELOPMENT_FEATURES_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "development_slots": 2573,
+  "classifier_configurations": [
+    "X06_U05",
+    "X06_B05",
+    "X06_UT",
+    "X06_BT"
+  ],
+  "outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "estimators": [
+    "E03",
+    "E04"
+  ],
+  "feature_matrices": 24,
+  "feature_records": 20584,
+  "outcome_records": 10292,
+  "features_E03": 155,
+  "features_E04": 156,
+  "primary_defect_predictor": "D02",
+  "defect_score_source": "DEVELOPMENT_OOF",
+  "classification_score_source": "DEVELOPMENT_OOF",
+  "defect_gold_used_as_feature": false,
+  "classification_gold_used_as_feature": false,
+  "classification_gold_used_only_for_error_outcome": true,
+  "additional_model_training": false,
+  "outer_test_used": false,
+  "calibration_used": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_01_features.csv",
+      "sha256": "7afa4b4913c8779851bfd95b1bff3eb8674d23cfa6b0ef2cdcec57fabbb3add6"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_01_features.csv",
+      "sha256": "a603d6646a44d3f0c14be0acffd54faa69841caff54107d418051c5603d40606"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_01_features.csv",
+      "sha256": "5e91d08a7dd4c9bb390e58a1fbb5306f51c48c088d949ad3e533569b834f9acc"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_01_features.csv",
+      "sha256": "622ef6edc31fd97a4f2568e4ab0c0bd664ecf59f28d45e55c1bd5cc9ec5c2e5a"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_01_features.csv",
+      "sha256": "ee6a3d5279c124f9a12dd70966f344d89f00ccbf21978e82b7fea75f4aa482ed"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_01_features.csv",
+      "sha256": "bff8c4bed5651185671b3cf3de93da0eca64f6b5ca002c36873399845e4f1d4c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_01_features.csv",
+      "sha256": "9b076be7e9fc26cb1174783de6ec3db4507f61eb8e37b9d4f2fa1c4009c95210"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_01_features.csv",
+      "sha256": "94ce859e71fce4ba76f0f249a1c1d92a3301b63bcac24ea6712bc1b49dc201af"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_02_features.csv",
+      "sha256": "5b87f0e5ed3c8ead873b6b91d3cdc43376f33dd30c7fe9ae61a5ebd28747f53e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_02_features.csv",
+      "sha256": "83101643afe5615effce1c21c6b0a218515e585ecd92bea0974effb2902d2c38"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_02_features.csv",
+      "sha256": "4a19fcfd9a7f4f5b199d7382a86eb1fd07a13a8eac725b5af94cc54ddf9d40c8"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_02_features.csv",
+      "sha256": "5a392d89aba22960a3c90aae2342cd3fb3ffeec2e877c960f23a8627c6507421"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_02_features.csv",
+      "sha256": "3dc786c7709e0865910098ee8e04494988440adab4a6edb13c959980266e5376"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_02_features.csv",
+      "sha256": "42970d83f872dd222be03dbbdfab0a39b313d90357db56650a0dee1619b6fa4f"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_02_features.csv",
+      "sha256": "5957cc138950c4756ad282eb58be2e09158b3e6b47cf40e040fb9145e0be10ba"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_02_features.csv",
+      "sha256": "56e15d3cbd2b8ab1c8c7323703822d6b6153d5f5920663e726527c923fe05b67"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E03/07C_X06_U05_E03_outer_03_features.csv",
+      "sha256": "50b9fcd4e630f1706d1af061ed7003481883ef148ad3648c07d347652cd7933b"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_U05/E04/07C_X06_U05_E04_outer_03_features.csv",
+      "sha256": "9d8a0dff9e254d6445327cc40e599ce08fe68b76d20ddc8556def39d6bab67fe"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E03/07C_X06_B05_E03_outer_03_features.csv",
+      "sha256": "966308dd5e5d4fcec2cf24c94810d2ddce35de87aba606c28d1c8fefcfc10dcc"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_B05/E04/07C_X06_B05_E04_outer_03_features.csv",
+      "sha256": "0ea57dbfe82c0361b8d25056730c9199165dbb84495aa9e0c6ccea92667ed73c"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E03/07C_X06_UT_E03_outer_03_features.csv",
+      "sha256": "77002c6d09521a6a7cce6dccd7ae10d78698f8440519cf4d23cab9d6053ef4c9"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_UT/E04/07C_X06_UT_E04_outer_03_features.csv",
+      "sha256": "78836a0fceca4bea2c933b5291a55149c9dbc74e37027e3cc8ab629cf9449309"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E03/07C_X06_BT_E03_outer_03_features.csv",
+      "sha256": "f2bf3b45374ec4b47480bcbe5ba31b3e4de396d7520541b56a88db69bd65d735"
+    },
+    {
+      "path": "experiments/research_extension/outputs/features/contextual/development_oof/X06_BT/E04/07C_X06_BT_E04_outer_03_features.csv",
+      "sha256": "fb5f158352872673ba0764092a0f1ed86c9916747cd4d502a591b5af10a504d9"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/07C_contextual_feature_register.csv",
+      "sha256": "c2bf785b1846ec0c03e859062accee1ae7855f625f95cca52f08827fa7af11ba"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/07C_crossfit_feature_profiles.csv",
+      "sha256": "fc16411cab69d40a35c00076a7b5f91291ea3d6ed314c473c88dcc899cd4eec9"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/07C_contextual_development_error_outcomes.csv",
+      "sha256": "e6808f2a4d0b52fd63b91b6b98bb952bbf4edfcd4ec552e3cfa87a5aa1b15972"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/07C_contextual_feature_schemas.json",
+      "sha256": "b010a663e2b51d47b6c298f99276abbea83cfa1ad7d921391914ce5c74d53566"
+    }
+  ]
+}

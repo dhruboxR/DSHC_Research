@@ -1,0 +1,43 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "07A",
+  "status": "TRADITIONAL_ERROR_PREDICTIONS_LOCKED",
+  "analysis_role": "EXPLORATORY",
+  "completed_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "heldout_requirements": 1726,
+  "classifier_configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03"
+  ],
+  "estimators": [
+    "E03",
+    "E04"
+  ],
+  "models_reused": 24,
+  "prediction_records": 6904,
+  "error_probability_scores": 13808,
+  "gold_outcomes_loaded": false,
+  "additional_model_training": false,
+  "thresholds_changed": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/predictions/downstream/traditional/07A_traditional_error_predictions_outer_01.csv",
+      "sha256": "a5670e8cc4fec651ff828797c6e2e6e4bd0e18c0a2356b9c2f5362769ba53a32"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/downstream/traditional/07A_traditional_error_predictions_outer_02.csv",
+      "sha256": "e266b01a122d906964a7f8941dc392b91c835bf554207c22c40d29ae0b39e3bb"
+    },
+    {
+      "path": "experiments/research_extension/outputs/predictions/downstream/traditional/07A_traditional_error_predictions_outer_03.csv",
+      "sha256": "331054ec2746fe53ce15fb82501cd298a1d63f9bae4555341e748a9d5355bc61"
+    }
+  ]
+}

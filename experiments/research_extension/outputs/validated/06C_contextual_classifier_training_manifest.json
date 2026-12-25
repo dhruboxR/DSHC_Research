@@ -1,0 +1,103 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "06C",
+  "created_at": "2026-12-20T19:35:15.977842+00:00",
+  "analysis_role": "EXPLORATORY",
+  "encoder_trainable": false,
+  "embedding_dimensions": 768,
+  "development_slots": 2573,
+  "tuning_classifier_fits": 18,
+  "final_classifier_refits": 6,
+  "binary_logistic_fits": 1070,
+  "threshold_evaluations": 306,
+  "selected_thresholds": 6,
+  "registered_classifier_configurations": 12,
+  "serialized_classifier_bundles": 6,
+  "convergence_warnings": 0,
+  "training_lock_sha256": "fb06966ee2504baed3a640d6f14f43e49f7c253025651d6c1c4e3e7b6ad3d6cd",
+  "heldout_embeddings_extracted": false,
+  "heldout_predictions_generated": false,
+  "reserved_calibration_selected": false,
+  "in_sample_performance_reported": false,
+  "primary_classifier_changed": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 3037,
+  "failed_validation_checks": 0,
+  "execution_seconds": 7.408252310000535,
+  "source_artifacts": {
+    "experiments/research_extension/outputs/validated/06A_contextual_encoder_preflight_manifest.json": "5cd9814a25d9e3aebb5fc441cef3e57ca1e6be80a6c38f3a460adb9861a728fe",
+    "experiments/research_extension/outputs/validated/06B_development_contextual_embedding_manifest.json": "f31ae5070afc8b37e488fc73585add0fb4e838d44941031459c744b0d3437a76",
+    "experiments/research_extension/outputs/validated/06CA_artifact_reconciliation.json": "6fed0cc76ce77b103d2f55bf013b5ae0cf72a91812fb76790ecceefa9715ca78",
+    "experiments/research_extension/outputs/validated/05B_final_classifier_refit_manifest.json": "587ce875e41763e177663b45b0e239bca3f3c71568b2430e46eab962e51f74fd",
+    "experiments/research_extension/outputs/validated/06B_development_embedding_lock.json": "fdf384331380bccea3d784fc2baacb45c85470fb04032c10ddd742a7bced35ff",
+    "experiments/research_extension/outputs/validated/05A_final_refit_threshold_tuning_manifest.json": "add12d8cdb3bde8e08640d37982f9bfbd40be2e1b322c29e7d53cd1012e57cf4",
+    "experiments/research_extension/configs/06A_contextual_encoder_contract.json": "356ca7e6392994e9d0dc8227bef10867351c38a8dabbf9a30d6ee3d35fc346ee",
+    "experiments/baselines/scripts/dshc_dataset_loader.py": "cd96c6dd8ade1435e2972e7b92b477d27b82f2ba1124835c8ded9e72b8ab6712",
+    "experiments/baselines/scripts/dshc_training_preprocessing.py": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84",
+    "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_01.npy": "041134487504c1f3670e6348e5b38c3bef876c0a0b2a94551d2a90f10c789aea",
+    "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_01.csv": "44d4bb7d0f0d83ebdb004bb9c7f0157bb864a5f4f212153df9115569ca631e55",
+    "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_02.npy": "5950a7accd606175de9a57a26ad9ffdcaec4a3aab449b409a1e42440125f5631",
+    "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_02.csv": "3a0e16bbdcead8441bd985aa21cbaaba1d6bf8597725b26090287751ac16535c",
+    "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_embeddings_outer_03.npy": "2d83cb37a24a7445468939027eac8573113f9887c06272498d7054e05b15e0c6",
+    "experiments/research_extension/outputs/embeddings/contextual/development/06B_contextual_metadata_outer_03.csv": "56377fff213829a5a4ff3e71a739edc42a72fbe9da110a3cae0d010cbe432f79"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/research_extension/outputs/tables/06C_contextual_threshold_tuning_results.csv",
+      "sha256": "84be9e368d6f101813ee29880b0fad5155a62e7d6bcc5537cd5cd3077f875f31"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06C_selected_contextual_thresholds.csv",
+      "sha256": "685a0ad42046b8ad89af6d71752b96c1737eade6e26d8bdbb2f7b68da45a5351"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06C_contextual_classifier_register.csv",
+      "sha256": "eca8075ea55feff74156d485337bbca36bc3bd98c9544f6e670f4a65c9bb25ca"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_01.joblib",
+      "sha256": "baf3d3a2f87fcdc4eeb3267125cc0b65d21ae7711e0fd3857b5143bb3053c421"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_01.joblib",
+      "sha256": "d15677e10686d4fccdde443290556de6b90c7382a589ff85dc594bd1ff0b8e91"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_02.joblib",
+      "sha256": "110a12202828cb2727127dc4443fcfffe7601de2a1346c85bd70bcd1ae3f345f"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_02.joblib",
+      "sha256": "9f37ef65e7c505a1dcd367f7eb264c8506550eba8b044e23fa61d11872537684"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/UNWEIGHTED/06C_UNWEIGHTED_outer_03.joblib",
+      "sha256": "bd0344661d7e05d78182da7fa09a75de7f12cdf4b61c3df4d25fabb4c481e1c3"
+    },
+    {
+      "path": "experiments/research_extension/models/contextual_classification/BALANCED/06C_BALANCED_outer_03.joblib",
+      "sha256": "688dd975d2927533c13e547b3f434a5eb73eaddd9ac1f4924d254559144021bb"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06C_contextual_final_model_register.csv",
+      "sha256": "b32569c7e760cae60f1acee7eea1e2b169684bc147f5130a163f11486353e60a"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06C_contextual_fit_profiles.csv",
+      "sha256": "483823512174a7c656831710ca49dcd368d4879c0154118335665ba7465288d0"
+    },
+    {
+      "path": "experiments/research_extension/outputs/tables/06C_contextual_convergence_warnings.csv",
+      "sha256": "3ed12444506d1a0e7c7b8cf256f9c429cb750d53a944a2d08ff8bdca570cf39e"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06C_contextual_classifier_training_lock.json",
+      "sha256": "fb06966ee2504baed3a640d6f14f43e49f7c253025651d6c1c4e3e7b6ad3d6cd"
+    },
+    {
+      "path": "experiments/research_extension/outputs/validated/06C_contextual_training_validation_checks.csv",
+      "sha256": "a1a14a20214eb3056e242ba463b1f43e725732ed6be04d093065fead4087d007"
+    }
+  ]
+}

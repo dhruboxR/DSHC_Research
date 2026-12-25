@@ -1,0 +1,564 @@
+check,passed
+Output does not exist: 08F_selective_statistical_evaluation_manifest.json,True
+Output does not exist: 08F_paired_selective_bootstrap.csv,True
+Output does not exist: 08F_representation_selective_bootstrap.csv,True
+Output does not exist: 08F_common_range_aurc.csv,True
+Output does not exist: 08F_coverage80_scientific_assessment.csv,True
+Output does not exist: 08F_statistical_validation_checks.csv,True
+Output does not exist: 08F_01_comparative_coverage_risk.png,True
+Output does not exist: 08F_01_comparative_coverage_risk.pdf,True
+Output does not exist: 08F_02_defect_risk_reduction_80.png,True
+Output does not exist: 08F_02_defect_risk_reduction_80.pdf,True
+Source available: experiments/research_extension/outputs/validated/08E_comparative_selective_evaluation_manifest.json,True
+Source verified: experiments/research_extension/outputs/validated/08E_comparative_selective_evaluation_manifest.json,True
+Manifest inventory available: 08E_comparative_selective_evaluation_manifest.json,True
+Source available: experiments/research_extension/outputs/validated/08E_selective_decision_lock.json,True
+Source verified: experiments/research_extension/outputs/validated/08E_selective_decision_lock.json,True
+Manifest inventory available: 08E_selective_decision_lock.json,True
+Selective decisions locked before outcomes,True
+Original result reproduction confirmed,True
+Unique source checksum: experiments/research_extension/outputs/validated/08E_evaluated_action_candidates.csv,True
+Source available: experiments/research_extension/outputs/validated/08E_evaluated_action_candidates.csv,True
+Source verified: experiments/research_extension/outputs/validated/08E_evaluated_action_candidates.csv,True
+Unique source checksum: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Source available: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Source verified: experiments/research_extension/outputs/tables/08E_pooled_selective_metrics.csv,True
+Unique source checksum: experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv,True
+Source available: experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv,True
+Source verified: experiments/research_extension/outputs/tables/08E_matched_selective_comparisons.csv,True
+Complete candidate population,True
+Complete inherited pooled profiles,True
+Complete inherited matched comparisons,True
+Outer leakage components disjoint,True
+Outer leakage components disjoint,True
+Outer leakage components disjoint,True
+Complete leakage component population,True
+Original gold occurrence population,True
+Unique source checksum: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_01.csv,True
+Source available: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_01.csv,True
+Source verified: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_01.csv,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Unique source checksum: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_02.csv,True
+Source available: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_02.csv,True
+Source verified: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_02.csv,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Unique source checksum: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_03.csv,True
+Source available: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_03.csv,True
+Source verified: experiments/research_extension/outputs/predictions/selective/08E_selective_decisions_outer_03.csv,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Candidate population identity,True
+Matched population field: projectID,True
+Matched population field: leakage_group,True
+Matched population field: gold_child_count,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Locked preferred decision identity,True
+Locked decision metadata: projectID,True
+Locked decision metadata: leakage_group,True
+Locked decision metadata: outer_fold,True
+Preferred action eligibility,True
+Finite ranked action outcomes,True
+Complete original coverage grid,True
+B02/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+B02/S05: original metric point estimates reproduced,True
+Complete original coverage grid,True
+R-B01/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+R-B01/S05: original metric point estimates reproduced,True
+Complete original coverage grid,True
+R-B02/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+R-B02/S05: original metric point estimates reproduced,True
+Complete original coverage grid,True
+R-B03/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+R-B03/S05: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_U05/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_U05/S05: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_B05/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_B05/S05: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_UT/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_UT/S05: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_BT/S04: original metric point estimates reproduced,True
+Complete original coverage grid,True
+X06_BT/S05: original metric point estimates reproduced,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Complete bootstrap metric matrix,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Matched risk difference reproduced,True
+Complete paired metric inference profiles,True
+Complete representation comparison profiles,True
+Complete common-range AURC profiles,True
+Figure output does not exist,True
+Figure output does not exist,True
+Figure output does not exist,True
+Figure output does not exist,True

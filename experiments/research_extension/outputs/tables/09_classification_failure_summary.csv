@@ -1,0 +1,10 @@
+indicator,value
+heldout_requirements,1726.0
+exact_set_errors,1393.0
+empty_predictions,1265.0
+empty_share_of_exact_set_errors,0.9081119885139985
+gold_child_occurrences,1939.0
+missed_gold_occurrences,1586.0
+supported_gold_occurrences_missed,1563.0
+training_absent_gold_occurrences,23.0
+supported_share_of_missed_occurrences,0.9854981084489282

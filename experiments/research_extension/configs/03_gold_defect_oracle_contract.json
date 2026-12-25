@@ -1,0 +1,27 @@
+{
+  "research_name": "DSHC",
+  "phase": 11,
+  "script": "03",
+  "analysis_role": "EXPLORATORY",
+  "primary_comparison": [
+    "E03",
+    "E04"
+  ],
+  "oracle_estimator": "E07",
+  "oracle_feature": "gold_non_conformance",
+  "oracle_operationally_eligible": false,
+  "oracle_policy_selection_eligible": false,
+  "original_models_reused": true,
+  "additional_model_training": false,
+  "original_primary_hypotheses_revised": false,
+  "original_score_reproduction_required": true,
+  "reproduction_tolerance": 1e-10,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "confidence_level": 0.95,
+  "bootstrap_unit": "leakage_group",
+  "bootstrap_stratification": "outer_fold",
+  "multiplicity_adjusted": false,
+  "operational_gold_inputs_used": false,
+  "fresh_confirmatory_evaluation": false
+}

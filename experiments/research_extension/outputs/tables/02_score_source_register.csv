@@ -1,0 +1,5 @@
+model,source_column,verification
+D02,D02_probability,AP_AUROC_BRIER_MATCH
+E00,E00_probability,AP_AUROC_BRIER_MATCH
+E03,E03_probability,AP_AUROC_BRIER_MATCH
+E04,E04_probability,AP_AUROC_BRIER_MATCH
