@@ -1,0 +1,93 @@
+{
+  "research_name": "DSHC",
+  "phase": 6,
+  "research_question": "RQ2",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_error_target": "child_exact_set_error",
+  "primary_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_metric": "average_precision",
+  "practical_ap_improvement": 0.03,
+  "primary_hypothesis": "H2",
+  "primary_hypothesis_status": "UNTESTED",
+  "primary_comparison_changed": false,
+  "research_hypotheses_changed": false,
+  "negative_findings_preserved": true,
+  "registered_models": 30,
+  "operational_models": 27,
+  "oracle_models": 3,
+  "oracle_operationally_eligible": false,
+  "training_scores_evaluation_eligible": false,
+  "training_scores_policy_selection_eligible": false,
+  "naive_meta_cross_validation_allowed": false,
+  "phase6_technical_implementation_completed": true,
+  "researcher_explicit_closure_approval": true,
+  "phase6_scientific_closure_approved": true,
+  "phase7_development_implementation_authorized": true,
+  "phase7_action_risk_models_required": true,
+  "phase7_action_risk_training_automatically_authorized": false,
+  "heldout_prediction_interface_pending": true,
+  "oof_refit_distribution_assessment_pending": true,
+  "independent_calibration_assessment_pending": true,
+  "final_frozen_numerical_reconciliation_pending": true,
+  "final_inference_integration_pending": true,
+  "full_adjusted_bootstrap_benchmark_pending": true,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "full_transformer_budget_authorized": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "script": "09",
+  "created_at": "2026-12-12T19:42:30.395715+00:00",
+  "phase4_scripts_verified": 19,
+  "phase5_scripts_verified": 10,
+  "phase6_planned_scripts_completed": 10,
+  "verified_inherited_artifacts": 512,
+  "frozen_artifacts_verified": 422,
+  "development_oof_slots": 2573,
+  "reproduced_diagnostic_scores": 25730,
+  "primary_positive_coefficient_folds": 1,
+  "primary_negative_coefficient_folds": 2,
+  "secondary_coefficient_sign_reversals": 5,
+  "minimum_primary_ranking_overlap_at_80": 0.9732620320855615,
+  "maximum_primary_ranking_overlap_at_80": 0.9983974358974359,
+  "technical_readiness_gates": 10,
+  "remaining_methodological_requirements": 8,
+  "validation_checks": 222,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/error_prediction/outputs/tables/09_phase6_scientific_findings.csv",
+      "sha256": "a8f134de34a2dcf809e6622a090f32e480111ba97d46e7430f61b65154d5295d"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/09_methodological_decision_register.csv",
+      "sha256": "83a5c7838fdeb6abe9058422171a1675ad8177811eb78e60117f9987dd86c341"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/09_research_limitations_register.csv",
+      "sha256": "43861ff50f9d43a5358efddf231d359a6464a2e009b4dd18ac555928adbf98f9"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/09_phase6_readiness_gates.csv",
+      "sha256": "8828ff1093470b6aa60380a9505ed45d6a7d99a1762c6f18459acea51d4f5b43"
+    },
+    {
+      "path": "experiments/error_prediction/configs/09_phase6_scientific_closure.json",
+      "sha256": "0fc189d1472967a7913d12342dd0b3afc85127efa87eaada2d5fca46f44b6d9f"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/09_phase6_closure_validation_checks.csv",
+      "sha256": "cc4d5ce2ffe2d7f9a2c11bc0749d0478e0cd7c99094f9dc5f32c6f7f8e988286"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/reports/09_phase6_scientific_closure_report.txt",
+      "sha256": "c4e8493c4233f69bc9b1747f05e8b07eefe4c69a4e416c0f94b32050a81cb86e"
+    }
+  ]
+}

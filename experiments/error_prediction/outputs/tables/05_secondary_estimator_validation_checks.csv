@@ -1,0 +1,186 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+08_development_diagnostics_manifest.json,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+00_phase6_workspace_manifest.json,PASS
+01_error_prediction_dataset_manifest.json,PASS
+02_error_estimator_implementation_manifest.json,PASS
+03_traditional_error_estimators_manifest.json,PASS
+04_primary_error_estimators_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development fitting authorized,PASS
+Reserved evaluation prohibited,PASS
+Gold operational inputs prohibited,PASS
+Invalid evaluation practices prohibited,PASS
+Primary estimators trained,PASS
+Model configuration: regularization,PASS
+Model configuration: C,PASS
+Model configuration: solver,PASS
+Model configuration: max_iter,PASS
+Model configuration: random_state,PASS
+Model configuration: class_weight,PASS
+Model configuration: feature_scaling,PASS
+Model configuration: hyperparameter_tuning,PASS
+Primary comparison preserved,PASS
+E05: valid frozen schema,PASS
+E06: valid frozen schema,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_error_supervision.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E04_training_features.csv,PASS
+Verified source: experiments/baselines/outputs/predictions/integrated/fold_1/06_traditional_operational_predictions.csv,PASS
+Fold 1: unique operational IDs,PASS
+Fold 1: valid supervision,PASS
+Fold 1: exact inherited schemas,PASS
+Fold 1: metadata alignment,PASS
+Fold 1: primary shared values,PASS
+Fold 1: finite defect probabilities,PASS
+Fold 1: primary NC probability reconciled,PASS
+Fold 1/E05: exact feature dimensions,PASS
+Fold 1/E05: E03 shared values preserved,PASS
+Fold 1/E05: operational inputs only,PASS
+Fold 1/E05: estimator fitted,PASS
+Fold 1/E05: fitted C,PASS
+Fold 1/E05: fitted solver,PASS
+Fold 1/E05: fitted max_iter,PASS
+Fold 1/E05: fitted random_state,PASS
+Fold 1/E05: fitted class_weight,PASS
+Fold 1/E05: L2 regularization,PASS
+Fold 1/E05: class ordering,PASS
+Fold 1/E05: scaler validation,PASS
+Fold 1/E05: constant features preserved,PASS
+Fold 1/E05: restored identity,PASS
+Fold 1/E05: serialization reproducibility,PASS
+Fold 1/E06: exact feature dimensions,PASS
+Fold 1/E06: E03 shared values preserved,PASS
+Fold 1/E06: operational inputs only,PASS
+Fold 1/E06: estimator fitted,PASS
+Fold 1/E06: fitted C,PASS
+Fold 1/E06: fitted solver,PASS
+Fold 1/E06: fitted max_iter,PASS
+Fold 1/E06: fitted random_state,PASS
+Fold 1/E06: fitted class_weight,PASS
+Fold 1/E06: L2 regularization,PASS
+Fold 1/E06: class ordering,PASS
+Fold 1/E06: scaler validation,PASS
+Fold 1/E06: constant features preserved,PASS
+Fold 1/E06: restored identity,PASS
+Fold 1/E06: serialization reproducibility,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_error_supervision.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E04_training_features.csv,PASS
+Verified source: experiments/baselines/outputs/predictions/integrated/fold_2/06_traditional_operational_predictions.csv,PASS
+Fold 2: unique operational IDs,PASS
+Fold 2: valid supervision,PASS
+Fold 2: exact inherited schemas,PASS
+Fold 2: metadata alignment,PASS
+Fold 2: primary shared values,PASS
+Fold 2: finite defect probabilities,PASS
+Fold 2: primary NC probability reconciled,PASS
+Fold 2/E05: exact feature dimensions,PASS
+Fold 2/E05: E03 shared values preserved,PASS
+Fold 2/E05: operational inputs only,PASS
+Fold 2/E05: estimator fitted,PASS
+Fold 2/E05: fitted C,PASS
+Fold 2/E05: fitted solver,PASS
+Fold 2/E05: fitted max_iter,PASS
+Fold 2/E05: fitted random_state,PASS
+Fold 2/E05: fitted class_weight,PASS
+Fold 2/E05: L2 regularization,PASS
+Fold 2/E05: class ordering,PASS
+Fold 2/E05: scaler validation,PASS
+Fold 2/E05: constant features preserved,PASS
+Fold 2/E05: restored identity,PASS
+Fold 2/E05: serialization reproducibility,PASS
+Fold 2/E06: exact feature dimensions,PASS
+Fold 2/E06: E03 shared values preserved,PASS
+Fold 2/E06: operational inputs only,PASS
+Fold 2/E06: estimator fitted,PASS
+Fold 2/E06: fitted C,PASS
+Fold 2/E06: fitted solver,PASS
+Fold 2/E06: fitted max_iter,PASS
+Fold 2/E06: fitted random_state,PASS
+Fold 2/E06: fitted class_weight,PASS
+Fold 2/E06: L2 regularization,PASS
+Fold 2/E06: class ordering,PASS
+Fold 2/E06: scaler validation,PASS
+Fold 2/E06: constant features preserved,PASS
+Fold 2/E06: restored identity,PASS
+Fold 2/E06: serialization reproducibility,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_error_supervision.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E04_training_features.csv,PASS
+Verified source: experiments/baselines/outputs/predictions/integrated/fold_3/06_traditional_operational_predictions.csv,PASS
+Fold 3: unique operational IDs,PASS
+Fold 3: valid supervision,PASS
+Fold 3: exact inherited schemas,PASS
+Fold 3: metadata alignment,PASS
+Fold 3: primary shared values,PASS
+Fold 3: finite defect probabilities,PASS
+Fold 3: primary NC probability reconciled,PASS
+Fold 3/E05: exact feature dimensions,PASS
+Fold 3/E05: E03 shared values preserved,PASS
+Fold 3/E05: operational inputs only,PASS
+Fold 3/E05: estimator fitted,PASS
+Fold 3/E05: fitted C,PASS
+Fold 3/E05: fitted solver,PASS
+Fold 3/E05: fitted max_iter,PASS
+Fold 3/E05: fitted random_state,PASS
+Fold 3/E05: fitted class_weight,PASS
+Fold 3/E05: L2 regularization,PASS
+Fold 3/E05: class ordering,PASS
+Fold 3/E05: scaler validation,PASS
+Fold 3/E05: constant features preserved,PASS
+Fold 3/E05: restored identity,PASS
+Fold 3/E05: serialization reproducibility,PASS
+Fold 3/E06: exact feature dimensions,PASS
+Fold 3/E06: E03 shared values preserved,PASS
+Fold 3/E06: operational inputs only,PASS
+Fold 3/E06: estimator fitted,PASS
+Fold 3/E06: fitted C,PASS
+Fold 3/E06: fitted solver,PASS
+Fold 3/E06: fitted max_iter,PASS
+Fold 3/E06: fitted random_state,PASS
+Fold 3/E06: fitted class_weight,PASS
+Fold 3/E06: L2 regularization,PASS
+Fold 3/E06: class ordering,PASS
+Fold 3/E06: scaler validation,PASS
+Fold 3/E06: constant features preserved,PASS
+Fold 3/E06: restored identity,PASS
+Fold 3/E06: serialization reproducibility,PASS
+Six secondary models fitted,PASS
+All secondary estimators fitted,PASS
+Expected coefficient profiles,PASS
+Expected diagnostic scores,PASS
+Unique diagnostic score keys,PASS
+Training scores excluded from evaluation,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS
+Six serialized secondary models,PASS
+Two diagnostic figures generated,PASS

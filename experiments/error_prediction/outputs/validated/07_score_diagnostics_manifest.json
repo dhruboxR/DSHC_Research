@@ -1,0 +1,70 @@
+{
+  "research_name": "DSHC",
+  "phase": 6,
+  "script": "07",
+  "created_at": "2026-12-12T19:24:48.780833+00:00",
+  "verified_inherited_artifacts": 494,
+  "frozen_artifacts_verified": 422,
+  "estimator_configurations": 10,
+  "score_distribution_profiles": 30,
+  "operational_diagnostic_scores": 23157,
+  "oracle_diagnostic_scores": 2573,
+  "total_diagnostic_scores": 25730,
+  "coefficient_profiles": 3165,
+  "coefficient_stability_profiles": 1055,
+  "figures_generated": 3,
+  "validation_checks": 1229,
+  "all_validation_checks_passed": true,
+  "score_diagnostics_completed": true,
+  "primary_score_reconciliation_passed": true,
+  "oracle_isolation_preserved": true,
+  "independent_calibration_performed": false,
+  "independent_evaluation_performed": false,
+  "operational_threshold_selection_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/error_prediction/outputs/tables/07_score_distribution_profiles.csv",
+      "sha256": "d7fa5363e0a26c0c5c5648663062d490abb340268889dc8aba74aa45c5850ff1"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/07_primary_score_ranking_diagnostics.csv",
+      "sha256": "2f29245b03d814f94b36b8ae6c6d2809282330883115ba2362174da01f8f27d5"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/07_coefficient_stability_profiles.csv",
+      "sha256": "793f95c79d1cd27af43ee05fc38940d34f6e9cd69b270128292071564f0a940b"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/07_predicted_defect_coefficient_stability.csv",
+      "sha256": "de1eacb7f1f47fc8a14b9d6c4b364cdcb52ee3746fd5697944978149152b2ed7"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/figures/07_operational_score_concentration.png",
+      "sha256": "ef962bddc06aefa971b8ab40389ffba60940e4bacbe7532dd64284abb4ed589e"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/figures/07_high_score_concentration.png",
+      "sha256": "7b3405c8adde67ecde61bec029a52157dc1cb3814b5a53183e272203c8028c27"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/figures/07_primary_ranking_overlap.png",
+      "sha256": "3910acd43f61ad599d139b3b071cb14573e409bfbe5c964108dd3b1c0012ceec"
+    },
+    {
+      "path": "experiments/error_prediction/configs/07_score_diagnostics_contract.json",
+      "sha256": "698870db5ec40f3d87f1505a33af93749a93e99e4b8f8e2ea0289c569777bcd9"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/07_score_diagnostic_validation_checks.csv",
+      "sha256": "2b0c528b33728ee9e6cc39edf4a9ff9e6fdf3b9efe4f9d23e228c2a5cd5d1713"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/reports/07_score_diagnostics_report.txt",
+      "sha256": "e7714846a346a3c4b642ae58ceced44c6022d664356c978a9baa89a9caa2af60"
+    }
+  ]
+}

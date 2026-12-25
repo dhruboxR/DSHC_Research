@@ -1,0 +1,104 @@
+{
+  "research_name": "DSHC",
+  "phase": 6,
+  "script": "03",
+  "created_at": "2026-12-12T19:18:00.767313+00:00",
+  "verified_inherited_artifacts": 406,
+  "frozen_artifacts_verified": 422,
+  "development_oof_slots": 2573,
+  "estimators_trained": 9,
+  "serialized_models": 9,
+  "diagnostic_scores": 7719,
+  "coefficient_profiles": 729,
+  "figures_generated": 2,
+  "validation_checks": 630,
+  "all_validation_checks_passed": true,
+  "traditional_estimators_trained": true,
+  "error_estimator_training_performed": true,
+  "serialization_validated": true,
+  "independent_evaluation_performed": false,
+  "in_sample_performance_metrics_reported": false,
+  "primary_estimators_trained": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/error_prediction/models/E00/03_E00_outer_01.joblib",
+      "sha256": "3d422c20ee2569d0023e053d28dbf44ec6c2ca91cf1de2fd0033a628850e4802"
+    },
+    {
+      "path": "experiments/error_prediction/models/E01/03_E01_outer_01.joblib",
+      "sha256": "02590c595f2dbba81e5dfc7b7440b700c78c92311630235a4e06d46c769d25fd"
+    },
+    {
+      "path": "experiments/error_prediction/models/E02/03_E02_outer_01.joblib",
+      "sha256": "ae010e5777b6528b1be337d874d7eb02c482369723751af62224dc8b0d68eb31"
+    },
+    {
+      "path": "experiments/error_prediction/models/E00/03_E00_outer_02.joblib",
+      "sha256": "aa1aafcc3876964a8f7e67470cbe522a89c135edf4a1e1c03d9ca4246e8bdd11"
+    },
+    {
+      "path": "experiments/error_prediction/models/E01/03_E01_outer_02.joblib",
+      "sha256": "26d2481d956832bb5f2e125f908e88918b42e12dc95920f26da7ca8076d89d0e"
+    },
+    {
+      "path": "experiments/error_prediction/models/E02/03_E02_outer_02.joblib",
+      "sha256": "255391c8ba508f0f83c4b42ada2bbf2006151c7b61d6ba98021714342a9f0f12"
+    },
+    {
+      "path": "experiments/error_prediction/models/E00/03_E00_outer_03.joblib",
+      "sha256": "9b82c29d4368225d4abfcdcacd1210e0220f614919f68d5060f9773b595fe43b"
+    },
+    {
+      "path": "experiments/error_prediction/models/E01/03_E01_outer_03.joblib",
+      "sha256": "ac2caa326dee2d2f657000f16e3c4958425ad0b4a22d68a970382ace14a40a2b"
+    },
+    {
+      "path": "experiments/error_prediction/models/E02/03_E02_outer_03.joblib",
+      "sha256": "61a62c055186552542fc1a010a53d5b2174cfbd5d2d942699a92f21a89cd5774"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/03_traditional_estimator_training_profiles.csv",
+      "sha256": "63485d9eae70292d603fdee0b51fc9d09c13f483af2c56b892557ed6ad7394cc"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/03_traditional_estimator_coefficients.csv",
+      "sha256": "d272afacad4306bc6580e38a14d1c6ce97cde110fea74cd5e4b8a087d935701a"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/03_traditional_estimator_scaling_profiles.csv",
+      "sha256": "8df96d4feca063f26b05f3c72060cef7cb20a08966248825a71bef5ebef4cf00"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/predictions/03_in_sample_fit_diagnostic_scores.csv",
+      "sha256": "0e762444ea12d1ed35055f034e47163f1ece8dc5dd05b1305fb4321330847bfd"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/03_fitted_score_distribution_profiles.csv",
+      "sha256": "584304c263d30bd4061f994a2b9fe29590f5800b6b14e098d5d5507c825bcf63"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/figures/03_traditional_fitted_score_distributions.png",
+      "sha256": "b61a91d9e3484a5e41de3aa0f1e4d21f7dad59a647323627441b5409e17ef69c"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/figures/03_traditional_estimator_training_cost.png",
+      "sha256": "77afeb8004aedc2796ecd5c87ec525a37a7fbc27b14033f9ac061712f568c54d"
+    },
+    {
+      "path": "experiments/error_prediction/configs/03_traditional_estimator_training_contract.json",
+      "sha256": "371630b8c6e329d26e3267b4ac1477d4b325360acf6623613ebb8d87c32b857d"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/03_traditional_estimator_validation_checks.csv",
+      "sha256": "f9f60893e8edecf7f18c97a6562bfcfcd1e051721f80d0316b36bee531b1734b"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/reports/03_traditional_error_estimators_report.txt",
+      "sha256": "00407fb9f3c9b7830cf9203a3b80193d45c6dbdfe085f581838ce56727977e08"
+    }
+  ]
+}

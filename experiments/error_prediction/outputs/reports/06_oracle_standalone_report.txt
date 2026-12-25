@@ -1,0 +1,40 @@
+
+========================================================================
+06 | FINAL ORACLE AND STANDALONE SUMMARY
+========================================================================
+Inherited artifacts verified : 465
+Frozen artifacts verified    : 422
+New estimators trained       : 9
+Oracle estimators            : 3
+Standalone estimators        : 6
+Total Phase 6 estimators     : 30
+Operational estimators       : 27
+New feature matrices         : 9
+Operational diagnostic scores: 5146
+Oracle diagnostic scores     : 2573
+Coefficient profiles         : 558
+Figures generated            : 2
+Execution seconds            : 1.70
+Validation checks            : 238
+Failed validation checks     : 0
+
+DEFECT COEFFICIENT DIAGNOSTICS
+ outer_fold estimator  standardized_coefficient
+          1       E07                  -0.21162
+          1       E09                   0.26983
+          2       E07                  -0.01841
+          2       E09                   0.00557
+          3       E07                  -0.91717
+          3       E09                   0.14145
+
+RESEARCH STATUS
+E00-E09 estimator training   : COMPLETED
+Oracle feature isolation     : VALIDATED
+Oracle model isolation       : VALIDATED
+Oracle score isolation       : VALIDATED
+Primary E03/E04 comparison   : PRESERVED
+Independent evaluation       : NOT PERFORMED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

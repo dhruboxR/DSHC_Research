@@ -1,0 +1,9 @@
+id,requirement,status,required_before
+IR01,Authorized final-refit base prediction interface,PENDING,Reserved partition prediction
+IR02,Authorized held-out error estimator prediction interface,PENDING,Independent error prediction evaluation
+IR03,Reconcile OOF versus final-refit feature distributions,PENDING,Final reliability assessment
+IR04,Independent probability calibration assessment,PENDING,Calibration conclusions
+IR05,"Paired cluster-aware AP, AUROC and Brier comparisons",PENDING,RQ2 hypothesis evaluation
+IR06,Frozen inference utility reconciliation,PENDING,Formal statistical inference
+IR07,Full adjusted bootstrap benchmark,PENDING,Final RQ1 evaluation
+IR08,Independent action-risk model implementation,PENDING,RQ3 selective prediction evaluation

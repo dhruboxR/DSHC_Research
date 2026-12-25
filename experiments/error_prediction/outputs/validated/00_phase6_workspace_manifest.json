@@ -1,0 +1,40 @@
+{
+  "research_name": "DSHC",
+  "phase": 6,
+  "script": "00",
+  "created_at": "2026-12-12T19:12:59.928775+00:00",
+  "phase4_scripts_verified": 19,
+  "phase5_scripts_verified": 10,
+  "verified_inherited_artifacts": 373,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "canonical_feature_matrices": 15,
+  "development_oof_slots": 2573,
+  "validation_checks": 151,
+  "all_validation_checks_passed": true,
+  "phase6_workspace_initialized": true,
+  "error_estimator_training_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/error_prediction/outputs/tables/00_error_prediction_input_profiles.csv",
+      "sha256": "f6143dfb206ba899149e5277353706a2bc2699289038ac9cf8342bcbc5565dff"
+    },
+    {
+      "path": "experiments/error_prediction/configs/00_phase6_authorization.json",
+      "sha256": "4420493376319d3e196596042955472b9bbb783f88978ef258ff325d099d8364"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/00_workspace_validation_checks.csv",
+      "sha256": "c982ea3ae5e31f0e89cac4f068aa30b0682b197772d4130a9fde5a6759c884b2"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/reports/00_workspace_initialization_report.txt",
+      "sha256": "11aa384247233b988853bac3f0f8047e145a221843dfdddfe8b5124a20f5daf5"
+    }
+  ]
+}

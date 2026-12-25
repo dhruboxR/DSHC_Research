@@ -1,0 +1,10 @@
+outer_fold,estimator,records,error_records,correct_records,features,constant_features,training_error_prevalence,iterations,fit_seconds,fit_status,evaluation_performed,model_path
+1,E00,860,687,173,1,0,0.7988372093023256,6,0.007683293999434682,FITTED,False,experiments/error_prediction/models/E00/03_E00_outer_01.joblib
+1,E01,860,687,173,116,46,0.7988372093023256,53,0.011202289000721066,FITTED,False,experiments/error_prediction/models/E01/03_E01_outer_01.joblib
+1,E02,860,687,173,126,46,0.7988372093023256,52,0.010640481999871554,FITTED,False,experiments/error_prediction/models/E02/03_E02_outer_01.joblib
+2,E00,934,791,143,1,0,0.8468950749464668,7,0.0025685979999252595,FITTED,False,experiments/error_prediction/models/E00/03_E00_outer_02.joblib
+2,E01,934,791,143,116,44,0.8468950749464668,52,0.013093373000629072,FITTED,False,experiments/error_prediction/models/E01/03_E01_outer_02.joblib
+2,E02,934,791,143,126,44,0.8468950749464668,52,0.009720021999783057,FITTED,False,experiments/error_prediction/models/E02/03_E02_outer_02.joblib
+3,E00,779,713,66,1,0,0.9152759948652118,7,0.0023102830000425456,FITTED,False,experiments/error_prediction/models/E00/03_E00_outer_03.joblib
+3,E01,779,713,66,116,52,0.9152759948652118,45,0.00728665800033923,FITTED,False,experiments/error_prediction/models/E01/03_E01_outer_03.joblib
+3,E02,779,713,66,126,52,0.9152759948652118,51,0.011570751000363089,FITTED,False,experiments/error_prediction/models/E02/03_E02_outer_03.joblib

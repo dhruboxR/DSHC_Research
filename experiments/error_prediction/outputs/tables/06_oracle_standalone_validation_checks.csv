@@ -1,0 +1,239 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+08_development_diagnostics_manifest.json,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+00_phase6_workspace_manifest.json,PASS
+01_error_prediction_dataset_manifest.json,PASS
+02_error_estimator_implementation_manifest.json,PASS
+03_traditional_error_estimators_manifest.json,PASS
+04_primary_error_estimators_manifest.json,PASS
+05_secondary_error_estimators_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development fitting authorized,PASS
+Reserved evaluation blocked,PASS
+Oracle restriction preserved,PASS
+Secondary estimators completed,PASS
+Primary comparison preserved,PASS
+Oracle schema preserved,PASS
+Standalone predicted defect schema,PASS
+Standalone linguistic schema,PASS
+E07: exact dimensions,PASS
+E08: exact dimensions,PASS
+E09: exact dimensions,PASS
+Configuration: regularization,PASS
+Configuration: C,PASS
+Configuration: solver,PASS
+Configuration: max_iter,PASS
+Configuration: random_state,PASS
+Configuration: class_weight,PASS
+Configuration: feature_scaling,PASS
+Configuration: hyperparameter_tuning,PASS
+Source: experiments/error_prediction/outputs/validated/fold_1/01_error_supervision.csv,PASS
+Source: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Source: experiments/error_prediction/outputs/validated/fold_1/01_E04_training_features.csv,PASS
+Source: experiments/baselines/outputs/metrics/integrated/fold_1/06_traditional_gold_outcomes.csv,PASS
+Fold 1: supervision validity,PASS
+Fold 1: inherited schemas,PASS
+Fold 1: metadata alignment,PASS
+Fold 1: shared feature equality,PASS
+Fold 1: gold identifier integrity,PASS
+Fold 1: gold annotation alignment,PASS
+Fold 1/E07: exact feature schema,PASS
+Fold 1/E07: gold isolation,PASS
+Fold 1/E07: model fitted,PASS
+Fold 1/E07: fitted C,PASS
+Fold 1/E07: fitted solver,PASS
+Fold 1/E07: fitted max_iter,PASS
+Fold 1/E07: fitted random_state,PASS
+Fold 1/E07: fitted class_weight,PASS
+Fold 1/E07: L2 regularization,PASS
+Fold 1/E07: binary class ordering,PASS
+Fold 1/E07: feature scaling,PASS
+Fold 1/E07: constant features preserved,PASS
+Fold 1/E07: valid fitted scores,PASS
+Fold 1/E07: restored identity,PASS
+Fold 1/E07: serialization reproduced,PASS
+Fold 1/E08: exact feature schema,PASS
+Fold 1/E08: gold isolation,PASS
+Fold 1/E08: model fitted,PASS
+Fold 1/E08: fitted C,PASS
+Fold 1/E08: fitted solver,PASS
+Fold 1/E08: fitted max_iter,PASS
+Fold 1/E08: fitted random_state,PASS
+Fold 1/E08: fitted class_weight,PASS
+Fold 1/E08: L2 regularization,PASS
+Fold 1/E08: binary class ordering,PASS
+Fold 1/E08: feature scaling,PASS
+Fold 1/E08: constant features preserved,PASS
+Fold 1/E08: valid fitted scores,PASS
+Fold 1/E08: restored identity,PASS
+Fold 1/E08: serialization reproduced,PASS
+Fold 1/E09: exact feature schema,PASS
+Fold 1/E09: gold isolation,PASS
+Fold 1/E09: predicted probability range,PASS
+Fold 1/E09: model fitted,PASS
+Fold 1/E09: fitted C,PASS
+Fold 1/E09: fitted solver,PASS
+Fold 1/E09: fitted max_iter,PASS
+Fold 1/E09: fitted random_state,PASS
+Fold 1/E09: fitted class_weight,PASS
+Fold 1/E09: L2 regularization,PASS
+Fold 1/E09: binary class ordering,PASS
+Fold 1/E09: feature scaling,PASS
+Fold 1/E09: constant features preserved,PASS
+Fold 1/E09: valid fitted scores,PASS
+Fold 1/E09: restored identity,PASS
+Fold 1/E09: serialization reproduced,PASS
+Source: experiments/error_prediction/outputs/validated/fold_2/01_error_supervision.csv,PASS
+Source: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Source: experiments/error_prediction/outputs/validated/fold_2/01_E04_training_features.csv,PASS
+Source: experiments/baselines/outputs/metrics/integrated/fold_2/06_traditional_gold_outcomes.csv,PASS
+Fold 2: supervision validity,PASS
+Fold 2: inherited schemas,PASS
+Fold 2: metadata alignment,PASS
+Fold 2: shared feature equality,PASS
+Fold 2: gold identifier integrity,PASS
+Fold 2: gold annotation alignment,PASS
+Fold 2/E07: exact feature schema,PASS
+Fold 2/E07: gold isolation,PASS
+Fold 2/E07: model fitted,PASS
+Fold 2/E07: fitted C,PASS
+Fold 2/E07: fitted solver,PASS
+Fold 2/E07: fitted max_iter,PASS
+Fold 2/E07: fitted random_state,PASS
+Fold 2/E07: fitted class_weight,PASS
+Fold 2/E07: L2 regularization,PASS
+Fold 2/E07: binary class ordering,PASS
+Fold 2/E07: feature scaling,PASS
+Fold 2/E07: constant features preserved,PASS
+Fold 2/E07: valid fitted scores,PASS
+Fold 2/E07: restored identity,PASS
+Fold 2/E07: serialization reproduced,PASS
+Fold 2/E08: exact feature schema,PASS
+Fold 2/E08: gold isolation,PASS
+Fold 2/E08: model fitted,PASS
+Fold 2/E08: fitted C,PASS
+Fold 2/E08: fitted solver,PASS
+Fold 2/E08: fitted max_iter,PASS
+Fold 2/E08: fitted random_state,PASS
+Fold 2/E08: fitted class_weight,PASS
+Fold 2/E08: L2 regularization,PASS
+Fold 2/E08: binary class ordering,PASS
+Fold 2/E08: feature scaling,PASS
+Fold 2/E08: constant features preserved,PASS
+Fold 2/E08: valid fitted scores,PASS
+Fold 2/E08: restored identity,PASS
+Fold 2/E08: serialization reproduced,PASS
+Fold 2/E09: exact feature schema,PASS
+Fold 2/E09: gold isolation,PASS
+Fold 2/E09: predicted probability range,PASS
+Fold 2/E09: model fitted,PASS
+Fold 2/E09: fitted C,PASS
+Fold 2/E09: fitted solver,PASS
+Fold 2/E09: fitted max_iter,PASS
+Fold 2/E09: fitted random_state,PASS
+Fold 2/E09: fitted class_weight,PASS
+Fold 2/E09: L2 regularization,PASS
+Fold 2/E09: binary class ordering,PASS
+Fold 2/E09: feature scaling,PASS
+Fold 2/E09: constant features preserved,PASS
+Fold 2/E09: valid fitted scores,PASS
+Fold 2/E09: restored identity,PASS
+Fold 2/E09: serialization reproduced,PASS
+Source: experiments/error_prediction/outputs/validated/fold_3/01_error_supervision.csv,PASS
+Source: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Source: experiments/error_prediction/outputs/validated/fold_3/01_E04_training_features.csv,PASS
+Source: experiments/baselines/outputs/metrics/integrated/fold_3/06_traditional_gold_outcomes.csv,PASS
+Fold 3: supervision validity,PASS
+Fold 3: inherited schemas,PASS
+Fold 3: metadata alignment,PASS
+Fold 3: shared feature equality,PASS
+Fold 3: gold identifier integrity,PASS
+Fold 3: gold annotation alignment,PASS
+Fold 3/E07: exact feature schema,PASS
+Fold 3/E07: gold isolation,PASS
+Fold 3/E07: model fitted,PASS
+Fold 3/E07: fitted C,PASS
+Fold 3/E07: fitted solver,PASS
+Fold 3/E07: fitted max_iter,PASS
+Fold 3/E07: fitted random_state,PASS
+Fold 3/E07: fitted class_weight,PASS
+Fold 3/E07: L2 regularization,PASS
+Fold 3/E07: binary class ordering,PASS
+Fold 3/E07: feature scaling,PASS
+Fold 3/E07: constant features preserved,PASS
+Fold 3/E07: valid fitted scores,PASS
+Fold 3/E07: restored identity,PASS
+Fold 3/E07: serialization reproduced,PASS
+Fold 3/E08: exact feature schema,PASS
+Fold 3/E08: gold isolation,PASS
+Fold 3/E08: model fitted,PASS
+Fold 3/E08: fitted C,PASS
+Fold 3/E08: fitted solver,PASS
+Fold 3/E08: fitted max_iter,PASS
+Fold 3/E08: fitted random_state,PASS
+Fold 3/E08: fitted class_weight,PASS
+Fold 3/E08: L2 regularization,PASS
+Fold 3/E08: binary class ordering,PASS
+Fold 3/E08: feature scaling,PASS
+Fold 3/E08: constant features preserved,PASS
+Fold 3/E08: valid fitted scores,PASS
+Fold 3/E08: restored identity,PASS
+Fold 3/E08: serialization reproduced,PASS
+Fold 3/E09: exact feature schema,PASS
+Fold 3/E09: gold isolation,PASS
+Fold 3/E09: predicted probability range,PASS
+Fold 3/E09: model fitted,PASS
+Fold 3/E09: fitted C,PASS
+Fold 3/E09: fitted solver,PASS
+Fold 3/E09: fitted max_iter,PASS
+Fold 3/E09: fitted random_state,PASS
+Fold 3/E09: fitted class_weight,PASS
+Fold 3/E09: L2 regularization,PASS
+Fold 3/E09: binary class ordering,PASS
+Fold 3/E09: feature scaling,PASS
+Fold 3/E09: constant features preserved,PASS
+Fold 3/E09: valid fitted scores,PASS
+Fold 3/E09: restored identity,PASS
+Fold 3/E09: serialization reproduced,PASS
+Nine estimators fitted,PASS
+All models fitted successfully,PASS
+Expected coefficient count,PASS
+Operational score count,PASS
+Oracle score count,PASS
+Oracle scores isolated,PASS
+Operational: unique score keys,PASS
+Operational: diagnostic scores excluded from evaluation,PASS
+Oracle: unique score keys,PASS
+Oracle: diagnostic scores excluded from evaluation,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS
+Nine serialized models,PASS
+Two diagnostic figures,PASS

@@ -1,0 +1,26 @@
+{
+  "algorithm": "Binary logistic regression",
+  "regularization": "L2",
+  "C": 1.0,
+  "solver": "lbfgs",
+  "max_iter": 2000,
+  "random_state": 42,
+  "class_weight": null,
+  "feature_scaling": "StandardScaler",
+  "constant_features_preserved": true,
+  "hyperparameter_tuning": false,
+  "target": "child_exact_set_error",
+  "primary_comparison": [
+    "E03",
+    "E04"
+  ],
+  "training_scope": "Separate outer development OOF",
+  "single_class_policy": "Mark infeasible",
+  "nonconvergence_policy": "Mark infeasible",
+  "oracle_estimator": "E07",
+  "oracle_operationally_eligible": false,
+  "synthetic_validation_only": true,
+  "in_sample_performance_claims_allowed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

@@ -1,0 +1,152 @@
+check,status
+Workspace: scripts,PASS
+Workspace: configs,PASS
+Workspace: models,PASS
+Workspace: logs,PASS
+Workspace: reports,PASS
+Workspace: tables,PASS
+Workspace: figures,PASS
+Workspace: validated,PASS
+Workspace: predictions,PASS
+Workspace: metrics,PASS
+phase4/00: validation passed,PASS
+phase4/00: unique manifest,PASS
+phase4/01: validation passed,PASS
+phase4/01: unique manifest,PASS
+phase4/02: validation passed,PASS
+phase4/02: unique manifest,PASS
+phase4/03: validation passed,PASS
+phase4/03: unique manifest,PASS
+phase4/04: validation passed,PASS
+phase4/04: unique manifest,PASS
+phase4/05: validation passed,PASS
+phase4/05: unique manifest,PASS
+phase4/06: validation passed,PASS
+phase4/06: unique manifest,PASS
+phase4/07: validation passed,PASS
+phase4/07: unique manifest,PASS
+phase4/08A: validation passed,PASS
+phase4/08A: unique manifest,PASS
+phase4/08B: validation passed,PASS
+phase4/08B: unique manifest,PASS
+phase4/08C: validation passed,PASS
+phase4/08C: unique manifest,PASS
+phase4/08D: validation passed,PASS
+phase4/08D: unique manifest,PASS
+phase4/08: validation passed,PASS
+phase4/08: unique manifest,PASS
+phase4/09: validation passed,PASS
+phase4/09: unique manifest,PASS
+phase4/10: validation passed,PASS
+phase4/10: unique manifest,PASS
+phase4/11: validation passed,PASS
+phase4/11: unique manifest,PASS
+phase4/12: validation passed,PASS
+phase4/12: unique manifest,PASS
+phase4/13A: validation passed,PASS
+phase4/13A: unique manifest,PASS
+phase4/13: validation passed,PASS
+phase4/13: unique manifest,PASS
+phase5/00: validation passed,PASS
+phase5/00: unique manifest,PASS
+phase5/01: validation passed,PASS
+phase5/01: unique manifest,PASS
+phase5/02: validation passed,PASS
+phase5/02: unique manifest,PASS
+phase5/03: validation passed,PASS
+phase5/03: unique manifest,PASS
+phase5/04: validation passed,PASS
+phase5/04: unique manifest,PASS
+phase5/05: validation passed,PASS
+phase5/05: unique manifest,PASS
+phase5/06: validation passed,PASS
+phase5/06: unique manifest,PASS
+phase5/07: validation passed,PASS
+phase5/07: unique manifest,PASS
+phase5/08: validation passed,PASS
+phase5/08: unique manifest,PASS
+phase5/09: validation passed,PASS
+phase5/09: unique manifest,PASS
+Phase 4 scripts complete,PASS
+Phase 5 scripts complete,PASS
+Phase 4 closure approved,PASS
+Phase 5 closure approved,PASS
+Explicit researcher approval,PASS
+Phase 6 development implementation authorized,PASS
+Primary classifier preserved,PASS
+Primary association model preserved,PASS
+H1 remains untested,PASS
+Reserved evaluation access blocked,PASS
+Formal hypothesis testing blocked,PASS
+Original frozen release unchanged,PASS
+Frozen artifact count,PASS
+All ten estimator specifications available,PASS
+E00: feature dimension,PASS
+E01: feature dimension,PASS
+E02: feature dimension,PASS
+E03: feature dimension,PASS
+E04: feature dimension,PASS
+Primary E03/E04 comparison preserved,PASS
+E04 contains identical shared features,PASS
+Only predicted non-conformance added,PASS
+Primary error target preserved,PASS
+Oracle estimator remains separate,PASS
+Fold 1: valid supervision,PASS
+Fold 1/E00: exact feature schema,PASS
+Fold 1/E00: metadata aligned,PASS
+Fold 1/E00: finite feature matrix,PASS
+Fold 1/E01: exact feature schema,PASS
+Fold 1/E01: metadata aligned,PASS
+Fold 1/E01: finite feature matrix,PASS
+Fold 1/E02: exact feature schema,PASS
+Fold 1/E02: metadata aligned,PASS
+Fold 1/E02: finite feature matrix,PASS
+Fold 1/E03: exact feature schema,PASS
+Fold 1/E03: metadata aligned,PASS
+Fold 1/E03: finite feature matrix,PASS
+Fold 1/E04: exact feature schema,PASS
+Fold 1/E04: metadata aligned,PASS
+Fold 1/E04: finite feature matrix,PASS
+Fold 1: E03/E04 exact shared values,PASS
+Fold 1: defect probability range,PASS
+Fold 2: valid supervision,PASS
+Fold 2/E00: exact feature schema,PASS
+Fold 2/E00: metadata aligned,PASS
+Fold 2/E00: finite feature matrix,PASS
+Fold 2/E01: exact feature schema,PASS
+Fold 2/E01: metadata aligned,PASS
+Fold 2/E01: finite feature matrix,PASS
+Fold 2/E02: exact feature schema,PASS
+Fold 2/E02: metadata aligned,PASS
+Fold 2/E02: finite feature matrix,PASS
+Fold 2/E03: exact feature schema,PASS
+Fold 2/E03: metadata aligned,PASS
+Fold 2/E03: finite feature matrix,PASS
+Fold 2/E04: exact feature schema,PASS
+Fold 2/E04: metadata aligned,PASS
+Fold 2/E04: finite feature matrix,PASS
+Fold 2: E03/E04 exact shared values,PASS
+Fold 2: defect probability range,PASS
+Fold 3: valid supervision,PASS
+Fold 3/E00: exact feature schema,PASS
+Fold 3/E00: metadata aligned,PASS
+Fold 3/E00: finite feature matrix,PASS
+Fold 3/E01: exact feature schema,PASS
+Fold 3/E01: metadata aligned,PASS
+Fold 3/E01: finite feature matrix,PASS
+Fold 3/E02: exact feature schema,PASS
+Fold 3/E02: metadata aligned,PASS
+Fold 3/E02: finite feature matrix,PASS
+Fold 3/E03: exact feature schema,PASS
+Fold 3/E03: metadata aligned,PASS
+Fold 3/E03: finite feature matrix,PASS
+Fold 3/E04: exact feature schema,PASS
+Fold 3/E04: metadata aligned,PASS
+Fold 3/E04: finite feature matrix,PASS
+Fold 3: E03/E04 exact shared values,PASS
+Fold 3: defect probability range,PASS
+Fifteen canonical matrices verified,PASS
+Development slot reconciliation,PASS
+Classification error reconciliation,PASS
+Frozen release manifest preserved,PASS
+Inherited artifacts preserved,PASS

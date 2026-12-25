@@ -1,0 +1,17 @@
+{
+  "synthetic_training_profile": {
+    "records": 300,
+    "error_records": 202,
+    "correct_records": 98,
+    "features": 4,
+    "constant_features": 1,
+    "training_error_prevalence": 0.6733333333333333,
+    "iterations": 5
+  },
+  "minimum_probability": 0.19691717650156093,
+  "maximum_probability": 0.9384706737993104,
+  "probability_standard_deviation": 0.16224880337492212,
+  "determinism_validated": true,
+  "serialization_validated": true,
+  "actual_research_models_trained": false
+}

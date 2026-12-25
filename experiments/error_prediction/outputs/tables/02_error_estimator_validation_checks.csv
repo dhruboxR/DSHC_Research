@@ -1,0 +1,67 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+08_development_diagnostics_manifest.json,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+00_phase6_workspace_manifest.json,PASS
+01_error_prediction_dataset_manifest.json,PASS
+Original frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development implementation authorized,PASS
+Reserved partitions and hypothesis testing blocked,PASS
+Primary matched feature specification,PASS
+Primary supervision target preserved,PASS
+Synthetic estimator fitted,PASS
+Constant feature preserved,PASS
+Training-only scaling mean reproduced,PASS
+Constant feature scaling validated,PASS
+Constant feature coefficient zero,PASS
+Synthetic probability shape,PASS
+Synthetic probabilities valid,PASS
+Synthetic probabilities nonconstant,PASS
+Repeated fitting reproducible,PASS
+Serialization reproduces probabilities,PASS
+Serialization preserves feature schema,PASS
+Reordered features rejected,PASS
+Missing feature rejected,PASS
+Missing values rejected,PASS
+Infinite values rejected,PASS
+Prediction role blocked: test,PASS
+Fitting role blocked: test,PASS
+Prediction role blocked: calibration,PASS
+Fitting role blocked: calibration,PASS
+Prediction role blocked: outer_test,PASS
+Fitting role blocked: outer_test,PASS
+Cross-fold prediction rejected,PASS
+Repeated fitting rejected,PASS
+Gold operational feature rejected,PASS
+Oracle requires explicit isolation,PASS
+Single-class supervision marked infeasible,PASS
+Infeasible estimator cannot predict,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

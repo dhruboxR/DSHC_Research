@@ -1,0 +1,50 @@
+
+========================================================================
+05 | FINAL SECONDARY ERROR ESTIMATOR SUMMARY
+========================================================================
+Inherited artifacts verified : 442
+Frozen artifacts verified    : 422
+Secondary estimators trained : 6
+Serialized models            : 6
+New feature matrices         : 6
+Fitted diagnostic scores     : 5146
+Coefficient profiles         : 945
+Figures generated            : 2
+Execution seconds            : 2.16
+Validation checks            : 185
+Failed validation checks     : 0
+
+FROZEN FEATURE CONFIGURATIONS
+estimator  features                                                                                      additional_defect_features
+      E05       157                                     predicted_non_conformance_probability;predicted_non_singularity_probability
+      E06       158 predicted_non_conformance_probability;predicted_non_singularity_probability;predicted_ambiguity_cue_probability
+
+DEFECT COEFFICIENT DIAGNOSTICS
+ outer_fold estimator  defect_feature  standardized_coefficient
+          1       E05 non_conformance                  -0.12806
+          1       E05 non_singularity                   0.02244
+          1       E06 non_conformance                  -0.27611
+          1       E06 non_singularity                  -0.00582
+          1       E06   ambiguity_cue                  -0.66675
+          2       E05 non_conformance                   0.81340
+          2       E05 non_singularity                  -0.39754
+          2       E06 non_conformance                   0.80762
+          2       E06 non_singularity                  -0.36759
+          2       E06   ambiguity_cue                   0.18774
+          3       E05 non_conformance                  -0.14904
+          3       E05 non_singularity                   0.59873
+          3       E06 non_conformance                  -0.16083
+          3       E06 non_singularity                   0.60857
+          3       E06   ambiguity_cue                  -0.08885
+
+RESEARCH STATUS
+E05/E06 training             : COMPLETED
+Frozen feature schemas       : PRESERVED
+D02 defect probabilities     : RECONCILED
+Total trained estimators     : 21
+Independent evaluation       : NOT PERFORMED
+Primary E03/E04 comparison   : PRESERVED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

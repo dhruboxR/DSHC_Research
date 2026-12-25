@@ -1,0 +1,7 @@
+outer_fold,estimator,records,error_records,correct_records,features,constant_features,training_error_prevalence,iterations,fit_seconds,fit_status,evaluation_performed,model_path
+1,E05,860,687,173,157,46,0.7988372093023256,67,0.020927293999193353,FITTED,False,experiments/error_prediction/models/E05/05_E05_outer_01.joblib
+1,E06,860,687,173,158,46,0.7988372093023256,61,0.015696788000241213,FITTED,False,experiments/error_prediction/models/E06/05_E06_outer_01.joblib
+2,E05,934,791,143,157,44,0.8468950749464668,49,0.012225721000504564,FITTED,False,experiments/error_prediction/models/E05/05_E05_outer_02.joblib
+2,E06,934,791,143,158,44,0.8468950749464668,50,0.012359471999843663,FITTED,False,experiments/error_prediction/models/E06/05_E06_outer_02.joblib
+3,E05,779,713,66,157,52,0.9152759948652118,46,0.014998425000158022,FITTED,False,experiments/error_prediction/models/E05/05_E05_outer_03.joblib
+3,E06,779,713,66,158,52,0.9152759948652118,53,0.012385091000396642,FITTED,False,experiments/error_prediction/models/E06/05_E06_outer_03.joblib

@@ -1,0 +1,34 @@
+{
+  "research_name": "DSHC",
+  "phase": 6,
+  "research_question": "RQ2",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_defect": "non_conformance",
+  "primary_error_target": "child_exact_set_error",
+  "primary_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_metric": "average_precision",
+  "secondary_metrics": [
+    "auroc",
+    "brier_score"
+  ],
+  "primary_practical_ap_improvement": 0.03,
+  "development_implementation_allowed": true,
+  "development_error_estimator_fitting_allowed": true,
+  "estimator_configuration_source": "Phase 4 approved canonical feature contract",
+  "gold_defects_allowed_as_operational_inputs": false,
+  "oracle_estimator": "E07",
+  "oracle_results_operationally_eligible": false,
+  "in_sample_performance_claims_allowed": false,
+  "naive_meta_cross_validation_allowed": false,
+  "repeated_slots_as_independent_records_allowed": false,
+  "formal_hypothesis_testing_allowed": false,
+  "reserved_calibration_access_allowed": false,
+  "outer_test_access_allowed": false,
+  "full_transformer_budget_allowed": false,
+  "frozen_artifact_modification_allowed": false,
+  "final_inference_integration_pending": true
+}

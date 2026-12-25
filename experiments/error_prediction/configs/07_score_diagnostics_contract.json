@@ -1,0 +1,46 @@
+{
+  "score_role": "IN_SAMPLE_FIT_DIAGNOSTIC",
+  "estimators_inspected": [
+    "E00",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09"
+  ],
+  "operational_estimators": [
+    "E00",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E08",
+    "E09"
+  ],
+  "oracle_estimator": "E07",
+  "oracle_operationally_eligible": false,
+  "primary_comparison": [
+    "E03",
+    "E04"
+  ],
+  "ranking_overlap_fractions": [
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "ranking_tie_break": "Requirement ID",
+  "ranking_diagnostics_only": true,
+  "operational_threshold_selection_performed": false,
+  "independent_calibration_assessment_performed": false,
+  "performance_evaluation_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

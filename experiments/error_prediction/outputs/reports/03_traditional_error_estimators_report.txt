@@ -1,0 +1,39 @@
+
+========================================================================
+03 | FINAL TRADITIONAL ERROR ESTIMATOR SUMMARY
+========================================================================
+Inherited artifacts verified : 406
+Frozen artifacts verified    : 422
+Estimators trained           : 9
+Serialized models            : 9
+Development OOF slots        : 2573
+Fitted diagnostic scores     : 7719
+Coefficient profiles         : 729
+Figures generated            : 2
+Total execution seconds      : 1.48
+Validation checks            : 630
+Failed validation checks     : 0
+
+TRAINING PROFILES
+ outer_fold estimator  records  features  constant_features  iterations  fit_seconds
+          1       E00      860         1                  0           6       0.0077
+          1       E01      860       116                 46          53       0.0112
+          1       E02      860       126                 46          52       0.0106
+          2       E00      934         1                  0           7       0.0026
+          2       E01      934       116                 44          52       0.0131
+          2       E02      934       126                 44          52       0.0097
+          3       E00      779         1                  0           7       0.0023
+          3       E01      779       116                 52          45       0.0073
+          3       E02      779       126                 52          51       0.0116
+
+RESEARCH STATUS
+E00-E02 estimator training   : COMPLETED
+Feature scaling              : VALIDATED
+Model serialization          : VALIDATED
+Training score diagnostics   : GENERATED
+Independent evaluation       : NOT PERFORMED
+Primary E03/E04 training     : PENDING
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

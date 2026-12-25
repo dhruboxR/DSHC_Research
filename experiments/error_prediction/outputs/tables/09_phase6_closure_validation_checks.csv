@@ -1,0 +1,223 @@
+check,status
+phase4/00: validation passed,PASS
+phase4/00: unique manifest,PASS
+phase4/01: validation passed,PASS
+phase4/01: unique manifest,PASS
+phase4/02: validation passed,PASS
+phase4/02: unique manifest,PASS
+phase4/03: validation passed,PASS
+phase4/03: unique manifest,PASS
+phase4/04: validation passed,PASS
+phase4/04: unique manifest,PASS
+phase4/05: validation passed,PASS
+phase4/05: unique manifest,PASS
+phase4/06: validation passed,PASS
+phase4/06: unique manifest,PASS
+phase4/07: validation passed,PASS
+phase4/07: unique manifest,PASS
+phase4/08A: validation passed,PASS
+phase4/08A: unique manifest,PASS
+phase4/08B: validation passed,PASS
+phase4/08B: unique manifest,PASS
+phase4/08C: validation passed,PASS
+phase4/08C: unique manifest,PASS
+phase4/08D: validation passed,PASS
+phase4/08D: unique manifest,PASS
+phase4/08: validation passed,PASS
+phase4/08: unique manifest,PASS
+phase4/09: validation passed,PASS
+phase4/09: unique manifest,PASS
+phase4/10: validation passed,PASS
+phase4/10: unique manifest,PASS
+phase4/11: validation passed,PASS
+phase4/11: unique manifest,PASS
+phase4/12: validation passed,PASS
+phase4/12: unique manifest,PASS
+phase4/13A: validation passed,PASS
+phase4/13A: unique manifest,PASS
+phase4/13: validation passed,PASS
+phase4/13: unique manifest,PASS
+phase5/00: validation passed,PASS
+phase5/00: unique manifest,PASS
+phase5/01: validation passed,PASS
+phase5/01: unique manifest,PASS
+phase5/02: validation passed,PASS
+phase5/02: unique manifest,PASS
+phase5/03: validation passed,PASS
+phase5/03: unique manifest,PASS
+phase5/04: validation passed,PASS
+phase5/04: unique manifest,PASS
+phase5/05: validation passed,PASS
+phase5/05: unique manifest,PASS
+phase5/06: validation passed,PASS
+phase5/06: unique manifest,PASS
+phase5/07: validation passed,PASS
+phase5/07: unique manifest,PASS
+phase5/08: validation passed,PASS
+phase5/08: unique manifest,PASS
+phase5/09: validation passed,PASS
+phase5/09: unique manifest,PASS
+phase6/00: validation passed,PASS
+phase6/00: unique manifest,PASS
+phase6/01: validation passed,PASS
+phase6/01: unique manifest,PASS
+phase6/02: validation passed,PASS
+phase6/02: unique manifest,PASS
+phase6/03: validation passed,PASS
+phase6/03: unique manifest,PASS
+phase6/04: validation passed,PASS
+phase6/04: unique manifest,PASS
+phase6/05: validation passed,PASS
+phase6/05: unique manifest,PASS
+phase6/06: validation passed,PASS
+phase6/06: unique manifest,PASS
+phase6/07: validation passed,PASS
+phase6/07: unique manifest,PASS
+phase6/08: validation passed,PASS
+phase6/08: unique manifest,PASS
+Phase 4 implementation complete,PASS
+Phase 5 implementation complete,PASS
+Phase 6 preceding scripts complete,PASS
+Frozen release manifest preserved,PASS
+Frozen artifact count,PASS
+Previous scientific closures approved,PASS
+Phase 6 development authorized,PASS
+Verified source: experiments/error_prediction/configs/00_phase6_authorization.json,PASS
+Development implementation authorized,PASS
+Reserved access and formal inference prohibited,PASS
+Invalid evaluation practices prohibited,PASS
+No empirical hypotheses tested in Phase 6,PASS
+No frozen artifacts modified,PASS
+Verified source: experiments/error_prediction/outputs/tables/08_integrated_estimator_registry.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/08_model_probability_reproduction.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/07_primary_score_ranking_diagnostics.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/07_coefficient_stability_profiles.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/04_matched_primary_training_diagnostics.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/06_oracle_predicted_defect_coefficients.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/05_secondary_defect_coefficient_profiles.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/08_remaining_methodological_requirements.csv,PASS
+Thirty unique registered models,PASS
+All registered estimator configurations,PASS
+Three models per estimator,PASS
+Operational estimator isolation,PASS
+Oracle estimator isolation,PASS
+All model reproductions passed,PASS
+Model reproduction tolerance satisfied,PASS
+Training diagnostic scores prohibited for policy selection,PASS
+Reserved prediction remains unauthorized,PASS
+No independent evaluation completed,PASS
+Verified source: experiments/baselines/configs/13A_canonical_feature_contract.json,PASS
+Primary matched feature comparison preserved,PASS
+Primary error target preserved,PASS
+Oracle specification preserved,PASS
+Registered dimensions: 1/E00,PASS
+Registry provenance: experiments/error_prediction/models/E00/03_E00_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/01_E00_training_features.csv,PASS
+Registered dimensions: 1/E01,PASS
+Registry provenance: experiments/error_prediction/models/E01/03_E01_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/01_E01_training_features.csv,PASS
+Registered dimensions: 1/E02,PASS
+Registry provenance: experiments/error_prediction/models/E02/03_E02_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/01_E02_training_features.csv,PASS
+Registered dimensions: 1/E03,PASS
+Registry provenance: experiments/error_prediction/models/E03/04_E03_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Registered dimensions: 1/E04,PASS
+Registry provenance: experiments/error_prediction/models/E04/04_E04_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/01_E04_training_features.csv,PASS
+Registered dimensions: 1/E05,PASS
+Registry provenance: experiments/error_prediction/models/E05/05_E05_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/05_E05_training_features.csv,PASS
+Registered dimensions: 1/E06,PASS
+Registry provenance: experiments/error_prediction/models/E06/05_E06_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/05_E06_training_features.csv,PASS
+Registered dimensions: 1/E07,PASS
+Registry provenance: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/oracle_only/fold_1/06_E07_training_features.csv,PASS
+Registered dimensions: 1/E08,PASS
+Registry provenance: experiments/error_prediction/models/E08/06_E08_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/06_E08_training_features.csv,PASS
+Registered dimensions: 1/E09,PASS
+Registry provenance: experiments/error_prediction/models/E09/06_E09_outer_01.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_1/06_E09_training_features.csv,PASS
+Registered dimensions: 2/E00,PASS
+Registry provenance: experiments/error_prediction/models/E00/03_E00_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/01_E00_training_features.csv,PASS
+Registered dimensions: 2/E01,PASS
+Registry provenance: experiments/error_prediction/models/E01/03_E01_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/01_E01_training_features.csv,PASS
+Registered dimensions: 2/E02,PASS
+Registry provenance: experiments/error_prediction/models/E02/03_E02_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/01_E02_training_features.csv,PASS
+Registered dimensions: 2/E03,PASS
+Registry provenance: experiments/error_prediction/models/E03/04_E03_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Registered dimensions: 2/E04,PASS
+Registry provenance: experiments/error_prediction/models/E04/04_E04_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/01_E04_training_features.csv,PASS
+Registered dimensions: 2/E05,PASS
+Registry provenance: experiments/error_prediction/models/E05/05_E05_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/05_E05_training_features.csv,PASS
+Registered dimensions: 2/E06,PASS
+Registry provenance: experiments/error_prediction/models/E06/05_E06_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/05_E06_training_features.csv,PASS
+Registered dimensions: 2/E07,PASS
+Registry provenance: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/oracle_only/fold_2/06_E07_training_features.csv,PASS
+Registered dimensions: 2/E08,PASS
+Registry provenance: experiments/error_prediction/models/E08/06_E08_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/06_E08_training_features.csv,PASS
+Registered dimensions: 2/E09,PASS
+Registry provenance: experiments/error_prediction/models/E09/06_E09_outer_02.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_2/06_E09_training_features.csv,PASS
+Registered dimensions: 3/E00,PASS
+Registry provenance: experiments/error_prediction/models/E00/03_E00_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/01_E00_training_features.csv,PASS
+Registered dimensions: 3/E01,PASS
+Registry provenance: experiments/error_prediction/models/E01/03_E01_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/01_E01_training_features.csv,PASS
+Registered dimensions: 3/E02,PASS
+Registry provenance: experiments/error_prediction/models/E02/03_E02_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/01_E02_training_features.csv,PASS
+Registered dimensions: 3/E03,PASS
+Registry provenance: experiments/error_prediction/models/E03/04_E03_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Registered dimensions: 3/E04,PASS
+Registry provenance: experiments/error_prediction/models/E04/04_E04_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/01_E04_training_features.csv,PASS
+Registered dimensions: 3/E05,PASS
+Registry provenance: experiments/error_prediction/models/E05/05_E05_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/05_E05_training_features.csv,PASS
+Registered dimensions: 3/E06,PASS
+Registry provenance: experiments/error_prediction/models/E06/05_E06_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/05_E06_training_features.csv,PASS
+Registered dimensions: 3/E07,PASS
+Registry provenance: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/oracle_only/fold_3/06_E07_training_features.csv,PASS
+Registered dimensions: 3/E08,PASS
+Registry provenance: experiments/error_prediction/models/E08/06_E08_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/06_E08_training_features.csv,PASS
+Registered dimensions: 3/E09,PASS
+Registry provenance: experiments/error_prediction/models/E09/06_E09_outer_03.joblib,PASS
+Registry provenance: experiments/error_prediction/outputs/validated/fold_3/06_E09_training_features.csv,PASS
+Three primary fold diagnostics available,PASS
+Three primary ranking diagnostics available,PASS
+Oracle and standalone coefficient coverage,PASS
+Secondary coefficient fold coverage,PASS
+Secondary coefficient fold coverage,PASS
+Secondary coefficient fold coverage,PASS
+Secondary coefficient fold coverage,PASS
+Secondary coefficient fold coverage,PASS
+G01: Inherited artifact integrity,PASS
+G02: Frozen release integrity,PASS
+G03: Training dataset validation,PASS
+G04: Synthetic estimator validation,PASS
+G05: Traditional estimator training,PASS
+G06: Primary matched estimator training,PASS
+G07: Secondary estimator training,PASS
+G08: Oracle and standalone estimator training,PASS
+G09: Score diagnostics and reconciliation,PASS
+G10: Estimator integration and reproduction,PASS
+Outstanding methodological requirements preserved,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

@@ -1,0 +1,419 @@
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+00 | WORKSPACE INITIALIZATION
+========================================================================
+
+========================================================================
+00 | FINAL PHASE 6 WORKSPACE SUMMARY
+========================================================================
+Phase 4 scripts verified      : 19
+Phase 5 scripts verified      : 10
+Inherited artifacts verified  : 373
+Frozen artifacts verified     : 422
+Canonical feature matrices    : 15
+Development OOF slots         : 2573
+Classification error slots    : 2191
+Correct classification slots  : 382
+Validation checks             : 151
+Failed validation checks      : 0
+
+RESEARCH STATUS
+Phase 5 scientific closure    : APPROVED
+Phase 6 workspace             : INITIALIZED
+Primary classifier            : B02
+Primary defect predictor      : D02
+Primary comparison            : E03 VS E04
+Error estimator training      : NOT STARTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified     : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+01 | ERROR PREDICTION DATASET VALIDATION
+========================================================================
+
+========================================================================
+01 | FINAL ERROR PREDICTION DATASET SUMMARY
+========================================================================
+Inherited artifacts verified : 377
+Frozen artifacts verified    : 422
+Feature matrices prepared    : 15
+Supervision datasets         : 3
+Development OOF slots        : 2573
+Unique development IDs       : 1587
+Classification error slots   : 2191
+Correct classification slots: 382
+Validation checks            : 134
+Failed validation checks     : 0
+
+PRIMARY FEATURE PROFILES
+ outer_fold estimator  records  features  variable_features  constant_features
+          1       E03      860       155                109                 46
+          1       E04      860       156                110                 46
+          2       E03      934       155                111                 44
+          2       E04      934       156                112                 44
+          3       E03      779       155                103                 52
+          3       E04      779       156                104                 52
+
+RESEARCH STATUS
+Training datasets            : VALIDATED
+E03/E04 shared features       : IDENTICAL
+D02 defect probabilities      : RECONCILED
+Supervision separation       : VALIDATED
+Feature scaling              : NOT STARTED
+Error estimator training     : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+02 | ERROR ESTIMATOR IMPLEMENTATION
+========================================================================
+
+========================================================================
+02 | FINAL ERROR ESTIMATOR IMPLEMENTATION SUMMARY
+========================================================================
+Inherited artifacts verified : 401
+Frozen artifacts verified    : 422
+Synthetic training records   : 300
+Validation checks            : 66
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Error estimator implementation: COMPLETED
+Feature scaling              : VALIDATED
+Constant feature handling    : VALIDATED
+Probability generation       : VALIDATED
+Serialization                : VALIDATED
+Reproducibility              : VALIDATED
+Unauthorized roles           : BLOCKED
+Actual estimator training    : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+03 | TRADITIONAL UNCERTAINTY ERROR ESTIMATORS
+========================================================================
+
+========================================================================
+03 | FINAL TRADITIONAL ERROR ESTIMATOR SUMMARY
+========================================================================
+Inherited artifacts verified : 406
+Frozen artifacts verified    : 422
+Estimators trained           : 9
+Serialized models            : 9
+Development OOF slots        : 2573
+Fitted diagnostic scores     : 7719
+Coefficient profiles         : 729
+Figures generated            : 2
+Total execution seconds      : 1.48
+Validation checks            : 630
+Failed validation checks     : 0
+
+TRAINING PROFILES
+ outer_fold estimator  records  features  constant_features  iterations  fit_seconds
+          1       E00      860         1                  0           6       0.0077
+          1       E01      860       116                 46          53       0.0112
+          1       E02      860       126                 46          52       0.0106
+          2       E00      934         1                  0           7       0.0026
+          2       E01      934       116                 44          52       0.0131
+          2       E02      934       126                 44          52       0.0097
+          3       E00      779         1                  0           7       0.0023
+          3       E01      779       116                 52          45       0.0073
+          3       E02      779       126                 52          51       0.0116
+
+RESEARCH STATUS
+E00-E02 estimator training   : COMPLETED
+Feature scaling              : VALIDATED
+Model serialization          : VALIDATED
+Training score diagnostics   : GENERATED
+Independent evaluation       : NOT PERFORMED
+Primary E03/E04 training     : PENDING
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+04 | PRIMARY ERROR ESTIMATORS
+========================================================================
+/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/error_prediction/scripts/04_primary_error_estimators.py:354: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  .reset_index()
+/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/error_prediction/scripts/04_primary_error_estimators.py:354: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  .reset_index()
+/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/error_prediction/scripts/04_primary_error_estimators.py:354: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  .reset_index()
+
+========================================================================
+04 | FINAL PRIMARY ERROR ESTIMATOR SUMMARY
+========================================================================
+Inherited artifacts verified : 425
+Frozen artifacts verified    : 422
+Primary estimators trained   : 6
+Serialized models            : 6
+Development OOF slots        : 2573
+Fitted diagnostic scores     : 5146
+Coefficient profiles         : 933
+Figures generated            : 3
+Execution seconds            : 1.99
+Validation checks            : 619
+Failed validation checks     : 0
+
+MATCHED TRAINING DIAGNOSTICS
+ outer_fold  defect_standardized_coefficient  mean_absolute_score_difference  score_correlation
+          1                         -0.12683                         0.00226            0.99985
+          2                          0.73543                         0.00598            0.99814
+          3                         -0.03349                         0.00032            0.99999
+
+RESEARCH STATUS
+E03/E04 training             : COMPLETED
+Shared feature scaling       : IDENTICAL
+D02 defect probabilities     : VALIDATED
+Model serialization          : VALIDATED
+Independent evaluation       : NOT PERFORMED
+Primary hypothesis H2        : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+05 | SECONDARY ERROR ESTIMATORS
+========================================================================
+
+========================================================================
+05 | FINAL SECONDARY ERROR ESTIMATOR SUMMARY
+========================================================================
+Inherited artifacts verified : 442
+Frozen artifacts verified    : 422
+Secondary estimators trained : 6
+Serialized models            : 6
+New feature matrices         : 6
+Fitted diagnostic scores     : 5146
+Coefficient profiles         : 945
+Figures generated            : 2
+Execution seconds            : 2.16
+Validation checks            : 185
+Failed validation checks     : 0
+
+FROZEN FEATURE CONFIGURATIONS
+estimator  features                                                                                      additional_defect_features
+      E05       157                                     predicted_non_conformance_probability;predicted_non_singularity_probability
+      E06       158 predicted_non_conformance_probability;predicted_non_singularity_probability;predicted_ambiguity_cue_probability
+
+DEFECT COEFFICIENT DIAGNOSTICS
+ outer_fold estimator  defect_feature  standardized_coefficient
+          1       E05 non_conformance                  -0.12806
+          1       E05 non_singularity                   0.02244
+          1       E06 non_conformance                  -0.27611
+          1       E06 non_singularity                  -0.00582
+          1       E06   ambiguity_cue                  -0.66675
+          2       E05 non_conformance                   0.81340
+          2       E05 non_singularity                  -0.39754
+          2       E06 non_conformance                   0.80762
+          2       E06 non_singularity                  -0.36759
+          2       E06   ambiguity_cue                   0.18774
+          3       E05 non_conformance                  -0.14904
+          3       E05 non_singularity                   0.59873
+          3       E06 non_conformance                  -0.16083
+          3       E06 non_singularity                   0.60857
+          3       E06   ambiguity_cue                  -0.08885
+
+RESEARCH STATUS
+E05/E06 training             : COMPLETED
+Frozen feature schemas       : PRESERVED
+D02 defect probabilities     : RECONCILED
+Total trained estimators     : 21
+Independent evaluation       : NOT PERFORMED
+Primary E03/E04 comparison   : PRESERVED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+06 | ORACLE AND STANDALONE ESTIMATORS
+========================================================================
+
+========================================================================
+06 | FINAL ORACLE AND STANDALONE SUMMARY
+========================================================================
+Inherited artifacts verified : 465
+Frozen artifacts verified    : 422
+New estimators trained       : 9
+Oracle estimators            : 3
+Standalone estimators        : 6
+Total Phase 6 estimators     : 30
+Operational estimators       : 27
+New feature matrices         : 9
+Operational diagnostic scores: 5146
+Oracle diagnostic scores     : 2573
+Coefficient profiles         : 558
+Figures generated            : 2
+Execution seconds            : 1.70
+Validation checks            : 238
+Failed validation checks     : 0
+
+DEFECT COEFFICIENT DIAGNOSTICS
+ outer_fold estimator  standardized_coefficient
+          1       E07                  -0.21162
+          1       E09                   0.26983
+          2       E07                  -0.01841
+          2       E09                   0.00557
+          3       E07                  -0.91717
+          3       E09                   0.14145
+
+RESEARCH STATUS
+E00-E09 estimator training   : COMPLETED
+Oracle feature isolation     : VALIDATED
+Oracle model isolation       : VALIDATED
+Oracle score isolation       : VALIDATED
+Primary E03/E04 comparison   : PRESERVED
+Independent evaluation       : NOT PERFORMED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+07 | SCORE DISTRIBUTION DIAGNOSTICS
+========================================================================
+
+========================================================================
+07 | FINAL SCORE DIAGNOSTICS SUMMARY
+========================================================================
+Inherited artifacts verified : 494
+Frozen artifacts verified    : 422
+Estimator configurations     : 10
+Score distribution profiles  : 30
+Operational diagnostic scores: 23157
+Oracle diagnostic scores     : 2573
+Total diagnostic scores      : 25730
+Coefficient profiles         : 3165
+Coefficient stability rows   : 1055
+Figures generated            : 3
+Validation checks            : 1229
+Failed validation checks     : 0
+
+PRIMARY RANKING DIAGNOSTICS
+ outer_fold  spearman_correlation  kendall_tau  ranking_overlap_at_80  fraction_change_above_001
+          1               0.99944      0.98256                0.99709                    0.08372
+          2               0.99008      0.92106                0.97326                    0.13062
+          3               0.99991      0.99327                0.99840                    0.00257
+
+RESEARCH STATUS
+Score distribution analysis  : COMPLETED
+Primary score reconciliation : PASS
+Coefficient stability        : DOCUMENTED
+Oracle isolation             : PRESERVED
+Independent calibration      : NOT PERFORMED
+Independent evaluation       : NOT PERFORMED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+08 | ESTIMATOR INTEGRATION
+========================================================================
+
+========================================================================
+08 | FINAL ESTIMATOR INTEGRATION SUMMARY
+========================================================================
+Inherited artifacts verified : 504
+Frozen artifacts verified    : 422
+Registered models            : 30
+Operational models           : 27
+Oracle models                : 3
+Reproduced models            : 30
+Reproduced diagnostic scores : 25730
+Maximum probability difference: 0.000e+00
+Methodological requirements  : 8
+Validation checks            : 1303
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Estimator integration        : COMPLETED
+Model reproduction           : VALIDATED
+Oracle isolation             : VALIDATED
+Reserved prediction guards   : VALIDATED
+Primary E03/E04 comparison   : PRESERVED
+Additional model training    : NONE
+Independent evaluation       : NOT PERFORMED
+Primary hypothesis H2        : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 6 | DEFECT-INFORMED ERROR PREDICTION
+09 | FINAL READINESS AND SCIENTIFIC CLOSURE
+========================================================================
+
+========================================================================
+09 | FINAL PHASE 6 SCIENTIFIC CLOSURE SUMMARY
+========================================================================
+Inherited artifacts verified : 512
+Frozen artifacts verified    : 422
+Phase 6 planned scripts      : 10/10
+Technical readiness gates    : 10/10
+Registered models            : 30
+Operational models           : 27
+Oracle models                : 3
+Reproduced diagnostic scores : 25730
+Validation checks            : 222
+Failed validation checks     : 0
+
+SCIENTIFIC FINDINGS
+Primary positive coefficients: 1/3
+Primary negative coefficients: 2/3
+Secondary sign reversals     : 5
+80% ranking overlap          : 97.33% - 99.84%
+Independent improvement      : NOT ESTABLISHED
+
+RESEARCH STATUS
+Phase 6 implementation       : COMPLETED
+Primary comparison            : E03 VS E04 PRESERVED
+Primary hypothesis H2         : UNTESTED
+Negative findings             : PRESERVED
+Oracle isolation              : PRESERVED
+Phase 6 scientific closure    : PENDING
+Phase 7 implementation        : BLOCKED
+Final inference integration   : PENDING
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified     : NO

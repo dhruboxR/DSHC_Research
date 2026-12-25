@@ -1,0 +1,11 @@
+id,limitation,implication
+L01,Meta-estimator training scores are in-sample,Cannot establish independent predictive performance
+L02,Repeated outer development requirement slots,Cannot pool slots as independent observations
+L03,Potential dependence in naive meta cross-validation,Independent development evaluation requires nested cross-fitting of the entire pipeline
+L04,Inconsistent defect coefficient directions,No stable causal or inferential interpretation
+L05,High E03/E04 fitted score agreement,Does not establish predictive equivalence
+L06,OOF versus final-refit feature distribution shift,Independent distribution assessment remains pending
+L07,Oracle uses unavailable deployment information,Cannot participate in operational model selection
+L08,Independent probability calibration not evaluated,Fitted scores cannot establish reliable calibration
+L09,Application-level access guards,Do not constitute filesystem-level isolation
+L10,Final frozen numerical and inference reconciliation pending,Required before confirmatory evaluation

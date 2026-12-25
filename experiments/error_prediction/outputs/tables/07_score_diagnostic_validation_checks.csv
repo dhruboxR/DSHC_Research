@@ -1,0 +1,1230 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+08_development_diagnostics_manifest.json,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+00_phase6_workspace_manifest.json,PASS
+01_error_prediction_dataset_manifest.json,PASS
+02_error_estimator_implementation_manifest.json,PASS
+03_traditional_error_estimators_manifest.json,PASS
+04_primary_error_estimators_manifest.json,PASS
+05_secondary_error_estimators_manifest.json,PASS
+06_oracle_standalone_estimators_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development diagnostics authorized,PASS
+Reserved evaluation remains blocked,PASS
+In-sample evaluation prohibited,PASS
+Oracle and standalone training completed,PASS
+Verified source: experiments/error_prediction/outputs/predictions/03_in_sample_fit_diagnostic_scores.csv,PASS
+Script 03: operational scores only,PASS
+Verified source: experiments/error_prediction/outputs/predictions/04_in_sample_fit_diagnostic_scores.csv,PASS
+Script 04: operational scores only,PASS
+Verified source: experiments/error_prediction/outputs/predictions/05_in_sample_fit_diagnostic_scores.csv,PASS
+Script 05: operational scores only,PASS
+Verified source: experiments/error_prediction/outputs/predictions/06_in_sample_fit_diagnostic_scores.csv,PASS
+Script 06: operational scores only,PASS
+Verified source: experiments/error_prediction/outputs/predictions/oracle_only/06_E07_diagnostic_scores.csv,PASS
+Oracle score isolation,PASS
+Operational diagnostic score count,PASS
+Oracle diagnostic score count,PASS
+All diagnostic scores available,PASS
+All estimator configurations available,PASS
+Unique score identifiers,PASS
+All scores finite and bounded,PASS
+All scores marked as training diagnostics,PASS
+Gold outcomes excluded from score exports,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_error_supervision.csv,PASS
+Fold 1: supervision integrity,PASS
+Fold 1/E00: population alignment,PASS
+Fold 1/E00: metadata alignment,PASS
+Fold 1/E01: population alignment,PASS
+Fold 1/E01: metadata alignment,PASS
+Fold 1/E02: population alignment,PASS
+Fold 1/E02: metadata alignment,PASS
+Fold 1/E03: population alignment,PASS
+Fold 1/E03: metadata alignment,PASS
+Fold 1/E04: population alignment,PASS
+Fold 1/E04: metadata alignment,PASS
+Fold 1/E05: population alignment,PASS
+Fold 1/E05: metadata alignment,PASS
+Fold 1/E06: population alignment,PASS
+Fold 1/E06: metadata alignment,PASS
+Fold 1/E07: population alignment,PASS
+Fold 1/E07: metadata alignment,PASS
+Fold 1/E08: population alignment,PASS
+Fold 1/E08: metadata alignment,PASS
+Fold 1/E09: population alignment,PASS
+Fold 1/E09: metadata alignment,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_error_supervision.csv,PASS
+Fold 2: supervision integrity,PASS
+Fold 2/E00: population alignment,PASS
+Fold 2/E00: metadata alignment,PASS
+Fold 2/E01: population alignment,PASS
+Fold 2/E01: metadata alignment,PASS
+Fold 2/E02: population alignment,PASS
+Fold 2/E02: metadata alignment,PASS
+Fold 2/E03: population alignment,PASS
+Fold 2/E03: metadata alignment,PASS
+Fold 2/E04: population alignment,PASS
+Fold 2/E04: metadata alignment,PASS
+Fold 2/E05: population alignment,PASS
+Fold 2/E05: metadata alignment,PASS
+Fold 2/E06: population alignment,PASS
+Fold 2/E06: metadata alignment,PASS
+Fold 2/E07: population alignment,PASS
+Fold 2/E07: metadata alignment,PASS
+Fold 2/E08: population alignment,PASS
+Fold 2/E08: metadata alignment,PASS
+Fold 2/E09: population alignment,PASS
+Fold 2/E09: metadata alignment,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_error_supervision.csv,PASS
+Fold 3: supervision integrity,PASS
+Fold 3/E00: population alignment,PASS
+Fold 3/E00: metadata alignment,PASS
+Fold 3/E01: population alignment,PASS
+Fold 3/E01: metadata alignment,PASS
+Fold 3/E02: population alignment,PASS
+Fold 3/E02: metadata alignment,PASS
+Fold 3/E03: population alignment,PASS
+Fold 3/E03: metadata alignment,PASS
+Fold 3/E04: population alignment,PASS
+Fold 3/E04: metadata alignment,PASS
+Fold 3/E05: population alignment,PASS
+Fold 3/E05: metadata alignment,PASS
+Fold 3/E06: population alignment,PASS
+Fold 3/E06: metadata alignment,PASS
+Fold 3/E07: population alignment,PASS
+Fold 3/E07: metadata alignment,PASS
+Fold 3/E08: population alignment,PASS
+Fold 3/E08: metadata alignment,PASS
+Fold 3/E09: population alignment,PASS
+Fold 3/E09: metadata alignment,PASS
+Thirty score profiles,PASS
+Three primary ranking comparisons,PASS
+Score profile population reconciled,PASS
+Nine operational configurations,PASS
+Verified source: experiments/error_prediction/outputs/tables/03_traditional_estimator_coefficients.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/04_primary_estimator_coefficients.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/05_secondary_estimator_coefficients.csv,PASS
+Verified source: experiments/error_prediction/outputs/tables/06_oracle_standalone_coefficients.csv,PASS
+Verified source: experiments/baselines/configs/13A_canonical_feature_contract.json,PASS
+Expected total coefficient profiles,PASS
+Unique coefficient identifiers,PASS
+Finite coefficients,PASS
+Fold 1/E00: coefficient schema,PASS
+Fold 1/E01: coefficient schema,PASS
+Fold 1/E02: coefficient schema,PASS
+Fold 1/E03: coefficient schema,PASS
+Fold 1/E04: coefficient schema,PASS
+Fold 1/E05: coefficient schema,PASS
+Fold 1/E06: coefficient schema,PASS
+Fold 1/E07: coefficient schema,PASS
+Fold 1/E08: coefficient schema,PASS
+Fold 1/E09: coefficient schema,PASS
+Fold 2/E00: coefficient schema,PASS
+Fold 2/E01: coefficient schema,PASS
+Fold 2/E02: coefficient schema,PASS
+Fold 2/E03: coefficient schema,PASS
+Fold 2/E04: coefficient schema,PASS
+Fold 2/E05: coefficient schema,PASS
+Fold 2/E06: coefficient schema,PASS
+Fold 2/E07: coefficient schema,PASS
+Fold 2/E08: coefficient schema,PASS
+Fold 2/E09: coefficient schema,PASS
+Fold 3/E00: coefficient schema,PASS
+Fold 3/E01: coefficient schema,PASS
+Fold 3/E02: coefficient schema,PASS
+Fold 3/E03: coefficient schema,PASS
+Fold 3/E04: coefficient schema,PASS
+Fold 3/E05: coefficient schema,PASS
+Fold 3/E06: coefficient schema,PASS
+Fold 3/E07: coefficient schema,PASS
+Fold 3/E08: coefficient schema,PASS
+Fold 3/E09: coefficient schema,PASS
+E00/child_mean_binary_entropy: three coefficients,PASS
+E01/child_maximum_binary_entropy: three coefficients,PASS
+E01/child_maximum_probability: three coefficients,PASS
+E01/child_mean_binary_entropy: three coefficients,PASS
+E01/child_mean_boundary_distance: three coefficients,PASS
+E01/child_mean_confidence: three coefficients,PASS
+E01/child_minimum_boundary_distance: three coefficients,PASS
+E01/child_minimum_confidence: three coefficients,PASS
+E01/child_top_two_margin: three coefficients,PASS
+E01/child_trainable_label_fraction: three coefficients,PASS
+E01/parent_maximum_binary_entropy: three coefficients,PASS
+E01/parent_maximum_probability: three coefficients,PASS
+E01/parent_mean_binary_entropy: three coefficients,PASS
+E01/parent_mean_boundary_distance: three coefficients,PASS
+E01/parent_mean_confidence: three coefficients,PASS
+E01/parent_minimum_boundary_distance: three coefficients,PASS
+E01/parent_minimum_confidence: three coefficients,PASS
+E01/parent_top_two_margin: three coefficients,PASS
+E01/parent_trainable_label_fraction: three coefficients,PASS
+E01/prob__child__C.CEX: three coefficients,PASS
+E01/prob__child__C.IOP: three coefficients,PASS
+E01/prob__child__FL.ADA: three coefficients,PASS
+E01/prob__child__FL.INS: three coefficients,PASS
+E01/prob__child__FL.REP: three coefficients,PASS
+E01/prob__child__FL.SCA: three coefficients,PASS
+E01/prob__child__FS.APP: three coefficients,PASS
+E01/prob__child__FS.COM: three coefficients,PASS
+E01/prob__child__FS.COR: three coefficients,PASS
+E01/prob__child__IC.ARE: three coefficients,PASS
+E01/prob__child__IC.INC: three coefficients,PASS
+E01/prob__child__IC.LEA: three coefficients,PASS
+E01/prob__child__IC.OPE: three coefficients,PASS
+E01/prob__child__IC.SDE: three coefficients,PASS
+E01/prob__child__IC.UAS: three coefficients,PASS
+E01/prob__child__IC.UEN: three coefficients,PASS
+E01/prob__child__IC.UEP: three coefficients,PASS
+E01/prob__child__MN.ANA: three coefficients,PASS
+E01/prob__child__MN.MDF: three coefficients,PASS
+E01/prob__child__MN.MOD: three coefficients,PASS
+E01/prob__child__MN.REU: three coefficients,PASS
+E01/prob__child__MN.TST: three coefficients,PASS
+E01/prob__child__PE.CAP: three coefficients,PASS
+E01/prob__child__PE.RUT: three coefficients,PASS
+E01/prob__child__PE.TBE: three coefficients,PASS
+E01/prob__child__RE.AVA: three coefficients,PASS
+E01/prob__child__RE.FAU: three coefficients,PASS
+E01/prob__child__RE.FTO: three coefficients,PASS
+E01/prob__child__RE.REC: three coefficients,PASS
+E01/prob__child__SE.ACC: three coefficients,PASS
+E01/prob__child__SE.AUT: three coefficients,PASS
+E01/prob__child__SE.CON: three coefficients,PASS
+E01/prob__child__SE.INT: three coefficients,PASS
+E01/prob__child__SE.NRE: three coefficients,PASS
+E01/prob__child__SE.RES: three coefficients,PASS
+E01/prob__child__SF.FSA: three coefficients,PASS
+E01/prob__child__SF.HAW: three coefficients,PASS
+E01/prob__child__SF.OPC: three coefficients,PASS
+E01/prob__child__SF.RID: three coefficients,PASS
+E01/prob__child__SF.SIN: three coefficients,PASS
+E01/prob__parent__C: three coefficients,PASS
+E01/prob__parent__FL: three coefficients,PASS
+E01/prob__parent__FS: three coefficients,PASS
+E01/prob__parent__IC: three coefficients,PASS
+E01/prob__parent__MN: three coefficients,PASS
+E01/prob__parent__PE: three coefficients,PASS
+E01/prob__parent__RE: three coefficients,PASS
+E01/prob__parent__SE: three coefficients,PASS
+E01/prob__parent__SF: three coefficients,PASS
+E01/trainable__child__C.CEX: three coefficients,PASS
+E01/trainable__child__C.IOP: three coefficients,PASS
+E01/trainable__child__FL.ADA: three coefficients,PASS
+E01/trainable__child__FL.INS: three coefficients,PASS
+E01/trainable__child__FL.REP: three coefficients,PASS
+E01/trainable__child__FL.SCA: three coefficients,PASS
+E01/trainable__child__FS.APP: three coefficients,PASS
+E01/trainable__child__FS.COM: three coefficients,PASS
+E01/trainable__child__FS.COR: three coefficients,PASS
+E01/trainable__child__IC.ARE: three coefficients,PASS
+E01/trainable__child__IC.INC: three coefficients,PASS
+E01/trainable__child__IC.LEA: three coefficients,PASS
+E01/trainable__child__IC.OPE: three coefficients,PASS
+E01/trainable__child__IC.SDE: three coefficients,PASS
+E01/trainable__child__IC.UAS: three coefficients,PASS
+E01/trainable__child__IC.UEN: three coefficients,PASS
+E01/trainable__child__IC.UEP: three coefficients,PASS
+E01/trainable__child__MN.ANA: three coefficients,PASS
+E01/trainable__child__MN.MDF: three coefficients,PASS
+E01/trainable__child__MN.MOD: three coefficients,PASS
+E01/trainable__child__MN.REU: three coefficients,PASS
+E01/trainable__child__MN.TST: three coefficients,PASS
+E01/trainable__child__PE.CAP: three coefficients,PASS
+E01/trainable__child__PE.RUT: three coefficients,PASS
+E01/trainable__child__PE.TBE: three coefficients,PASS
+E01/trainable__child__RE.AVA: three coefficients,PASS
+E01/trainable__child__RE.FAU: three coefficients,PASS
+E01/trainable__child__RE.FTO: three coefficients,PASS
+E01/trainable__child__RE.REC: three coefficients,PASS
+E01/trainable__child__SE.ACC: three coefficients,PASS
+E01/trainable__child__SE.AUT: three coefficients,PASS
+E01/trainable__child__SE.CON: three coefficients,PASS
+E01/trainable__child__SE.INT: three coefficients,PASS
+E01/trainable__child__SE.NRE: three coefficients,PASS
+E01/trainable__child__SE.RES: three coefficients,PASS
+E01/trainable__child__SF.FSA: three coefficients,PASS
+E01/trainable__child__SF.HAW: three coefficients,PASS
+E01/trainable__child__SF.OPC: three coefficients,PASS
+E01/trainable__child__SF.RID: three coefficients,PASS
+E01/trainable__child__SF.SIN: three coefficients,PASS
+E01/trainable__parent__C: three coefficients,PASS
+E01/trainable__parent__FL: three coefficients,PASS
+E01/trainable__parent__FS: three coefficients,PASS
+E01/trainable__parent__IC: three coefficients,PASS
+E01/trainable__parent__MN: three coefficients,PASS
+E01/trainable__parent__PE: three coefficients,PASS
+E01/trainable__parent__RE: three coefficients,PASS
+E01/trainable__parent__SE: three coefficients,PASS
+E01/trainable__parent__SF: three coefficients,PASS
+E02/child_empty_prediction: three coefficients,PASS
+E02/child_maximum_binary_entropy: three coefficients,PASS
+E02/child_maximum_predicted_label_frequency: three coefficients,PASS
+E02/child_maximum_probability: three coefficients,PASS
+E02/child_mean_binary_entropy: three coefficients,PASS
+E02/child_mean_boundary_distance: three coefficients,PASS
+E02/child_mean_confidence: three coefficients,PASS
+E02/child_mean_predicted_label_frequency: three coefficients,PASS
+E02/child_minimum_boundary_distance: three coefficients,PASS
+E02/child_minimum_confidence: three coefficients,PASS
+E02/child_minimum_predicted_label_frequency: three coefficients,PASS
+E02/child_predicted_cardinality: three coefficients,PASS
+E02/child_top_two_margin: three coefficients,PASS
+E02/child_trainable_label_fraction: three coefficients,PASS
+E02/parent_empty_prediction: three coefficients,PASS
+E02/parent_maximum_binary_entropy: three coefficients,PASS
+E02/parent_maximum_predicted_label_frequency: three coefficients,PASS
+E02/parent_maximum_probability: three coefficients,PASS
+E02/parent_mean_binary_entropy: three coefficients,PASS
+E02/parent_mean_boundary_distance: three coefficients,PASS
+E02/parent_mean_confidence: three coefficients,PASS
+E02/parent_mean_predicted_label_frequency: three coefficients,PASS
+E02/parent_minimum_boundary_distance: three coefficients,PASS
+E02/parent_minimum_confidence: three coefficients,PASS
+E02/parent_minimum_predicted_label_frequency: three coefficients,PASS
+E02/parent_predicted_cardinality: three coefficients,PASS
+E02/parent_top_two_margin: three coefficients,PASS
+E02/parent_trainable_label_fraction: three coefficients,PASS
+E02/prob__child__C.CEX: three coefficients,PASS
+E02/prob__child__C.IOP: three coefficients,PASS
+E02/prob__child__FL.ADA: three coefficients,PASS
+E02/prob__child__FL.INS: three coefficients,PASS
+E02/prob__child__FL.REP: three coefficients,PASS
+E02/prob__child__FL.SCA: three coefficients,PASS
+E02/prob__child__FS.APP: three coefficients,PASS
+E02/prob__child__FS.COM: three coefficients,PASS
+E02/prob__child__FS.COR: three coefficients,PASS
+E02/prob__child__IC.ARE: three coefficients,PASS
+E02/prob__child__IC.INC: three coefficients,PASS
+E02/prob__child__IC.LEA: three coefficients,PASS
+E02/prob__child__IC.OPE: three coefficients,PASS
+E02/prob__child__IC.SDE: three coefficients,PASS
+E02/prob__child__IC.UAS: three coefficients,PASS
+E02/prob__child__IC.UEN: three coefficients,PASS
+E02/prob__child__IC.UEP: three coefficients,PASS
+E02/prob__child__MN.ANA: three coefficients,PASS
+E02/prob__child__MN.MDF: three coefficients,PASS
+E02/prob__child__MN.MOD: three coefficients,PASS
+E02/prob__child__MN.REU: three coefficients,PASS
+E02/prob__child__MN.TST: three coefficients,PASS
+E02/prob__child__PE.CAP: three coefficients,PASS
+E02/prob__child__PE.RUT: three coefficients,PASS
+E02/prob__child__PE.TBE: three coefficients,PASS
+E02/prob__child__RE.AVA: three coefficients,PASS
+E02/prob__child__RE.FAU: three coefficients,PASS
+E02/prob__child__RE.FTO: three coefficients,PASS
+E02/prob__child__RE.REC: three coefficients,PASS
+E02/prob__child__SE.ACC: three coefficients,PASS
+E02/prob__child__SE.AUT: three coefficients,PASS
+E02/prob__child__SE.CON: three coefficients,PASS
+E02/prob__child__SE.INT: three coefficients,PASS
+E02/prob__child__SE.NRE: three coefficients,PASS
+E02/prob__child__SE.RES: three coefficients,PASS
+E02/prob__child__SF.FSA: three coefficients,PASS
+E02/prob__child__SF.HAW: three coefficients,PASS
+E02/prob__child__SF.OPC: three coefficients,PASS
+E02/prob__child__SF.RID: three coefficients,PASS
+E02/prob__child__SF.SIN: three coefficients,PASS
+E02/prob__parent__C: three coefficients,PASS
+E02/prob__parent__FL: three coefficients,PASS
+E02/prob__parent__FS: three coefficients,PASS
+E02/prob__parent__IC: three coefficients,PASS
+E02/prob__parent__MN: three coefficients,PASS
+E02/prob__parent__PE: three coefficients,PASS
+E02/prob__parent__RE: three coefficients,PASS
+E02/prob__parent__SE: three coefficients,PASS
+E02/prob__parent__SF: three coefficients,PASS
+E02/trainable__child__C.CEX: three coefficients,PASS
+E02/trainable__child__C.IOP: three coefficients,PASS
+E02/trainable__child__FL.ADA: three coefficients,PASS
+E02/trainable__child__FL.INS: three coefficients,PASS
+E02/trainable__child__FL.REP: three coefficients,PASS
+E02/trainable__child__FL.SCA: three coefficients,PASS
+E02/trainable__child__FS.APP: three coefficients,PASS
+E02/trainable__child__FS.COM: three coefficients,PASS
+E02/trainable__child__FS.COR: three coefficients,PASS
+E02/trainable__child__IC.ARE: three coefficients,PASS
+E02/trainable__child__IC.INC: three coefficients,PASS
+E02/trainable__child__IC.LEA: three coefficients,PASS
+E02/trainable__child__IC.OPE: three coefficients,PASS
+E02/trainable__child__IC.SDE: three coefficients,PASS
+E02/trainable__child__IC.UAS: three coefficients,PASS
+E02/trainable__child__IC.UEN: three coefficients,PASS
+E02/trainable__child__IC.UEP: three coefficients,PASS
+E02/trainable__child__MN.ANA: three coefficients,PASS
+E02/trainable__child__MN.MDF: three coefficients,PASS
+E02/trainable__child__MN.MOD: three coefficients,PASS
+E02/trainable__child__MN.REU: three coefficients,PASS
+E02/trainable__child__MN.TST: three coefficients,PASS
+E02/trainable__child__PE.CAP: three coefficients,PASS
+E02/trainable__child__PE.RUT: three coefficients,PASS
+E02/trainable__child__PE.TBE: three coefficients,PASS
+E02/trainable__child__RE.AVA: three coefficients,PASS
+E02/trainable__child__RE.FAU: three coefficients,PASS
+E02/trainable__child__RE.FTO: three coefficients,PASS
+E02/trainable__child__RE.REC: three coefficients,PASS
+E02/trainable__child__SE.ACC: three coefficients,PASS
+E02/trainable__child__SE.AUT: three coefficients,PASS
+E02/trainable__child__SE.CON: three coefficients,PASS
+E02/trainable__child__SE.INT: three coefficients,PASS
+E02/trainable__child__SE.NRE: three coefficients,PASS
+E02/trainable__child__SE.RES: three coefficients,PASS
+E02/trainable__child__SF.FSA: three coefficients,PASS
+E02/trainable__child__SF.HAW: three coefficients,PASS
+E02/trainable__child__SF.OPC: three coefficients,PASS
+E02/trainable__child__SF.RID: three coefficients,PASS
+E02/trainable__child__SF.SIN: three coefficients,PASS
+E02/trainable__parent__C: three coefficients,PASS
+E02/trainable__parent__FL: three coefficients,PASS
+E02/trainable__parent__FS: three coefficients,PASS
+E02/trainable__parent__IC: three coefficients,PASS
+E02/trainable__parent__MN: three coefficients,PASS
+E02/trainable__parent__PE: three coefficients,PASS
+E02/trainable__parent__RE: three coefficients,PASS
+E02/trainable__parent__SE: three coefficients,PASS
+E02/trainable__parent__SF: three coefficients,PASS
+E03/character_count: three coefficients,PASS
+E03/child_empty_prediction: three coefficients,PASS
+E03/child_maximum_binary_entropy: three coefficients,PASS
+E03/child_maximum_predicted_label_frequency: three coefficients,PASS
+E03/child_maximum_probability: three coefficients,PASS
+E03/child_mean_binary_entropy: three coefficients,PASS
+E03/child_mean_boundary_distance: three coefficients,PASS
+E03/child_mean_confidence: three coefficients,PASS
+E03/child_mean_predicted_label_frequency: three coefficients,PASS
+E03/child_minimum_boundary_distance: three coefficients,PASS
+E03/child_minimum_confidence: three coefficients,PASS
+E03/child_minimum_predicted_label_frequency: three coefficients,PASS
+E03/child_predicted_cardinality: three coefficients,PASS
+E03/child_top_two_margin: three coefficients,PASS
+E03/child_trainable_label_fraction: three coefficients,PASS
+E03/contains_ability_phrase: three coefficients,PASS
+E03/contains_and: three coefficients,PASS
+E03/contains_and_or: three coefficients,PASS
+E03/contains_can: three coefficients,PASS
+E03/contains_condition: three coefficients,PASS
+E03/contains_list_marker: three coefficients,PASS
+E03/contains_mandatory_modal: three coefficients,PASS
+E03/contains_measurement_unit: three coefficients,PASS
+E03/contains_multiple_modal_occurrences: three coefficients,PASS
+E03/contains_must: three coefficients,PASS
+E03/contains_negation: three coefficients,PASS
+E03/contains_numeric_value: three coefficients,PASS
+E03/contains_open_ended_phrase: three coefficients,PASS
+E03/contains_or: three coefficients,PASS
+E03/contains_parentheses: three coefficients,PASS
+E03/contains_reference_phrase: three coefficients,PASS
+E03/contains_semicolon: three coefficients,PASS
+E03/contains_shall: three coefficients,PASS
+E03/contains_tbd: three coefficients,PASS
+E03/contains_vague_word: three coefficients,PASS
+E03/contains_weak_modal: three coefficients,PASS
+E03/contains_will: three coefficients,PASS
+E03/missing_mandatory_modal: three coefficients,PASS
+E03/parent_empty_prediction: three coefficients,PASS
+E03/parent_maximum_binary_entropy: three coefficients,PASS
+E03/parent_maximum_predicted_label_frequency: three coefficients,PASS
+E03/parent_maximum_probability: three coefficients,PASS
+E03/parent_mean_binary_entropy: three coefficients,PASS
+E03/parent_mean_boundary_distance: three coefficients,PASS
+E03/parent_mean_confidence: three coefficients,PASS
+E03/parent_mean_predicted_label_frequency: three coefficients,PASS
+E03/parent_minimum_boundary_distance: three coefficients,PASS
+E03/parent_minimum_confidence: three coefficients,PASS
+E03/parent_minimum_predicted_label_frequency: three coefficients,PASS
+E03/parent_predicted_cardinality: three coefficients,PASS
+E03/parent_top_two_margin: three coefficients,PASS
+E03/parent_trainable_label_fraction: three coefficients,PASS
+E03/prob__child__C.CEX: three coefficients,PASS
+E03/prob__child__C.IOP: three coefficients,PASS
+E03/prob__child__FL.ADA: three coefficients,PASS
+E03/prob__child__FL.INS: three coefficients,PASS
+E03/prob__child__FL.REP: three coefficients,PASS
+E03/prob__child__FL.SCA: three coefficients,PASS
+E03/prob__child__FS.APP: three coefficients,PASS
+E03/prob__child__FS.COM: three coefficients,PASS
+E03/prob__child__FS.COR: three coefficients,PASS
+E03/prob__child__IC.ARE: three coefficients,PASS
+E03/prob__child__IC.INC: three coefficients,PASS
+E03/prob__child__IC.LEA: three coefficients,PASS
+E03/prob__child__IC.OPE: three coefficients,PASS
+E03/prob__child__IC.SDE: three coefficients,PASS
+E03/prob__child__IC.UAS: three coefficients,PASS
+E03/prob__child__IC.UEN: three coefficients,PASS
+E03/prob__child__IC.UEP: three coefficients,PASS
+E03/prob__child__MN.ANA: three coefficients,PASS
+E03/prob__child__MN.MDF: three coefficients,PASS
+E03/prob__child__MN.MOD: three coefficients,PASS
+E03/prob__child__MN.REU: three coefficients,PASS
+E03/prob__child__MN.TST: three coefficients,PASS
+E03/prob__child__PE.CAP: three coefficients,PASS
+E03/prob__child__PE.RUT: three coefficients,PASS
+E03/prob__child__PE.TBE: three coefficients,PASS
+E03/prob__child__RE.AVA: three coefficients,PASS
+E03/prob__child__RE.FAU: three coefficients,PASS
+E03/prob__child__RE.FTO: three coefficients,PASS
+E03/prob__child__RE.REC: three coefficients,PASS
+E03/prob__child__SE.ACC: three coefficients,PASS
+E03/prob__child__SE.AUT: three coefficients,PASS
+E03/prob__child__SE.CON: three coefficients,PASS
+E03/prob__child__SE.INT: three coefficients,PASS
+E03/prob__child__SE.NRE: three coefficients,PASS
+E03/prob__child__SE.RES: three coefficients,PASS
+E03/prob__child__SF.FSA: three coefficients,PASS
+E03/prob__child__SF.HAW: three coefficients,PASS
+E03/prob__child__SF.OPC: three coefficients,PASS
+E03/prob__child__SF.RID: three coefficients,PASS
+E03/prob__child__SF.SIN: three coefficients,PASS
+E03/prob__parent__C: three coefficients,PASS
+E03/prob__parent__FL: three coefficients,PASS
+E03/prob__parent__FS: three coefficients,PASS
+E03/prob__parent__IC: three coefficients,PASS
+E03/prob__parent__MN: three coefficients,PASS
+E03/prob__parent__PE: three coefficients,PASS
+E03/prob__parent__RE: three coefficients,PASS
+E03/prob__parent__SE: three coefficients,PASS
+E03/prob__parent__SF: three coefficients,PASS
+E03/trainable__child__C.CEX: three coefficients,PASS
+E03/trainable__child__C.IOP: three coefficients,PASS
+E03/trainable__child__FL.ADA: three coefficients,PASS
+E03/trainable__child__FL.INS: three coefficients,PASS
+E03/trainable__child__FL.REP: three coefficients,PASS
+E03/trainable__child__FL.SCA: three coefficients,PASS
+E03/trainable__child__FS.APP: three coefficients,PASS
+E03/trainable__child__FS.COM: three coefficients,PASS
+E03/trainable__child__FS.COR: three coefficients,PASS
+E03/trainable__child__IC.ARE: three coefficients,PASS
+E03/trainable__child__IC.INC: three coefficients,PASS
+E03/trainable__child__IC.LEA: three coefficients,PASS
+E03/trainable__child__IC.OPE: three coefficients,PASS
+E03/trainable__child__IC.SDE: three coefficients,PASS
+E03/trainable__child__IC.UAS: three coefficients,PASS
+E03/trainable__child__IC.UEN: three coefficients,PASS
+E03/trainable__child__IC.UEP: three coefficients,PASS
+E03/trainable__child__MN.ANA: three coefficients,PASS
+E03/trainable__child__MN.MDF: three coefficients,PASS
+E03/trainable__child__MN.MOD: three coefficients,PASS
+E03/trainable__child__MN.REU: three coefficients,PASS
+E03/trainable__child__MN.TST: three coefficients,PASS
+E03/trainable__child__PE.CAP: three coefficients,PASS
+E03/trainable__child__PE.RUT: three coefficients,PASS
+E03/trainable__child__PE.TBE: three coefficients,PASS
+E03/trainable__child__RE.AVA: three coefficients,PASS
+E03/trainable__child__RE.FAU: three coefficients,PASS
+E03/trainable__child__RE.FTO: three coefficients,PASS
+E03/trainable__child__RE.REC: three coefficients,PASS
+E03/trainable__child__SE.ACC: three coefficients,PASS
+E03/trainable__child__SE.AUT: three coefficients,PASS
+E03/trainable__child__SE.CON: three coefficients,PASS
+E03/trainable__child__SE.INT: three coefficients,PASS
+E03/trainable__child__SE.NRE: three coefficients,PASS
+E03/trainable__child__SE.RES: three coefficients,PASS
+E03/trainable__child__SF.FSA: three coefficients,PASS
+E03/trainable__child__SF.HAW: three coefficients,PASS
+E03/trainable__child__SF.OPC: three coefficients,PASS
+E03/trainable__child__SF.RID: three coefficients,PASS
+E03/trainable__child__SF.SIN: three coefficients,PASS
+E03/trainable__parent__C: three coefficients,PASS
+E03/trainable__parent__FL: three coefficients,PASS
+E03/trainable__parent__FS: three coefficients,PASS
+E03/trainable__parent__IC: three coefficients,PASS
+E03/trainable__parent__MN: three coefficients,PASS
+E03/trainable__parent__PE: three coefficients,PASS
+E03/trainable__parent__RE: three coefficients,PASS
+E03/trainable__parent__SE: three coefficients,PASS
+E03/trainable__parent__SF: three coefficients,PASS
+E03/word_count: three coefficients,PASS
+E03/word_count_above_10: three coefficients,PASS
+E03/word_count_above_20: three coefficients,PASS
+E03/word_count_above_30: three coefficients,PASS
+E03/word_count_above_50: three coefficients,PASS
+E04/character_count: three coefficients,PASS
+E04/child_empty_prediction: three coefficients,PASS
+E04/child_maximum_binary_entropy: three coefficients,PASS
+E04/child_maximum_predicted_label_frequency: three coefficients,PASS
+E04/child_maximum_probability: three coefficients,PASS
+E04/child_mean_binary_entropy: three coefficients,PASS
+E04/child_mean_boundary_distance: three coefficients,PASS
+E04/child_mean_confidence: three coefficients,PASS
+E04/child_mean_predicted_label_frequency: three coefficients,PASS
+E04/child_minimum_boundary_distance: three coefficients,PASS
+E04/child_minimum_confidence: three coefficients,PASS
+E04/child_minimum_predicted_label_frequency: three coefficients,PASS
+E04/child_predicted_cardinality: three coefficients,PASS
+E04/child_top_two_margin: three coefficients,PASS
+E04/child_trainable_label_fraction: three coefficients,PASS
+E04/contains_ability_phrase: three coefficients,PASS
+E04/contains_and: three coefficients,PASS
+E04/contains_and_or: three coefficients,PASS
+E04/contains_can: three coefficients,PASS
+E04/contains_condition: three coefficients,PASS
+E04/contains_list_marker: three coefficients,PASS
+E04/contains_mandatory_modal: three coefficients,PASS
+E04/contains_measurement_unit: three coefficients,PASS
+E04/contains_multiple_modal_occurrences: three coefficients,PASS
+E04/contains_must: three coefficients,PASS
+E04/contains_negation: three coefficients,PASS
+E04/contains_numeric_value: three coefficients,PASS
+E04/contains_open_ended_phrase: three coefficients,PASS
+E04/contains_or: three coefficients,PASS
+E04/contains_parentheses: three coefficients,PASS
+E04/contains_reference_phrase: three coefficients,PASS
+E04/contains_semicolon: three coefficients,PASS
+E04/contains_shall: three coefficients,PASS
+E04/contains_tbd: three coefficients,PASS
+E04/contains_vague_word: three coefficients,PASS
+E04/contains_weak_modal: three coefficients,PASS
+E04/contains_will: three coefficients,PASS
+E04/missing_mandatory_modal: three coefficients,PASS
+E04/parent_empty_prediction: three coefficients,PASS
+E04/parent_maximum_binary_entropy: three coefficients,PASS
+E04/parent_maximum_predicted_label_frequency: three coefficients,PASS
+E04/parent_maximum_probability: three coefficients,PASS
+E04/parent_mean_binary_entropy: three coefficients,PASS
+E04/parent_mean_boundary_distance: three coefficients,PASS
+E04/parent_mean_confidence: three coefficients,PASS
+E04/parent_mean_predicted_label_frequency: three coefficients,PASS
+E04/parent_minimum_boundary_distance: three coefficients,PASS
+E04/parent_minimum_confidence: three coefficients,PASS
+E04/parent_minimum_predicted_label_frequency: three coefficients,PASS
+E04/parent_predicted_cardinality: three coefficients,PASS
+E04/parent_top_two_margin: three coefficients,PASS
+E04/parent_trainable_label_fraction: three coefficients,PASS
+E04/predicted_non_conformance_probability: three coefficients,PASS
+E04/prob__child__C.CEX: three coefficients,PASS
+E04/prob__child__C.IOP: three coefficients,PASS
+E04/prob__child__FL.ADA: three coefficients,PASS
+E04/prob__child__FL.INS: three coefficients,PASS
+E04/prob__child__FL.REP: three coefficients,PASS
+E04/prob__child__FL.SCA: three coefficients,PASS
+E04/prob__child__FS.APP: three coefficients,PASS
+E04/prob__child__FS.COM: three coefficients,PASS
+E04/prob__child__FS.COR: three coefficients,PASS
+E04/prob__child__IC.ARE: three coefficients,PASS
+E04/prob__child__IC.INC: three coefficients,PASS
+E04/prob__child__IC.LEA: three coefficients,PASS
+E04/prob__child__IC.OPE: three coefficients,PASS
+E04/prob__child__IC.SDE: three coefficients,PASS
+E04/prob__child__IC.UAS: three coefficients,PASS
+E04/prob__child__IC.UEN: three coefficients,PASS
+E04/prob__child__IC.UEP: three coefficients,PASS
+E04/prob__child__MN.ANA: three coefficients,PASS
+E04/prob__child__MN.MDF: three coefficients,PASS
+E04/prob__child__MN.MOD: three coefficients,PASS
+E04/prob__child__MN.REU: three coefficients,PASS
+E04/prob__child__MN.TST: three coefficients,PASS
+E04/prob__child__PE.CAP: three coefficients,PASS
+E04/prob__child__PE.RUT: three coefficients,PASS
+E04/prob__child__PE.TBE: three coefficients,PASS
+E04/prob__child__RE.AVA: three coefficients,PASS
+E04/prob__child__RE.FAU: three coefficients,PASS
+E04/prob__child__RE.FTO: three coefficients,PASS
+E04/prob__child__RE.REC: three coefficients,PASS
+E04/prob__child__SE.ACC: three coefficients,PASS
+E04/prob__child__SE.AUT: three coefficients,PASS
+E04/prob__child__SE.CON: three coefficients,PASS
+E04/prob__child__SE.INT: three coefficients,PASS
+E04/prob__child__SE.NRE: three coefficients,PASS
+E04/prob__child__SE.RES: three coefficients,PASS
+E04/prob__child__SF.FSA: three coefficients,PASS
+E04/prob__child__SF.HAW: three coefficients,PASS
+E04/prob__child__SF.OPC: three coefficients,PASS
+E04/prob__child__SF.RID: three coefficients,PASS
+E04/prob__child__SF.SIN: three coefficients,PASS
+E04/prob__parent__C: three coefficients,PASS
+E04/prob__parent__FL: three coefficients,PASS
+E04/prob__parent__FS: three coefficients,PASS
+E04/prob__parent__IC: three coefficients,PASS
+E04/prob__parent__MN: three coefficients,PASS
+E04/prob__parent__PE: three coefficients,PASS
+E04/prob__parent__RE: three coefficients,PASS
+E04/prob__parent__SE: three coefficients,PASS
+E04/prob__parent__SF: three coefficients,PASS
+E04/trainable__child__C.CEX: three coefficients,PASS
+E04/trainable__child__C.IOP: three coefficients,PASS
+E04/trainable__child__FL.ADA: three coefficients,PASS
+E04/trainable__child__FL.INS: three coefficients,PASS
+E04/trainable__child__FL.REP: three coefficients,PASS
+E04/trainable__child__FL.SCA: three coefficients,PASS
+E04/trainable__child__FS.APP: three coefficients,PASS
+E04/trainable__child__FS.COM: three coefficients,PASS
+E04/trainable__child__FS.COR: three coefficients,PASS
+E04/trainable__child__IC.ARE: three coefficients,PASS
+E04/trainable__child__IC.INC: three coefficients,PASS
+E04/trainable__child__IC.LEA: three coefficients,PASS
+E04/trainable__child__IC.OPE: three coefficients,PASS
+E04/trainable__child__IC.SDE: three coefficients,PASS
+E04/trainable__child__IC.UAS: three coefficients,PASS
+E04/trainable__child__IC.UEN: three coefficients,PASS
+E04/trainable__child__IC.UEP: three coefficients,PASS
+E04/trainable__child__MN.ANA: three coefficients,PASS
+E04/trainable__child__MN.MDF: three coefficients,PASS
+E04/trainable__child__MN.MOD: three coefficients,PASS
+E04/trainable__child__MN.REU: three coefficients,PASS
+E04/trainable__child__MN.TST: three coefficients,PASS
+E04/trainable__child__PE.CAP: three coefficients,PASS
+E04/trainable__child__PE.RUT: three coefficients,PASS
+E04/trainable__child__PE.TBE: three coefficients,PASS
+E04/trainable__child__RE.AVA: three coefficients,PASS
+E04/trainable__child__RE.FAU: three coefficients,PASS
+E04/trainable__child__RE.FTO: three coefficients,PASS
+E04/trainable__child__RE.REC: three coefficients,PASS
+E04/trainable__child__SE.ACC: three coefficients,PASS
+E04/trainable__child__SE.AUT: three coefficients,PASS
+E04/trainable__child__SE.CON: three coefficients,PASS
+E04/trainable__child__SE.INT: three coefficients,PASS
+E04/trainable__child__SE.NRE: three coefficients,PASS
+E04/trainable__child__SE.RES: three coefficients,PASS
+E04/trainable__child__SF.FSA: three coefficients,PASS
+E04/trainable__child__SF.HAW: three coefficients,PASS
+E04/trainable__child__SF.OPC: three coefficients,PASS
+E04/trainable__child__SF.RID: three coefficients,PASS
+E04/trainable__child__SF.SIN: three coefficients,PASS
+E04/trainable__parent__C: three coefficients,PASS
+E04/trainable__parent__FL: three coefficients,PASS
+E04/trainable__parent__FS: three coefficients,PASS
+E04/trainable__parent__IC: three coefficients,PASS
+E04/trainable__parent__MN: three coefficients,PASS
+E04/trainable__parent__PE: three coefficients,PASS
+E04/trainable__parent__RE: three coefficients,PASS
+E04/trainable__parent__SE: three coefficients,PASS
+E04/trainable__parent__SF: three coefficients,PASS
+E04/word_count: three coefficients,PASS
+E04/word_count_above_10: three coefficients,PASS
+E04/word_count_above_20: three coefficients,PASS
+E04/word_count_above_30: three coefficients,PASS
+E04/word_count_above_50: three coefficients,PASS
+E05/character_count: three coefficients,PASS
+E05/child_empty_prediction: three coefficients,PASS
+E05/child_maximum_binary_entropy: three coefficients,PASS
+E05/child_maximum_predicted_label_frequency: three coefficients,PASS
+E05/child_maximum_probability: three coefficients,PASS
+E05/child_mean_binary_entropy: three coefficients,PASS
+E05/child_mean_boundary_distance: three coefficients,PASS
+E05/child_mean_confidence: three coefficients,PASS
+E05/child_mean_predicted_label_frequency: three coefficients,PASS
+E05/child_minimum_boundary_distance: three coefficients,PASS
+E05/child_minimum_confidence: three coefficients,PASS
+E05/child_minimum_predicted_label_frequency: three coefficients,PASS
+E05/child_predicted_cardinality: three coefficients,PASS
+E05/child_top_two_margin: three coefficients,PASS
+E05/child_trainable_label_fraction: three coefficients,PASS
+E05/contains_ability_phrase: three coefficients,PASS
+E05/contains_and: three coefficients,PASS
+E05/contains_and_or: three coefficients,PASS
+E05/contains_can: three coefficients,PASS
+E05/contains_condition: three coefficients,PASS
+E05/contains_list_marker: three coefficients,PASS
+E05/contains_mandatory_modal: three coefficients,PASS
+E05/contains_measurement_unit: three coefficients,PASS
+E05/contains_multiple_modal_occurrences: three coefficients,PASS
+E05/contains_must: three coefficients,PASS
+E05/contains_negation: three coefficients,PASS
+E05/contains_numeric_value: three coefficients,PASS
+E05/contains_open_ended_phrase: three coefficients,PASS
+E05/contains_or: three coefficients,PASS
+E05/contains_parentheses: three coefficients,PASS
+E05/contains_reference_phrase: three coefficients,PASS
+E05/contains_semicolon: three coefficients,PASS
+E05/contains_shall: three coefficients,PASS
+E05/contains_tbd: three coefficients,PASS
+E05/contains_vague_word: three coefficients,PASS
+E05/contains_weak_modal: three coefficients,PASS
+E05/contains_will: three coefficients,PASS
+E05/missing_mandatory_modal: three coefficients,PASS
+E05/parent_empty_prediction: three coefficients,PASS
+E05/parent_maximum_binary_entropy: three coefficients,PASS
+E05/parent_maximum_predicted_label_frequency: three coefficients,PASS
+E05/parent_maximum_probability: three coefficients,PASS
+E05/parent_mean_binary_entropy: three coefficients,PASS
+E05/parent_mean_boundary_distance: three coefficients,PASS
+E05/parent_mean_confidence: three coefficients,PASS
+E05/parent_mean_predicted_label_frequency: three coefficients,PASS
+E05/parent_minimum_boundary_distance: three coefficients,PASS
+E05/parent_minimum_confidence: three coefficients,PASS
+E05/parent_minimum_predicted_label_frequency: three coefficients,PASS
+E05/parent_predicted_cardinality: three coefficients,PASS
+E05/parent_top_two_margin: three coefficients,PASS
+E05/parent_trainable_label_fraction: three coefficients,PASS
+E05/predicted_non_conformance_probability: three coefficients,PASS
+E05/predicted_non_singularity_probability: three coefficients,PASS
+E05/prob__child__C.CEX: three coefficients,PASS
+E05/prob__child__C.IOP: three coefficients,PASS
+E05/prob__child__FL.ADA: three coefficients,PASS
+E05/prob__child__FL.INS: three coefficients,PASS
+E05/prob__child__FL.REP: three coefficients,PASS
+E05/prob__child__FL.SCA: three coefficients,PASS
+E05/prob__child__FS.APP: three coefficients,PASS
+E05/prob__child__FS.COM: three coefficients,PASS
+E05/prob__child__FS.COR: three coefficients,PASS
+E05/prob__child__IC.ARE: three coefficients,PASS
+E05/prob__child__IC.INC: three coefficients,PASS
+E05/prob__child__IC.LEA: three coefficients,PASS
+E05/prob__child__IC.OPE: three coefficients,PASS
+E05/prob__child__IC.SDE: three coefficients,PASS
+E05/prob__child__IC.UAS: three coefficients,PASS
+E05/prob__child__IC.UEN: three coefficients,PASS
+E05/prob__child__IC.UEP: three coefficients,PASS
+E05/prob__child__MN.ANA: three coefficients,PASS
+E05/prob__child__MN.MDF: three coefficients,PASS
+E05/prob__child__MN.MOD: three coefficients,PASS
+E05/prob__child__MN.REU: three coefficients,PASS
+E05/prob__child__MN.TST: three coefficients,PASS
+E05/prob__child__PE.CAP: three coefficients,PASS
+E05/prob__child__PE.RUT: three coefficients,PASS
+E05/prob__child__PE.TBE: three coefficients,PASS
+E05/prob__child__RE.AVA: three coefficients,PASS
+E05/prob__child__RE.FAU: three coefficients,PASS
+E05/prob__child__RE.FTO: three coefficients,PASS
+E05/prob__child__RE.REC: three coefficients,PASS
+E05/prob__child__SE.ACC: three coefficients,PASS
+E05/prob__child__SE.AUT: three coefficients,PASS
+E05/prob__child__SE.CON: three coefficients,PASS
+E05/prob__child__SE.INT: three coefficients,PASS
+E05/prob__child__SE.NRE: three coefficients,PASS
+E05/prob__child__SE.RES: three coefficients,PASS
+E05/prob__child__SF.FSA: three coefficients,PASS
+E05/prob__child__SF.HAW: three coefficients,PASS
+E05/prob__child__SF.OPC: three coefficients,PASS
+E05/prob__child__SF.RID: three coefficients,PASS
+E05/prob__child__SF.SIN: three coefficients,PASS
+E05/prob__parent__C: three coefficients,PASS
+E05/prob__parent__FL: three coefficients,PASS
+E05/prob__parent__FS: three coefficients,PASS
+E05/prob__parent__IC: three coefficients,PASS
+E05/prob__parent__MN: three coefficients,PASS
+E05/prob__parent__PE: three coefficients,PASS
+E05/prob__parent__RE: three coefficients,PASS
+E05/prob__parent__SE: three coefficients,PASS
+E05/prob__parent__SF: three coefficients,PASS
+E05/trainable__child__C.CEX: three coefficients,PASS
+E05/trainable__child__C.IOP: three coefficients,PASS
+E05/trainable__child__FL.ADA: three coefficients,PASS
+E05/trainable__child__FL.INS: three coefficients,PASS
+E05/trainable__child__FL.REP: three coefficients,PASS
+E05/trainable__child__FL.SCA: three coefficients,PASS
+E05/trainable__child__FS.APP: three coefficients,PASS
+E05/trainable__child__FS.COM: three coefficients,PASS
+E05/trainable__child__FS.COR: three coefficients,PASS
+E05/trainable__child__IC.ARE: three coefficients,PASS
+E05/trainable__child__IC.INC: three coefficients,PASS
+E05/trainable__child__IC.LEA: three coefficients,PASS
+E05/trainable__child__IC.OPE: three coefficients,PASS
+E05/trainable__child__IC.SDE: three coefficients,PASS
+E05/trainable__child__IC.UAS: three coefficients,PASS
+E05/trainable__child__IC.UEN: three coefficients,PASS
+E05/trainable__child__IC.UEP: three coefficients,PASS
+E05/trainable__child__MN.ANA: three coefficients,PASS
+E05/trainable__child__MN.MDF: three coefficients,PASS
+E05/trainable__child__MN.MOD: three coefficients,PASS
+E05/trainable__child__MN.REU: three coefficients,PASS
+E05/trainable__child__MN.TST: three coefficients,PASS
+E05/trainable__child__PE.CAP: three coefficients,PASS
+E05/trainable__child__PE.RUT: three coefficients,PASS
+E05/trainable__child__PE.TBE: three coefficients,PASS
+E05/trainable__child__RE.AVA: three coefficients,PASS
+E05/trainable__child__RE.FAU: three coefficients,PASS
+E05/trainable__child__RE.FTO: three coefficients,PASS
+E05/trainable__child__RE.REC: three coefficients,PASS
+E05/trainable__child__SE.ACC: three coefficients,PASS
+E05/trainable__child__SE.AUT: three coefficients,PASS
+E05/trainable__child__SE.CON: three coefficients,PASS
+E05/trainable__child__SE.INT: three coefficients,PASS
+E05/trainable__child__SE.NRE: three coefficients,PASS
+E05/trainable__child__SE.RES: three coefficients,PASS
+E05/trainable__child__SF.FSA: three coefficients,PASS
+E05/trainable__child__SF.HAW: three coefficients,PASS
+E05/trainable__child__SF.OPC: three coefficients,PASS
+E05/trainable__child__SF.RID: three coefficients,PASS
+E05/trainable__child__SF.SIN: three coefficients,PASS
+E05/trainable__parent__C: three coefficients,PASS
+E05/trainable__parent__FL: three coefficients,PASS
+E05/trainable__parent__FS: three coefficients,PASS
+E05/trainable__parent__IC: three coefficients,PASS
+E05/trainable__parent__MN: three coefficients,PASS
+E05/trainable__parent__PE: three coefficients,PASS
+E05/trainable__parent__RE: three coefficients,PASS
+E05/trainable__parent__SE: three coefficients,PASS
+E05/trainable__parent__SF: three coefficients,PASS
+E05/word_count: three coefficients,PASS
+E05/word_count_above_10: three coefficients,PASS
+E05/word_count_above_20: three coefficients,PASS
+E05/word_count_above_30: three coefficients,PASS
+E05/word_count_above_50: three coefficients,PASS
+E06/character_count: three coefficients,PASS
+E06/child_empty_prediction: three coefficients,PASS
+E06/child_maximum_binary_entropy: three coefficients,PASS
+E06/child_maximum_predicted_label_frequency: three coefficients,PASS
+E06/child_maximum_probability: three coefficients,PASS
+E06/child_mean_binary_entropy: three coefficients,PASS
+E06/child_mean_boundary_distance: three coefficients,PASS
+E06/child_mean_confidence: three coefficients,PASS
+E06/child_mean_predicted_label_frequency: three coefficients,PASS
+E06/child_minimum_boundary_distance: three coefficients,PASS
+E06/child_minimum_confidence: three coefficients,PASS
+E06/child_minimum_predicted_label_frequency: three coefficients,PASS
+E06/child_predicted_cardinality: three coefficients,PASS
+E06/child_top_two_margin: three coefficients,PASS
+E06/child_trainable_label_fraction: three coefficients,PASS
+E06/contains_ability_phrase: three coefficients,PASS
+E06/contains_and: three coefficients,PASS
+E06/contains_and_or: three coefficients,PASS
+E06/contains_can: three coefficients,PASS
+E06/contains_condition: three coefficients,PASS
+E06/contains_list_marker: three coefficients,PASS
+E06/contains_mandatory_modal: three coefficients,PASS
+E06/contains_measurement_unit: three coefficients,PASS
+E06/contains_multiple_modal_occurrences: three coefficients,PASS
+E06/contains_must: three coefficients,PASS
+E06/contains_negation: three coefficients,PASS
+E06/contains_numeric_value: three coefficients,PASS
+E06/contains_open_ended_phrase: three coefficients,PASS
+E06/contains_or: three coefficients,PASS
+E06/contains_parentheses: three coefficients,PASS
+E06/contains_reference_phrase: three coefficients,PASS
+E06/contains_semicolon: three coefficients,PASS
+E06/contains_shall: three coefficients,PASS
+E06/contains_tbd: three coefficients,PASS
+E06/contains_vague_word: three coefficients,PASS
+E06/contains_weak_modal: three coefficients,PASS
+E06/contains_will: three coefficients,PASS
+E06/missing_mandatory_modal: three coefficients,PASS
+E06/parent_empty_prediction: three coefficients,PASS
+E06/parent_maximum_binary_entropy: three coefficients,PASS
+E06/parent_maximum_predicted_label_frequency: three coefficients,PASS
+E06/parent_maximum_probability: three coefficients,PASS
+E06/parent_mean_binary_entropy: three coefficients,PASS
+E06/parent_mean_boundary_distance: three coefficients,PASS
+E06/parent_mean_confidence: three coefficients,PASS
+E06/parent_mean_predicted_label_frequency: three coefficients,PASS
+E06/parent_minimum_boundary_distance: three coefficients,PASS
+E06/parent_minimum_confidence: three coefficients,PASS
+E06/parent_minimum_predicted_label_frequency: three coefficients,PASS
+E06/parent_predicted_cardinality: three coefficients,PASS
+E06/parent_top_two_margin: three coefficients,PASS
+E06/parent_trainable_label_fraction: three coefficients,PASS
+E06/predicted_ambiguity_cue_probability: three coefficients,PASS
+E06/predicted_non_conformance_probability: three coefficients,PASS
+E06/predicted_non_singularity_probability: three coefficients,PASS
+E06/prob__child__C.CEX: three coefficients,PASS
+E06/prob__child__C.IOP: three coefficients,PASS
+E06/prob__child__FL.ADA: three coefficients,PASS
+E06/prob__child__FL.INS: three coefficients,PASS
+E06/prob__child__FL.REP: three coefficients,PASS
+E06/prob__child__FL.SCA: three coefficients,PASS
+E06/prob__child__FS.APP: three coefficients,PASS
+E06/prob__child__FS.COM: three coefficients,PASS
+E06/prob__child__FS.COR: three coefficients,PASS
+E06/prob__child__IC.ARE: three coefficients,PASS
+E06/prob__child__IC.INC: three coefficients,PASS
+E06/prob__child__IC.LEA: three coefficients,PASS
+E06/prob__child__IC.OPE: three coefficients,PASS
+E06/prob__child__IC.SDE: three coefficients,PASS
+E06/prob__child__IC.UAS: three coefficients,PASS
+E06/prob__child__IC.UEN: three coefficients,PASS
+E06/prob__child__IC.UEP: three coefficients,PASS
+E06/prob__child__MN.ANA: three coefficients,PASS
+E06/prob__child__MN.MDF: three coefficients,PASS
+E06/prob__child__MN.MOD: three coefficients,PASS
+E06/prob__child__MN.REU: three coefficients,PASS
+E06/prob__child__MN.TST: three coefficients,PASS
+E06/prob__child__PE.CAP: three coefficients,PASS
+E06/prob__child__PE.RUT: three coefficients,PASS
+E06/prob__child__PE.TBE: three coefficients,PASS
+E06/prob__child__RE.AVA: three coefficients,PASS
+E06/prob__child__RE.FAU: three coefficients,PASS
+E06/prob__child__RE.FTO: three coefficients,PASS
+E06/prob__child__RE.REC: three coefficients,PASS
+E06/prob__child__SE.ACC: three coefficients,PASS
+E06/prob__child__SE.AUT: three coefficients,PASS
+E06/prob__child__SE.CON: three coefficients,PASS
+E06/prob__child__SE.INT: three coefficients,PASS
+E06/prob__child__SE.NRE: three coefficients,PASS
+E06/prob__child__SE.RES: three coefficients,PASS
+E06/prob__child__SF.FSA: three coefficients,PASS
+E06/prob__child__SF.HAW: three coefficients,PASS
+E06/prob__child__SF.OPC: three coefficients,PASS
+E06/prob__child__SF.RID: three coefficients,PASS
+E06/prob__child__SF.SIN: three coefficients,PASS
+E06/prob__parent__C: three coefficients,PASS
+E06/prob__parent__FL: three coefficients,PASS
+E06/prob__parent__FS: three coefficients,PASS
+E06/prob__parent__IC: three coefficients,PASS
+E06/prob__parent__MN: three coefficients,PASS
+E06/prob__parent__PE: three coefficients,PASS
+E06/prob__parent__RE: three coefficients,PASS
+E06/prob__parent__SE: three coefficients,PASS
+E06/prob__parent__SF: three coefficients,PASS
+E06/trainable__child__C.CEX: three coefficients,PASS
+E06/trainable__child__C.IOP: three coefficients,PASS
+E06/trainable__child__FL.ADA: three coefficients,PASS
+E06/trainable__child__FL.INS: three coefficients,PASS
+E06/trainable__child__FL.REP: three coefficients,PASS
+E06/trainable__child__FL.SCA: three coefficients,PASS
+E06/trainable__child__FS.APP: three coefficients,PASS
+E06/trainable__child__FS.COM: three coefficients,PASS
+E06/trainable__child__FS.COR: three coefficients,PASS
+E06/trainable__child__IC.ARE: three coefficients,PASS
+E06/trainable__child__IC.INC: three coefficients,PASS
+E06/trainable__child__IC.LEA: three coefficients,PASS
+E06/trainable__child__IC.OPE: three coefficients,PASS
+E06/trainable__child__IC.SDE: three coefficients,PASS
+E06/trainable__child__IC.UAS: three coefficients,PASS
+E06/trainable__child__IC.UEN: three coefficients,PASS
+E06/trainable__child__IC.UEP: three coefficients,PASS
+E06/trainable__child__MN.ANA: three coefficients,PASS
+E06/trainable__child__MN.MDF: three coefficients,PASS
+E06/trainable__child__MN.MOD: three coefficients,PASS
+E06/trainable__child__MN.REU: three coefficients,PASS
+E06/trainable__child__MN.TST: three coefficients,PASS
+E06/trainable__child__PE.CAP: three coefficients,PASS
+E06/trainable__child__PE.RUT: three coefficients,PASS
+E06/trainable__child__PE.TBE: three coefficients,PASS
+E06/trainable__child__RE.AVA: three coefficients,PASS
+E06/trainable__child__RE.FAU: three coefficients,PASS
+E06/trainable__child__RE.FTO: three coefficients,PASS
+E06/trainable__child__RE.REC: three coefficients,PASS
+E06/trainable__child__SE.ACC: three coefficients,PASS
+E06/trainable__child__SE.AUT: three coefficients,PASS
+E06/trainable__child__SE.CON: three coefficients,PASS
+E06/trainable__child__SE.INT: three coefficients,PASS
+E06/trainable__child__SE.NRE: three coefficients,PASS
+E06/trainable__child__SE.RES: three coefficients,PASS
+E06/trainable__child__SF.FSA: three coefficients,PASS
+E06/trainable__child__SF.HAW: three coefficients,PASS
+E06/trainable__child__SF.OPC: three coefficients,PASS
+E06/trainable__child__SF.RID: three coefficients,PASS
+E06/trainable__child__SF.SIN: three coefficients,PASS
+E06/trainable__parent__C: three coefficients,PASS
+E06/trainable__parent__FL: three coefficients,PASS
+E06/trainable__parent__FS: three coefficients,PASS
+E06/trainable__parent__IC: three coefficients,PASS
+E06/trainable__parent__MN: three coefficients,PASS
+E06/trainable__parent__PE: three coefficients,PASS
+E06/trainable__parent__RE: three coefficients,PASS
+E06/trainable__parent__SE: three coefficients,PASS
+E06/trainable__parent__SF: three coefficients,PASS
+E06/word_count: three coefficients,PASS
+E06/word_count_above_10: three coefficients,PASS
+E06/word_count_above_20: three coefficients,PASS
+E06/word_count_above_30: three coefficients,PASS
+E06/word_count_above_50: three coefficients,PASS
+E07/character_count: three coefficients,PASS
+E07/child_empty_prediction: three coefficients,PASS
+E07/child_maximum_binary_entropy: three coefficients,PASS
+E07/child_maximum_predicted_label_frequency: three coefficients,PASS
+E07/child_maximum_probability: three coefficients,PASS
+E07/child_mean_binary_entropy: three coefficients,PASS
+E07/child_mean_boundary_distance: three coefficients,PASS
+E07/child_mean_confidence: three coefficients,PASS
+E07/child_mean_predicted_label_frequency: three coefficients,PASS
+E07/child_minimum_boundary_distance: three coefficients,PASS
+E07/child_minimum_confidence: three coefficients,PASS
+E07/child_minimum_predicted_label_frequency: three coefficients,PASS
+E07/child_predicted_cardinality: three coefficients,PASS
+E07/child_top_two_margin: three coefficients,PASS
+E07/child_trainable_label_fraction: three coefficients,PASS
+E07/contains_ability_phrase: three coefficients,PASS
+E07/contains_and: three coefficients,PASS
+E07/contains_and_or: three coefficients,PASS
+E07/contains_can: three coefficients,PASS
+E07/contains_condition: three coefficients,PASS
+E07/contains_list_marker: three coefficients,PASS
+E07/contains_mandatory_modal: three coefficients,PASS
+E07/contains_measurement_unit: three coefficients,PASS
+E07/contains_multiple_modal_occurrences: three coefficients,PASS
+E07/contains_must: three coefficients,PASS
+E07/contains_negation: three coefficients,PASS
+E07/contains_numeric_value: three coefficients,PASS
+E07/contains_open_ended_phrase: three coefficients,PASS
+E07/contains_or: three coefficients,PASS
+E07/contains_parentheses: three coefficients,PASS
+E07/contains_reference_phrase: three coefficients,PASS
+E07/contains_semicolon: three coefficients,PASS
+E07/contains_shall: three coefficients,PASS
+E07/contains_tbd: three coefficients,PASS
+E07/contains_vague_word: three coefficients,PASS
+E07/contains_weak_modal: three coefficients,PASS
+E07/contains_will: three coefficients,PASS
+E07/gold_non_conformance: three coefficients,PASS
+E07/missing_mandatory_modal: three coefficients,PASS
+E07/parent_empty_prediction: three coefficients,PASS
+E07/parent_maximum_binary_entropy: three coefficients,PASS
+E07/parent_maximum_predicted_label_frequency: three coefficients,PASS
+E07/parent_maximum_probability: three coefficients,PASS
+E07/parent_mean_binary_entropy: three coefficients,PASS
+E07/parent_mean_boundary_distance: three coefficients,PASS
+E07/parent_mean_confidence: three coefficients,PASS
+E07/parent_mean_predicted_label_frequency: three coefficients,PASS
+E07/parent_minimum_boundary_distance: three coefficients,PASS
+E07/parent_minimum_confidence: three coefficients,PASS
+E07/parent_minimum_predicted_label_frequency: three coefficients,PASS
+E07/parent_predicted_cardinality: three coefficients,PASS
+E07/parent_top_two_margin: three coefficients,PASS
+E07/parent_trainable_label_fraction: three coefficients,PASS
+E07/prob__child__C.CEX: three coefficients,PASS
+E07/prob__child__C.IOP: three coefficients,PASS
+E07/prob__child__FL.ADA: three coefficients,PASS
+E07/prob__child__FL.INS: three coefficients,PASS
+E07/prob__child__FL.REP: three coefficients,PASS
+E07/prob__child__FL.SCA: three coefficients,PASS
+E07/prob__child__FS.APP: three coefficients,PASS
+E07/prob__child__FS.COM: three coefficients,PASS
+E07/prob__child__FS.COR: three coefficients,PASS
+E07/prob__child__IC.ARE: three coefficients,PASS
+E07/prob__child__IC.INC: three coefficients,PASS
+E07/prob__child__IC.LEA: three coefficients,PASS
+E07/prob__child__IC.OPE: three coefficients,PASS
+E07/prob__child__IC.SDE: three coefficients,PASS
+E07/prob__child__IC.UAS: three coefficients,PASS
+E07/prob__child__IC.UEN: three coefficients,PASS
+E07/prob__child__IC.UEP: three coefficients,PASS
+E07/prob__child__MN.ANA: three coefficients,PASS
+E07/prob__child__MN.MDF: three coefficients,PASS
+E07/prob__child__MN.MOD: three coefficients,PASS
+E07/prob__child__MN.REU: three coefficients,PASS
+E07/prob__child__MN.TST: three coefficients,PASS
+E07/prob__child__PE.CAP: three coefficients,PASS
+E07/prob__child__PE.RUT: three coefficients,PASS
+E07/prob__child__PE.TBE: three coefficients,PASS
+E07/prob__child__RE.AVA: three coefficients,PASS
+E07/prob__child__RE.FAU: three coefficients,PASS
+E07/prob__child__RE.FTO: three coefficients,PASS
+E07/prob__child__RE.REC: three coefficients,PASS
+E07/prob__child__SE.ACC: three coefficients,PASS
+E07/prob__child__SE.AUT: three coefficients,PASS
+E07/prob__child__SE.CON: three coefficients,PASS
+E07/prob__child__SE.INT: three coefficients,PASS
+E07/prob__child__SE.NRE: three coefficients,PASS
+E07/prob__child__SE.RES: three coefficients,PASS
+E07/prob__child__SF.FSA: three coefficients,PASS
+E07/prob__child__SF.HAW: three coefficients,PASS
+E07/prob__child__SF.OPC: three coefficients,PASS
+E07/prob__child__SF.RID: three coefficients,PASS
+E07/prob__child__SF.SIN: three coefficients,PASS
+E07/prob__parent__C: three coefficients,PASS
+E07/prob__parent__FL: three coefficients,PASS
+E07/prob__parent__FS: three coefficients,PASS
+E07/prob__parent__IC: three coefficients,PASS
+E07/prob__parent__MN: three coefficients,PASS
+E07/prob__parent__PE: three coefficients,PASS
+E07/prob__parent__RE: three coefficients,PASS
+E07/prob__parent__SE: three coefficients,PASS
+E07/prob__parent__SF: three coefficients,PASS
+E07/trainable__child__C.CEX: three coefficients,PASS
+E07/trainable__child__C.IOP: three coefficients,PASS
+E07/trainable__child__FL.ADA: three coefficients,PASS
+E07/trainable__child__FL.INS: three coefficients,PASS
+E07/trainable__child__FL.REP: three coefficients,PASS
+E07/trainable__child__FL.SCA: three coefficients,PASS
+E07/trainable__child__FS.APP: three coefficients,PASS
+E07/trainable__child__FS.COM: three coefficients,PASS
+E07/trainable__child__FS.COR: three coefficients,PASS
+E07/trainable__child__IC.ARE: three coefficients,PASS
+E07/trainable__child__IC.INC: three coefficients,PASS
+E07/trainable__child__IC.LEA: three coefficients,PASS
+E07/trainable__child__IC.OPE: three coefficients,PASS
+E07/trainable__child__IC.SDE: three coefficients,PASS
+E07/trainable__child__IC.UAS: three coefficients,PASS
+E07/trainable__child__IC.UEN: three coefficients,PASS
+E07/trainable__child__IC.UEP: three coefficients,PASS
+E07/trainable__child__MN.ANA: three coefficients,PASS
+E07/trainable__child__MN.MDF: three coefficients,PASS
+E07/trainable__child__MN.MOD: three coefficients,PASS
+E07/trainable__child__MN.REU: three coefficients,PASS
+E07/trainable__child__MN.TST: three coefficients,PASS
+E07/trainable__child__PE.CAP: three coefficients,PASS
+E07/trainable__child__PE.RUT: three coefficients,PASS
+E07/trainable__child__PE.TBE: three coefficients,PASS
+E07/trainable__child__RE.AVA: three coefficients,PASS
+E07/trainable__child__RE.FAU: three coefficients,PASS
+E07/trainable__child__RE.FTO: three coefficients,PASS
+E07/trainable__child__RE.REC: three coefficients,PASS
+E07/trainable__child__SE.ACC: three coefficients,PASS
+E07/trainable__child__SE.AUT: three coefficients,PASS
+E07/trainable__child__SE.CON: three coefficients,PASS
+E07/trainable__child__SE.INT: three coefficients,PASS
+E07/trainable__child__SE.NRE: three coefficients,PASS
+E07/trainable__child__SE.RES: three coefficients,PASS
+E07/trainable__child__SF.FSA: three coefficients,PASS
+E07/trainable__child__SF.HAW: three coefficients,PASS
+E07/trainable__child__SF.OPC: three coefficients,PASS
+E07/trainable__child__SF.RID: three coefficients,PASS
+E07/trainable__child__SF.SIN: three coefficients,PASS
+E07/trainable__parent__C: three coefficients,PASS
+E07/trainable__parent__FL: three coefficients,PASS
+E07/trainable__parent__FS: three coefficients,PASS
+E07/trainable__parent__IC: three coefficients,PASS
+E07/trainable__parent__MN: three coefficients,PASS
+E07/trainable__parent__PE: three coefficients,PASS
+E07/trainable__parent__RE: three coefficients,PASS
+E07/trainable__parent__SE: three coefficients,PASS
+E07/trainable__parent__SF: three coefficients,PASS
+E07/word_count: three coefficients,PASS
+E07/word_count_above_10: three coefficients,PASS
+E07/word_count_above_20: three coefficients,PASS
+E07/word_count_above_30: three coefficients,PASS
+E07/word_count_above_50: three coefficients,PASS
+E08/character_count: three coefficients,PASS
+E08/contains_ability_phrase: three coefficients,PASS
+E08/contains_and: three coefficients,PASS
+E08/contains_and_or: three coefficients,PASS
+E08/contains_can: three coefficients,PASS
+E08/contains_condition: three coefficients,PASS
+E08/contains_list_marker: three coefficients,PASS
+E08/contains_mandatory_modal: three coefficients,PASS
+E08/contains_measurement_unit: three coefficients,PASS
+E08/contains_multiple_modal_occurrences: three coefficients,PASS
+E08/contains_must: three coefficients,PASS
+E08/contains_negation: three coefficients,PASS
+E08/contains_numeric_value: three coefficients,PASS
+E08/contains_open_ended_phrase: three coefficients,PASS
+E08/contains_or: three coefficients,PASS
+E08/contains_parentheses: three coefficients,PASS
+E08/contains_reference_phrase: three coefficients,PASS
+E08/contains_semicolon: three coefficients,PASS
+E08/contains_shall: three coefficients,PASS
+E08/contains_tbd: three coefficients,PASS
+E08/contains_vague_word: three coefficients,PASS
+E08/contains_weak_modal: three coefficients,PASS
+E08/contains_will: three coefficients,PASS
+E08/missing_mandatory_modal: three coefficients,PASS
+E08/word_count: three coefficients,PASS
+E08/word_count_above_10: three coefficients,PASS
+E08/word_count_above_20: three coefficients,PASS
+E08/word_count_above_30: three coefficients,PASS
+E08/word_count_above_50: three coefficients,PASS
+E09/predicted_non_conformance_probability: three coefficients,PASS
+Verified source: experiments/error_prediction/outputs/tables/04_matched_primary_training_diagnostics.csv,PASS
+Primary score correlations reproduced,PASS
+Primary absolute score differences reproduced,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS
+Three diagnostic figures generated,PASS

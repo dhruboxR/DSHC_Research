@@ -1,0 +1,26 @@
+
+========================================================================
+00 | FINAL PHASE 6 WORKSPACE SUMMARY
+========================================================================
+Phase 4 scripts verified      : 19
+Phase 5 scripts verified      : 10
+Inherited artifacts verified  : 373
+Frozen artifacts verified     : 422
+Canonical feature matrices    : 15
+Development OOF slots         : 2573
+Classification error slots    : 2191
+Correct classification slots  : 382
+Validation checks             : 151
+Failed validation checks      : 0
+
+RESEARCH STATUS
+Phase 5 scientific closure    : APPROVED
+Phase 6 workspace             : INITIALIZED
+Primary classifier            : B02
+Primary defect predictor      : D02
+Primary comparison            : E03 VS E04
+Error estimator training      : NOT STARTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified     : NO

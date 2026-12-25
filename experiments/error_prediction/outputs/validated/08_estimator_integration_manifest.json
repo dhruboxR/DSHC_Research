@@ -1,0 +1,62 @@
+{
+  "research_name": "DSHC",
+  "phase": 6,
+  "script": "08",
+  "created_at": "2026-12-12T19:26:58.186424+00:00",
+  "verified_inherited_artifacts": 504,
+  "frozen_artifacts_verified": 422,
+  "registered_models": 30,
+  "operational_models": 27,
+  "oracle_models": 3,
+  "reproduced_models": 30,
+  "reproduced_diagnostic_scores": 25730,
+  "maximum_probability_difference": 0.0,
+  "remaining_methodological_requirements": 8,
+  "validation_checks": 1303,
+  "all_validation_checks_passed": true,
+  "estimator_integration_completed": true,
+  "model_reproduction_validated": true,
+  "oracle_isolation_validated": true,
+  "reserved_prediction_guards_validated": true,
+  "primary_comparison_changed": false,
+  "additional_model_training_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/error_prediction/outputs/tables/08_integrated_estimator_registry.csv",
+      "sha256": "9b897badecae812b31703394cfa033cf85a59c7c2440e3ce31d252fed18f8cf9"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/08_operational_estimator_registry.csv",
+      "sha256": "2c61bcc7765a727449b9cef3626c58fac480f05e51f5128468b449d2430ce83b"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/08_oracle_estimator_registry.csv",
+      "sha256": "1b915d8257eb9720d30f56174f0d5667018ea3cc74879b1a18fccbdfd8628433"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/08_model_probability_reproduction.csv",
+      "sha256": "a06d662d5d424fe8e5d47959a20e8f6178c9e5ad670c8676a2748ef5090cce1a"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/08_remaining_methodological_requirements.csv",
+      "sha256": "0f00d3e4c86212d6314677f1664d82638d0704582faa9d9c8ed47d14bafdbc35"
+    },
+    {
+      "path": "experiments/error_prediction/configs/08_estimator_integration_contract.json",
+      "sha256": "4cb11478d8b73fa1353e2aeb1c1357953fd102310e2923f02bc83b533836ac29"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/08_estimator_integration_validation_checks.csv",
+      "sha256": "11ff5a853ef9056b0dd346f33cd8c92d24813c38ed6225c685e806e944bcbeec"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/reports/08_estimator_integration_report.txt",
+      "sha256": "cbe6e7a5943c789fb12e5ec0b2ff0a58ebf6544e91f08d55d6da7809c4208432"
+    }
+  ]
+}

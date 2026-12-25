@@ -1,0 +1,35 @@
+
+========================================================================
+01 | FINAL ERROR PREDICTION DATASET SUMMARY
+========================================================================
+Inherited artifacts verified : 377
+Frozen artifacts verified    : 422
+Feature matrices prepared    : 15
+Supervision datasets         : 3
+Development OOF slots        : 2573
+Unique development IDs       : 1587
+Classification error slots   : 2191
+Correct classification slots: 382
+Validation checks            : 134
+Failed validation checks     : 0
+
+PRIMARY FEATURE PROFILES
+ outer_fold estimator  records  features  variable_features  constant_features
+          1       E03      860       155                109                 46
+          1       E04      860       156                110                 46
+          2       E03      934       155                111                 44
+          2       E04      934       156                112                 44
+          3       E03      779       155                103                 52
+          3       E04      779       156                104                 52
+
+RESEARCH STATUS
+Training datasets            : VALIDATED
+E03/E04 shared features       : IDENTICAL
+D02 defect probabilities      : RECONCILED
+Supervision separation       : VALIDATED
+Feature scaling              : NOT STARTED
+Error estimator training     : NOT STARTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

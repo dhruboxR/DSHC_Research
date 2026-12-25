@@ -1,0 +1,11 @@
+gate,description,status
+G01,Inherited artifact integrity,PASS
+G02,Frozen release integrity,PASS
+G03,Training dataset validation,PASS
+G04,Synthetic estimator validation,PASS
+G05,Traditional estimator training,PASS
+G06,Primary matched estimator training,PASS
+G07,Secondary estimator training,PASS
+G08,Oracle and standalone estimator training,PASS
+G09,Score diagnostics and reconciliation,PASS
+G10,Estimator integration and reproduction,PASS

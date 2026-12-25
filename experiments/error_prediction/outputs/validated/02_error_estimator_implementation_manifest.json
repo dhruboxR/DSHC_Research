@@ -1,0 +1,43 @@
+{
+  "research_name": "DSHC",
+  "phase": 6,
+  "script": "02",
+  "created_at": "2026-12-12T19:16:20.083182+00:00",
+  "verified_inherited_artifacts": 401,
+  "frozen_artifacts_verified": 422,
+  "synthetic_training_records": 300,
+  "validation_checks": 66,
+  "all_validation_checks_passed": true,
+  "error_estimator_implemented": true,
+  "synthetic_validation_completed": true,
+  "scaling_validated": true,
+  "serialization_validated": true,
+  "reproducibility_validated": true,
+  "error_estimator_training_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/error_prediction/scripts/dshc_error_estimator.py",
+      "sha256": "aae193a91d3b2dcaa3be79b2a9865fec758e57af7a288d76139cb9b2dc70fd4d"
+    },
+    {
+      "path": "experiments/error_prediction/configs/02_error_estimator_model_contract.json",
+      "sha256": "af779180df739c5f62bd81af4d7d09f17fa180eff75e9fead4e9e2171180a279"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/validated/02_synthetic_estimator_profile.json",
+      "sha256": "922ea140147ea635c5321f1700e0b22acd743dd287f5bd94e35715e81a9d072c"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/tables/02_error_estimator_validation_checks.csv",
+      "sha256": "2cbe98ef69cec1c24123d0e702fb674caf873ba452fd05054dcbb22dcc519d2c"
+    },
+    {
+      "path": "experiments/error_prediction/outputs/reports/02_error_estimator_implementation_report.txt",
+      "sha256": "9ef1b69259f79a630e52983c814feaa045581e2244ce4a02a0baa6aff99cf835"
+    }
+  ]
+}

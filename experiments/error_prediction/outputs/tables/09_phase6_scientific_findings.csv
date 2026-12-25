@@ -1,0 +1,9 @@
+finding,evidence,interpretation,evidence_scope
+Primary defect coefficient,1 positive; 2 negative folds,Inconsistent conditional training coefficient,DEVELOPMENT_FIT_DIAGNOSTIC
+Primary fitted score change,0.00285129,Mean of fold-specific absolute score changes,DEVELOPMENT_FIT_DIAGNOSTIC
+Primary Spearman correlation,0.990080 to 0.999908,High fitted ranking agreement,DEVELOPMENT_FIT_DIAGNOSTIC
+Ranking overlap at 80 percent,0.973262 to 0.998397,Descriptive subset agreement only,DEVELOPMENT_FIT_DIAGNOSTIC
+Secondary coefficient reversals,5,Fold-dependent learned defect relationships,DEVELOPMENT_FIT_DIAGNOSTIC
+Oracle gold defect coefficient,3/3 negative,Conditional oracle training relationship,ORACLE_DIAGNOSTIC_ONLY
+Standalone predicted defect coefficient,3/3 positive,Unadjusted standalone training relationship,DEVELOPMENT_FIT_DIAGNOSTIC
+Incremental predictive improvement,NOT EVALUATED,H2 remains untested,NO_CONFIRMATORY_EVIDENCE

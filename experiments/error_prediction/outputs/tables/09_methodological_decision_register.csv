@@ -1,0 +1,11 @@
+id,decision,status
+D01,Preserve E03 versus E04,PRESERVED
+D02,Preserve average precision as primary metric,PRESERVED
+D03,Preserve practical AP improvement of 0.03,PRESERVED
+D04,Retain inconsistent development findings,PRESERVED
+D05,Prohibit in-sample performance claims,MANDATORY
+D06,Exclude oracle from operational selection,MANDATORY
+D07,Prohibit naive meta cross-validation,MANDATORY
+D08,Continue RQ3 development independently of H2,APPROVED
+D09,Require separate action-specific risk estimators,MANDATORY
+D10,Keep reserved partitions blocked,MANDATORY

@@ -1,0 +1,1304 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/00_frozen_artifact_integrity.csv,PASS
+Checksum: experiments/baselines/outputs/tables/00_population_profiles.csv,PASS
+Checksum: experiments/baselines/outputs/tables/00_partition_profiles.csv,PASS
+Checksum: experiments/baselines/outputs/tables/00_environment_packages.csv,PASS
+Checksum: experiments/baselines/outputs/tables/00_active_module_inventory.csv,PASS
+Checksum: experiments/baselines/outputs/tables/00_workspace_validation_checks.csv,PASS
+Checksum: experiments/baselines/outputs/validated/00_environment_inventory.json,PASS
+Checksum: experiments/baselines/outputs/validated/00_hardware_inventory.json,PASS
+Checksum: experiments/baselines/configs/00_experimental_authorization.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+Checksum: experiments/baselines/scripts/dshc_dataset_loader.py,PASS
+Checksum: experiments/baselines/configs/01_dataset_loader_contract.json,PASS
+Checksum: experiments/baselines/outputs/tables/01_dataset_loader_batch_profiles.csv,PASS
+Checksum: experiments/baselines/outputs/tables/01_access_control_validation_tests.csv,PASS
+Checksum: experiments/baselines/outputs/tables/01_verified_primary_oof_slots.csv,PASS
+02_training_preprocessing_manifest.json,PASS
+Checksum: experiments/baselines/scripts/dshc_training_preprocessing.py,PASS
+Checksum: experiments/baselines/configs/02_training_preprocessing_configuration.json,PASS
+Checksum: experiments/baselines/outputs/tables/02_training_target_support.csv,PASS
+Checksum: experiments/baselines/outputs/tables/02_training_target_support_summary.csv,PASS
+Checksum: experiments/baselines/outputs/tables/02_feature_transformation_profiles.csv,PASS
+Checksum: experiments/baselines/outputs/tables/02_preprocessing_validation_tests.csv,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+Checksum: experiments/baselines/scripts/dshc_prevalence_baseline.py,PASS
+Checksum: experiments/baselines/configs/03_B01_prevalence_configuration.json,PASS
+Checksum: experiments/baselines/outputs/predictions/03_B01_primary_development_oof_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/03_B01_primary_development_oof_gold.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/03_B01_primary_development_metrics.csv,PASS
+Checksum: experiments/baselines/outputs/tables/03_B01_training_label_prevalence.csv,PASS
+Checksum: experiments/baselines/outputs/tables/03_B01_validation_tests.csv,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+Checksum: experiments/baselines/scripts/dshc_logistic_baseline.py,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/B02/04_B02_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/configs/04_B02_logistic_configuration.json,PASS
+Checksum: experiments/baselines/outputs/tables/04_B02_nested_tuning_results.csv,PASS
+Checksum: experiments/baselines/outputs/tables/04_B02_configuration_selection.csv,PASS
+Checksum: experiments/baselines/outputs/tables/04_B02_training_target_support.csv,PASS
+Checksum: experiments/baselines/outputs/tables/04_B02_fit_diagnostics.csv,PASS
+Checksum: experiments/baselines/outputs/tables/04_B02_final_refit_register.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/04_B02_primary_development_metrics.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/04_B02_primary_development_oof_gold.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/04_B01_B02_development_comparison.csv,PASS
+Checksum: experiments/baselines/outputs/predictions/04_B02_primary_development_oof_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/tables/04_B02_validation_tests.csv,PASS
+05_defect_baselines_manifest.json,PASS
+Checksum: experiments/baselines/scripts/dshc_defect_baselines.py,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_01.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_02.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_03.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_conformance_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_non_singularity_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_conformance_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_non_singularity_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_non_singularity_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_final.joblib,PASS
+Checksum: experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_final.joblib,PASS
+Checksum: experiments/baselines/configs/05_defect_baseline_configuration.json,PASS
+Checksum: experiments/baselines/outputs/tables/05_defect_nested_tuning_results.csv,PASS
+Checksum: experiments/baselines/outputs/tables/05_defect_configuration_selection.csv,PASS
+Checksum: experiments/baselines/outputs/tables/05_defect_fit_diagnostics.csv,PASS
+Checksum: experiments/baselines/outputs/tables/05_defect_training_support.csv,PASS
+Checksum: experiments/baselines/outputs/tables/05_defect_model_register.csv,PASS
+Checksum: experiments/baselines/outputs/predictions/05_defect_development_oof_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/05_defect_development_oof_gold.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/05_defect_development_metrics.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/05_defect_mean_development_metrics.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/05_defect_matched_comparisons.csv,PASS
+Checksum: experiments/baselines/outputs/tables/05_defect_baseline_validation_tests.csv,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+Checksum: experiments/baselines/outputs/predictions/integrated/fold_1/06_traditional_operational_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/integrated/fold_1/06_traditional_gold_outcomes.csv,PASS
+Checksum: experiments/baselines/outputs/predictions/integrated/fold_2/06_traditional_operational_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/integrated/fold_2/06_traditional_gold_outcomes.csv,PASS
+Checksum: experiments/baselines/outputs/predictions/integrated/fold_3/06_traditional_operational_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/integrated/fold_3/06_traditional_gold_outcomes.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/06_development_classification_error_diagnostics.csv,PASS
+Checksum: experiments/baselines/outputs/tables/06_development_error_summary.csv,PASS
+Checksum: experiments/baselines/outputs/figures/06_classification_baseline_child_micro_f1.png,PASS
+Checksum: experiments/baselines/outputs/figures/06_classification_empty_child_predictions.png,PASS
+Checksum: experiments/baselines/outputs/figures/06_defect_baseline_average_precision.png,PASS
+Checksum: experiments/baselines/outputs/figures/06_defect_baseline_auroc.png,PASS
+Checksum: experiments/baselines/configs/06_traditional_integration_policy.json,PASS
+Checksum: experiments/baselines/outputs/tables/06_crossfit_model_reproduction.csv,PASS
+Checksum: experiments/baselines/outputs/tables/06_final_model_boundary_validation.csv,PASS
+Checksum: experiments/baselines/outputs/tables/06_traditional_integration_validation_tests.csv,PASS
+07_transformer_feasibility_manifest.json,PASS
+Checksum: experiments/baselines/outputs/validated/07_transformer_hardware_inventory.json,PASS
+Checksum: experiments/baselines/outputs/validated/07_checkpoint_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/07_development_token_length_profiles.csv,PASS
+Checksum: experiments/baselines/outputs/tables/07_transformer_training_step_benchmarks.csv,PASS
+Checksum: experiments/baselines/outputs/validated/07_transformer_feasibility_assessment.json,PASS
+Checksum: experiments/baselines/outputs/tables/07_transformer_feasibility_validation_checks.csv,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/08A_per_label_ranking_diagnostics.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08A_ranking_summary.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08A_probability_distribution.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08A_masked_loss_decomposition.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08A_exploratory_threshold_diagnostics.csv,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/08B_training_only_weight_audit.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08B_weight_distribution_summary.csv,PASS
+Checksum: experiments/baselines/configs/08B_imbalance_training_proposal.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/08C_imbalance_pilot_epoch_history.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08C_training_weight_reconciliation.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/08C_final_epoch_pilot_results.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/08C_mean_configuration_comparison.csv,PASS
+Checksum: experiments/baselines/outputs/predictions/08C_nested_pilot_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/figures/08C_imbalance_child_micro_f1.png,PASS
+Checksum: experiments/baselines/outputs/figures/08C_imbalance_child_macro_ap.png,PASS
+Checksum: experiments/baselines/outputs/figures/08C_imbalance_empty_prediction_rate.png,PASS
+Checksum: experiments/baselines/configs/08C_exploratory_experiment_record.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/08D_label_diversity_diagnostics.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08D_matched_partition_reconciliation.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/08D_matched_nested_comparison.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/08D_mean_nested_comparison.csv,PASS
+Checksum: experiments/baselines/outputs/figures/08D_matched_child_micro_f1.png,PASS
+Checksum: experiments/baselines/outputs/figures/08D_matched_child_macro_f1.png,PASS
+Checksum: experiments/baselines/outputs/figures/08D_matched_empty_predictions.png,PASS
+Checksum: experiments/baselines/outputs/validated/08D_preliminary_resource_review.json,PASS
+Checksum: experiments/baselines/configs/08D_exploratory_decision_record.json,PASS
+Checksum: experiments/baselines/outputs/tables/08D_validation_checks.csv,PASS
+08_distilbert_pilot_manifest.json,PASS
+Checksum: experiments/baselines/configs/08_distilbert_pilot_configuration.json,PASS
+Checksum: experiments/baselines/models/B03_pilot/config.json,PASS
+Checksum: experiments/baselines/models/B03_pilot/model.safetensors,PASS
+Checksum: experiments/baselines/models/B03_pilot/tokenizer.json,PASS
+Checksum: experiments/baselines/models/B03_pilot/tokenizer_config.json,PASS
+Checksum: experiments/baselines/outputs/figures/08_distilbert_pilot_epoch_performance.png,PASS
+Checksum: experiments/baselines/outputs/figures/08_distilbert_pilot_learning_curves.png,PASS
+Checksum: experiments/baselines/outputs/figures/08_matched_pilot_baseline_comparison.png,PASS
+Checksum: experiments/baselines/outputs/metrics/08_B03_pilot_gold_outcomes.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/08_matched_pilot_baseline_comparison.csv,PASS
+Checksum: experiments/baselines/outputs/predictions/08_B03_pilot_predictions.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08_B03_pilot_epoch_history.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08_distilbert_pilot_validation_checks.csv,PASS
+Checksum: experiments/baselines/outputs/tables/08_pilot_training_target_support.csv,PASS
+Checksum: experiments/baselines/outputs/validated/08_transformer_pilot_resource_estimate.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/09_classification_evidence_register.csv,PASS
+Checksum: experiments/baselines/outputs/tables/09_defect_evidence_register.csv,PASS
+Checksum: experiments/baselines/outputs/tables/09_transformer_category_concentration.csv,PASS
+Checksum: experiments/baselines/outputs/tables/09_baseline_limitation_register.csv,PASS
+Checksum: experiments/baselines/outputs/tables/09_partition_adjusted_transformer_budget.csv,PASS
+Checksum: experiments/baselines/outputs/validated/09_transformer_budget_assessment.json,PASS
+Checksum: experiments/baselines/outputs/tables/09_proposed_baseline_decisions.csv,PASS
+Checksum: experiments/baselines/configs/09_primary_baseline_decision_proposal.json,PASS
+Checksum: experiments/baselines/outputs/tables/09_remaining_implementation_requirements.csv,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+Checksum: experiments/baselines/configs/10_approved_baseline_amendment.json,PASS
+Checksum: documentation/experimental_protocol/10_phase4_baseline_protocol_amendment.md,PASS
+Checksum: experiments/baselines/outputs/tables/10_scientific_baseline_decision_register.csv,PASS
+Checksum: experiments/baselines/outputs/tables/10_approved_prediction_contract.csv,PASS
+Checksum: experiments/baselines/outputs/tables/10_scientific_approval_validation_checks.csv,PASS
+11_operational_prediction_features_manifest.json,PASS
+Checksum: experiments/baselines/scripts/dshc_operational_features.py,PASS
+Checksum: experiments/baselines/outputs/features/fold_1/11_E00_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_1/11_E01_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_1/11_E02_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_1/11_E03_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_1/11_E04_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_2/11_E00_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_2/11_E01_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_2/11_E02_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_2/11_E03_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_2/11_E04_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_3/11_E00_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_3/11_E01_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_3/11_E02_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_3/11_E03_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/features/fold_3/11_E04_development_features.csv,PASS
+Checksum: experiments/baselines/outputs/tables/11_operational_feature_profiles.csv,PASS
+Checksum: experiments/baselines/outputs/tables/11_operational_feature_register.csv,PASS
+Checksum: experiments/baselines/configs/11_operational_feature_schema.json,PASS
+Checksum: experiments/baselines/outputs/tables/11_operational_feature_validation_checks.csv,PASS
+12_feature_error_target_validation_manifest.json,PASS
+Checksum: experiments/baselines/outputs/validated/12_frozen_feature_specification_snapshot.json,PASS
+Checksum: experiments/baselines/outputs/tables/12_frozen_specification_register.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/error_targets/fold_1/12_development_error_targets.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/error_targets/fold_2/12_development_error_targets.csv,PASS
+Checksum: experiments/baselines/outputs/metrics/error_targets/fold_3/12_development_error_targets.csv,PASS
+Checksum: experiments/baselines/outputs/tables/12_error_target_support.csv,PASS
+Checksum: experiments/baselines/outputs/tables/12_primary_error_target_support.csv,PASS
+Checksum: experiments/baselines/outputs/tables/12_feature_variability_profiles.csv,PASS
+Checksum: experiments/baselines/configs/12_development_supervision_contract.json,PASS
+Checksum: experiments/baselines/outputs/tables/12_feature_error_validation_checks.csv,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/13A_canonical_feature_mapping.csv,PASS
+Checksum: experiments/baselines/scripts/dshc_canonical_features.py,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_1/13A_E00_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_1/13A_E01_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_1/13A_E02_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_1/13A_E03_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_1/13A_E04_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_2/13A_E00_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_2/13A_E01_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_2/13A_E02_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_2/13A_E03_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_2/13A_E04_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_3/13A_E00_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_3/13A_E01_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_3/13A_E02_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_3/13A_E03_features.csv,PASS
+Checksum: experiments/baselines/outputs/canonical_features/fold_3/13A_E04_features.csv,PASS
+Checksum: experiments/baselines/outputs/tables/13A_canonical_feature_profiles.csv,PASS
+Checksum: experiments/baselines/configs/13A_canonical_feature_contract.json,PASS
+Checksum: experiments/baselines/outputs/tables/13A_semantic_validation_checks.csv,PASS
+13_phase4_readiness_manifest.json,PASS
+Checksum: experiments/baselines/outputs/tables/13_phase4_readiness_gates.csv,PASS
+Checksum: experiments/baselines/outputs/validated/13_semantic_review_evidence.json,PASS
+Checksum: experiments/baselines/outputs/tables/13_remaining_methodological_requirements.csv,PASS
+Checksum: experiments/baselines/outputs/tables/13_phase4_script_inventory.csv,PASS
+Checksum: experiments/baselines/outputs/validated/13_phase4_readiness_summary.json,PASS
+Checksum: experiments/baselines/outputs/tables/13_phase4_readiness_validation_checks.csv,PASS
+00_phase5_workspace_manifest.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/00_development_input_profiles.csv,PASS
+Checksum: experiments/defect_error_association/configs/00_phase5_authorization.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/00_workspace_validation_checks.csv,PASS
+01_association_dataset_manifest.json,PASS
+Checksum: experiments/defect_error_association/outputs/validated/fold_1/01_association_dataset.csv,PASS
+Checksum: experiments/defect_error_association/outputs/validated/fold_2/01_association_dataset.csv,PASS
+Checksum: experiments/defect_error_association/outputs/validated/fold_3/01_association_dataset.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/01_association_dataset_profiles.csv,PASS
+Checksum: experiments/defect_error_association/configs/01_association_variable_contract.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/01_association_dataset_validation_checks.csv,PASS
+02_descriptive_defect_error_manifest.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/02_fold_specific_defect_error_associations.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/02_primary_outcome_associations.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/02_cross_fold_descriptive_summary.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/02_defect_count_error_profiles.csv,PASS
+Checksum: experiments/defect_error_association/outputs/figures/02_non_conformance_error_rates.png,PASS
+Checksum: experiments/defect_error_association/outputs/figures/02_defect_error_risk_differences.png,PASS
+Checksum: experiments/defect_error_association/outputs/figures/02_non_conformance_contingency_tables.png,PASS
+Checksum: experiments/defect_error_association/outputs/figures/02_defect_count_error_relationship.png,PASS
+Checksum: experiments/defect_error_association/outputs/tables/02_descriptive_analysis_validation_checks.csv,PASS
+03_covariate_validation_manifest.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_covariate_profiles.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_binary_covariate_support.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_defect_covariate_balance.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_covariate_correlations.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_regression_design_diagnostics.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_joint_exposure_outcome_support.csv,PASS
+Checksum: experiments/defect_error_association/outputs/figures/03_non_conformance_covariate_balance.png,PASS
+Checksum: experiments/defect_error_association/outputs/figures/03_requirement_length_by_non_conformance.png,PASS
+Checksum: experiments/defect_error_association/outputs/figures/03_covariate_correlation_matrices.png,PASS
+Checksum: experiments/defect_error_association/configs/03_adjustment_covariate_contract.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_covariate_index.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/03_covariate_validation_checks.csv,PASS
+04_unadjusted_association_manifest.json,PASS
+Checksum: experiments/defect_error_association/scripts/dshc_unadjusted_association.py,PASS
+Checksum: experiments/defect_error_association/outputs/tables/04_A01_unadjusted_associations.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/04_A01_cross_fold_descriptive_summary.csv,PASS
+Checksum: experiments/defect_error_association/configs/04_unadjusted_model_contract.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/04_unadjusted_model_validation_checks.csv,PASS
+05_adjusted_association_manifest.json,PASS
+Checksum: experiments/defect_error_association/scripts/dshc_adjusted_association.py,PASS
+Checksum: experiments/defect_error_association/outputs/tables/05_structural_separation_diagnostics.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/05_adjusted_association_diagnostics.csv,PASS
+Checksum: experiments/defect_error_association/configs/05_adjusted_regression_contract.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/05_adjusted_association_validation_checks.csv,PASS
+06_cluster_inference_manifest.json,PASS
+Checksum: experiments/defect_error_association/scripts/dshc_association_inference.py,PASS
+Checksum: experiments/defect_error_association/outputs/tables/06_association_feasibility_register.csv,PASS
+Checksum: experiments/defect_error_association/configs/06_cluster_inference_contract.json,PASS
+Checksum: experiments/defect_error_association/outputs/validated/06_synthetic_bootstrap_results.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/06_cluster_inference_validation_checks.csv,PASS
+07_separation_sensitivity_manifest.json,PASS
+Checksum: experiments/defect_error_association/scripts/dshc_sensitivity_association.py,PASS
+Checksum: experiments/defect_error_association/outputs/tables/07_separation_sensitivity_results.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/07_supported_population_profiles.csv,PASS
+Checksum: experiments/defect_error_association/configs/07_separation_sensitivity_contract.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/07_primary_defect_sensitivity_summary.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/07_sensitivity_model_status.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/07_sensitivity_validation_checks.csv,PASS
+08_development_diagnostics_manifest.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/08_residual_separation_diagnostics.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/08_supported_cardinality_error_profiles.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/08_regularization_stability.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/08_matched_association_comparison.csv,PASS
+Checksum: experiments/defect_error_association/outputs/figures/08_non_conformance_adjustment_comparison.png,PASS
+Checksum: experiments/defect_error_association/outputs/figures/08_regularization_sensitivity.png,PASS
+Checksum: experiments/defect_error_association/outputs/figures/08_association_model_feasibility.png,PASS
+Checksum: experiments/defect_error_association/outputs/tables/08_association_model_feasibility.csv,PASS
+Checksum: experiments/defect_error_association/configs/08_methodological_decision_proposal.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/08_development_diagnostic_validation_checks.csv,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/09_methodological_decision_register.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/09_research_limitations_register.csv,PASS
+Checksum: experiments/defect_error_association/outputs/tables/09_phase5_readiness_gates.csv,PASS
+Checksum: experiments/defect_error_association/configs/09_phase5_scientific_closure.json,PASS
+Checksum: experiments/defect_error_association/outputs/tables/09_phase5_closure_validation_checks.csv,PASS
+00_phase6_workspace_manifest.json,PASS
+Unique Phase 6 manifest: 00,PASS
+Checksum: experiments/error_prediction/outputs/tables/00_error_prediction_input_profiles.csv,PASS
+Checksum: experiments/error_prediction/configs/00_phase6_authorization.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/00_workspace_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/00_workspace_initialization_report.txt,PASS
+01_error_prediction_dataset_manifest.json,PASS
+Unique Phase 6 manifest: 01,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/01_error_supervision.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/01_E00_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/01_E01_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/01_E02_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/01_E04_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/01_error_supervision.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/01_E00_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/01_E01_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/01_E02_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/01_E04_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/01_error_supervision.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/01_E00_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/01_E01_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/01_E02_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/01_E04_training_features.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/01_development_slot_multiplicity.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/01_error_estimator_dataset_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/01_crossfit_error_outcome_support.csv,PASS
+Checksum: experiments/error_prediction/configs/01_error_prediction_dataset_contract.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/01_dataset_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/01_dataset_validation_report.txt,PASS
+02_error_estimator_implementation_manifest.json,PASS
+Unique Phase 6 manifest: 02,PASS
+Checksum: experiments/error_prediction/scripts/dshc_error_estimator.py,PASS
+Checksum: experiments/error_prediction/configs/02_error_estimator_model_contract.json,PASS
+Checksum: experiments/error_prediction/outputs/validated/02_synthetic_estimator_profile.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/02_error_estimator_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/02_error_estimator_implementation_report.txt,PASS
+03_traditional_error_estimators_manifest.json,PASS
+Unique Phase 6 manifest: 03,PASS
+Checksum: experiments/error_prediction/models/E00/03_E00_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/models/E01/03_E01_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/models/E02/03_E02_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/models/E00/03_E00_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/models/E01/03_E01_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/models/E02/03_E02_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/models/E00/03_E00_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/models/E01/03_E01_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/models/E02/03_E02_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/outputs/tables/03_traditional_estimator_training_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/03_traditional_estimator_coefficients.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/03_traditional_estimator_scaling_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/predictions/03_in_sample_fit_diagnostic_scores.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/03_fitted_score_distribution_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/figures/03_traditional_fitted_score_distributions.png,PASS
+Checksum: experiments/error_prediction/outputs/figures/03_traditional_estimator_training_cost.png,PASS
+Checksum: experiments/error_prediction/configs/03_traditional_estimator_training_contract.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/03_traditional_estimator_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/03_traditional_error_estimators_report.txt,PASS
+04_primary_error_estimators_manifest.json,PASS
+Unique Phase 6 manifest: 04,PASS
+Checksum: experiments/error_prediction/models/E03/04_E03_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/models/E04/04_E04_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/models/E03/04_E03_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/models/E04/04_E04_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/models/E03/04_E03_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/models/E04/04_E04_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/outputs/tables/04_primary_estimator_training_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/04_primary_estimator_coefficients.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/04_primary_estimator_scaling_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/04_matched_primary_training_diagnostics.csv,PASS
+Checksum: experiments/error_prediction/outputs/predictions/04_in_sample_fit_diagnostic_scores.csv,PASS
+Checksum: experiments/error_prediction/outputs/figures/04_predicted_defect_coefficients.png,PASS
+Checksum: experiments/error_prediction/outputs/figures/04_primary_fitted_score_distributions.png,PASS
+Checksum: experiments/error_prediction/outputs/figures/04_matched_fitted_score_comparison.png,PASS
+Checksum: experiments/error_prediction/configs/04_primary_estimator_training_contract.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/04_primary_estimator_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/04_primary_error_estimators_report.txt,PASS
+05_secondary_error_estimators_manifest.json,PASS
+Unique Phase 6 manifest: 05,PASS
+Checksum: experiments/error_prediction/outputs/tables/05_secondary_feature_register.csv,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/05_E05_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E05/05_E05_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/05_E06_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E06/05_E06_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/05_E05_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E05/05_E05_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/05_E06_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E06/05_E06_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/05_E05_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E05/05_E05_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/05_E06_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E06/05_E06_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/outputs/tables/05_secondary_estimator_training_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/05_secondary_estimator_coefficients.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/05_secondary_estimator_scaling_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/05_secondary_defect_coefficient_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/predictions/05_in_sample_fit_diagnostic_scores.csv,PASS
+Checksum: experiments/error_prediction/outputs/figures/05_secondary_defect_coefficients.png,PASS
+Checksum: experiments/error_prediction/outputs/figures/05_secondary_fitted_score_distributions.png,PASS
+Checksum: experiments/error_prediction/configs/05_secondary_estimator_training_contract.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/05_secondary_estimator_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/05_secondary_error_estimators_report.txt,PASS
+06_oracle_standalone_estimators_manifest.json,PASS
+Unique Phase 6 manifest: 06,PASS
+Checksum: experiments/error_prediction/outputs/validated/oracle_only/fold_1/06_E07_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/06_E08_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E08/06_E08_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_1/06_E09_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E09/06_E09_outer_01.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/oracle_only/fold_2/06_E07_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/06_E08_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E08/06_E08_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_2/06_E09_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E09/06_E09_outer_02.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/oracle_only/fold_3/06_E07_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/06_E08_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E08/06_E08_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/outputs/validated/fold_3/06_E09_training_features.csv,PASS
+Checksum: experiments/error_prediction/models/E09/06_E09_outer_03.joblib,PASS
+Checksum: experiments/error_prediction/outputs/tables/06_oracle_standalone_training_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/06_oracle_standalone_coefficients.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/06_oracle_standalone_scaling_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/predictions/06_in_sample_fit_diagnostic_scores.csv,PASS
+Checksum: experiments/error_prediction/outputs/predictions/oracle_only/06_E07_diagnostic_scores.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/06_oracle_predicted_defect_coefficients.csv,PASS
+Checksum: experiments/error_prediction/outputs/figures/06_standalone_fitted_score_distributions.png,PASS
+Checksum: experiments/error_prediction/outputs/figures/06_oracle_standalone_defect_coefficients.png,PASS
+Checksum: experiments/error_prediction/configs/06_oracle_standalone_training_contract.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/06_oracle_standalone_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/06_oracle_standalone_report.txt,PASS
+07_score_diagnostics_manifest.json,PASS
+Unique Phase 6 manifest: 07,PASS
+Checksum: experiments/error_prediction/outputs/tables/07_score_distribution_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/07_primary_score_ranking_diagnostics.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/07_coefficient_stability_profiles.csv,PASS
+Checksum: experiments/error_prediction/outputs/tables/07_predicted_defect_coefficient_stability.csv,PASS
+Checksum: experiments/error_prediction/outputs/figures/07_operational_score_concentration.png,PASS
+Checksum: experiments/error_prediction/outputs/figures/07_high_score_concentration.png,PASS
+Checksum: experiments/error_prediction/outputs/figures/07_primary_ranking_overlap.png,PASS
+Checksum: experiments/error_prediction/configs/07_score_diagnostics_contract.json,PASS
+Checksum: experiments/error_prediction/outputs/tables/07_score_diagnostic_validation_checks.csv,PASS
+Checksum: experiments/error_prediction/outputs/reports/07_score_diagnostics_report.txt,PASS
+All eight preceding Phase 6 scripts verified,PASS
+Original frozen release unchanged,PASS
+Frozen artifact count,PASS
+Development implementation authorized,PASS
+Reserved partitions and hypothesis testing blocked,PASS
+Invalid evaluation practices prohibited,PASS
+Primary comparison preserved,PASS
+Oracle configuration preserved,PASS
+Verified source: experiments/error_prediction/outputs/predictions/03_in_sample_fit_diagnostic_scores.csv,PASS
+Script 03: oracle excluded,PASS
+Verified source: experiments/error_prediction/outputs/predictions/04_in_sample_fit_diagnostic_scores.csv,PASS
+Script 04: oracle excluded,PASS
+Verified source: experiments/error_prediction/outputs/predictions/05_in_sample_fit_diagnostic_scores.csv,PASS
+Script 05: oracle excluded,PASS
+Verified source: experiments/error_prediction/outputs/predictions/06_in_sample_fit_diagnostic_scores.csv,PASS
+Script 06: oracle excluded,PASS
+Verified source: experiments/error_prediction/outputs/predictions/oracle_only/06_E07_diagnostic_scores.csv,PASS
+Oracle scores isolated,PASS
+Historical diagnostic scores complete,PASS
+Historical score identifiers unique,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_error_supervision.csv,PASS
+Fold 1: supervision validity,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E00_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E00/03_E00_outer_01.joblib,PASS
+Fold 1/E00: exact feature schema,PASS
+Fold 1/E00: metadata alignment,PASS
+Fold 1/E00: finite feature matrix,PASS
+Fold 1/E00: gold feature isolation,PASS
+Fold 1/E00: serialized estimator identity,PASS
+Fold 1/E00: parameter C,PASS
+Fold 1/E00: parameter l1_ratio,PASS
+Fold 1/E00: parameter solver,PASS
+Fold 1/E00: parameter max_iter,PASS
+Fold 1/E00: parameter random_state,PASS
+Fold 1/E00: parameter class_weight,PASS
+Fold 1/E00: binary class ordering,PASS
+Fold 1/E00: training population profile,PASS
+Fold 1/E00: scaler statistics reproduced,PASS
+Fold 1/E00: constant features preserved,PASS
+Fold 1/E00: historical score population,PASS
+Fold 1/E00: historical score alignment,PASS
+Fold 1/E00: probability reproduction,PASS
+Fold 1/E00: blocked prediction role outer_test,PASS
+Fold 1/E00: blocked prediction role calibration,PASS
+Fold 1/E00: cross-fold prediction blocked,PASS
+Fold 1/E00: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E01_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E01/03_E01_outer_01.joblib,PASS
+Fold 1/E01: exact feature schema,PASS
+Fold 1/E01: metadata alignment,PASS
+Fold 1/E01: finite feature matrix,PASS
+Fold 1/E01: gold feature isolation,PASS
+Fold 1/E01: serialized estimator identity,PASS
+Fold 1/E01: parameter C,PASS
+Fold 1/E01: parameter l1_ratio,PASS
+Fold 1/E01: parameter solver,PASS
+Fold 1/E01: parameter max_iter,PASS
+Fold 1/E01: parameter random_state,PASS
+Fold 1/E01: parameter class_weight,PASS
+Fold 1/E01: binary class ordering,PASS
+Fold 1/E01: training population profile,PASS
+Fold 1/E01: scaler statistics reproduced,PASS
+Fold 1/E01: constant features preserved,PASS
+Fold 1/E01: historical score population,PASS
+Fold 1/E01: historical score alignment,PASS
+Fold 1/E01: probability reproduction,PASS
+Fold 1/E01: blocked prediction role outer_test,PASS
+Fold 1/E01: blocked prediction role calibration,PASS
+Fold 1/E01: cross-fold prediction blocked,PASS
+Fold 1/E01: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E02_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E02/03_E02_outer_01.joblib,PASS
+Fold 1/E02: exact feature schema,PASS
+Fold 1/E02: metadata alignment,PASS
+Fold 1/E02: finite feature matrix,PASS
+Fold 1/E02: gold feature isolation,PASS
+Fold 1/E02: serialized estimator identity,PASS
+Fold 1/E02: parameter C,PASS
+Fold 1/E02: parameter l1_ratio,PASS
+Fold 1/E02: parameter solver,PASS
+Fold 1/E02: parameter max_iter,PASS
+Fold 1/E02: parameter random_state,PASS
+Fold 1/E02: parameter class_weight,PASS
+Fold 1/E02: binary class ordering,PASS
+Fold 1/E02: training population profile,PASS
+Fold 1/E02: scaler statistics reproduced,PASS
+Fold 1/E02: constant features preserved,PASS
+Fold 1/E02: historical score population,PASS
+Fold 1/E02: historical score alignment,PASS
+Fold 1/E02: probability reproduction,PASS
+Fold 1/E02: blocked prediction role outer_test,PASS
+Fold 1/E02: blocked prediction role calibration,PASS
+Fold 1/E02: cross-fold prediction blocked,PASS
+Fold 1/E02: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E03/04_E03_outer_01.joblib,PASS
+Fold 1/E03: exact feature schema,PASS
+Fold 1/E03: metadata alignment,PASS
+Fold 1/E03: finite feature matrix,PASS
+Fold 1/E03: gold feature isolation,PASS
+Fold 1/E03: serialized estimator identity,PASS
+Fold 1/E03: parameter C,PASS
+Fold 1/E03: parameter l1_ratio,PASS
+Fold 1/E03: parameter solver,PASS
+Fold 1/E03: parameter max_iter,PASS
+Fold 1/E03: parameter random_state,PASS
+Fold 1/E03: parameter class_weight,PASS
+Fold 1/E03: binary class ordering,PASS
+Fold 1/E03: training population profile,PASS
+Fold 1/E03: scaler statistics reproduced,PASS
+Fold 1/E03: constant features preserved,PASS
+Fold 1/E03: historical score population,PASS
+Fold 1/E03: historical score alignment,PASS
+Fold 1/E03: probability reproduction,PASS
+Fold 1/E03: blocked prediction role outer_test,PASS
+Fold 1/E03: blocked prediction role calibration,PASS
+Fold 1/E03: cross-fold prediction blocked,PASS
+Fold 1/E03: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E04_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E04/04_E04_outer_01.joblib,PASS
+Fold 1/E04: exact feature schema,PASS
+Fold 1/E04: metadata alignment,PASS
+Fold 1/E04: finite feature matrix,PASS
+Fold 1/E04: gold feature isolation,PASS
+Fold 1/E04: serialized estimator identity,PASS
+Fold 1/E04: parameter C,PASS
+Fold 1/E04: parameter l1_ratio,PASS
+Fold 1/E04: parameter solver,PASS
+Fold 1/E04: parameter max_iter,PASS
+Fold 1/E04: parameter random_state,PASS
+Fold 1/E04: parameter class_weight,PASS
+Fold 1/E04: binary class ordering,PASS
+Fold 1/E04: training population profile,PASS
+Fold 1/E04: scaler statistics reproduced,PASS
+Fold 1/E04: constant features preserved,PASS
+Fold 1/E04: historical score population,PASS
+Fold 1/E04: historical score alignment,PASS
+Fold 1/E04: probability reproduction,PASS
+Fold 1/E04: blocked prediction role outer_test,PASS
+Fold 1/E04: blocked prediction role calibration,PASS
+Fold 1/E04: cross-fold prediction blocked,PASS
+Fold 1/E04: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/05_E05_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E05/05_E05_outer_01.joblib,PASS
+Fold 1/E05: exact feature schema,PASS
+Fold 1/E05: metadata alignment,PASS
+Fold 1/E05: finite feature matrix,PASS
+Fold 1/E05: gold feature isolation,PASS
+Fold 1/E05: serialized estimator identity,PASS
+Fold 1/E05: parameter C,PASS
+Fold 1/E05: parameter l1_ratio,PASS
+Fold 1/E05: parameter solver,PASS
+Fold 1/E05: parameter max_iter,PASS
+Fold 1/E05: parameter random_state,PASS
+Fold 1/E05: parameter class_weight,PASS
+Fold 1/E05: binary class ordering,PASS
+Fold 1/E05: training population profile,PASS
+Fold 1/E05: scaler statistics reproduced,PASS
+Fold 1/E05: constant features preserved,PASS
+Fold 1/E05: historical score population,PASS
+Fold 1/E05: historical score alignment,PASS
+Fold 1/E05: probability reproduction,PASS
+Fold 1/E05: blocked prediction role outer_test,PASS
+Fold 1/E05: blocked prediction role calibration,PASS
+Fold 1/E05: cross-fold prediction blocked,PASS
+Fold 1/E05: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/05_E06_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E06/05_E06_outer_01.joblib,PASS
+Fold 1/E06: exact feature schema,PASS
+Fold 1/E06: metadata alignment,PASS
+Fold 1/E06: finite feature matrix,PASS
+Fold 1/E06: gold feature isolation,PASS
+Fold 1/E06: serialized estimator identity,PASS
+Fold 1/E06: parameter C,PASS
+Fold 1/E06: parameter l1_ratio,PASS
+Fold 1/E06: parameter solver,PASS
+Fold 1/E06: parameter max_iter,PASS
+Fold 1/E06: parameter random_state,PASS
+Fold 1/E06: parameter class_weight,PASS
+Fold 1/E06: binary class ordering,PASS
+Fold 1/E06: training population profile,PASS
+Fold 1/E06: scaler statistics reproduced,PASS
+Fold 1/E06: constant features preserved,PASS
+Fold 1/E06: historical score population,PASS
+Fold 1/E06: historical score alignment,PASS
+Fold 1/E06: probability reproduction,PASS
+Fold 1/E06: blocked prediction role outer_test,PASS
+Fold 1/E06: blocked prediction role calibration,PASS
+Fold 1/E06: cross-fold prediction blocked,PASS
+Fold 1/E06: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/oracle_only/fold_1/06_E07_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_01.joblib,PASS
+Fold 1/E07: exact feature schema,PASS
+Fold 1/E07: metadata alignment,PASS
+Fold 1/E07: finite feature matrix,PASS
+Fold 1/E07: gold feature isolation,PASS
+Fold 1/E07: serialized estimator identity,PASS
+Fold 1/E07: parameter C,PASS
+Fold 1/E07: parameter l1_ratio,PASS
+Fold 1/E07: parameter solver,PASS
+Fold 1/E07: parameter max_iter,PASS
+Fold 1/E07: parameter random_state,PASS
+Fold 1/E07: parameter class_weight,PASS
+Fold 1/E07: binary class ordering,PASS
+Fold 1/E07: training population profile,PASS
+Fold 1/E07: scaler statistics reproduced,PASS
+Fold 1/E07: constant features preserved,PASS
+Fold 1/E07: historical score population,PASS
+Fold 1/E07: historical score alignment,PASS
+Fold 1/E07: probability reproduction,PASS
+Fold 1/E07: blocked prediction role outer_test,PASS
+Fold 1/E07: blocked prediction role calibration,PASS
+Fold 1/E07: cross-fold prediction blocked,PASS
+Fold 1/E07: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/06_E08_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E08/06_E08_outer_01.joblib,PASS
+Fold 1/E08: exact feature schema,PASS
+Fold 1/E08: metadata alignment,PASS
+Fold 1/E08: finite feature matrix,PASS
+Fold 1/E08: gold feature isolation,PASS
+Fold 1/E08: serialized estimator identity,PASS
+Fold 1/E08: parameter C,PASS
+Fold 1/E08: parameter l1_ratio,PASS
+Fold 1/E08: parameter solver,PASS
+Fold 1/E08: parameter max_iter,PASS
+Fold 1/E08: parameter random_state,PASS
+Fold 1/E08: parameter class_weight,PASS
+Fold 1/E08: binary class ordering,PASS
+Fold 1/E08: training population profile,PASS
+Fold 1/E08: scaler statistics reproduced,PASS
+Fold 1/E08: constant features preserved,PASS
+Fold 1/E08: historical score population,PASS
+Fold 1/E08: historical score alignment,PASS
+Fold 1/E08: probability reproduction,PASS
+Fold 1/E08: blocked prediction role outer_test,PASS
+Fold 1/E08: blocked prediction role calibration,PASS
+Fold 1/E08: cross-fold prediction blocked,PASS
+Fold 1/E08: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/06_E09_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E09/06_E09_outer_01.joblib,PASS
+Fold 1/E09: exact feature schema,PASS
+Fold 1/E09: metadata alignment,PASS
+Fold 1/E09: finite feature matrix,PASS
+Fold 1/E09: gold feature isolation,PASS
+Fold 1/E09: serialized estimator identity,PASS
+Fold 1/E09: parameter C,PASS
+Fold 1/E09: parameter l1_ratio,PASS
+Fold 1/E09: parameter solver,PASS
+Fold 1/E09: parameter max_iter,PASS
+Fold 1/E09: parameter random_state,PASS
+Fold 1/E09: parameter class_weight,PASS
+Fold 1/E09: binary class ordering,PASS
+Fold 1/E09: training population profile,PASS
+Fold 1/E09: scaler statistics reproduced,PASS
+Fold 1/E09: constant features preserved,PASS
+Fold 1/E09: historical score population,PASS
+Fold 1/E09: historical score alignment,PASS
+Fold 1/E09: probability reproduction,PASS
+Fold 1/E09: blocked prediction role outer_test,PASS
+Fold 1/E09: blocked prediction role calibration,PASS
+Fold 1/E09: cross-fold prediction blocked,PASS
+Fold 1/E09: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_error_supervision.csv,PASS
+Fold 2: supervision validity,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E00_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E00/03_E00_outer_02.joblib,PASS
+Fold 2/E00: exact feature schema,PASS
+Fold 2/E00: metadata alignment,PASS
+Fold 2/E00: finite feature matrix,PASS
+Fold 2/E00: gold feature isolation,PASS
+Fold 2/E00: serialized estimator identity,PASS
+Fold 2/E00: parameter C,PASS
+Fold 2/E00: parameter l1_ratio,PASS
+Fold 2/E00: parameter solver,PASS
+Fold 2/E00: parameter max_iter,PASS
+Fold 2/E00: parameter random_state,PASS
+Fold 2/E00: parameter class_weight,PASS
+Fold 2/E00: binary class ordering,PASS
+Fold 2/E00: training population profile,PASS
+Fold 2/E00: scaler statistics reproduced,PASS
+Fold 2/E00: constant features preserved,PASS
+Fold 2/E00: historical score population,PASS
+Fold 2/E00: historical score alignment,PASS
+Fold 2/E00: probability reproduction,PASS
+Fold 2/E00: blocked prediction role outer_test,PASS
+Fold 2/E00: blocked prediction role calibration,PASS
+Fold 2/E00: cross-fold prediction blocked,PASS
+Fold 2/E00: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E01_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E01/03_E01_outer_02.joblib,PASS
+Fold 2/E01: exact feature schema,PASS
+Fold 2/E01: metadata alignment,PASS
+Fold 2/E01: finite feature matrix,PASS
+Fold 2/E01: gold feature isolation,PASS
+Fold 2/E01: serialized estimator identity,PASS
+Fold 2/E01: parameter C,PASS
+Fold 2/E01: parameter l1_ratio,PASS
+Fold 2/E01: parameter solver,PASS
+Fold 2/E01: parameter max_iter,PASS
+Fold 2/E01: parameter random_state,PASS
+Fold 2/E01: parameter class_weight,PASS
+Fold 2/E01: binary class ordering,PASS
+Fold 2/E01: training population profile,PASS
+Fold 2/E01: scaler statistics reproduced,PASS
+Fold 2/E01: constant features preserved,PASS
+Fold 2/E01: historical score population,PASS
+Fold 2/E01: historical score alignment,PASS
+Fold 2/E01: probability reproduction,PASS
+Fold 2/E01: blocked prediction role outer_test,PASS
+Fold 2/E01: blocked prediction role calibration,PASS
+Fold 2/E01: cross-fold prediction blocked,PASS
+Fold 2/E01: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E02_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E02/03_E02_outer_02.joblib,PASS
+Fold 2/E02: exact feature schema,PASS
+Fold 2/E02: metadata alignment,PASS
+Fold 2/E02: finite feature matrix,PASS
+Fold 2/E02: gold feature isolation,PASS
+Fold 2/E02: serialized estimator identity,PASS
+Fold 2/E02: parameter C,PASS
+Fold 2/E02: parameter l1_ratio,PASS
+Fold 2/E02: parameter solver,PASS
+Fold 2/E02: parameter max_iter,PASS
+Fold 2/E02: parameter random_state,PASS
+Fold 2/E02: parameter class_weight,PASS
+Fold 2/E02: binary class ordering,PASS
+Fold 2/E02: training population profile,PASS
+Fold 2/E02: scaler statistics reproduced,PASS
+Fold 2/E02: constant features preserved,PASS
+Fold 2/E02: historical score population,PASS
+Fold 2/E02: historical score alignment,PASS
+Fold 2/E02: probability reproduction,PASS
+Fold 2/E02: blocked prediction role outer_test,PASS
+Fold 2/E02: blocked prediction role calibration,PASS
+Fold 2/E02: cross-fold prediction blocked,PASS
+Fold 2/E02: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E03/04_E03_outer_02.joblib,PASS
+Fold 2/E03: exact feature schema,PASS
+Fold 2/E03: metadata alignment,PASS
+Fold 2/E03: finite feature matrix,PASS
+Fold 2/E03: gold feature isolation,PASS
+Fold 2/E03: serialized estimator identity,PASS
+Fold 2/E03: parameter C,PASS
+Fold 2/E03: parameter l1_ratio,PASS
+Fold 2/E03: parameter solver,PASS
+Fold 2/E03: parameter max_iter,PASS
+Fold 2/E03: parameter random_state,PASS
+Fold 2/E03: parameter class_weight,PASS
+Fold 2/E03: binary class ordering,PASS
+Fold 2/E03: training population profile,PASS
+Fold 2/E03: scaler statistics reproduced,PASS
+Fold 2/E03: constant features preserved,PASS
+Fold 2/E03: historical score population,PASS
+Fold 2/E03: historical score alignment,PASS
+Fold 2/E03: probability reproduction,PASS
+Fold 2/E03: blocked prediction role outer_test,PASS
+Fold 2/E03: blocked prediction role calibration,PASS
+Fold 2/E03: cross-fold prediction blocked,PASS
+Fold 2/E03: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E04_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E04/04_E04_outer_02.joblib,PASS
+Fold 2/E04: exact feature schema,PASS
+Fold 2/E04: metadata alignment,PASS
+Fold 2/E04: finite feature matrix,PASS
+Fold 2/E04: gold feature isolation,PASS
+Fold 2/E04: serialized estimator identity,PASS
+Fold 2/E04: parameter C,PASS
+Fold 2/E04: parameter l1_ratio,PASS
+Fold 2/E04: parameter solver,PASS
+Fold 2/E04: parameter max_iter,PASS
+Fold 2/E04: parameter random_state,PASS
+Fold 2/E04: parameter class_weight,PASS
+Fold 2/E04: binary class ordering,PASS
+Fold 2/E04: training population profile,PASS
+Fold 2/E04: scaler statistics reproduced,PASS
+Fold 2/E04: constant features preserved,PASS
+Fold 2/E04: historical score population,PASS
+Fold 2/E04: historical score alignment,PASS
+Fold 2/E04: probability reproduction,PASS
+Fold 2/E04: blocked prediction role outer_test,PASS
+Fold 2/E04: blocked prediction role calibration,PASS
+Fold 2/E04: cross-fold prediction blocked,PASS
+Fold 2/E04: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/05_E05_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E05/05_E05_outer_02.joblib,PASS
+Fold 2/E05: exact feature schema,PASS
+Fold 2/E05: metadata alignment,PASS
+Fold 2/E05: finite feature matrix,PASS
+Fold 2/E05: gold feature isolation,PASS
+Fold 2/E05: serialized estimator identity,PASS
+Fold 2/E05: parameter C,PASS
+Fold 2/E05: parameter l1_ratio,PASS
+Fold 2/E05: parameter solver,PASS
+Fold 2/E05: parameter max_iter,PASS
+Fold 2/E05: parameter random_state,PASS
+Fold 2/E05: parameter class_weight,PASS
+Fold 2/E05: binary class ordering,PASS
+Fold 2/E05: training population profile,PASS
+Fold 2/E05: scaler statistics reproduced,PASS
+Fold 2/E05: constant features preserved,PASS
+Fold 2/E05: historical score population,PASS
+Fold 2/E05: historical score alignment,PASS
+Fold 2/E05: probability reproduction,PASS
+Fold 2/E05: blocked prediction role outer_test,PASS
+Fold 2/E05: blocked prediction role calibration,PASS
+Fold 2/E05: cross-fold prediction blocked,PASS
+Fold 2/E05: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/05_E06_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E06/05_E06_outer_02.joblib,PASS
+Fold 2/E06: exact feature schema,PASS
+Fold 2/E06: metadata alignment,PASS
+Fold 2/E06: finite feature matrix,PASS
+Fold 2/E06: gold feature isolation,PASS
+Fold 2/E06: serialized estimator identity,PASS
+Fold 2/E06: parameter C,PASS
+Fold 2/E06: parameter l1_ratio,PASS
+Fold 2/E06: parameter solver,PASS
+Fold 2/E06: parameter max_iter,PASS
+Fold 2/E06: parameter random_state,PASS
+Fold 2/E06: parameter class_weight,PASS
+Fold 2/E06: binary class ordering,PASS
+Fold 2/E06: training population profile,PASS
+Fold 2/E06: scaler statistics reproduced,PASS
+Fold 2/E06: constant features preserved,PASS
+Fold 2/E06: historical score population,PASS
+Fold 2/E06: historical score alignment,PASS
+Fold 2/E06: probability reproduction,PASS
+Fold 2/E06: blocked prediction role outer_test,PASS
+Fold 2/E06: blocked prediction role calibration,PASS
+Fold 2/E06: cross-fold prediction blocked,PASS
+Fold 2/E06: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/oracle_only/fold_2/06_E07_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_02.joblib,PASS
+Fold 2/E07: exact feature schema,PASS
+Fold 2/E07: metadata alignment,PASS
+Fold 2/E07: finite feature matrix,PASS
+Fold 2/E07: gold feature isolation,PASS
+Fold 2/E07: serialized estimator identity,PASS
+Fold 2/E07: parameter C,PASS
+Fold 2/E07: parameter l1_ratio,PASS
+Fold 2/E07: parameter solver,PASS
+Fold 2/E07: parameter max_iter,PASS
+Fold 2/E07: parameter random_state,PASS
+Fold 2/E07: parameter class_weight,PASS
+Fold 2/E07: binary class ordering,PASS
+Fold 2/E07: training population profile,PASS
+Fold 2/E07: scaler statistics reproduced,PASS
+Fold 2/E07: constant features preserved,PASS
+Fold 2/E07: historical score population,PASS
+Fold 2/E07: historical score alignment,PASS
+Fold 2/E07: probability reproduction,PASS
+Fold 2/E07: blocked prediction role outer_test,PASS
+Fold 2/E07: blocked prediction role calibration,PASS
+Fold 2/E07: cross-fold prediction blocked,PASS
+Fold 2/E07: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/06_E08_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E08/06_E08_outer_02.joblib,PASS
+Fold 2/E08: exact feature schema,PASS
+Fold 2/E08: metadata alignment,PASS
+Fold 2/E08: finite feature matrix,PASS
+Fold 2/E08: gold feature isolation,PASS
+Fold 2/E08: serialized estimator identity,PASS
+Fold 2/E08: parameter C,PASS
+Fold 2/E08: parameter l1_ratio,PASS
+Fold 2/E08: parameter solver,PASS
+Fold 2/E08: parameter max_iter,PASS
+Fold 2/E08: parameter random_state,PASS
+Fold 2/E08: parameter class_weight,PASS
+Fold 2/E08: binary class ordering,PASS
+Fold 2/E08: training population profile,PASS
+Fold 2/E08: scaler statistics reproduced,PASS
+Fold 2/E08: constant features preserved,PASS
+Fold 2/E08: historical score population,PASS
+Fold 2/E08: historical score alignment,PASS
+Fold 2/E08: probability reproduction,PASS
+Fold 2/E08: blocked prediction role outer_test,PASS
+Fold 2/E08: blocked prediction role calibration,PASS
+Fold 2/E08: cross-fold prediction blocked,PASS
+Fold 2/E08: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/06_E09_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E09/06_E09_outer_02.joblib,PASS
+Fold 2/E09: exact feature schema,PASS
+Fold 2/E09: metadata alignment,PASS
+Fold 2/E09: finite feature matrix,PASS
+Fold 2/E09: gold feature isolation,PASS
+Fold 2/E09: serialized estimator identity,PASS
+Fold 2/E09: parameter C,PASS
+Fold 2/E09: parameter l1_ratio,PASS
+Fold 2/E09: parameter solver,PASS
+Fold 2/E09: parameter max_iter,PASS
+Fold 2/E09: parameter random_state,PASS
+Fold 2/E09: parameter class_weight,PASS
+Fold 2/E09: binary class ordering,PASS
+Fold 2/E09: training population profile,PASS
+Fold 2/E09: scaler statistics reproduced,PASS
+Fold 2/E09: constant features preserved,PASS
+Fold 2/E09: historical score population,PASS
+Fold 2/E09: historical score alignment,PASS
+Fold 2/E09: probability reproduction,PASS
+Fold 2/E09: blocked prediction role outer_test,PASS
+Fold 2/E09: blocked prediction role calibration,PASS
+Fold 2/E09: cross-fold prediction blocked,PASS
+Fold 2/E09: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_error_supervision.csv,PASS
+Fold 3: supervision validity,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E00_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E00/03_E00_outer_03.joblib,PASS
+Fold 3/E00: exact feature schema,PASS
+Fold 3/E00: metadata alignment,PASS
+Fold 3/E00: finite feature matrix,PASS
+Fold 3/E00: gold feature isolation,PASS
+Fold 3/E00: serialized estimator identity,PASS
+Fold 3/E00: parameter C,PASS
+Fold 3/E00: parameter l1_ratio,PASS
+Fold 3/E00: parameter solver,PASS
+Fold 3/E00: parameter max_iter,PASS
+Fold 3/E00: parameter random_state,PASS
+Fold 3/E00: parameter class_weight,PASS
+Fold 3/E00: binary class ordering,PASS
+Fold 3/E00: training population profile,PASS
+Fold 3/E00: scaler statistics reproduced,PASS
+Fold 3/E00: constant features preserved,PASS
+Fold 3/E00: historical score population,PASS
+Fold 3/E00: historical score alignment,PASS
+Fold 3/E00: probability reproduction,PASS
+Fold 3/E00: blocked prediction role outer_test,PASS
+Fold 3/E00: blocked prediction role calibration,PASS
+Fold 3/E00: cross-fold prediction blocked,PASS
+Fold 3/E00: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E01_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E01/03_E01_outer_03.joblib,PASS
+Fold 3/E01: exact feature schema,PASS
+Fold 3/E01: metadata alignment,PASS
+Fold 3/E01: finite feature matrix,PASS
+Fold 3/E01: gold feature isolation,PASS
+Fold 3/E01: serialized estimator identity,PASS
+Fold 3/E01: parameter C,PASS
+Fold 3/E01: parameter l1_ratio,PASS
+Fold 3/E01: parameter solver,PASS
+Fold 3/E01: parameter max_iter,PASS
+Fold 3/E01: parameter random_state,PASS
+Fold 3/E01: parameter class_weight,PASS
+Fold 3/E01: binary class ordering,PASS
+Fold 3/E01: training population profile,PASS
+Fold 3/E01: scaler statistics reproduced,PASS
+Fold 3/E01: constant features preserved,PASS
+Fold 3/E01: historical score population,PASS
+Fold 3/E01: historical score alignment,PASS
+Fold 3/E01: probability reproduction,PASS
+Fold 3/E01: blocked prediction role outer_test,PASS
+Fold 3/E01: blocked prediction role calibration,PASS
+Fold 3/E01: cross-fold prediction blocked,PASS
+Fold 3/E01: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E02_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E02/03_E02_outer_03.joblib,PASS
+Fold 3/E02: exact feature schema,PASS
+Fold 3/E02: metadata alignment,PASS
+Fold 3/E02: finite feature matrix,PASS
+Fold 3/E02: gold feature isolation,PASS
+Fold 3/E02: serialized estimator identity,PASS
+Fold 3/E02: parameter C,PASS
+Fold 3/E02: parameter l1_ratio,PASS
+Fold 3/E02: parameter solver,PASS
+Fold 3/E02: parameter max_iter,PASS
+Fold 3/E02: parameter random_state,PASS
+Fold 3/E02: parameter class_weight,PASS
+Fold 3/E02: binary class ordering,PASS
+Fold 3/E02: training population profile,PASS
+Fold 3/E02: scaler statistics reproduced,PASS
+Fold 3/E02: constant features preserved,PASS
+Fold 3/E02: historical score population,PASS
+Fold 3/E02: historical score alignment,PASS
+Fold 3/E02: probability reproduction,PASS
+Fold 3/E02: blocked prediction role outer_test,PASS
+Fold 3/E02: blocked prediction role calibration,PASS
+Fold 3/E02: cross-fold prediction blocked,PASS
+Fold 3/E02: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E03/04_E03_outer_03.joblib,PASS
+Fold 3/E03: exact feature schema,PASS
+Fold 3/E03: metadata alignment,PASS
+Fold 3/E03: finite feature matrix,PASS
+Fold 3/E03: gold feature isolation,PASS
+Fold 3/E03: serialized estimator identity,PASS
+Fold 3/E03: parameter C,PASS
+Fold 3/E03: parameter l1_ratio,PASS
+Fold 3/E03: parameter solver,PASS
+Fold 3/E03: parameter max_iter,PASS
+Fold 3/E03: parameter random_state,PASS
+Fold 3/E03: parameter class_weight,PASS
+Fold 3/E03: binary class ordering,PASS
+Fold 3/E03: training population profile,PASS
+Fold 3/E03: scaler statistics reproduced,PASS
+Fold 3/E03: constant features preserved,PASS
+Fold 3/E03: historical score population,PASS
+Fold 3/E03: historical score alignment,PASS
+Fold 3/E03: probability reproduction,PASS
+Fold 3/E03: blocked prediction role outer_test,PASS
+Fold 3/E03: blocked prediction role calibration,PASS
+Fold 3/E03: cross-fold prediction blocked,PASS
+Fold 3/E03: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E04_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E04/04_E04_outer_03.joblib,PASS
+Fold 3/E04: exact feature schema,PASS
+Fold 3/E04: metadata alignment,PASS
+Fold 3/E04: finite feature matrix,PASS
+Fold 3/E04: gold feature isolation,PASS
+Fold 3/E04: serialized estimator identity,PASS
+Fold 3/E04: parameter C,PASS
+Fold 3/E04: parameter l1_ratio,PASS
+Fold 3/E04: parameter solver,PASS
+Fold 3/E04: parameter max_iter,PASS
+Fold 3/E04: parameter random_state,PASS
+Fold 3/E04: parameter class_weight,PASS
+Fold 3/E04: binary class ordering,PASS
+Fold 3/E04: training population profile,PASS
+Fold 3/E04: scaler statistics reproduced,PASS
+Fold 3/E04: constant features preserved,PASS
+Fold 3/E04: historical score population,PASS
+Fold 3/E04: historical score alignment,PASS
+Fold 3/E04: probability reproduction,PASS
+Fold 3/E04: blocked prediction role outer_test,PASS
+Fold 3/E04: blocked prediction role calibration,PASS
+Fold 3/E04: cross-fold prediction blocked,PASS
+Fold 3/E04: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/05_E05_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E05/05_E05_outer_03.joblib,PASS
+Fold 3/E05: exact feature schema,PASS
+Fold 3/E05: metadata alignment,PASS
+Fold 3/E05: finite feature matrix,PASS
+Fold 3/E05: gold feature isolation,PASS
+Fold 3/E05: serialized estimator identity,PASS
+Fold 3/E05: parameter C,PASS
+Fold 3/E05: parameter l1_ratio,PASS
+Fold 3/E05: parameter solver,PASS
+Fold 3/E05: parameter max_iter,PASS
+Fold 3/E05: parameter random_state,PASS
+Fold 3/E05: parameter class_weight,PASS
+Fold 3/E05: binary class ordering,PASS
+Fold 3/E05: training population profile,PASS
+Fold 3/E05: scaler statistics reproduced,PASS
+Fold 3/E05: constant features preserved,PASS
+Fold 3/E05: historical score population,PASS
+Fold 3/E05: historical score alignment,PASS
+Fold 3/E05: probability reproduction,PASS
+Fold 3/E05: blocked prediction role outer_test,PASS
+Fold 3/E05: blocked prediction role calibration,PASS
+Fold 3/E05: cross-fold prediction blocked,PASS
+Fold 3/E05: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/05_E06_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E06/05_E06_outer_03.joblib,PASS
+Fold 3/E06: exact feature schema,PASS
+Fold 3/E06: metadata alignment,PASS
+Fold 3/E06: finite feature matrix,PASS
+Fold 3/E06: gold feature isolation,PASS
+Fold 3/E06: serialized estimator identity,PASS
+Fold 3/E06: parameter C,PASS
+Fold 3/E06: parameter l1_ratio,PASS
+Fold 3/E06: parameter solver,PASS
+Fold 3/E06: parameter max_iter,PASS
+Fold 3/E06: parameter random_state,PASS
+Fold 3/E06: parameter class_weight,PASS
+Fold 3/E06: binary class ordering,PASS
+Fold 3/E06: training population profile,PASS
+Fold 3/E06: scaler statistics reproduced,PASS
+Fold 3/E06: constant features preserved,PASS
+Fold 3/E06: historical score population,PASS
+Fold 3/E06: historical score alignment,PASS
+Fold 3/E06: probability reproduction,PASS
+Fold 3/E06: blocked prediction role outer_test,PASS
+Fold 3/E06: blocked prediction role calibration,PASS
+Fold 3/E06: cross-fold prediction blocked,PASS
+Fold 3/E06: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/oracle_only/fold_3/06_E07_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/oracle_only/E07/06_E07_outer_03.joblib,PASS
+Fold 3/E07: exact feature schema,PASS
+Fold 3/E07: metadata alignment,PASS
+Fold 3/E07: finite feature matrix,PASS
+Fold 3/E07: gold feature isolation,PASS
+Fold 3/E07: serialized estimator identity,PASS
+Fold 3/E07: parameter C,PASS
+Fold 3/E07: parameter l1_ratio,PASS
+Fold 3/E07: parameter solver,PASS
+Fold 3/E07: parameter max_iter,PASS
+Fold 3/E07: parameter random_state,PASS
+Fold 3/E07: parameter class_weight,PASS
+Fold 3/E07: binary class ordering,PASS
+Fold 3/E07: training population profile,PASS
+Fold 3/E07: scaler statistics reproduced,PASS
+Fold 3/E07: constant features preserved,PASS
+Fold 3/E07: historical score population,PASS
+Fold 3/E07: historical score alignment,PASS
+Fold 3/E07: probability reproduction,PASS
+Fold 3/E07: blocked prediction role outer_test,PASS
+Fold 3/E07: blocked prediction role calibration,PASS
+Fold 3/E07: cross-fold prediction blocked,PASS
+Fold 3/E07: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/06_E08_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E08/06_E08_outer_03.joblib,PASS
+Fold 3/E08: exact feature schema,PASS
+Fold 3/E08: metadata alignment,PASS
+Fold 3/E08: finite feature matrix,PASS
+Fold 3/E08: gold feature isolation,PASS
+Fold 3/E08: serialized estimator identity,PASS
+Fold 3/E08: parameter C,PASS
+Fold 3/E08: parameter l1_ratio,PASS
+Fold 3/E08: parameter solver,PASS
+Fold 3/E08: parameter max_iter,PASS
+Fold 3/E08: parameter random_state,PASS
+Fold 3/E08: parameter class_weight,PASS
+Fold 3/E08: binary class ordering,PASS
+Fold 3/E08: training population profile,PASS
+Fold 3/E08: scaler statistics reproduced,PASS
+Fold 3/E08: constant features preserved,PASS
+Fold 3/E08: historical score population,PASS
+Fold 3/E08: historical score alignment,PASS
+Fold 3/E08: probability reproduction,PASS
+Fold 3/E08: blocked prediction role outer_test,PASS
+Fold 3/E08: blocked prediction role calibration,PASS
+Fold 3/E08: cross-fold prediction blocked,PASS
+Fold 3/E08: refitting blocked,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/06_E09_training_features.csv,PASS
+Verified source: experiments/error_prediction/models/E09/06_E09_outer_03.joblib,PASS
+Fold 3/E09: exact feature schema,PASS
+Fold 3/E09: metadata alignment,PASS
+Fold 3/E09: finite feature matrix,PASS
+Fold 3/E09: gold feature isolation,PASS
+Fold 3/E09: serialized estimator identity,PASS
+Fold 3/E09: parameter C,PASS
+Fold 3/E09: parameter l1_ratio,PASS
+Fold 3/E09: parameter solver,PASS
+Fold 3/E09: parameter max_iter,PASS
+Fold 3/E09: parameter random_state,PASS
+Fold 3/E09: parameter class_weight,PASS
+Fold 3/E09: binary class ordering,PASS
+Fold 3/E09: training population profile,PASS
+Fold 3/E09: scaler statistics reproduced,PASS
+Fold 3/E09: constant features preserved,PASS
+Fold 3/E09: historical score population,PASS
+Fold 3/E09: historical score alignment,PASS
+Fold 3/E09: probability reproduction,PASS
+Fold 3/E09: blocked prediction role outer_test,PASS
+Fold 3/E09: blocked prediction role calibration,PASS
+Fold 3/E09: cross-fold prediction blocked,PASS
+Fold 3/E09: refitting blocked,PASS
+Thirty registered models,PASS
+Twenty-seven operational models,PASS
+Three isolated oracle models,PASS
+All 25730 scores independently reproduced,PASS
+All diagnostic scores prohibited for policy selection,PASS
+All reserved predictions blocked,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

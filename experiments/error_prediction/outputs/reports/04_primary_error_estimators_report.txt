@@ -1,0 +1,33 @@
+
+========================================================================
+04 | FINAL PRIMARY ERROR ESTIMATOR SUMMARY
+========================================================================
+Inherited artifacts verified : 425
+Frozen artifacts verified    : 422
+Primary estimators trained   : 6
+Serialized models            : 6
+Development OOF slots        : 2573
+Fitted diagnostic scores     : 5146
+Coefficient profiles         : 933
+Figures generated            : 3
+Execution seconds            : 1.99
+Validation checks            : 619
+Failed validation checks     : 0
+
+MATCHED TRAINING DIAGNOSTICS
+ outer_fold  defect_standardized_coefficient  mean_absolute_score_difference  score_correlation
+          1                         -0.12683                         0.00226            0.99985
+          2                          0.73543                         0.00598            0.99814
+          3                         -0.03349                         0.00032            0.99999
+
+RESEARCH STATUS
+E03/E04 training             : COMPLETED
+Shared feature scaling       : IDENTICAL
+D02 defect probabilities     : VALIDATED
+Model serialization          : VALIDATED
+Independent evaluation       : NOT PERFORMED
+Primary hypothesis H2        : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

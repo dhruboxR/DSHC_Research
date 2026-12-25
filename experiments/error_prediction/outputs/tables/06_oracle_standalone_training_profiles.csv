@@ -1,0 +1,10 @@
+outer_fold,estimator,records,error_records,correct_records,features,constant_features,training_error_prevalence,iterations,fit_seconds,fit_status,oracle_only,operationally_eligible,evaluation_performed,model_path
+1,E07,860,687,173,156,46,0.7988372093023256,62,0.019698402999893005,FITTED,True,False,False,experiments/error_prediction/models/oracle_only/E07/06_E07_outer_01.joblib
+1,E08,860,687,173,29,0,0.7988372093023256,28,0.006141828999716381,FITTED,False,True,False,experiments/error_prediction/models/E08/06_E08_outer_01.joblib
+1,E09,860,687,173,1,0,0.7988372093023256,5,0.0027559230002225377,FITTED,False,True,False,experiments/error_prediction/models/E09/06_E09_outer_01.joblib
+2,E07,934,791,143,156,44,0.8468950749464668,49,0.01221043199984706,FITTED,True,False,False,experiments/error_prediction/models/oracle_only/E07/06_E07_outer_02.joblib
+2,E08,934,791,143,29,0,0.8468950749464668,29,0.006431664999581699,FITTED,False,True,False,experiments/error_prediction/models/E08/06_E08_outer_02.joblib
+2,E09,934,791,143,1,0,0.8468950749464668,5,0.002965236999443732,FITTED,False,True,False,experiments/error_prediction/models/E09/06_E09_outer_02.joblib
+3,E07,779,713,66,156,52,0.9152759948652118,46,0.015503415000239329,FITTED,True,False,False,experiments/error_prediction/models/oracle_only/E07/06_E07_outer_03.joblib
+3,E08,779,713,66,29,0,0.9152759948652118,28,0.005346124000425334,FITTED,False,True,False,experiments/error_prediction/models/E08/06_E08_outer_03.joblib
+3,E09,779,713,66,1,0,0.9152759948652118,6,0.0028507309998531127,FITTED,False,True,False,experiments/error_prediction/models/E09/06_E09_outer_03.joblib
