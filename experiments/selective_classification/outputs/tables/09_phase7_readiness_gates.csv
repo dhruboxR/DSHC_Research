@@ -1,0 +1,11 @@
+gate,description,status
+G01,Workspace initialization,PASS
+G02,Hierarchical candidate construction,PASS
+G03,Coverage feasibility assessment,PASS
+G04,Frozen hierarchical loss supervision,PASS
+G05,Synthetic action-risk implementation,PASS
+G06,Frozen action-risk and candidate reconciliation,PASS
+G07,Conventional action-risk training,PASS
+G08,Defect-informed action-risk training,PASS
+G09,Primary selective policy synthetic validation,PASS
+G10,Action-risk integration and reproduction,PASS

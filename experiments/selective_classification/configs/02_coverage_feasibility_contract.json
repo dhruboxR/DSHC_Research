@@ -1,0 +1,39 @@
+{
+  "research_name": "DSHC",
+  "research_question": "RQ3",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_coverage_target_changed": false,
+  "registered_coverage_budgets": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "required_retained_count_rule": "ceil(coverage * fold_population)",
+  "common_automated_coverage_ceiling": 0.26957637997432604,
+  "common_fine_coverage_ceiling": 0.12965340179717585,
+  "common_coverage_limits_are_diagnostic": true,
+  "new_primary_coverage_selected": false,
+  "primary_feasible_development_folds": 0,
+  "primary_hypothesis_status": "UNTESTED",
+  "candidate_eligibility_shared_by_S04_S05": true,
+  "candidate_construction_changed": false,
+  "gold_annotations_used": false,
+  "error_estimator_scores_used": false,
+  "action_risk_scores_used": false,
+  "provisional_support_minimum_records": 50,
+  "provisional_support_minimum_components": 10,
+  "exact_frozen_support_reconciliation_pending": true,
+  "loss_supervision_validation_pending": true,
+  "action_risk_training_authorized": false,
+  "action_risk_training_performed": false,
+  "independent_evaluation_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

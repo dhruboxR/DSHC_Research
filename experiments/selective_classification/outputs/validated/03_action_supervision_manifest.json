@@ -1,0 +1,89 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "script": "03",
+  "created_at": "2026-12-12T19:54:21.759432+00:00",
+  "verified_inherited_artifacts": 550,
+  "frozen_artifacts_verified": 422,
+  "synthetic_loss_comparisons": 30,
+  "development_supervision_slots": 2573,
+  "fine_loss_targets": 552,
+  "parent_loss_targets": 976,
+  "total_eligible_action_loss_targets": 1528,
+  "matched_action_slots": 552,
+  "action_supervision_profiles": 6,
+  "backoff_cost_configurations": 3,
+  "figures_generated": 4,
+  "frozen_loss_utility_reconciliation_completed": true,
+  "frozen_candidate_utility_reconciliation_completed": false,
+  "action_loss_supervision_constructed": true,
+  "ineligible_action_loss_policy_validated": true,
+  "backoff_cost_sensitivity_validated": true,
+  "action_risk_training_authorized": false,
+  "action_risk_training_performed": false,
+  "validation_checks": 9906,
+  "all_validation_checks_passed": true,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/selective_classification/outputs/tables/03_synthetic_hierarchical_loss_validation.csv",
+      "sha256": "0b4afdfd02d02f8c78c4d108c8e19220bc7ffa929059288c61a7d75e40a5b33c"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/fold_1/03_action_loss_supervision.csv",
+      "sha256": "ad7b4d9256315d332e1ee690c060ef106fac56f3d30020cc7a236e4f55bdf267"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/fold_2/03_action_loss_supervision.csv",
+      "sha256": "4ed1d1c4fca4a4be2a456d1415e571d71aa0339c6acc6f08a8f91c0c582dda30"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/fold_3/03_action_loss_supervision.csv",
+      "sha256": "2a5ef5f36172c6abe8142db55bde44e71a784957f31ab94832a93a81120bca22"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/03_action_loss_profiles.csv",
+      "sha256": "788dec01af8d34fb1d4ce9db5c0599e45be4d0d149294dc67e8ce3d7b5ac62c8"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/03_matched_action_loss_diagnostics.csv",
+      "sha256": "10ffdc6e38119b2fd86c896d06e66c53ddc749ef224c8698055364e49b3cc97c"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/03_action_loss_sensitivity_profiles.csv",
+      "sha256": "272c8d7e8d6ef24c712ebbb819ddee5a3d89fe1611b5e83bb7015fe7cade91c0"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/03_action_loss_distributions.png",
+      "sha256": "dcd09844db0b17de2f8ace3228586bc8fed91e28f575063da557b43202df27e3"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/03_matched_action_loss_comparison.png",
+      "sha256": "44ff67f7d3e0c1460c88c77429926ed0a805a6c55fa3a0a1cb8c06c2d9d9d7b2"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/03_hindsight_action_preferences.png",
+      "sha256": "57fd70a6e2be146c5204dc119b8ff58795b895747a0c7983a16667a58d9a345f"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/03_backoff_cost_sensitivity.png",
+      "sha256": "e73cd65a320898a96bf1854ff02f63ee3bffe4b79bcec510b232e3cea15b1f49"
+    },
+    {
+      "path": "experiments/selective_classification/configs/03_action_supervision_contract.json",
+      "sha256": "7ac1874f629df5c2cfc0c9723d41273e92ba72f7c617fff6c76057c39a528b90"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/03_action_supervision_validation_checks.csv",
+      "sha256": "ebc251d63360ce6e394e1c219d502c05871e347361a3145ddb272b0c516cb03d"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/reports/03_action_supervision_report.txt",
+      "sha256": "1b6a683722699c4ef59a93a20f33db988a710295711bee7ca417bba4f5604b65"
+    }
+  ]
+}

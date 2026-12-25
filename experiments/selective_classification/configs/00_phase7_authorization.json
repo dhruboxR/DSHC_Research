@@ -1,0 +1,40 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "research_question": "RQ3",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_practical_risk_reduction": 0.02,
+  "available_actions": [
+    "FINE",
+    "PARENT",
+    "REVIEW"
+  ],
+  "development_implementation_allowed": true,
+  "development_candidate_construction_allowed": true,
+  "development_action_loss_construction_allowed": true,
+  "synthetic_policy_validation_allowed": true,
+  "action_risk_model_register_status": "PENDING_EXACT_FROZEN_PROTOCOL_RECONCILIATION",
+  "action_risk_model_fitting_allowed": false,
+  "gold_labels_allowed_for_loss_supervision": true,
+  "gold_labels_allowed_as_operational_features": false,
+  "gold_defects_allowed_as_operational_features": false,
+  "oracle_operationally_eligible": false,
+  "phase6_in_sample_scores_as_action_risks_allowed": false,
+  "in_sample_performance_claims_allowed": false,
+  "naive_meta_cross_validation_allowed": false,
+  "pooled_independent_slot_analysis_allowed": false,
+  "coverage_feasibility_assessment_required": true,
+  "frozen_action_policy_reconciliation_required": true,
+  "frozen_loss_utility_reconciliation_required": true,
+  "formal_hypothesis_testing_allowed": false,
+  "reserved_calibration_access_allowed": false,
+  "outer_test_access_allowed": false,
+  "full_transformer_budget_allowed": false,
+  "frozen_artifact_modification_allowed": false
+}

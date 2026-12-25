@@ -1,0 +1,98 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "script": "08",
+  "created_at": "2026-12-12T20:11:45.587238+00:00",
+  "verified_inherited_artifacts": 626,
+  "frozen_artifacts_verified": 422,
+  "registered_models": 12,
+  "reproduced_models": 12,
+  "eligible_scores_reproduced": 3056,
+  "ineligible_diagnostic_slots": 7236,
+  "maximum_raw_difference": 0.0,
+  "maximum_clipped_difference": 0.0,
+  "coefficient_profiles": 1866,
+  "coefficient_stability_profiles": 622,
+  "matched_ranking_profiles": 18,
+  "remaining_methodological_requirements": 14,
+  "figures_generated": 3,
+  "action_risk_integration_completed": true,
+  "model_reproduction_validated": true,
+  "coefficient_stability_assessed": true,
+  "matched_ranking_agreement_assessed": true,
+  "reserved_prediction_guards_validated": true,
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_coverage_target_changed": false,
+  "diagnostic_scores_policy_selection_eligible": false,
+  "diagnostic_scores_evaluation_eligible": false,
+  "additional_model_training_performed": false,
+  "policy_selection_performed": false,
+  "independent_evaluation_performed": false,
+  "full_frozen_inference_reconciliation_completed": false,
+  "secondary_policy_integration_completed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 2044,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_integrated_action_risk_registry.csv",
+      "sha256": "df2a230ad3334b8939f87187da008955ccde49e203720ba4a2ba9ad2478d0615"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_action_risk_reproduction.csv",
+      "sha256": "a66a4eef711196b96e190bef00982cffd714979b19a42a053251714b45ae9e99"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_action_risk_score_concentration.csv",
+      "sha256": "7e7a6c85634057531d70c0a41f33ec069d3322a124c699755a91eea61c02da66"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_matched_action_risk_rankings.csv",
+      "sha256": "e36a2fc599c554828cb9f4cde71981ea1579096b4891ba3b28810feb25e810e2"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_action_risk_coefficient_stability.csv",
+      "sha256": "4b2f17ebc67c2edf3b4f4708c2903c6b80c8abf6071c070d3955d7bba3272a41"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_predicted_defect_coefficient_stability.csv",
+      "sha256": "1962fea1028470e801ee9549c0a248a4c6bd98cd53de137065b0c6d6d787a802"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_remaining_methodological_requirements.csv",
+      "sha256": "266c1d130f178ab65ce5187fec4ada9221493ac2243b4c5122463247f008cc8e"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/08_integrated_action_risk_clipping.png",
+      "sha256": "70c21a89c09bd89f631a42fb5e7eea1cbad01cf8b85f91dd04e8f6499118655f"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/08_matched_action_risk_ranking_overlap.png",
+      "sha256": "6c42b4dcadb5d1b928837e7403902e3556cb48c232ee9da78694f2a250808ae7"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/08_defect_coefficient_stability.png",
+      "sha256": "23228e8731d051ddd1b6304cf8772f22ba2cdc04506afc3f9328f16898391fe4"
+    },
+    {
+      "path": "experiments/selective_classification/configs/08_action_risk_integration_contract.json",
+      "sha256": "8d6987e1eb4bab577fe72c36de41cef218a1b13578a5f12017f4cc923db29e24"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/08_action_risk_integration_validation_checks.csv",
+      "sha256": "8bcf4e36dc71393b075e878e7905317e4c2aaee4c4433111cd1420bbca7e163b"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/reports/08_action_risk_integration_report.txt",
+      "sha256": "7a53a3652405cd673b39eb8fc01639b8978e5c13709a4aeeb61725697ad7f09b"
+    }
+  ]
+}

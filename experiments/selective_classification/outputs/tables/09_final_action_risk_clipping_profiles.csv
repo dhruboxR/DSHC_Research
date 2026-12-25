@@ -1,0 +1,5 @@
+model,eligible_records,clipped_low_records,clipped_high_records,clipped_records,clipping_fraction
+AR01,552,100,5,105,0.19021739130434784
+AR02,976,0,8,8,0.00819672131147541
+AR03,552,97,7,104,0.18840579710144928
+AR04,976,0,8,8,0.00819672131147541

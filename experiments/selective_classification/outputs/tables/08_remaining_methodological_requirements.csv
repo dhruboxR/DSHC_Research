@@ -1,0 +1,15 @@
+id,requirement,status
+IR01,Authorized final-refit base prediction interface,PENDING
+IR02,Authorized independent error and action-risk prediction,PENDING
+IR03,OOF versus final-refit feature distribution assessment,PENDING
+IR04,Secondary selective policies S00-S03 integration,PENDING
+IR05,Matched fine-only action-risk ablation,PENDING
+IR06,Common-range AURC implementation and validation,PENDING
+IR07,Independent calibration and risk threshold assessment,PENDING
+IR08,Specificity and correct child recall evaluation,PENDING
+IR09,Bootstrap occurrence-aware coverage selection,PENDING
+IR10,Frozen statistical inference utility reconciliation,PENDING
+IR11,Full adjusted bootstrap feasibility benchmark,PENDING
+IR12,Controlled stronger-classifier robustness experiments,PENDING
+IR13,Independent 80 percent coverage feasibility assessment,PENDING
+IR14,Independent paired statistical evaluation,PENDING

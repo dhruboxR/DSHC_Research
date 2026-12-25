@@ -1,0 +1,40 @@
+{
+  "research_name": "DSHC",
+  "research_question": "RQ3",
+  "primary_classifier": "B02",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "loss_utility": "dataset/preparation/scripts/dshc_evaluation_metrics.py",
+  "loss_utility_sha256": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45",
+  "loss_metric_status": "PROVISIONAL_CUSTOM_METRIC",
+  "formal_metric_properties_established": false,
+  "primary_backoff_cost": 0.5,
+  "sensitivity_backoff_costs": [
+    0.25,
+    0.75
+  ],
+  "action_targets": {
+    "FINE": "realized_fine_loss",
+    "PARENT": "realized_parent_loss"
+  },
+  "sensitivity_targets_used_for_primary_fitting": false,
+  "ineligible_action_loss": "NaN",
+  "gold_labels_used_for_supervision": true,
+  "gold_labels_used_as_operational_features": false,
+  "gold_defect_annotations_loaded": false,
+  "supervision_stored_separately": true,
+  "frozen_loss_utility_reconciliation_completed": true,
+  "frozen_candidate_utility_loaded": true,
+  "frozen_candidate_utility_reconciliation_completed": false,
+  "action_risk_specification_reconciliation_pending": true,
+  "hindsight_preferences_operationally_eligible": false,
+  "action_risk_training_authorized": false,
+  "action_risk_training_performed": false,
+  "independent_evaluation_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

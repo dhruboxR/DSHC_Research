@@ -1,0 +1,184 @@
+check,status
+Workspace: scripts,PASS
+Workspace: configs,PASS
+Workspace: models,PASS
+Workspace: logs,PASS
+Workspace: reports,PASS
+Workspace: tables,PASS
+Workspace: figures,PASS
+Workspace: validated,PASS
+Workspace: predictions,PASS
+Workspace: metrics,PASS
+phase4/00: validation passed,PASS
+phase4/00: unique manifest,PASS
+phase4/01: validation passed,PASS
+phase4/01: unique manifest,PASS
+phase4/02: validation passed,PASS
+phase4/02: unique manifest,PASS
+phase4/03: validation passed,PASS
+phase4/03: unique manifest,PASS
+phase4/04: validation passed,PASS
+phase4/04: unique manifest,PASS
+phase4/05: validation passed,PASS
+phase4/05: unique manifest,PASS
+phase4/06: validation passed,PASS
+phase4/06: unique manifest,PASS
+phase4/07: validation passed,PASS
+phase4/07: unique manifest,PASS
+phase4/08A: validation passed,PASS
+phase4/08A: unique manifest,PASS
+phase4/08B: validation passed,PASS
+phase4/08B: unique manifest,PASS
+phase4/08C: validation passed,PASS
+phase4/08C: unique manifest,PASS
+phase4/08D: validation passed,PASS
+phase4/08D: unique manifest,PASS
+phase4/08: validation passed,PASS
+phase4/08: unique manifest,PASS
+phase4/09: validation passed,PASS
+phase4/09: unique manifest,PASS
+phase4/10: validation passed,PASS
+phase4/10: unique manifest,PASS
+phase4/11: validation passed,PASS
+phase4/11: unique manifest,PASS
+phase4/12: validation passed,PASS
+phase4/12: unique manifest,PASS
+phase4/13A: validation passed,PASS
+phase4/13A: unique manifest,PASS
+phase4/13: validation passed,PASS
+phase4/13: unique manifest,PASS
+phase5/00: validation passed,PASS
+phase5/00: unique manifest,PASS
+phase5/01: validation passed,PASS
+phase5/01: unique manifest,PASS
+phase5/02: validation passed,PASS
+phase5/02: unique manifest,PASS
+phase5/03: validation passed,PASS
+phase5/03: unique manifest,PASS
+phase5/04: validation passed,PASS
+phase5/04: unique manifest,PASS
+phase5/05: validation passed,PASS
+phase5/05: unique manifest,PASS
+phase5/06: validation passed,PASS
+phase5/06: unique manifest,PASS
+phase5/07: validation passed,PASS
+phase5/07: unique manifest,PASS
+phase5/08: validation passed,PASS
+phase5/08: unique manifest,PASS
+phase5/09: validation passed,PASS
+phase5/09: unique manifest,PASS
+phase6/00: validation passed,PASS
+phase6/00: unique manifest,PASS
+phase6/01: validation passed,PASS
+phase6/01: unique manifest,PASS
+phase6/02: validation passed,PASS
+phase6/02: unique manifest,PASS
+phase6/03: validation passed,PASS
+phase6/03: unique manifest,PASS
+phase6/04: validation passed,PASS
+phase6/04: unique manifest,PASS
+phase6/05: validation passed,PASS
+phase6/05: unique manifest,PASS
+phase6/06: validation passed,PASS
+phase6/06: unique manifest,PASS
+phase6/07: validation passed,PASS
+phase6/07: unique manifest,PASS
+phase6/08: validation passed,PASS
+phase6/08: unique manifest,PASS
+phase6/09: validation passed,PASS
+phase6/09: unique manifest,PASS
+Phase 4 scripts complete,PASS
+Phase 5 scripts complete,PASS
+Phase 6 scripts complete,PASS
+Previous scientific closures approved,PASS
+Phase 6 scientific closure approved,PASS
+Explicit researcher approval,PASS
+Phase 7 development implementation authorized,PASS
+Primary classifier preserved,PASS
+Primary defect predictor preserved,PASS
+Primary E03/E04 comparison preserved,PASS
+H2 remains untested,PASS
+H1 remains untested,PASS
+Reserved partitions remain blocked,PASS
+Formal hypothesis testing remains blocked,PASS
+Action-risk fitting requires separate authorization,PASS
+Training diagnostic scores prohibited for policy selection,PASS
+Oracle excluded from operational prediction,PASS
+Original frozen release unchanged,PASS
+Frozen artifact count,PASS
+Unique frozen artifact paths,PASS
+Unique frozen protocol: 03_hierarchical_taxonomy.json,PASS
+Valid protocol document: 03_hierarchical_taxonomy.json,PASS
+Unique frozen protocol: 07_error_estimator_feature_sets.json,PASS
+Valid protocol document: 07_error_estimator_feature_sets.json,PASS
+Unique frozen protocol: 07_feature_numerical_policy.json,PASS
+Valid protocol document: 07_feature_numerical_policy.json,PASS
+Unique frozen protocol: 08_hierarchical_loss_policy.json,PASS
+Valid protocol document: 08_hierarchical_loss_policy.json,PASS
+Unique frozen protocol: 08_selective_prediction_policy.json,PASS
+Valid protocol document: 08_selective_prediction_policy.json,PASS
+Unique frozen protocol: 08_selective_comparison_policy.json,PASS
+Valid protocol document: 08_selective_comparison_policy.json,PASS
+Unique frozen protocol: 08_metric_aggregation_policy.json,PASS
+Valid protocol document: 08_metric_aggregation_policy.json,PASS
+Unique frozen protocol: 11A_integration_protocol_amendments.json,PASS
+Valid protocol document: 11A_integration_protocol_amendments.json,PASS
+Unique frozen protocol: 11C_final_experimental_specification.json,PASS
+Valid protocol document: 11C_final_experimental_specification.json,PASS
+Source provenance: experiments/baselines/configs/13A_canonical_feature_contract.json,PASS
+E03 feature dimension,PASS
+E04 feature dimension,PASS
+Matched defect-informed feature configuration,PASS
+Gold operational features prohibited,PASS
+Primary classification error target preserved,PASS
+Source provenance: experiments/baselines/outputs/predictions/integrated/fold_1/06_traditional_operational_predictions.csv,PASS
+Fold 1/operational: population integrity,PASS
+Source provenance: experiments/baselines/outputs/metrics/integrated/fold_1/06_traditional_gold_outcomes.csv,PASS
+Fold 1/gold: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Fold 1/E03: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_1/01_E04_training_features.csv,PASS
+Fold 1/E04: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_1/01_error_supervision.csv,PASS
+Fold 1/supervision: population integrity,PASS
+Fold 1/operational: metadata reconciliation,PASS
+Fold 1/gold: metadata reconciliation,PASS
+Fold 1/E03: metadata reconciliation,PASS
+Fold 1/E04: metadata reconciliation,PASS
+Fold 1/supervision: metadata reconciliation,PASS
+Source provenance: experiments/baselines/outputs/predictions/integrated/fold_2/06_traditional_operational_predictions.csv,PASS
+Fold 2/operational: population integrity,PASS
+Source provenance: experiments/baselines/outputs/metrics/integrated/fold_2/06_traditional_gold_outcomes.csv,PASS
+Fold 2/gold: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Fold 2/E03: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_2/01_E04_training_features.csv,PASS
+Fold 2/E04: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_2/01_error_supervision.csv,PASS
+Fold 2/supervision: population integrity,PASS
+Fold 2/operational: metadata reconciliation,PASS
+Fold 2/gold: metadata reconciliation,PASS
+Fold 2/E03: metadata reconciliation,PASS
+Fold 2/E04: metadata reconciliation,PASS
+Fold 2/supervision: metadata reconciliation,PASS
+Source provenance: experiments/baselines/outputs/predictions/integrated/fold_3/06_traditional_operational_predictions.csv,PASS
+Fold 3/operational: population integrity,PASS
+Source provenance: experiments/baselines/outputs/metrics/integrated/fold_3/06_traditional_gold_outcomes.csv,PASS
+Fold 3/gold: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Fold 3/E03: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_3/01_E04_training_features.csv,PASS
+Fold 3/E04: population integrity,PASS
+Source provenance: experiments/error_prediction/outputs/validated/fold_3/01_error_supervision.csv,PASS
+Fold 3/supervision: population integrity,PASS
+Fold 3/operational: metadata reconciliation,PASS
+Fold 3/gold: metadata reconciliation,PASS
+Fold 3/E03: metadata reconciliation,PASS
+Fold 3/E04: metadata reconciliation,PASS
+Fold 3/supervision: metadata reconciliation,PASS
+Fifteen development input sources verified,PASS
+Development OOF slots reconciled,PASS
+Source provenance: experiments/error_prediction/outputs/tables/08_remaining_methodological_requirements.csv,PASS
+Inherited methodological requirements preserved,PASS
+Frozen release manifest preserved,PASS
+Inherited artifacts preserved,PASS

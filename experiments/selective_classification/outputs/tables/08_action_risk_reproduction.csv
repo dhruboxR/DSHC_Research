@@ -1,0 +1,13 @@
+outer_fold,model,action,eligible_records,maximum_raw_difference,maximum_clipped_difference,reproduction_passed
+1,AR01,FINE,259,0.0,0.0,True
+1,AR02,PARENT,396,0.0,0.0,True
+2,AR01,FINE,192,0.0,0.0,True
+2,AR02,PARENT,370,0.0,0.0,True
+3,AR01,FINE,101,0.0,0.0,True
+3,AR02,PARENT,210,0.0,0.0,True
+1,AR03,FINE,259,0.0,0.0,True
+1,AR04,PARENT,396,0.0,0.0,True
+2,AR03,FINE,192,0.0,0.0,True
+2,AR04,PARENT,370,0.0,0.0,True
+3,AR03,FINE,101,0.0,0.0,True
+3,AR04,PARENT,210,0.0,0.0,True

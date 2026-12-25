@@ -1,0 +1,46 @@
+
+========================================================================
+03 | FINAL ACTION SUPERVISION SUMMARY
+========================================================================
+Inherited artifacts verified : 550
+Frozen artifacts verified    : 422
+Synthetic loss comparisons   : 30
+Development supervision slots: 2573
+FINE loss targets            : 552
+PARENT loss targets          : 976
+Total eligible loss targets  : 1528
+Matched action slots         : 552
+Backoff cost configurations  : 3
+Figures generated            : 4
+Validation checks            : 9906
+Failed validation checks     : 0
+
+ACTION LOSS PROFILES
+ outer_fold action  eligible_records  mean_loss  loss_std  unique_loss_values
+          1   FINE               259    0.32754   0.46645                   4
+          1 PARENT               396    0.63748   0.21782                   6
+          2   FINE               192    0.23958   0.41758                   3
+          2 PARENT               370    0.60248   0.19294                   4
+          3   FINE               101    0.30198   0.43418                   3
+          3 PARENT               210    0.65238   0.21081                   4
+
+MATCHED HINDSIGHT COMPARISONS
+ outer_fold  fine_better_records  parent_better_records  equal_loss_records
+          1                  176                     20                  63
+          2                  149                     20                  23
+          3                   75                      8                  18
+
+RESEARCH STATUS
+Frozen loss reconciliation   : COMPLETED
+Action-loss supervision      : CONSTRUCTED
+Ineligible action losses     : NaN VALIDATED
+Backoff cost sensitivity     : VALIDATED
+Gold operational inputs      : NONE
+Frozen candidate reconciliation: PENDING
+Action-risk specification    : PENDING
+Action-risk training         : BLOCKED
+Primary hypothesis H3        : UNTESTED
+Independent evaluation       : NOT PERFORMED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

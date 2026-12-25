@@ -1,0 +1,108 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "script": "05",
+  "created_at": "2026-12-12T20:03:22.533458+00:00",
+  "verified_inherited_artifacts": 581,
+  "frozen_artifacts_verified": 422,
+  "conventional_models_trained": 6,
+  "ridge_models_trained": 6,
+  "constant_fallback_models": 0,
+  "fine_training_targets": 552,
+  "parent_training_targets": 976,
+  "eligible_diagnostic_scores": 1528,
+  "ineligible_diagnostic_slots": 3618,
+  "coefficient_profiles": 930,
+  "scaling_profiles": 930,
+  "figures_generated": 2,
+  "development_fitting_interface_implemented": true,
+  "conventional_action_risk_training_completed": true,
+  "action_risk_training_authorized": true,
+  "action_risk_training_performed": true,
+  "eligible_only_scaling_validated": true,
+  "model_reproduction_validated": true,
+  "reserved_prediction_guards_validated": true,
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_coverage_target_changed": false,
+  "diagnostic_scores_policy_selection_eligible": false,
+  "diagnostic_scores_evaluation_eligible": false,
+  "policy_selection_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 195,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/selective_classification/models/AR01/05_AR01_outer_01.joblib",
+      "sha256": "82cb08df807e6a613009c8fff069a4d6607b648d7f2ffda0f13efaa48b9468fc"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR02/05_AR02_outer_01.joblib",
+      "sha256": "917bab07e34c29d83ab4f773c6cc72fe7751546567507df034af40f911201a89"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR01/05_AR01_outer_02.joblib",
+      "sha256": "4991feeeb3de737c24e1b98e1a4175f3c01b4bf7eb945d1da842e51fc645e8d9"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR02/05_AR02_outer_02.joblib",
+      "sha256": "57a262316ec81b0654e62d855cbb1d5c304ba11d96f01d7d6ed2f6097c9300cb"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR01/05_AR01_outer_03.joblib",
+      "sha256": "affb46354f554382f4d756c723df0f47a7ad707b4165d22efc4d88c0753bdf6f"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR02/05_AR02_outer_03.joblib",
+      "sha256": "f6f143a2d5514aead1374773d3de5e06210ccf6191c296dd15a9fc0e99801050"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/05_conventional_action_risk_training_profiles.csv",
+      "sha256": "d8237b3060ce359784aaa2f78fb72f37866a06996253f791c5e2db13b66fdc6e"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/05_conventional_action_risk_coefficients.csv",
+      "sha256": "88a374eccc055d6c8e265c2da6797277725c906b853f2596dd359ecc6beb4637"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/05_conventional_action_risk_scaling_profiles.csv",
+      "sha256": "b239ddb8edc9f6826ebbbc7184af6ab0ccfe72fee587fccf897fa1d31b69face"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/05_conventional_action_risk_registry.csv",
+      "sha256": "ba4d539c869362c4182d2b521c90dc07b8fa3d9b0fbc79a491b7c5038d914751"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/predictions/05_in_sample_action_risk_diagnostics.csv",
+      "sha256": "ab850d2dcdee68dc920cd026df4513dbc304936c7396efd3a7de7b9e0e32e4c9"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/05_conventional_fitted_action_risk_distributions.png",
+      "sha256": "6f99880a9a6c3db12529fb88d573ffd25a24585d05b3497c11adb3407ef2230c"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/05_conventional_action_risk_clipping.png",
+      "sha256": "c55b9025fef20349c4a99bb71adc42532508752ad78a7c029c8ad51243e4acee"
+    },
+    {
+      "path": "experiments/selective_classification/configs/05_conventional_action_risk_training_contract.json",
+      "sha256": "24e964ad5fd5966650ee35aa46d0883329b7e298adcac85a72c1b41ea1e74aad"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/05_conventional_action_risk_validation_checks.csv",
+      "sha256": "53f3ad97aa6fbf3404e1aa49519eb86a8f73bf6b677c22feb272e9c3cdb0b4c8"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/reports/05_conventional_action_risk_training_report.txt",
+      "sha256": "d1c01a48b8e69520c3c325a29d6bef29d9fdcc2251573277856ccd33cf3ce97e"
+    }
+  ]
+}

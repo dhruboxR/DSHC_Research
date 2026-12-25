@@ -1,0 +1,32 @@
+[
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "action_risk_configuration",
+    "value": {
+      "estimator": "Ridge regression",
+      "regularization_alpha": 1.0,
+      "fit_intercept": true,
+      "feature_scaling": "StandardScaler",
+      "scaling_fit_scope": "Eligible development OOF rows for the corresponding action",
+      "training_target": "Observed hierarchical loss of the candidate action on development OOF predictions",
+      "training_scope": "Outer development OOF only",
+      "unavailable_actions_in_training": "Exclude from corresponding action fitting",
+      "prediction_range": [
+        0.0,
+        1.0
+      ],
+      "prediction_clipping": true,
+      "hyperparameter_tuning": false,
+      "constant_loss_target_policy": "Return training-only mean loss; report lack of target variation",
+      "minimum_eligible_training_records": 50,
+      "minimum_eligible_training_components": 10,
+      "insufficient_support_policy": "Mark action estimator unavailable; use the same available action set for both methods",
+      "minimum_support_thresholds_empirically_validated": false,
+      "primary_action_score_recalibration": false,
+      "gold_defects_operational_inputs": false,
+      "calibration_used_for_action_model_fitting": false,
+      "test_used_for_action_model_fitting": false,
+      "estimator_fitted": false
+    }
+  }
+]

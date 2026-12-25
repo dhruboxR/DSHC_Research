@@ -1,0 +1,28 @@
+{
+  "research_name": "DSHC",
+  "primary_classifier": "B02",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "classification_threshold": 0.5,
+  "fine_candidate_rule": "Predicted children plus nonredundant predicted parents",
+  "parent_candidate_rule": "Union of predicted parents and ancestors of predicted children",
+  "fine_eligibility": "At least one predicted child",
+  "parent_eligibility": "At least one parent candidate",
+  "review_only": "Neither automated action is eligible",
+  "candidate_population_shared_by_S04_S05": true,
+  "gold_annotations_used": false,
+  "predicted_defects_used_for_candidates": false,
+  "action_risk_scores_used": false,
+  "action_selection_performed": false,
+  "coverage_target_changed": false,
+  "synthetic_candidate_validation_completed": true,
+  "frozen_protocol_snapshot_verified": true,
+  "independent_frozen_utility_reconciliation_pending": true,
+  "coverage_feasibility_assessed": false,
+  "action_risk_training_authorized": false,
+  "independent_evaluation_performed": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false
+}

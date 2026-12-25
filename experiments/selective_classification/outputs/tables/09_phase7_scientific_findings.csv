@@ -1,0 +1,11 @@
+id,finding,result,scope,interpretation
+F01,Maximum automated development coverage,0.37932375,DEVELOPMENT_OOF,Candidate availability limits automated coverage
+F02,Primary 80 percent coverage,0/3 feasible folds,DEVELOPMENT_OOF,Primary development coverage is infeasible
+F03,Common automated coverage ceiling,0.26957638,DEVELOPMENT_OOF,"Diagnostic ceiling, not a replacement primary target"
+F04,FINE lower realized loss,400/552,MATCHED_DEVELOPMENT_HINDSIGHT,FINE is preferable for most matched slots
+F05,PARENT lower realized loss,48/552,MATCHED_DEVELOPMENT_HINDSIGHT,Parent backoff can reduce loss for some slots
+F06,FINE defect coefficient stability,2 positive folds; 1 negative fold,IN_SAMPLE_FIT_DIAGNOSTIC,Fold-dependent fitted coefficient directions
+F07,PARENT defect coefficient stability,3 negative folds,IN_SAMPLE_FIT_DIAGNOSTIC,Consistent fitted coefficient direction
+F08,Matched ranking overlap,0.97402597 to 0.99684543,IN_SAMPLE_ELIGIBLE_SUBSET_DIAGNOSTIC,High agreement at 80 percent of eligible action rows
+F09,Small matched fitted risk changes,5/6 below 0.015,IN_SAMPLE_FIT_DIAGNOSTIC,Descriptive fitted-score similarity
+F10,Independent selective improvement,NOT ESTABLISHED,NO_CONFIRMATORY_EVIDENCE,H3 remains untested

@@ -1,0 +1,196 @@
+check,status
+No completed Script 05 manifest,PASS
+No subsequent Phase 7 manifests,PASS
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+08_development_diagnostics_manifest.json,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+00_phase6_workspace_manifest.json,PASS
+01_error_prediction_dataset_manifest.json,PASS
+02_error_estimator_implementation_manifest.json,PASS
+03_traditional_error_estimators_manifest.json,PASS
+04_primary_error_estimators_manifest.json,PASS
+05_secondary_error_estimators_manifest.json,PASS
+06_oracle_standalone_estimators_manifest.json,PASS
+07_score_diagnostics_manifest.json,PASS
+08_estimator_integration_manifest.json,PASS
+09_phase6_scientific_closure_manifest.json,PASS
+00_phase7_workspace_manifest.json,PASS
+01_candidate_construction_manifest.json,PASS
+02_coverage_feasibility_manifest.json,PASS
+03_action_supervision_manifest.json,PASS
+04A_frozen_protocol_reconciliation_manifest.json,PASS
+04_action_risk_estimator_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Verified source: experiments/selective_classification/configs/04A_development_action_risk_authorization.json,PASS
+Explicit researcher training approval,PASS
+Development training authorized,PASS
+Frozen protocol reconciled,PASS
+Reserved partitions remain blocked,PASS
+Invalid evaluation practices prohibited,PASS
+Prohibited operational inputs excluded,PASS
+Primary comparison preserved,PASS
+Approved folds,PASS
+Approved Ridge configuration,PASS
+Approved support configuration,PASS
+Verified source: experiments/baselines/configs/13A_canonical_feature_contract.json,PASS
+Exact E03 feature dimensions,PASS
+No prohibited feature names,PASS
+Approved model: AR01,PASS
+Approved model: AR02,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_1/03_action_loss_supervision.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_1/04A_reconciled_hierarchical_candidates.csv,PASS
+Fold 1: exact feature schema,PASS
+Fold 1: metadata alignment,PASS
+Fold 1: development population,PASS
+Fold 1: development supervision role,PASS
+Fold 1: candidate development role,PASS
+Fold 1: finite operational features,PASS
+Fold 1/FINE: matched eligibility,PASS
+Fold 1/FINE: expected training support,PASS
+Fold 1/FINE: valid loss targets,PASS
+Fold 1/FINE: minimum support,PASS
+Fold 1/PARENT: matched eligibility,PASS
+Fold 1/PARENT: expected training support,PASS
+Fold 1/PARENT: valid loss targets,PASS
+Fold 1/PARENT: minimum support,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_2/03_action_loss_supervision.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_2/04A_reconciled_hierarchical_candidates.csv,PASS
+Fold 2: exact feature schema,PASS
+Fold 2: metadata alignment,PASS
+Fold 2: development population,PASS
+Fold 2: development supervision role,PASS
+Fold 2: candidate development role,PASS
+Fold 2: finite operational features,PASS
+Fold 2/FINE: matched eligibility,PASS
+Fold 2/FINE: expected training support,PASS
+Fold 2/FINE: valid loss targets,PASS
+Fold 2/FINE: minimum support,PASS
+Fold 2/PARENT: matched eligibility,PASS
+Fold 2/PARENT: expected training support,PASS
+Fold 2/PARENT: valid loss targets,PASS
+Fold 2/PARENT: minimum support,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_3/03_action_loss_supervision.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_3/04A_reconciled_hierarchical_candidates.csv,PASS
+Fold 3: exact feature schema,PASS
+Fold 3: metadata alignment,PASS
+Fold 3: development population,PASS
+Fold 3: development supervision role,PASS
+Fold 3: candidate development role,PASS
+Fold 3: finite operational features,PASS
+Fold 3/FINE: matched eligibility,PASS
+Fold 3/FINE: expected training support,PASS
+Fold 3/FINE: valid loss targets,PASS
+Fold 3/FINE: minimum support,PASS
+Fold 3/PARENT: matched eligibility,PASS
+Fold 3/PARENT: expected training support,PASS
+Fold 3/PARENT: valid loss targets,PASS
+Fold 3/PARENT: minimum support,PASS
+Six development training datasets validated,PASS
+AR01/fold 1: finite eligible risks,PASS
+AR01/fold 1: ineligible risks remain NaN,PASS
+AR01/fold 1: eligible-only scaling,PASS
+AR01/fold 1: frozen regularization,PASS
+AR01/fold 1: constant coefficient validation,PASS
+AR01/fold 1: risk calculation reproduced,PASS
+AR01/fold 1: serialization reproduction,PASS
+AR01/fold 1: rejected calibration,PASS
+AR01/fold 1: rejected outer_test,PASS
+AR01/fold 1: rejected independent_evaluation,PASS
+AR01/fold 1: cross-fold prediction rejected,PASS
+AR02/fold 1: finite eligible risks,PASS
+AR02/fold 1: ineligible risks remain NaN,PASS
+AR02/fold 1: eligible-only scaling,PASS
+AR02/fold 1: frozen regularization,PASS
+AR02/fold 1: constant coefficient validation,PASS
+AR02/fold 1: risk calculation reproduced,PASS
+AR02/fold 1: serialization reproduction,PASS
+AR02/fold 1: rejected calibration,PASS
+AR02/fold 1: rejected outer_test,PASS
+AR02/fold 1: rejected independent_evaluation,PASS
+AR02/fold 1: cross-fold prediction rejected,PASS
+AR01/fold 2: finite eligible risks,PASS
+AR01/fold 2: ineligible risks remain NaN,PASS
+AR01/fold 2: eligible-only scaling,PASS
+AR01/fold 2: frozen regularization,PASS
+AR01/fold 2: constant coefficient validation,PASS
+AR01/fold 2: risk calculation reproduced,PASS
+AR01/fold 2: serialization reproduction,PASS
+AR01/fold 2: rejected calibration,PASS
+AR01/fold 2: rejected outer_test,PASS
+AR01/fold 2: rejected independent_evaluation,PASS
+AR01/fold 2: cross-fold prediction rejected,PASS
+AR02/fold 2: finite eligible risks,PASS
+AR02/fold 2: ineligible risks remain NaN,PASS
+AR02/fold 2: eligible-only scaling,PASS
+AR02/fold 2: frozen regularization,PASS
+AR02/fold 2: constant coefficient validation,PASS
+AR02/fold 2: risk calculation reproduced,PASS
+AR02/fold 2: serialization reproduction,PASS
+AR02/fold 2: rejected calibration,PASS
+AR02/fold 2: rejected outer_test,PASS
+AR02/fold 2: rejected independent_evaluation,PASS
+AR02/fold 2: cross-fold prediction rejected,PASS
+AR01/fold 3: finite eligible risks,PASS
+AR01/fold 3: ineligible risks remain NaN,PASS
+AR01/fold 3: eligible-only scaling,PASS
+AR01/fold 3: frozen regularization,PASS
+AR01/fold 3: constant coefficient validation,PASS
+AR01/fold 3: risk calculation reproduced,PASS
+AR01/fold 3: serialization reproduction,PASS
+AR01/fold 3: rejected calibration,PASS
+AR01/fold 3: rejected outer_test,PASS
+AR01/fold 3: rejected independent_evaluation,PASS
+AR01/fold 3: cross-fold prediction rejected,PASS
+AR02/fold 3: finite eligible risks,PASS
+AR02/fold 3: ineligible risks remain NaN,PASS
+AR02/fold 3: eligible-only scaling,PASS
+AR02/fold 3: frozen regularization,PASS
+AR02/fold 3: constant coefficient validation,PASS
+AR02/fold 3: risk calculation reproduced,PASS
+AR02/fold 3: serialization reproduction,PASS
+AR02/fold 3: rejected calibration,PASS
+AR02/fold 3: rejected outer_test,PASS
+AR02/fold 3: rejected independent_evaluation,PASS
+AR02/fold 3: cross-fold prediction rejected,PASS
+Six unique conventional models,PASS
+All expected models fitted,PASS
+Full diagnostic population,PASS
+Eligible diagnostic count,PASS
+FINE diagnostic count,PASS
+PARENT diagnostic count,PASS
+No independent performance or policy selection claims,PASS
+Coefficient profile count,PASS
+Scaling profile count,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS
+Two diagnostic figures generated,PASS

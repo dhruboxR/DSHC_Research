@@ -1,0 +1,7 @@
+outer_fold,action,eligible_records,eligible_components,support_pass
+1,FINE,259,27,True
+1,PARENT,396,33,True
+2,FINE,192,32,True
+2,PARENT,370,38,True
+3,FINE,101,27,True
+3,PARENT,210,35,True

@@ -1,0 +1,13 @@
+id,decision,status
+D01,Preserve B02 and D02 as primary configurations,PRESERVED
+D02,Preserve S04 versus S05,PRESERVED
+D03,Preserve 80 percent primary coverage,PRESERVED
+D04,Report infeasible coverage instead of forcing predictions,MANDATORY
+D05,Preserve negative and inconsistent development findings,MANDATORY
+D06,Prohibit evaluation with fitted meta-estimator scores,MANDATORY
+D07,Use identical action availability for matched policies,MANDATORY
+D08,Retain frozen hierarchical loss and sensitivity costs,PRESERVED
+D09,Do not replace the primary baseline using pilot results,MANDATORY
+D10,Plan controlled stronger-classifier robustness experiments,APPROVED_FOR_PLANNING
+D11,Keep calibration and outer test access blocked,MANDATORY
+D12,Require independent evaluation before hypothesis conclusions,MANDATORY

@@ -1,0 +1,721 @@
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+00 | WORKSPACE INITIALIZATION
+========================================================================
+
+========================================================================
+00 | FINAL PHASE 7 WORKSPACE SUMMARY
+========================================================================
+Phase 4 scripts verified      : 19
+Phase 5 scripts verified      : 10
+Phase 6 scripts verified      : 10
+Inherited artifacts verified : 519
+Frozen artifacts verified    : 422
+Frozen protocols recovered   : 9
+Development input sources    : 15
+Development OOF slots        : 2573
+Proposed action-risk models  : 4
+Validation checks            : 183
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Phase 6 scientific closure    : APPROVED
+Phase 7 workspace             : INITIALIZED
+Primary classifier            : B02
+Primary defect predictor      : D02
+Primary comparison            : S04 VS S05
+Primary coverage target       : 80%
+Frozen policy reconciliation  : PENDING
+Candidate construction        : NOT STARTED
+Coverage feasibility          : UNKNOWN
+Action-risk model training    : BLOCKED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified     : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+01 | HIERARCHICAL CANDIDATE CONSTRUCTION
+========================================================================
+
+========================================================================
+01 | FINAL HIERARCHICAL CANDIDATE SUMMARY
+========================================================================
+Inherited artifacts verified : 527
+Frozen artifacts verified    : 422
+Parent categories            : 9
+Child categories             : 40
+Synthetic candidate cases    : 6
+Development candidate slots  : 2573
+FINE eligible slots          : 552
+PARENT eligible slots        : 976
+Parent-only slots            : 424
+Review-only slots            : 1597
+Validation checks            : 2699
+Failed validation checks     : 0
+
+FOLD-SPECIFIC CANDIDATE PROFILES
+ outer_fold  records  fine_eligible_records  parent_eligible_records  parent_only_records  review_only_records
+          1      860                    259                      396                  137                  464
+          2      934                    192                      370                  178                  564
+          3      779                    101                      210                  109                  569
+
+RESEARCH STATUS
+Candidate construction       : COMPLETED
+Taxonomy validation          : PASS
+Synthetic validation         : PASS
+Shared S04/S05 candidates    : VALIDATED
+Gold operational inputs      : NONE
+Frozen utility reconciliation: PENDING
+Coverage feasibility         : PENDING
+Action-risk training         : BLOCKED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+02 | ACTION ELIGIBILITY AND COVERAGE FEASIBILITY
+========================================================================
+
+========================================================================
+02 | FINAL COVERAGE FEASIBILITY SUMMARY
+========================================================================
+Inherited artifacts verified : 536
+Frozen artifacts verified    : 422
+Development candidate slots  : 2573
+FINE eligible slots          : 552
+Automated eligible slots     : 976
+REVIEW-only slots            : 1597
+Maximum automated coverage   : 37.93%
+Common FINE ceiling          : 12.97%
+Common automated ceiling     : 26.96%
+Primary required slots       : 2060
+Primary shortfall slots      : 1084
+80% feasible folds           : 0/3
+Coverage budget comparisons  : 30
+Provisional support passes   : 6/6
+Figures generated            : 4
+Validation checks            : 95
+Failed validation checks     : 0
+
+FOLD COVERAGE PROFILES
+ outer_fold  records  fine_pct  automated_pct  shortfall
+          1      860     30.12          46.05        292
+          2      934     20.56          39.61        378
+          3      779     12.97          26.96        414
+
+ACTION TRAINING SUPPORT
+ outer_fold action  eligible_records  eligible_leakage_components  provisional_support_pass
+          1   FINE               259                           27                      True
+          1 PARENT               396                           33                      True
+          2   FINE               192                           32                      True
+          2 PARENT               370                           38                      True
+          3   FINE               101                           27                      True
+          3 PARENT               210                           35                      True
+
+RESEARCH STATUS
+Coverage feasibility         : ASSESSED
+Primary coverage target      : 80% PRESERVED
+Common feasible range        : QUANTIFIED
+Primary hypothesis H3        : UNTESTED
+Frozen utility reconciliation: PENDING
+Action-loss supervision      : NOT STARTED
+Action-risk training         : BLOCKED
+Independent evaluation       : NOT PERFORMED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+03 | HIERARCHICAL LOSS AND ACTION SUPERVISION
+========================================================================
+
+========================================================================
+03 | FINAL ACTION SUPERVISION SUMMARY
+========================================================================
+Inherited artifacts verified : 550
+Frozen artifacts verified    : 422
+Synthetic loss comparisons   : 30
+Development supervision slots: 2573
+FINE loss targets            : 552
+PARENT loss targets          : 976
+Total eligible loss targets  : 1528
+Matched action slots         : 552
+Backoff cost configurations  : 3
+Figures generated            : 4
+Validation checks            : 9906
+Failed validation checks     : 0
+
+ACTION LOSS PROFILES
+ outer_fold action  eligible_records  mean_loss  loss_std  unique_loss_values
+          1   FINE               259    0.32754   0.46645                   4
+          1 PARENT               396    0.63748   0.21782                   6
+          2   FINE               192    0.23958   0.41758                   3
+          2 PARENT               370    0.60248   0.19294                   4
+          3   FINE               101    0.30198   0.43418                   3
+          3 PARENT               210    0.65238   0.21081                   4
+
+MATCHED HINDSIGHT COMPARISONS
+ outer_fold  fine_better_records  parent_better_records  equal_loss_records
+          1                  176                     20                  63
+          2                  149                     20                  23
+          3                   75                      8                  18
+
+RESEARCH STATUS
+Frozen loss reconciliation   : COMPLETED
+Action-loss supervision      : CONSTRUCTED
+Ineligible action losses     : NaN VALIDATED
+Backoff cost sensitivity     : VALIDATED
+Gold operational inputs      : NONE
+Frozen candidate reconciliation: PENDING
+Action-risk specification    : PENDING
+Action-risk training         : BLOCKED
+Primary hypothesis H3        : UNTESTED
+Independent evaluation       : NOT PERFORMED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+04 | ACTION-RISK ESTIMATOR IMPLEMENTATION
+========================================================================
+
+========================================================================
+04 | FINAL ACTION-RISK IMPLEMENTATION SUMMARY
+========================================================================
+Inherited artifacts verified : 564
+Frozen artifacts verified    : 422
+Model configurations          : 4
+Synthetic records             : 240
+Synthetic eligible records    : 180
+Synthetic leakage components  : 20
+Synthetic models validated    : 4
+Validation checks             : 129
+Failed validation checks      : 0
+
+RESEARCH STATUS
+Action-risk implementation    : COMPLETED (SYNTHETIC)
+Eligible-only scaling         : VALIDATED
+Constant supervision          : VALIDATED
+Risk clipping                 : VALIDATED
+Insufficient support handling : VALIDATED
+Model serialization           : VALIDATED
+Ineligible risk policy        : NaN VALIDATED
+Frozen specification evidence : RECOVERED
+Frozen specification review   : PENDING
+Frozen candidate review       : PENDING
+Actual action-risk training   : BLOCKED
+Primary hypothesis H3         : UNTESTED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+
+FROZEN ACTION-RISK PROTOCOL EXTRACTS
+
+11C_final_experimental_specification.json | action_risk_configuration
+{
+  "estimator": "Ridge regression",
+  "regularization_alpha": 1.0,
+  "fit_intercept": true,
+  "feature_scaling": "StandardScaler",
+  "scaling_fit_scope": "Eligible development OOF rows for the corresponding action",
+  "training_target": "Observed hierarchical loss of the candidate action on development OOF predictions",
+  "training_scope": "Outer development OOF only",
+  "unavailable_actions_in_training": "Exclude from corresponding action fitting",
+  "prediction_range": [
+    0.0,
+    1.0
+  ],
+  "prediction_clipping": true,
+  "hyperparameter_tuning": false,
+  "constant_loss_target_policy": "Return training-only mean loss; report lack of target variation",
+  "minimum_eligible_training_records": 50,
+  "minimum_eligible_training_components": 10,
+  "insufficient_support_policy": "Mark action estimator unavailable; use the same available action set for both methods",
+  "minimum_support_thresholds_empirically_validated": false,
+  "primary_action_score_recalibration": false,
+  "gold_defects_operational_inputs": false,
+  "calibration_used_for_action_model_fitting": false,
+  "test_used_for_action_model_fitting": false,
+  "estimator_fitted": false
+}
+
+FROZEN CANDIDATE FUNCTION
+def construct_action_candidates(
+    parent_predictions,
+    child_predictions,
+    child_to_parent
+):
+
+    parents = set(parent_predictions)
+    children = set(child_predictions)
+
+    parent_universe = set(
+        child_to_parent.values()
+    )
+
+    child_universe = set(child_to_parent)
+
+    if not parents <= parent_universe:
+        raise ValueError("Unknown parent prediction.")
+
+    if not children <= child_universe:
+        raise ValueError("Unknown child prediction.")
+
+    # FINE must contain at least one child label.
+    # Additional nonredundant parents are permitted.
+
+    if children:
+
+        fine = nonredundant_prediction(
+            parents | children,
+            child_to_parent
+        )
+
+    else:
+
+        fine = set()
+
+    # Parent-only predictions remain available
+    # even when no child is predicted.
+
+    parent = parents | {
+        child_to_parent[child]
+        for child in children
+    }
+
+    return {
+        "FINE": fine,
+        "PARENT": parent
+    }
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+04A | FROZEN PROTOCOL RECONCILIATION
+========================================================================
+
+========================================================================
+04A | FINAL FROZEN PROTOCOL RECONCILIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 572
+Frozen artifacts verified    : 422
+Candidate slots reconciled   : 2573
+FINE representation fixes    : 424
+Eligible candidate changes   : 0
+Eligibility changes          : 0
+Loss supervision changes     : 0
+FINE training targets        : 552
+PARENT training targets      : 976
+Training support checks      : 6/6
+Action-risk configurations   : 4
+Validation checks            : 10883
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Frozen Ridge configuration   : RECONCILED
+Frozen candidate utility     : RECONCILED
+Frozen loss utility          : RECONCILED
+Matched operational features : VALIDATED
+Original artifacts           : PRESERVED
+Development training approval: PENDING APPROVAL
+Development fitting interface: PENDING
+Actual action-risk training  : NOT STARTED
+Primary coverage target      : 80% PRESERVED
+Primary hypothesis H3        : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+usage: 04A_frozen_protocol_reconciliation.py [-h] [--authorize-training]
+04A_frozen_protocol_reconciliation.py: error: unrecognized arguments: --authorize-trainingcd /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+04A | FROZEN PROTOCOL RECONCILIATION
+========================================================================
+
+========================================================================
+04A | FINAL FROZEN PROTOCOL RECONCILIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 572
+Frozen artifacts verified    : 422
+Candidate slots reconciled   : 2573
+FINE representation fixes    : 424
+Eligible candidate changes   : 0
+Eligibility changes          : 0
+Loss supervision changes     : 0
+FINE training targets        : 552
+PARENT training targets      : 976
+Training support checks      : 6/6
+Action-risk configurations   : 4
+Validation checks            : 10883
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Frozen Ridge configuration   : RECONCILED
+Frozen candidate utility     : RECONCILED
+Frozen loss utility          : RECONCILED
+Matched operational features : VALIDATED
+Original artifacts           : PRESERVED
+Development training approval: AUTHORIZED
+Development fitting interface: PENDING
+Actual action-risk training  : NOT STARTED
+Primary coverage target      : 80% PRESERVED
+Primary hypothesis H3        : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+05 | CONVENTIONAL ACTION-RISK TRAINING
+========================================================================
+
+========================================================================
+05 | FINAL CONVENTIONAL ACTION-RISK TRAINING SUMMARY
+========================================================================
+Inherited artifacts verified : 581
+Frozen artifacts verified    : 422
+Conventional models trained  : 6
+Ridge models                 : 6
+Constant fallback models     : 0
+AR01 training targets        : 552
+AR02 training targets        : 976
+Eligible diagnostic scores   : 1528
+Ineligible diagnostic slots  : 3618
+Coefficient profiles         : 930
+Scaling profiles             : 930
+Figures generated            : 2
+Validation checks            : 195
+Failed validation checks     : 0
+Execution seconds            : 1.56
+
+MODEL TRAINING PROFILES
+ outer_fold model  eligible_records  mean_training_loss  mean_fitted_risk  clipped_low_records  clipped_high_records
+          1  AR01               259             0.32754           0.33786                   34                     3
+          1  AR02               396             0.63748           0.63706                    0                     3
+          2  AR01               192             0.23958           0.25771                   47                     0
+          2  AR02               370             0.60248           0.60223                    0                     1
+          3  AR01               101             0.30198           0.31843                   19                     2
+          3  AR02               210             0.65238           0.65139                    0                     4
+
+RESEARCH STATUS
+Development fitting interface: IMPLEMENTED
+Conventional AR01/AR02       : TRAINED
+Eligible-only scaling        : VALIDATED
+Model reproduction           : VALIDATED
+Reserved prediction guards   : VALIDATED
+Diagnostic score role         : IN-SAMPLE ONLY
+Defect-informed AR03/AR04    : PENDING
+Policy selection              : NOT PERFORMED
+Primary coverage target       : 80% PRESERVED
+Primary hypothesis H3         : UNTESTED
+Independent evaluation        : NOT PERFORMED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+06 | DEFECT-INFORMED ACTION-RISK TRAINING
+========================================================================
+
+========================================================================
+06 | FINAL DEFECT-INFORMED ACTION-RISK TRAINING SUMMARY
+========================================================================
+Inherited artifacts verified : 597
+Frozen artifacts verified    : 422
+Defect-informed models       : 6
+Total action-risk models     : 12
+AR03 training targets        : 552
+AR04 training targets        : 976
+Eligible diagnostic scores   : 1528
+Ineligible diagnostic slots  : 3618
+Coefficient profiles         : 936
+Scaling profiles             : 936
+Matched model comparisons    : 6
+Figures generated            : 3
+Validation checks            : 255
+Failed validation checks     : 0
+Execution seconds            : 2.21
+
+MODEL TRAINING PROFILES
+ outer_fold model  eligible_records  mean_training_loss  mean_fitted_risk  clipped_low_records  clipped_high_records
+          1  AR03               259             0.32754           0.33785                   33                     3
+          1  AR04               396             0.63748           0.63706                    0                     3
+          2  AR03               192             0.23958           0.25957                   45                     2
+          2  AR04               370             0.60248           0.60224                    0                     1
+          3  AR03               101             0.30198           0.31807                   19                     2
+          3  AR04               210             0.65238           0.65153                    0                     4
+
+MATCHED FITTED RISK DIAGNOSTICS
+ outer_fold action  defect_coef  mean_abs_change  spearman
+          1   FINE    -0.016241         0.004416  0.999469
+          1 PARENT    -0.008590         0.003136  0.999265
+          2   FINE     0.154078         0.035069  0.970302
+          2 PARENT    -0.006079         0.002294  0.999269
+          3   FINE     0.021304         0.003794  0.999613
+          3 PARENT    -0.034643         0.014388  0.991739
+
+RESEARCH STATUS
+Conventional AR01/AR02       : PRESERVED
+Defect-informed AR03/AR04    : TRAINED
+Matched training populations : VALIDATED
+Matched loss supervision     : VALIDATED
+Matched feature scaling      : VALIDATED
+Matched action availability  : VALIDATED
+Model reproduction           : VALIDATED
+Reserved prediction guards   : VALIDATED
+Diagnostic score role         : IN-SAMPLE ONLY
+Policy selection              : NOT PERFORMED
+Primary coverage target       : 80% PRESERVED
+Primary hypothesis H3         : UNTESTED
+Independent evaluation        : NOT PERFORMED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+07 | SELECTIVE POLICY IMPLEMENTATION
+========================================================================
+
+========================================================================
+07 | FINAL SELECTIVE POLICY VALIDATION SUMMARY
+========================================================================
+Inherited artifacts verified : 616
+Frozen artifacts verified    : 422
+Action-risk models registered : 12
+Primary policies implemented  : 2
+Randomized synthetic cases    : 200
+Randomized policy comparisons : 1600
+Synthetic coverage points     : 100
+Feasible synthetic points     : 85
+Frozen utility interfaces     : 15
+Figures generated             : 2
+Validation checks             : 9958
+Failed validation checks      : 0
+
+RESEARCH STATUS
+S04/S05 decision mechanism    : IMPLEMENTED
+Minimum-risk action selection : VALIDATED
+FINE action tie-breaking      : VALIDATED
+Deterministic retention       : VALIDATED
+Matched action availability   : VALIDATED
+Ineligible action handling    : VALIDATED
+Infeasible coverage handling  : VALIDATED
+Synthetic risk calculation    : VALIDATED
+Frozen inference integration  : PENDING
+Secondary policy integration  : PENDING
+Empirical models executed     : NO
+Empirical policy selection    : NOT PERFORMED
+Primary coverage target       : 80% PRESERVED
+Primary hypothesis H3         : UNTESTED
+Independent evaluation        : NOT PERFORMED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+08 | ACTION-RISK INTEGRATION
+========================================================================
+
+========================================================================
+08 | FINAL ACTION-RISK INTEGRATION SUMMARY
+========================================================================
+Inherited artifacts verified : 626
+Frozen artifacts verified    : 422
+Registered models            : 12
+Reproduced models            : 12
+Eligible scores reproduced   : 3056
+Ineligible diagnostic slots  : 7236
+Maximum raw difference       : 0.000e+00
+Maximum clipped difference   : 0.000e+00
+Coefficient profiles         : 1866
+Stability profiles           : 622
+Matched ranking profiles     : 18
+Methodological requirements  : 14
+Figures generated            : 3
+Validation checks            : 2044
+Failed validation checks     : 0
+
+MATCHED RANKING DIAGNOSTICS (80% OF ELIGIBLE ACTION ROWS)
+ outer_fold action  spearman_correlation  kendall_correlation  ranking_overlap
+          1   FINE              0.999469             0.985802         0.995192
+          1 PARENT              0.999265             0.979691         0.996845
+          2   FINE              0.970302             0.881524         0.974026
+          2 PARENT              0.999269             0.980748         0.996622
+          3   FINE              0.999613             0.990570         0.987654
+          3 PARENT              0.991739             0.925430         0.988095
+
+MODEL CLIPPING PROFILES
+model  eligible_records  clipped_low_records  clipped_high_records  clipping_pct
+ AR01               552                  100                     5       19.0217
+ AR02               976                    0                     8        0.8197
+ AR03               552                   97                     7       18.8406
+ AR04               976                    0                     8        0.8197
+
+RESEARCH STATUS
+Action-risk integration      : COMPLETED
+Model reproduction           : VALIDATED
+Coefficient stability        : ASSESSED
+Ranking agreement            : ASSESSED
+Matched action availability  : PRESERVED
+Diagnostic score role        : IN-SAMPLE ONLY
+Primary comparison           : S04 VS S05 PRESERVED
+Primary coverage target      : 80% PRESERVED
+Primary hypothesis H3        : UNTESTED
+Additional training          : NONE
+Empirical policy selection   : NOT PERFORMED
+Independent evaluation       : NOT PERFORMED
+Frozen inference integration : PENDING
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+09 | FINAL READINESS AND SCIENTIFIC CLOSURE
+========================================================================
+
+========================================================================
+09 | FINAL PHASE 7 SCIENTIFIC CLOSURE SUMMARY
+========================================================================
+Inherited artifacts verified : 639
+Frozen artifacts verified    : 422
+Planned scripts completed    : 10/10
+Corrective scripts completed : 1/1
+Technical readiness gates    : 10/10
+Registered action-risk models: 12
+Reproduced action-risk models: 12
+Eligible reproduced scores   : 3056
+Registered figures           : 18
+Methodological requirements  : 14
+Validation checks            : 1240
+Failed validation checks     : 0
+
+SCIENTIFIC FINDINGS
+Maximum FINE coverage        : 21.45%
+Maximum automated coverage   : 37.93%
+Common automated ceiling     : 26.96%
+80% feasible development folds: 0/3
+Primary coverage shortfall   : 1084
+FINE lower loss              : 400/552
+PARENT lower loss            : 48/552
+Equal action loss            : 104/552
+Matched ranking overlap      : 97.40% - 99.68%
+AR01 clipping                : 19.02%
+AR02 clipping                : 0.82%
+AR03 clipping                : 18.84%
+AR04 clipping                : 0.82%
+Independent improvement      : NOT ESTABLISHED
+
+RESEARCH STATUS
+Phase 7 primary implementation: COMPLETED
+Primary comparison            : S04 VS S05 PRESERVED
+Primary coverage target       : 80% PRESERVED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Negative findings             : PRESERVED
+Phase 7 scientific closure    : PENDING
+Phase 8 development planning  : BLOCKED
+Phase 8 empirical training     : BLOCKED
+Secondary policy integration  : PENDING
+Final inference reconciliation: PENDING
+Formal hypothesis testing      : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO
+
+
+python experiments/selective_classification/scripts/09_phase7_scientific_closure.py --approve-closure
+========================================================================
+DSHC RESEARCH
+PHASE 7 | SELECTIVE HIERARCHICAL CLASSIFICATION
+09 | FINAL READINESS AND SCIENTIFIC CLOSURE
+========================================================================
+
+========================================================================
+09 | FINAL PHASE 7 SCIENTIFIC CLOSURE SUMMARY
+========================================================================
+Inherited artifacts verified : 639
+Frozen artifacts verified    : 422
+Planned scripts completed    : 10/10
+Corrective scripts completed : 1/1
+Technical readiness gates    : 10/10
+Registered action-risk models: 12
+Reproduced action-risk models: 12
+Eligible reproduced scores   : 3056
+Registered figures           : 18
+Methodological requirements  : 14
+Validation checks            : 1240
+Failed validation checks     : 0
+
+SCIENTIFIC FINDINGS
+Maximum FINE coverage        : 21.45%
+Maximum automated coverage   : 37.93%
+Common automated ceiling     : 26.96%
+80% feasible development folds: 0/3
+Primary coverage shortfall   : 1084
+FINE lower loss              : 400/552
+PARENT lower loss            : 48/552
+Equal action loss            : 104/552
+Matched ranking overlap      : 97.40% - 99.68%
+AR01 clipping                : 19.02%
+AR02 clipping                : 0.82%
+AR03 clipping                : 18.84%
+AR04 clipping                : 0.82%
+Independent improvement      : NOT ESTABLISHED
+
+RESEARCH STATUS
+Phase 7 primary implementation: COMPLETED
+Primary comparison            : S04 VS S05 PRESERVED
+Primary coverage target       : 80% PRESERVED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Negative findings             : PRESERVED
+Phase 7 scientific closure    : APPROVED
+Phase 8 development planning  : AUTHORIZED FOR PLANNING
+Phase 8 empirical training     : BLOCKED
+Secondary policy integration  : PENDING
+Final inference reconciliation: PENDING
+Formal hypothesis testing      : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

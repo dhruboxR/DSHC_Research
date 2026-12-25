@@ -1,0 +1,130 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+08_development_diagnostics_manifest.json,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+00_phase6_workspace_manifest.json,PASS
+01_error_prediction_dataset_manifest.json,PASS
+02_error_estimator_implementation_manifest.json,PASS
+03_traditional_error_estimators_manifest.json,PASS
+04_primary_error_estimators_manifest.json,PASS
+05_secondary_error_estimators_manifest.json,PASS
+06_oracle_standalone_estimators_manifest.json,PASS
+07_score_diagnostics_manifest.json,PASS
+08_estimator_integration_manifest.json,PASS
+09_phase6_scientific_closure_manifest.json,PASS
+00_phase7_workspace_manifest.json,PASS
+01_candidate_construction_manifest.json,PASS
+02_coverage_feasibility_manifest.json,PASS
+03_action_supervision_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Verified input: experiments/selective_classification/configs/00_phase7_authorization.json,PASS
+Synthetic implementation authorized,PASS
+Actual action-risk training remains blocked,PASS
+Reserved evaluation blocked,PASS
+Loss supervision constructed,PASS
+Eligible supervision counts reconciled,PASS
+Verified input: experiments/baselines/configs/13A_canonical_feature_contract.json,PASS
+Matched operational feature sets,PASS
+Gold features excluded,PASS
+Unique frozen file: 11C_final_experimental_specification.json,PASS
+Unique frozen file: 08_selective_prediction_policy.json,PASS
+Unique frozen file: 08_selective_comparison_policy.json,PASS
+Unique frozen file: dshc_selective_policy_v2.py,PASS
+Frozen candidate function recovered,PASS
+AR01: Ridge fitting,PASS
+AR01: eligible-only training,PASS
+AR01: eligible-only scaling,PASS
+AR01: constant feature retained,PASS
+AR01: constant coefficient zero,PASS
+AR01: valid eligible risks,PASS
+AR01: ineligible risks remain NaN,PASS
+AR01: no eligible candidates,PASS
+AR01: clipping reproduced,PASS
+AR01: extreme-score clipping,PASS
+AR01: serialization reproduction,PASS
+AR01: deterministic fitting,PASS
+AR02: Ridge fitting,PASS
+AR02: eligible-only training,PASS
+AR02: eligible-only scaling,PASS
+AR02: constant feature retained,PASS
+AR02: constant coefficient zero,PASS
+AR02: valid eligible risks,PASS
+AR02: ineligible risks remain NaN,PASS
+AR02: no eligible candidates,PASS
+AR02: clipping reproduced,PASS
+AR02: extreme-score clipping,PASS
+AR02: serialization reproduction,PASS
+AR02: deterministic fitting,PASS
+AR03: Ridge fitting,PASS
+AR03: eligible-only training,PASS
+AR03: eligible-only scaling,PASS
+AR03: constant feature retained,PASS
+AR03: constant coefficient zero,PASS
+AR03: valid eligible risks,PASS
+AR03: ineligible risks remain NaN,PASS
+AR03: no eligible candidates,PASS
+AR03: clipping reproduced,PASS
+AR03: extreme-score clipping,PASS
+AR03: serialization reproduction,PASS
+AR03: deterministic fitting,PASS
+AR04: Ridge fitting,PASS
+AR04: eligible-only training,PASS
+AR04: eligible-only scaling,PASS
+AR04: constant feature retained,PASS
+AR04: constant coefficient zero,PASS
+AR04: valid eligible risks,PASS
+AR04: ineligible risks remain NaN,PASS
+AR04: no eligible candidates,PASS
+AR04: clipping reproduced,PASS
+AR04: extreme-score clipping,PASS
+AR04: serialization reproduction,PASS
+AR04: deterministic fitting,PASS
+Constant supervision fallback,PASS
+Constant supervision prediction,PASS
+Insufficient record support rejected,PASS
+Insufficient component support rejected,PASS
+Unsupported estimator cannot predict,PASS
+Missing eligible loss rejected,PASS
+Out-of-range loss rejected,PASS
+Finite ineligible loss rejected,PASS
+Nonfinite operational feature rejected,PASS
+Reordered feature schema rejected,PASS
+Gold operational feature rejected,PASS
+Realized loss operational feature rejected,PASS
+Unauthorized fitting role: development_oof,PASS
+Unauthorized prediction role: development_oof,PASS
+Unauthorized fitting role: calibration,PASS
+Unauthorized prediction role: calibration,PASS
+Unauthorized fitting role: outer_test,PASS
+Unauthorized prediction role: outer_test,PASS
+Cross-fold prediction rejected,PASS
+Repeated fitting rejected,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS

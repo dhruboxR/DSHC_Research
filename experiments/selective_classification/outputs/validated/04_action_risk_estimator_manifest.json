@@ -1,0 +1,66 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "script": "04",
+  "created_at": "2026-12-12T19:57:25.757368+00:00",
+  "verified_inherited_artifacts": 564,
+  "frozen_artifacts_verified": 422,
+  "action_risk_configurations": 4,
+  "synthetic_models_validated": 4,
+  "synthetic_records": 240,
+  "synthetic_eligible_records": 180,
+  "action_risk_estimator_implemented": true,
+  "synthetic_validation_completed": true,
+  "eligible_only_scaling_validated": true,
+  "constant_supervision_validated": true,
+  "risk_clipping_validated": true,
+  "support_handling_validated": true,
+  "serialization_validated": true,
+  "ineligible_risk_policy_validated": true,
+  "frozen_specification_evidence_recovered": true,
+  "frozen_specification_reconciled": false,
+  "frozen_candidate_utility_reconciled": false,
+  "action_risk_training_authorized": false,
+  "action_risk_training_performed": false,
+  "validation_checks": 129,
+  "all_validation_checks_passed": true,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/selective_classification/outputs/validated/04_frozen_action_risk_protocol_evidence.json",
+      "sha256": "fe8ddd24ae4fbab10935d72a714dce3bb77872653b7b525357d2f9faa9bbe752"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/04_action_risk_protocol_extracts.json",
+      "sha256": "02a658790c922e6941772d9cdbf798a4d0c466709cb58a59f71888ac07d36b4b"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/04_frozen_candidate_utility_evidence.json",
+      "sha256": "0ff1949aaf7268c53d6f326bbbdf6ff09b45a62d5055e386f3b49e20b32a42ad"
+    },
+    {
+      "path": "experiments/selective_classification/scripts/dshc_action_risk_estimator.py",
+      "sha256": "84076f23f9e886c39cf9f1811f6d7b609888bff4f30d1f7cba715394ec33bc64"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/04_synthetic_action_risk_profiles.csv",
+      "sha256": "1b653afc2d71131f8c8282aee8a79a934c9e3d614608eb0694b64837f9533786"
+    },
+    {
+      "path": "experiments/selective_classification/configs/04_action_risk_estimator_contract.json",
+      "sha256": "5eb6dc8775793e26ae947c10bb23b49ea6bc590f116db905425cc70f8710e727"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/04_action_risk_validation_checks.csv",
+      "sha256": "9bc80e3fa744004d5a0f9e1b7983b078894b5a21b724765375cc38063d68494f"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/reports/04_action_risk_implementation_report.txt",
+      "sha256": "54165e33fbf07aa276ad13db897328c204af6d0c101bf8389da31fa36306e9f7"
+    }
+  ]
+}

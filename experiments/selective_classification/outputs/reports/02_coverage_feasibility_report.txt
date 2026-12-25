@@ -1,0 +1,50 @@
+
+========================================================================
+02 | FINAL COVERAGE FEASIBILITY SUMMARY
+========================================================================
+Inherited artifacts verified : 536
+Frozen artifacts verified    : 422
+Development candidate slots  : 2573
+FINE eligible slots          : 552
+Automated eligible slots     : 976
+REVIEW-only slots            : 1597
+Maximum automated coverage   : 37.93%
+Common FINE ceiling          : 12.97%
+Common automated ceiling     : 26.96%
+Primary required slots       : 2060
+Primary shortfall slots      : 1084
+80% feasible folds           : 0/3
+Coverage budget comparisons  : 30
+Provisional support passes   : 6/6
+Figures generated            : 4
+Validation checks            : 95
+Failed validation checks     : 0
+
+FOLD COVERAGE PROFILES
+ outer_fold  records  fine_pct  automated_pct  shortfall
+          1      860     30.12          46.05        292
+          2      934     20.56          39.61        378
+          3      779     12.97          26.96        414
+
+ACTION TRAINING SUPPORT
+ outer_fold action  eligible_records  eligible_leakage_components  provisional_support_pass
+          1   FINE               259                           27                      True
+          1 PARENT               396                           33                      True
+          2   FINE               192                           32                      True
+          2 PARENT               370                           38                      True
+          3   FINE               101                           27                      True
+          3 PARENT               210                           35                      True
+
+RESEARCH STATUS
+Coverage feasibility         : ASSESSED
+Primary coverage target      : 80% PRESERVED
+Common feasible range        : QUANTIFIED
+Primary hypothesis H3        : UNTESTED
+Frozen utility reconciliation: PENDING
+Action-loss supervision      : NOT STARTED
+Action-risk training         : BLOCKED
+Independent evaluation       : NOT PERFORMED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

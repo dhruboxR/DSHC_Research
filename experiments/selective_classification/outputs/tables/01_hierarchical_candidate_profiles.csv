@@ -1,0 +1,4 @@
+outer_fold,records,fine_eligible_records,parent_eligible_records,parent_only_records,review_only_records,raw_empty_child_records,redundant_parent_assignments_removed,ancestor_assignments_added,mean_fine_candidate_size,mean_parent_candidate_size
+1,860,259,396,137,464,601,250,9,0.4627906976744186,0.4627906976744186
+2,934,192,370,178,564,742,180,12,0.39721627408993576,0.3961456102783726
+3,779,101,210,109,569,678,96,5,0.26957637997432604,0.26957637997432604

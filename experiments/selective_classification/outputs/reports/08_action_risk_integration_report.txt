@@ -1,0 +1,54 @@
+
+========================================================================
+08 | FINAL ACTION-RISK INTEGRATION SUMMARY
+========================================================================
+Inherited artifacts verified : 626
+Frozen artifacts verified    : 422
+Registered models            : 12
+Reproduced models            : 12
+Eligible scores reproduced   : 3056
+Ineligible diagnostic slots  : 7236
+Maximum raw difference       : 0.000e+00
+Maximum clipped difference   : 0.000e+00
+Coefficient profiles         : 1866
+Stability profiles           : 622
+Matched ranking profiles     : 18
+Methodological requirements  : 14
+Figures generated            : 3
+Validation checks            : 2044
+Failed validation checks     : 0
+
+MATCHED RANKING DIAGNOSTICS (80% OF ELIGIBLE ACTION ROWS)
+ outer_fold action  spearman_correlation  kendall_correlation  ranking_overlap
+          1   FINE              0.999469             0.985802         0.995192
+          1 PARENT              0.999265             0.979691         0.996845
+          2   FINE              0.970302             0.881524         0.974026
+          2 PARENT              0.999269             0.980748         0.996622
+          3   FINE              0.999613             0.990570         0.987654
+          3 PARENT              0.991739             0.925430         0.988095
+
+MODEL CLIPPING PROFILES
+model  eligible_records  clipped_low_records  clipped_high_records  clipping_pct
+ AR01               552                  100                     5       19.0217
+ AR02               976                    0                     8        0.8197
+ AR03               552                   97                     7       18.8406
+ AR04               976                    0                     8        0.8197
+
+RESEARCH STATUS
+Action-risk integration      : COMPLETED
+Model reproduction           : VALIDATED
+Coefficient stability        : ASSESSED
+Ranking agreement            : ASSESSED
+Matched action availability  : PRESERVED
+Diagnostic score role        : IN-SAMPLE ONLY
+Primary comparison           : S04 VS S05 PRESERVED
+Primary coverage target      : 80% PRESERVED
+Primary hypothesis H3        : UNTESTED
+Additional training          : NONE
+Empirical policy selection   : NOT PERFORMED
+Independent evaluation       : NOT PERFORMED
+Frozen inference integration : PENDING
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

@@ -1,0 +1,21 @@
+{
+  "development_slots": 2573,
+  "fine_eligible_slots": 552,
+  "automated_eligible_slots": 976,
+  "review_only_slots": 1597,
+  "slot_weighted_maximum_fine_coverage": 0.21453556160124368,
+  "slot_weighted_maximum_automated_coverage": 0.3793237465993004,
+  "slot_weighted_minimum_review_fraction": 0.6206762534006995,
+  "common_fine_coverage_ceiling": 0.12965340179717585,
+  "common_fine_coverage_exact": "101/779",
+  "common_automated_coverage_ceiling": 0.26957637997432604,
+  "common_automated_coverage_exact": "210/779",
+  "primary_coverage_target": 0.8,
+  "primary_required_slots": 2060,
+  "primary_shortfall_slots": 1084,
+  "primary_feasible_development_folds": 0,
+  "primary_feasible_all_development_folds": false,
+  "provisional_action_support_passes": 6,
+  "diagnostic_only": true,
+  "independent_coverage_feasibility_unknown": true
+}

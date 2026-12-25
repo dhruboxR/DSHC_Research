@@ -1,0 +1,3 @@
+model,action,feature,mean_coefficient,coefficient_std,minimum_coefficient,maximum_coefficient,positive_folds,negative_folds,near_zero_folds,sign_reversal,constant_feature_folds,diagnostic_only
+AR03,FINE,predicted_non_conformance_probability,0.05304696794278082,0.07306517186589917,-0.016240640614029633,0.15407751400784653,2,1,0,True,0,True
+AR04,PARENT,predicted_non_conformance_probability,-0.0164372272410355,0.012914307374693236,-0.034643181183488914,-0.006078689344949728,0,3,0,False,0,True

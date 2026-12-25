@@ -1,0 +1,36 @@
+
+========================================================================
+01 | FINAL HIERARCHICAL CANDIDATE SUMMARY
+========================================================================
+Inherited artifacts verified : 527
+Frozen artifacts verified    : 422
+Parent categories            : 9
+Child categories             : 40
+Synthetic candidate cases    : 6
+Development candidate slots  : 2573
+FINE eligible slots          : 552
+PARENT eligible slots        : 976
+Parent-only slots            : 424
+Review-only slots            : 1597
+Validation checks            : 2699
+Failed validation checks     : 0
+
+FOLD-SPECIFIC CANDIDATE PROFILES
+ outer_fold  records  fine_eligible_records  parent_eligible_records  parent_only_records  review_only_records
+          1      860                    259                      396                  137                  464
+          2      934                    192                      370                  178                  564
+          3      779                    101                      210                  109                  569
+
+RESEARCH STATUS
+Candidate construction       : COMPLETED
+Taxonomy validation          : PASS
+Synthetic validation         : PASS
+Shared S04/S05 candidates    : VALIDATED
+Gold operational inputs      : NONE
+Frozen utility reconciliation: PENDING
+Coverage feasibility         : PENDING
+Action-risk training         : BLOCKED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

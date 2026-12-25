@@ -1,0 +1,56 @@
+
+========================================================================
+06 | FINAL DEFECT-INFORMED ACTION-RISK TRAINING SUMMARY
+========================================================================
+Inherited artifacts verified : 597
+Frozen artifacts verified    : 422
+Defect-informed models       : 6
+Total action-risk models     : 12
+AR03 training targets        : 552
+AR04 training targets        : 976
+Eligible diagnostic scores   : 1528
+Ineligible diagnostic slots  : 3618
+Coefficient profiles         : 936
+Scaling profiles             : 936
+Matched model comparisons    : 6
+Figures generated            : 3
+Validation checks            : 255
+Failed validation checks     : 0
+Execution seconds            : 2.21
+
+MODEL TRAINING PROFILES
+ outer_fold model  eligible_records  mean_training_loss  mean_fitted_risk  clipped_low_records  clipped_high_records
+          1  AR03               259             0.32754           0.33785                   33                     3
+          1  AR04               396             0.63748           0.63706                    0                     3
+          2  AR03               192             0.23958           0.25957                   45                     2
+          2  AR04               370             0.60248           0.60224                    0                     1
+          3  AR03               101             0.30198           0.31807                   19                     2
+          3  AR04               210             0.65238           0.65153                    0                     4
+
+MATCHED FITTED RISK DIAGNOSTICS
+ outer_fold action  defect_coef  mean_abs_change  spearman
+          1   FINE    -0.016241         0.004416  0.999469
+          1 PARENT    -0.008590         0.003136  0.999265
+          2   FINE     0.154078         0.035069  0.970302
+          2 PARENT    -0.006079         0.002294  0.999269
+          3   FINE     0.021304         0.003794  0.999613
+          3 PARENT    -0.034643         0.014388  0.991739
+
+RESEARCH STATUS
+Conventional AR01/AR02       : PRESERVED
+Defect-informed AR03/AR04    : TRAINED
+Matched training populations : VALIDATED
+Matched loss supervision     : VALIDATED
+Matched feature scaling      : VALIDATED
+Matched action availability  : VALIDATED
+Model reproduction           : VALIDATED
+Reserved prediction guards   : VALIDATED
+Diagnostic score role         : IN-SAMPLE ONLY
+Policy selection              : NOT PERFORMED
+Primary coverage target       : 80% PRESERVED
+Primary hypothesis H3         : UNTESTED
+Independent evaluation        : NOT PERFORMED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO

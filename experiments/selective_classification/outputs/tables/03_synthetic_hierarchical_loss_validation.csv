@@ -1,0 +1,31 @@
+case,backoff_cost,gold_children,predicted_labels,expected_loss,frozen_utility_loss,status
+Exact child,0.25,"[""C.CEX""]","[""C.CEX""]",0.0,0.0,PASS
+Exact child,0.5,"[""C.CEX""]","[""C.CEX""]",0.0,0.0,PASS
+Exact child,0.75,"[""C.CEX""]","[""C.CEX""]",0.0,0.0,PASS
+Correct parent,0.25,"[""C.CEX""]","[""C""]",0.25,0.25,PASS
+Correct parent,0.5,"[""C.CEX""]","[""C""]",0.5,0.5,PASS
+Correct parent,0.75,"[""C.CEX""]","[""C""]",0.75,0.75,PASS
+Incorrect child,0.25,"[""C.CEX""]","[""C.IOP""]",1.0,1.0,PASS
+Incorrect child,0.5,"[""C.CEX""]","[""C.IOP""]",1.0,1.0,PASS
+Incorrect child,0.75,"[""C.CEX""]","[""C.IOP""]",1.0,1.0,PASS
+Incorrect parent,0.25,"[""C.CEX""]","[""FL""]",1.0,1.0,PASS
+Incorrect parent,0.5,"[""C.CEX""]","[""FL""]",1.0,1.0,PASS
+Incorrect parent,0.75,"[""C.CEX""]","[""FL""]",1.0,1.0,PASS
+Empty prediction,0.25,"[""C.CEX""]",[],1.0,1.0,PASS
+Empty prediction,0.5,"[""C.CEX""]",[],1.0,1.0,PASS
+Empty prediction,0.75,"[""C.CEX""]",[],1.0,1.0,PASS
+Redundant ancestor,0.25,"[""C.CEX""]","[""C"", ""C.CEX""]",0.0,0.0,PASS
+Redundant ancestor,0.5,"[""C.CEX""]","[""C"", ""C.CEX""]",0.0,0.0,PASS
+Redundant ancestor,0.75,"[""C.CEX""]","[""C"", ""C.CEX""]",0.0,0.0,PASS
+Omitted sibling,0.25,"[""C.CEX"", ""C.IOP""]","[""C.CEX""]",0.5,0.5,PASS
+Omitted sibling,0.5,"[""C.CEX"", ""C.IOP""]","[""C.CEX""]",0.5,0.5,PASS
+Omitted sibling,0.75,"[""C.CEX"", ""C.IOP""]","[""C.CEX""]",0.5,0.5,PASS
+One parent for two gold children,0.25,"[""C.CEX"", ""C.IOP""]","[""C""]",0.625,0.625,PASS
+One parent for two gold children,0.5,"[""C.CEX"", ""C.IOP""]","[""C""]",0.75,0.75,PASS
+One parent for two gold children,0.75,"[""C.CEX"", ""C.IOP""]","[""C""]",0.875,0.875,PASS
+Correct child with extra parent,0.25,"[""C.CEX""]","[""C.CEX"", ""FL""]",0.5,0.5,PASS
+Correct child with extra parent,0.5,"[""C.CEX""]","[""C.CEX"", ""FL""]",0.5,0.5,PASS
+Correct child with extra parent,0.75,"[""C.CEX""]","[""C.CEX"", ""FL""]",0.5,0.5,PASS
+Multiple exact children,0.25,"[""C.CEX"", ""C.IOP""]","[""C.CEX"", ""C.IOP""]",0.0,0.0,PASS
+Multiple exact children,0.5,"[""C.CEX"", ""C.IOP""]","[""C.CEX"", ""C.IOP""]",0.0,0.0,PASS
+Multiple exact children,0.75,"[""C.CEX"", ""C.IOP""]","[""C.CEX"", ""C.IOP""]",0.0,0.0,PASS

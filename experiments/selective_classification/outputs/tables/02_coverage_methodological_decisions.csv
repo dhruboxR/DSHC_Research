@@ -1,0 +1,6 @@
+id,finding,status,decision
+CF01,Development primary coverage feasibility,INFEASIBLE_IN_ONE_OR_MORE_FOLDS,Preserve original 80 percent primary target
+CF02,Common feasible development coverage range,QUANTIFIED,Use only according to frozen secondary analysis rules
+CF03,Shared S04 and S05 candidate eligibility,PRESERVED,Do not modify candidates using defect scores
+CF04,Action-risk training support,PROVISIONALLY_ASSESSED,Reconcile frozen rules and loss supervision before fitting
+CF05,Independent primary hypothesis H3,UNTESTED,Do not infer final test feasibility from development

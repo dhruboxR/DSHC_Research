@@ -1,0 +1,256 @@
+check,status
+No completed Script 06 manifest,PASS
+No subsequent Phase 7 manifests,PASS
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13A_phase4_scientific_closure_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+00_phase5_workspace_manifest.json,PASS
+01_association_dataset_manifest.json,PASS
+02_descriptive_defect_error_manifest.json,PASS
+03_covariate_validation_manifest.json,PASS
+04_unadjusted_association_manifest.json,PASS
+05_adjusted_association_manifest.json,PASS
+06_cluster_inference_manifest.json,PASS
+07_separation_sensitivity_manifest.json,PASS
+08_development_diagnostics_manifest.json,PASS
+09_phase5_scientific_closure_manifest.json,PASS
+00_phase6_workspace_manifest.json,PASS
+01_error_prediction_dataset_manifest.json,PASS
+02_error_estimator_implementation_manifest.json,PASS
+03_traditional_error_estimators_manifest.json,PASS
+04_primary_error_estimators_manifest.json,PASS
+05_secondary_error_estimators_manifest.json,PASS
+06_oracle_standalone_estimators_manifest.json,PASS
+07_score_diagnostics_manifest.json,PASS
+08_estimator_integration_manifest.json,PASS
+09_phase6_scientific_closure_manifest.json,PASS
+00_phase7_workspace_manifest.json,PASS
+01_candidate_construction_manifest.json,PASS
+02_coverage_feasibility_manifest.json,PASS
+03_action_supervision_manifest.json,PASS
+04A_frozen_protocol_reconciliation_manifest.json,PASS
+04_action_risk_estimator_manifest.json,PASS
+05_conventional_action_risk_manifest.json,PASS
+Frozen release unchanged,PASS
+Frozen artifact count,PASS
+Verified source: experiments/selective_classification/configs/04A_development_action_risk_authorization.json,PASS
+Explicit development authorization,PASS
+Conventional training completed,PASS
+Frozen protocols reconciled,PASS
+Reserved evaluation prohibited,PASS
+Invalid evaluation practices prohibited,PASS
+Prohibited features excluded,PASS
+Primary comparison preserved,PASS
+Frozen Ridge settings,PASS
+Frozen support requirements,PASS
+Verified source: experiments/baselines/configs/13A_canonical_feature_contract.json,PASS
+Matched feature configuration,PASS
+No prohibited operational features,PASS
+Authorized configuration: AR03,PASS
+Authorized configuration: AR04,PASS
+Verified source: experiments/selective_classification/outputs/tables/05_conventional_action_risk_registry.csv,PASS
+Verified source: experiments/selective_classification/outputs/predictions/05_in_sample_action_risk_diagnostics.csv,PASS
+Six conventional reference models,PASS
+Conventional diagnostic population,PASS
+Conventional scores excluded from policy selection,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E04_training_features.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_1/01_E03_training_features.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_1/03_action_loss_supervision.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_1/04A_reconciled_hierarchical_candidates.csv,PASS
+Fold 1: exact schemas,PASS
+Fold 1: aligned populations,PASS
+Fold 1: approved development roles,PASS
+Fold 1: identical shared feature values,PASS
+Fold 1: finite features,PASS
+Fold 1: valid defect probabilities,PASS
+AR03/fold 1: matched eligibility,PASS
+AR03/fold 1: exact support,PASS
+AR03/fold 1: valid supervision,PASS
+AR03/fold 1: unique reference,PASS
+Verified source: experiments/selective_classification/models/AR01/05_AR01_outer_01.joblib,PASS
+AR03/fold 1: reference provenance,PASS
+AR03/fold 1: reference configuration,PASS
+AR03/fold 1: identical eligible IDs,PASS
+AR03/fold 1: reference Ridge settings,PASS
+AR03/fold 1: reference score alignment,PASS
+AR03/fold 1: conventional risk reproduction,PASS
+AR04/fold 1: matched eligibility,PASS
+AR04/fold 1: exact support,PASS
+AR04/fold 1: valid supervision,PASS
+AR04/fold 1: unique reference,PASS
+Verified source: experiments/selective_classification/models/AR02/05_AR02_outer_01.joblib,PASS
+AR04/fold 1: reference provenance,PASS
+AR04/fold 1: reference configuration,PASS
+AR04/fold 1: identical eligible IDs,PASS
+AR04/fold 1: reference Ridge settings,PASS
+AR04/fold 1: reference score alignment,PASS
+AR04/fold 1: conventional risk reproduction,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E04_training_features.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_2/01_E03_training_features.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_2/03_action_loss_supervision.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_2/04A_reconciled_hierarchical_candidates.csv,PASS
+Fold 2: exact schemas,PASS
+Fold 2: aligned populations,PASS
+Fold 2: approved development roles,PASS
+Fold 2: identical shared feature values,PASS
+Fold 2: finite features,PASS
+Fold 2: valid defect probabilities,PASS
+AR03/fold 2: matched eligibility,PASS
+AR03/fold 2: exact support,PASS
+AR03/fold 2: valid supervision,PASS
+AR03/fold 2: unique reference,PASS
+Verified source: experiments/selective_classification/models/AR01/05_AR01_outer_02.joblib,PASS
+AR03/fold 2: reference provenance,PASS
+AR03/fold 2: reference configuration,PASS
+AR03/fold 2: identical eligible IDs,PASS
+AR03/fold 2: reference Ridge settings,PASS
+AR03/fold 2: reference score alignment,PASS
+AR03/fold 2: conventional risk reproduction,PASS
+AR04/fold 2: matched eligibility,PASS
+AR04/fold 2: exact support,PASS
+AR04/fold 2: valid supervision,PASS
+AR04/fold 2: unique reference,PASS
+Verified source: experiments/selective_classification/models/AR02/05_AR02_outer_02.joblib,PASS
+AR04/fold 2: reference provenance,PASS
+AR04/fold 2: reference configuration,PASS
+AR04/fold 2: identical eligible IDs,PASS
+AR04/fold 2: reference Ridge settings,PASS
+AR04/fold 2: reference score alignment,PASS
+AR04/fold 2: conventional risk reproduction,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E04_training_features.csv,PASS
+Verified source: experiments/error_prediction/outputs/validated/fold_3/01_E03_training_features.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_3/03_action_loss_supervision.csv,PASS
+Verified source: experiments/selective_classification/outputs/validated/fold_3/04A_reconciled_hierarchical_candidates.csv,PASS
+Fold 3: exact schemas,PASS
+Fold 3: aligned populations,PASS
+Fold 3: approved development roles,PASS
+Fold 3: identical shared feature values,PASS
+Fold 3: finite features,PASS
+Fold 3: valid defect probabilities,PASS
+AR03/fold 3: matched eligibility,PASS
+AR03/fold 3: exact support,PASS
+AR03/fold 3: valid supervision,PASS
+AR03/fold 3: unique reference,PASS
+Verified source: experiments/selective_classification/models/AR01/05_AR01_outer_03.joblib,PASS
+AR03/fold 3: reference provenance,PASS
+AR03/fold 3: reference configuration,PASS
+AR03/fold 3: identical eligible IDs,PASS
+AR03/fold 3: reference Ridge settings,PASS
+AR03/fold 3: reference score alignment,PASS
+AR03/fold 3: conventional risk reproduction,PASS
+AR04/fold 3: matched eligibility,PASS
+AR04/fold 3: exact support,PASS
+AR04/fold 3: valid supervision,PASS
+AR04/fold 3: unique reference,PASS
+Verified source: experiments/selective_classification/models/AR02/05_AR02_outer_03.joblib,PASS
+AR04/fold 3: reference provenance,PASS
+AR04/fold 3: reference configuration,PASS
+AR04/fold 3: identical eligible IDs,PASS
+AR04/fold 3: reference Ridge settings,PASS
+AR04/fold 3: reference score alignment,PASS
+AR04/fold 3: conventional risk reproduction,PASS
+Six matched training datasets,PASS
+AR03/fold 1: Ridge fitted,PASS
+AR03/fold 1: risk validity,PASS
+AR03/fold 1: eligible-only scaling,PASS
+AR03/fold 1: matched scaler mean_,PASS
+AR03/fold 1: matched scaler var_,PASS
+AR03/fold 1: matched scaler scale_,PASS
+AR03/fold 1: constant feature coefficients,PASS
+AR03/fold 1: matched regularization,PASS
+AR03/fold 1: serialization reproduction,PASS
+AR03/fold 1: rejected calibration,PASS
+AR03/fold 1: rejected outer_test,PASS
+AR03/fold 1: rejected independent_evaluation,PASS
+AR03/fold 1: cross-fold rejection,PASS
+AR04/fold 1: Ridge fitted,PASS
+AR04/fold 1: risk validity,PASS
+AR04/fold 1: eligible-only scaling,PASS
+AR04/fold 1: matched scaler mean_,PASS
+AR04/fold 1: matched scaler var_,PASS
+AR04/fold 1: matched scaler scale_,PASS
+AR04/fold 1: constant feature coefficients,PASS
+AR04/fold 1: matched regularization,PASS
+AR04/fold 1: serialization reproduction,PASS
+AR04/fold 1: rejected calibration,PASS
+AR04/fold 1: rejected outer_test,PASS
+AR04/fold 1: rejected independent_evaluation,PASS
+AR04/fold 1: cross-fold rejection,PASS
+AR03/fold 2: Ridge fitted,PASS
+AR03/fold 2: risk validity,PASS
+AR03/fold 2: eligible-only scaling,PASS
+AR03/fold 2: matched scaler mean_,PASS
+AR03/fold 2: matched scaler var_,PASS
+AR03/fold 2: matched scaler scale_,PASS
+AR03/fold 2: constant feature coefficients,PASS
+AR03/fold 2: matched regularization,PASS
+AR03/fold 2: serialization reproduction,PASS
+AR03/fold 2: rejected calibration,PASS
+AR03/fold 2: rejected outer_test,PASS
+AR03/fold 2: rejected independent_evaluation,PASS
+AR03/fold 2: cross-fold rejection,PASS
+AR04/fold 2: Ridge fitted,PASS
+AR04/fold 2: risk validity,PASS
+AR04/fold 2: eligible-only scaling,PASS
+AR04/fold 2: matched scaler mean_,PASS
+AR04/fold 2: matched scaler var_,PASS
+AR04/fold 2: matched scaler scale_,PASS
+AR04/fold 2: constant feature coefficients,PASS
+AR04/fold 2: matched regularization,PASS
+AR04/fold 2: serialization reproduction,PASS
+AR04/fold 2: rejected calibration,PASS
+AR04/fold 2: rejected outer_test,PASS
+AR04/fold 2: rejected independent_evaluation,PASS
+AR04/fold 2: cross-fold rejection,PASS
+AR03/fold 3: Ridge fitted,PASS
+AR03/fold 3: risk validity,PASS
+AR03/fold 3: eligible-only scaling,PASS
+AR03/fold 3: matched scaler mean_,PASS
+AR03/fold 3: matched scaler var_,PASS
+AR03/fold 3: matched scaler scale_,PASS
+AR03/fold 3: constant feature coefficients,PASS
+AR03/fold 3: matched regularization,PASS
+AR03/fold 3: serialization reproduction,PASS
+AR03/fold 3: rejected calibration,PASS
+AR03/fold 3: rejected outer_test,PASS
+AR03/fold 3: rejected independent_evaluation,PASS
+AR03/fold 3: cross-fold rejection,PASS
+AR04/fold 3: Ridge fitted,PASS
+AR04/fold 3: risk validity,PASS
+AR04/fold 3: eligible-only scaling,PASS
+AR04/fold 3: matched scaler mean_,PASS
+AR04/fold 3: matched scaler var_,PASS
+AR04/fold 3: matched scaler scale_,PASS
+AR04/fold 3: constant feature coefficients,PASS
+AR04/fold 3: matched regularization,PASS
+AR04/fold 3: serialization reproduction,PASS
+AR04/fold 3: rejected calibration,PASS
+AR04/fold 3: rejected outer_test,PASS
+AR04/fold 3: rejected independent_evaluation,PASS
+AR04/fold 3: cross-fold rejection,PASS
+Six defect-informed models trained,PASS
+Twelve total action-risk models,PASS
+Matched action availability,PASS
+Diagnostic population,PASS
+Action target counts,PASS
+Coefficient and scaling profiles,PASS
+Diagnostics excluded from independent evaluation,PASS
+Frozen release preserved,PASS
+Inherited artifacts preserved,PASS
+Three diagnostic figures generated,PASS

@@ -1,0 +1,56 @@
+{
+  "research_name": "DSHC",
+  "research_question": "RQ3",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "policy_models": {
+    "S04": {
+      "FINE": "AR01",
+      "PARENT": "AR02"
+    },
+    "S05": {
+      "FINE": "AR03",
+      "PARENT": "AR04"
+    }
+  },
+  "primary_coverage_target": 0.8,
+  "primary_coverage_target_changed": false,
+  "registered_coverage_budgets": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "action_selection": "Minimum estimated eligible action loss",
+  "equal_risk_tie_break": "FINE",
+  "retention_ranking": "Ascending preferred action risk",
+  "ranking_tie_break": "Ascending requirement ID",
+  "coverage_denominator": "All evaluation requirements",
+  "coverage_count_rule": "ceil(coverage * population_records)",
+  "infeasible_coverage": "Undefined risk; invalid selection reported",
+  "unavailable_action_risk": "NaN",
+  "unavailable_action_loss": "NaN",
+  "matched_action_availability_required": true,
+  "synthetic_validation_only": true,
+  "randomized_synthetic_cases": 200,
+  "randomized_policy_comparisons": 1600,
+  "additional_synthetic_budgets_are_diagnostic": true,
+  "frozen_policy_evidence_recovered": true,
+  "frozen_candidate_utility_reconciled": true,
+  "frozen_loss_utility_reconciled": true,
+  "full_frozen_inference_reconciliation_pending": true,
+  "common_range_aurc_implementation_pending": true,
+  "calibration_threshold_implementation_pending": true,
+  "secondary_policy_integration_pending": true,
+  "bootstrap_occurrence_handling_pending": true,
+  "empirical_models_executed": false,
+  "empirical_diagnostic_scores_used": false,
+  "empirical_policy_selection_performed": false,
+  "independent_evaluation_performed": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false
+}

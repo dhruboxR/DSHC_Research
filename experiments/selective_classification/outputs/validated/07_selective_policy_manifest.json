@@ -1,0 +1,86 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "script": "07",
+  "created_at": "2026-12-12T20:08:43.590517+00:00",
+  "verified_inherited_artifacts": 616,
+  "frozen_artifacts_verified": 422,
+  "registered_action_risk_models": 12,
+  "primary_policies_implemented": 2,
+  "randomized_synthetic_cases": 200,
+  "randomized_policy_comparisons": 1600,
+  "synthetic_coverage_points": 100,
+  "feasible_synthetic_coverage_points": 85,
+  "frozen_utility_interfaces_recovered": 15,
+  "figures_generated": 2,
+  "selective_policy_implementation_completed": true,
+  "synthetic_policy_validation_completed": true,
+  "minimum_risk_action_selection_validated": true,
+  "deterministic_retention_validated": true,
+  "matched_action_availability_validated": true,
+  "ineligible_action_handling_validated": true,
+  "infeasible_coverage_handling_validated": true,
+  "synthetic_risk_calculation_validated": true,
+  "full_frozen_inference_reconciliation_completed": false,
+  "secondary_policy_integration_completed": false,
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_coverage_target_changed": false,
+  "empirical_models_executed": false,
+  "empirical_diagnostic_scores_used": false,
+  "policy_selection_performed": false,
+  "additional_model_training_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 9958,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/selective_classification/outputs/validated/07_frozen_selective_policy_evidence.json",
+      "sha256": "c32c74da2788ff29b433ccadeabe44da42a4c1d13ade1ca7daa62c4e629ece4a"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/07_frozen_inference_utility_interfaces.csv",
+      "sha256": "9a93fa6bea9566b478bbfaa4cc3ab4022eccea2641f90b5eb38fd8846ae00c71"
+    },
+    {
+      "path": "experiments/selective_classification/scripts/dshc_selective_decision.py",
+      "sha256": "84d69c999547031a41c53f5a7ab790e3e7678d7dc561404149e868278afc0b46"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/07_randomized_policy_validation_profiles.csv",
+      "sha256": "c8fd545aff8973e59bf993743026dd1f13423fdedb074c9af20460069e79c251"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/07_synthetic_risk_coverage_demonstration.csv",
+      "sha256": "d0aa28d3b1501a8dc09a750ec22866b76051ebff984fd40c42db6e7a4ddc8458"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/07_synthetic_risk_coverage_curve.png",
+      "sha256": "f9e5d89ed0d6565ca897822fb24305ab4b8e97e65844aebf83a733d885905dc2"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/07_synthetic_action_allocation.png",
+      "sha256": "aa513303874777f75378b6a93076d745b3a914dae80d711b5e86f9c83731c746"
+    },
+    {
+      "path": "experiments/selective_classification/configs/07_selective_policy_contract.json",
+      "sha256": "237d1dcd2e71ada23699ae50f4a42eeed002c5d30cfcb23cf194a7c18cdd1833"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/07_selective_policy_validation_checks.csv",
+      "sha256": "cc6417e874d81c34d3e361d604a1238d15c26c1155630ba02e81e75eb9f67a73"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/reports/07_selective_policy_validation_report.txt",
+      "sha256": "736bdb3142a5587c9d2cfaf45cfab9fcf9cef4f806f74ec3ed706ab4ca8561ea"
+    }
+  ]
+}

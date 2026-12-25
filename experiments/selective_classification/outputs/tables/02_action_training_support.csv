@@ -1,0 +1,7 @@
+outer_fold,action,eligible_records,eligible_projects,eligible_leakage_components,provisional_minimum_records,provisional_minimum_components,record_support_pass,component_support_pass,provisional_support_pass,loss_supervision_validated,training_authorized
+1,FINE,259,29,27,50,10,True,True,True,False,False
+1,PARENT,396,35,33,50,10,True,True,True,False,False
+2,FINE,192,36,32,50,10,True,True,True,False,False
+2,PARENT,370,43,38,50,10,True,True,True,False,False
+3,FINE,101,29,27,50,10,True,True,True,False,False
+3,PARENT,210,37,35,50,10,True,True,True,False,False

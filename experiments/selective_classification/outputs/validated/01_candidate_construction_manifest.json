@@ -1,0 +1,70 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "script": "01",
+  "created_at": "2026-12-12T19:49:30.467016+00:00",
+  "verified_inherited_artifacts": 527,
+  "frozen_artifacts_verified": 422,
+  "parent_categories": 9,
+  "child_categories": 40,
+  "synthetic_candidate_cases": 6,
+  "development_candidate_slots": 2573,
+  "fine_eligible_slots": 552,
+  "parent_eligible_slots": 976,
+  "parent_only_slots": 424,
+  "review_only_slots": 1597,
+  "candidate_construction_completed": true,
+  "synthetic_candidate_validation_completed": true,
+  "taxonomy_validation_completed": true,
+  "shared_candidate_population_validated": true,
+  "gold_operational_inputs_used": false,
+  "frozen_policy_reconciliation_completed": false,
+  "coverage_feasibility_assessed": false,
+  "action_risk_training_authorized": false,
+  "action_risk_training_performed": false,
+  "validation_checks": 2699,
+  "all_validation_checks_passed": true,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/selective_classification/outputs/tables/01_taxonomy_candidate_mapping.csv",
+      "sha256": "dfaeee3e30c2bb91263b0d4e07f29f8264031491ad7c5f71b5756f85d6dd9487"
+    },
+    {
+      "path": "experiments/selective_classification/scripts/dshc_hierarchical_candidates.py",
+      "sha256": "c30e8e7c6d583d63012c8dece0bd3584c89f4960aed936ccb250920f68865931"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/fold_1/01_hierarchical_candidates.csv",
+      "sha256": "382d39e098b820590c0f26cd02aa81cadbba3713d2c14f3554b5de6c1160365d"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/fold_2/01_hierarchical_candidates.csv",
+      "sha256": "00cabd48d2aa9f5b42807e4925d5dbe0f41741d119f8e50257798fc36674613b"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/validated/fold_3/01_hierarchical_candidates.csv",
+      "sha256": "ecf46fadfe016e7d8506e7c1edc0936426a3ec45f832c2c658970b84363b6935"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/01_hierarchical_candidate_profiles.csv",
+      "sha256": "6d37271aa5a81821a5403c631c92856e428dbc70f90958e7ef58b8e8cd013820"
+    },
+    {
+      "path": "experiments/selective_classification/configs/01_hierarchical_candidate_contract.json",
+      "sha256": "a5523907aba10a1b121971da144c756231ca3ee9549cc9a42d504e7258cdddd6"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/01_candidate_validation_checks.csv",
+      "sha256": "f7425b1aaa030c2dafd858fb4e6167fd6df2b083543dc31d34eb4dbefabe4c18"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/reports/01_candidate_construction_report.txt",
+      "sha256": "d14e14a3189a20f2cfc045f67690e938b4fc6d0d29a804491018feb39e851bd0"
+    }
+  ]
+}

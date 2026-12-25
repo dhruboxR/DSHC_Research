@@ -1,0 +1,123 @@
+{
+  "research_name": "DSHC",
+  "phase": 7,
+  "script": "06",
+  "created_at": "2026-12-12T20:06:05.605540+00:00",
+  "verified_inherited_artifacts": 597,
+  "frozen_artifacts_verified": 422,
+  "defect_informed_models_trained": 6,
+  "total_action_risk_models": 12,
+  "fine_training_targets": 552,
+  "parent_training_targets": 976,
+  "eligible_diagnostic_scores": 1528,
+  "ineligible_diagnostic_slots": 3618,
+  "coefficient_profiles": 936,
+  "scaling_profiles": 936,
+  "matched_model_comparisons": 6,
+  "figures_generated": 3,
+  "defect_informed_action_risk_training_completed": true,
+  "all_action_risk_models_trained": true,
+  "matched_training_populations_validated": true,
+  "matched_loss_supervision_validated": true,
+  "matched_feature_scaling_validated": true,
+  "matched_action_availability_validated": true,
+  "model_reproduction_validated": true,
+  "reserved_prediction_guards_validated": true,
+  "action_risk_training_authorized": true,
+  "action_risk_training_performed": true,
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_coverage_target_changed": false,
+  "diagnostic_scores_policy_selection_eligible": false,
+  "diagnostic_scores_evaluation_eligible": false,
+  "policy_selection_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 255,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/selective_classification/models/AR03/06_AR03_outer_01.joblib",
+      "sha256": "ba6c3f2988e3412e9a13f6fa25a03f0f24f19869d53dce400973e692a98ef039"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR04/06_AR04_outer_01.joblib",
+      "sha256": "b88fd3f986ca401988adaecadb94771db200d54cb7044784d483e4336caa37c6"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR03/06_AR03_outer_02.joblib",
+      "sha256": "fba887b8c04ebaaf164d6623c2bd1db28796c08193770016956bc4ad5b11fc03"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR04/06_AR04_outer_02.joblib",
+      "sha256": "0f1172b3369343d16c92b1acd37717997ffc6e83a55e323ff953269f9dd7412b"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR03/06_AR03_outer_03.joblib",
+      "sha256": "2f0ff11d06626cfc51e9aa0cd1a46896b2d3092baf68bf15a6b5a3869d187a05"
+    },
+    {
+      "path": "experiments/selective_classification/models/AR04/06_AR04_outer_03.joblib",
+      "sha256": "f89595b88d5051c4197848afa64f11fbf9d6f79ab8ff5a6f6e13f78818aa7a37"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/06_defect_informed_action_risk_training_profiles.csv",
+      "sha256": "b80ea76ba9f0bd6fc70079fcd1e4468427058283d17facbec8ae197ae6d49330"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/06_defect_informed_action_risk_coefficients.csv",
+      "sha256": "6627488bf2232d27ded2ff319ecbfd4ef7fc2bbab9332ec71054f728e91ba87d"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/06_defect_informed_action_risk_scaling_profiles.csv",
+      "sha256": "d69d63f61b55376976c4bb96bd777020c151eb67bca3944d76f78bd49fb30300"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/06_matched_action_risk_diagnostics.csv",
+      "sha256": "bcdb699e389ed8b2f5b0abfcbd67c4d125f953766bd7ad4458d95429384b03dc"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/06_defect_informed_action_risk_registry.csv",
+      "sha256": "3ef437d9eae16bafe7fdbfad91d98f8a9a43a9ea52270527d89c70fe5b6b9a14"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/06_combined_action_risk_registry.csv",
+      "sha256": "81efeec82102981f3467418d7c49d55d98444d74e2a4999d9b18dedf8b7c9b5a"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/predictions/06_in_sample_action_risk_diagnostics.csv",
+      "sha256": "35b125c82f03d8439cdc7199460e4cb7fc9d4f364fc1792c4e526973aca5a584"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/06_action_risk_defect_coefficients.png",
+      "sha256": "9be4a79ad6d863b29603d21191f262e97353842c0456a4c1ec1f8e6a770c28c1"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/06_matched_action_risk_differences.png",
+      "sha256": "b9504fc42cde95a93ee88a6d7e5ed96d5bab5ae21c68dded40409a50542e3545"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/figures/06_matched_action_risk_scatterplots.png",
+      "sha256": "d3f1a23d3d0e1792b575e29f1ac2a5dffcaeab2ba415c496d846b6d3e6887b67"
+    },
+    {
+      "path": "experiments/selective_classification/configs/06_defect_informed_action_risk_training_contract.json",
+      "sha256": "d1f175f6a360c2b55cebb58b8488d6ca81f33b805567ed800b0e5dd1882ec97c"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/tables/06_defect_informed_action_risk_validation_checks.csv",
+      "sha256": "2937d1bfd71bf4e095ceb6be46b8d5a4813865e178af37cb81e9764344142add"
+    },
+    {
+      "path": "experiments/selective_classification/outputs/reports/06_defect_informed_action_risk_training_report.txt",
+      "sha256": "fcb06810d82312d5e53a85b32caa71a61f33081b315360a7f365616d10d2ebc3"
+    }
+  ]
+}

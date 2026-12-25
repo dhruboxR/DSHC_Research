@@ -1,0 +1,14 @@
+id,limitation,implication
+L01,Low primary candidate availability,80 percent development coverage is infeasible
+L02,Repeated outer development slots,Cannot treat slots as independent observations
+L03,Fitted meta-estimator scores are in-sample,Independent effectiveness remains unknown
+L04,High matched fitted ranking agreement,Does not establish equivalent independent performance
+L05,Inconsistent FINE defect coefficients,No stable inferential or causal conclusion
+L06,Frequent FINE score clipping,Independent risk calibration requires assessment
+L07,Custom hierarchical decision loss,Formal metric properties have not been established
+L08,Protocol-defined minimum support thresholds,Thresholds have not been empirically validated
+L09,OOF versus final-refit feature distributions,Potential distribution differences remain unassessed
+L10,Secondary policy implementation incomplete,S00-S03 and fine-only ablation remain pending
+L11,Frozen inference reconciliation incomplete,Confirmatory evaluation cannot begin
+L12,Application-level prediction safeguards,Not equivalent to filesystem isolation
+L13,Single primary dataset and conditional population,External generalization remains limited
