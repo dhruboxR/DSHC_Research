@@ -1,0 +1,76 @@
+check,passed
+Original primary specification preserved,True
+Original penalized configuration preserved,True
+Source available: experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py,True
+Source available: experiments/independent_evaluation/configs/phase10_02B_statistical_inference_contract.json,True
+Source available: experiments/independent_evaluation/configs/phase10_02D_sensitivity_evaluation_contract.json,True
+Source available: experiments/independent_evaluation/configs/07_independent_association_contract.json,True
+Source available: experiments/defect_error_association/configs/07_separation_sensitivity_contract.json,True
+Original source checksum: experiments/defect_error_association/configs/07_separation_sensitivity_contract.json,True
+Source available: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Original source checksum: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Source available: experiments/defect_error_association/scripts/dshc_unadjusted_association.py,True
+Original source checksum: experiments/defect_error_association/scripts/dshc_unadjusted_association.py,True
+Source available: experiments/defect_error_association/scripts/dshc_sensitivity_association.py,True
+Original source checksum: experiments/defect_error_association/scripts/dshc_sensitivity_association.py,True
+Explicit empirical authorization provided,True
+Authorization checksum verified,True
+Association sensitivity authorization verified,True
+Registered source verified: experiments/defect_error_association/configs/07_separation_sensitivity_contract.json,True
+Registered source verified: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Registered source verified: experiments/defect_error_association/scripts/dshc_sensitivity_association.py,True
+Registered source verified: experiments/defect_error_association/scripts/dshc_unadjusted_association.py,True
+Registered source verified: experiments/independent_evaluation/configs/07_independent_association_contract.json,True
+Registered source verified: experiments/independent_evaluation/configs/phase10_02B_statistical_inference_contract.json,True
+Registered source verified: experiments/independent_evaluation/configs/phase10_02D_sensitivity_evaluation_contract.json,True
+Registered source verified: experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py,True
+Registered source verified: experiments/independent_evaluation/scripts/phase10_02E_association_sensitivity.py,True
+Exploratory scope approval exists,True
+Exploratory scope approval verified,True
+Complete held-out evaluation population,True
+Complete association input schema,True
+Fold 1: nonempty population,True
+Fold 2: nonempty population,True
+Fold 3: nonempty population,True
+POOLED/A01/nan: result schema,True
+POOLED/A01/nan: risk difference range,True
+POOLED/A03/nan: result schema,True
+POOLED/A03/nan: risk difference range,True
+POOLED/A04/0.1: result schema,True
+POOLED/A04/0.1: risk difference range,True
+POOLED/A04/1.0: result schema,True
+POOLED/A04/1.0: risk difference range,True
+POOLED/A04/10.0: result schema,True
+POOLED/A04/10.0: risk difference range,True
+FOLD_1/A01/nan: result schema,True
+FOLD_1/A01/nan: risk difference range,True
+FOLD_1/A03/nan: result schema,True
+FOLD_1/A03/nan: risk difference range,True
+FOLD_1/A04/0.1: result schema,True
+FOLD_1/A04/0.1: risk difference range,True
+FOLD_1/A04/1.0: result schema,True
+FOLD_1/A04/1.0: risk difference range,True
+FOLD_1/A04/10.0: result schema,True
+FOLD_1/A04/10.0: risk difference range,True
+FOLD_2/A01/nan: result schema,True
+FOLD_2/A01/nan: risk difference range,True
+FOLD_2/A03/nan: result schema,True
+FOLD_2/A03/nan: risk difference range,True
+FOLD_2/A04/0.1: result schema,True
+FOLD_2/A04/0.1: risk difference range,True
+FOLD_2/A04/1.0: result schema,True
+FOLD_2/A04/1.0: risk difference range,True
+FOLD_2/A04/10.0: result schema,True
+FOLD_2/A04/10.0: risk difference range,True
+FOLD_3/A01/nan: result schema,True
+FOLD_3/A01/nan: risk difference range,True
+FOLD_3/A03/nan: result schema,True
+FOLD_3/A03/nan: risk difference range,True
+FOLD_3/A04/0.1: result schema,True
+FOLD_3/A04/0.1: risk difference range,True
+FOLD_3/A04/1.0: result schema,True
+FOLD_3/A04/1.0: risk difference range,True
+FOLD_3/A04/10.0: result schema,True
+FOLD_3/A04/10.0: risk difference range,True
+Expected association profiles,True
+Primary A02 excluded from exploratory replacement,True

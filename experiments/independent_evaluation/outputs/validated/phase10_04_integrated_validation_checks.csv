@@ -1,0 +1,125 @@
+check,passed
+Checksum: 11_test_execution_authorization.json,True
+Checksum: phase10_03_outer_test_readiness_contract.json,True
+Registered source: dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json,True
+Registered source: experiments/independent_evaluation/configs/10_guarded_empirical_inference_contract.json,True
+Registered source: experiments/independent_evaluation/configs/11_calibration_execution_authorization.json,True
+Registered source: experiments/independent_evaluation/configs/11_final_readiness_contract.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_01_calibration_transfer_contract.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_02B_statistical_inference_contract.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_02C_secondary_evaluation_contract.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_02D_sensitivity_evaluation_contract.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_02E_association_sensitivity_contract.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_02E_exploratory_scope_approval.json,True
+Registered source: experiments/independent_evaluation/configs/phase10_02_outer_test_runner_contract.json,True
+Registered source: experiments/independent_evaluation/outputs/tables/phase10_02E_synthetic_validation_checks.csv,True
+Registered source: experiments/independent_evaluation/outputs/validated/11_final_readiness_manifest.json,True
+Registered source: experiments/independent_evaluation/outputs/validated/phase10_01_calibration_validation_checks.csv,True
+Registered source: experiments/independent_evaluation/outputs/validated/phase10_02A_outcome_validation_checks.csv,True
+Registered source: experiments/independent_evaluation/outputs/validated/phase10_02B_synthetic_validation_checks.csv,True
+Registered source: experiments/independent_evaluation/outputs/validated/phase10_02C_synthetic_validation_checks.csv,True
+Registered source: experiments/independent_evaluation/outputs/validated/phase10_02D_synthetic_validation_checks.csv,True
+Registered source: experiments/independent_evaluation/outputs/validated/phase10_02_runner_validation_checks.csv,True
+Registered source: experiments/independent_evaluation/outputs/validated/phase10_calibration_completion_manifest.json,True
+Registered source: experiments/independent_evaluation/scripts/phase10_02A_outcome_evaluator.py,True
+Registered source: experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py,True
+Registered source: experiments/independent_evaluation/scripts/phase10_02C_secondary_evaluation.py,True
+Registered source: experiments/independent_evaluation/scripts/phase10_02D_sensitivity_evaluation.py,True
+Registered source: experiments/independent_evaluation/scripts/phase10_02E_association_sensitivity.py,True
+Registered source: experiments/independent_evaluation/scripts/phase10_02_outer_test_runner.py,True
+Registered source: experiments/independent_evaluation/scripts/phase10_03_outer_test_authorization.py,True
+Checksum: phase10_outer_test_prediction_manifest.json,True
+Checksum: phase10_outer_test_outcome_manifest.json,True
+Expected locked artifact count,True
+Locked artifact: test_outer_01_operational_covariates.csv,True
+Locked artifact: test_outer_01_policy_jobs.csv,True
+Locked artifact: test_outer_01_policy_decisions.csv,True
+Locked artifact: test_outer_01_recalibrated_probabilities.csv,True
+Locked artifact: test_outer_01_predictions.csv,True
+Locked artifact: test_outer_01_receipt.json,True
+Locked artifact: test_outer_02_operational_covariates.csv,True
+Locked artifact: test_outer_02_policy_jobs.csv,True
+Locked artifact: test_outer_02_policy_decisions.csv,True
+Locked artifact: test_outer_02_recalibrated_probabilities.csv,True
+Locked artifact: test_outer_02_predictions.csv,True
+Locked artifact: test_outer_02_receipt.json,True
+Locked artifact: test_outer_03_operational_covariates.csv,True
+Locked artifact: test_outer_03_policy_jobs.csv,True
+Locked artifact: test_outer_03_policy_decisions.csv,True
+Locked artifact: test_outer_03_recalibrated_probabilities.csv,True
+Locked artifact: test_outer_03_predictions.csv,True
+Locked artifact: test_outer_03_receipt.json,True
+Expected locked artifact count,True
+Locked artifact: test_outer_01_evaluation_supervision.csv,True
+Locked artifact: test_outer_01_policy_results.csv,True
+Locked artifact: test_outer_01_loss_sensitivity.csv,True
+Locked artifact: test_outer_02_evaluation_supervision.csv,True
+Locked artifact: test_outer_02_policy_results.csv,True
+Locked artifact: test_outer_02_loss_sensitivity.csv,True
+Locked artifact: test_outer_03_evaluation_supervision.csv,True
+Locked artifact: test_outer_03_policy_results.csv,True
+Locked artifact: test_outer_03_loss_sensitivity.csv,True
+Prediction authorization verified,True
+Outcome authorization verified,True
+Outcome manifest linked to locked predictions,True
+Prediction lock preceded outcome access,True
+Validation records: phase10_02B_empirical_validation_checks.csv,True
+Valid Boolean encoding,True
+All checks passed: phase10_02B_empirical_validation_checks.csv,True
+Validation records: phase10_02C_empirical_validation_checks.csv,True
+Valid Boolean encoding,True
+All checks passed: phase10_02C_empirical_validation_checks.csv,True
+Validation records: phase10_02D_empirical_validation_checks.csv,True
+Valid Boolean encoding,True
+All checks passed: phase10_02D_empirical_validation_checks.csv,True
+Validation records: phase10_02E_empirical_validation_checks.csv,True
+Valid Boolean encoding,True
+All checks passed: phase10_02E_empirical_validation_checks.csv,True
+Expected table records: phase10_02B_empirical_primary_inference.csv,True
+Expected table records: phase10_02C_empirical_classification_metrics.csv,True
+Expected table records: phase10_02C_empirical_probability_metrics.csv,True
+Expected table records: phase10_02C_empirical_pooled_selective_metrics.csv,True
+Expected table records: phase10_02C_empirical_common_range_aurc.csv,True
+Expected table records: phase10_02C_empirical_loss_sensitivity.csv,True
+Expected table records: phase10_02D_empirical_subset_results.csv,True
+Expected table records: phase10_02D_empirical_component_influence.csv,True
+Expected table records: phase10_02D_empirical_equal_component_inference.csv,True
+Expected table records: phase10_02D_empirical_sensitivity_register.csv,True
+Expected table records: phase10_02E_empirical_association_results.csv,True
+Expected table records: phase10_02B_empirical_H3_constraints.csv,True
+Primary AP difference reproduced,True
+Child error prevalence reproduced,True
+Valid Boolean encoding,True
+Valid Boolean encoding,True
+Valid Boolean encoding,True
+Fold 1: prediction alignment,True
+Fold 1: action eligibility,True
+Fold 1: supervision alignment,True
+Valid Boolean encoding,True
+Valid Boolean encoding,True
+Valid Boolean encoding,True
+Fold 2: prediction alignment,True
+Fold 2: action eligibility,True
+Fold 2: supervision alignment,True
+Valid Boolean encoding,True
+Valid Boolean encoding,True
+Valid Boolean encoding,True
+Fold 3: prediction alignment,True
+Fold 3: action eligibility,True
+Fold 3: supervision alignment,True
+Complete held-out population,True
+Complete leakage component population,True
+Valid Boolean encoding,True
+Primary coverage feasibility reproduced,True
+Error outcome totals reproduced,True
+Valid Boolean encoding,True
+Matched descriptive coverage: 0.1,True
+Valid Boolean encoding,True
+Matched descriptive coverage: 0.2,True
+Valid Boolean encoding,True
+Matched descriptive coverage: 0.3,True
+Unique result profile,True
+Unique result profile,True
+Unique result profile,True
+Integrated scientific finding count,True

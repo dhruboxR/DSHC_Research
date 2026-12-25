@@ -1,0 +1,65 @@
+{
+  "research_name": "DSHC",
+  "phase": 10,
+  "step": "02",
+  "outer_test_runner_implemented": true,
+  "calibration_replay_validated": true,
+  "synthetic_selection_validated": true,
+  "expected_outer_test_counts": {
+    "1": 562,
+    "2": 507,
+    "3": 657
+  },
+  "expected_total_records": 1726,
+  "primary_coverage": 0.8,
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "registered_coverage_grid": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "additional_descriptive_coverage_grid": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "risk_targets": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "operational_covariates": [
+    "word_count",
+    "contains_mandatory_modal",
+    "contains_weak_modal",
+    "contains_and"
+  ],
+  "calibration_completion_sha256": "8669410f218aba125d5475984eba9420bd8c96673f667739cc0c522c44860d35",
+  "prediction_before_outcome_locking": true,
+  "secondary_probability_transfer_only": true,
+  "empirical_threshold_transfer_without_refitting": true,
+  "primary_estimates_preserved": true,
+  "outcome_evaluator_implemented": false,
+  "complete_scientific_evaluation_ready": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "outer_test_outcomes_loaded": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/scripts/phase10_02_outer_test_runner.py": "f76adda0c8a1fd0dc2c4e2a5bfcab9896321617d0699d56509c56202318d59f2",
+    "experiments/independent_evaluation/configs/phase10_01_calibration_transfer_contract.json": "165a2a3c1e160aa932c8bf944d8ab637f9157e4576993ffbc1fd326133a84e93",
+    "experiments/independent_evaluation/outputs/validated/phase10_calibration_completion_manifest.json": "8669410f218aba125d5475984eba9420bd8c96673f667739cc0c522c44860d35",
+    "experiments/independent_evaluation/configs/11_calibration_execution_authorization.json": "ba0f3649851c70ac4b79f404ba9d59e22a208f06c1a7791c008efa9e4f70c0f6",
+    "experiments/independent_evaluation/scripts/10B_secondary_calibration_integration.py": "4af34d4708bbce5c57a33414836c98f3cd1686905af5fd5d155cb000c22344ad",
+    "experiments/independent_evaluation/scripts/10A_guarded_model_inference.py": "b8422d772c52518b838cd093902c2ceb9ca0f4b121f3d726f0e27023d2d928c6",
+    "experiments/independent_evaluation/scripts/10_guarded_empirical_inference.py": "e6cb4de378e6178df9b43674d0bc23d00b3ce477daadf7b94f9a46f5361a87e1",
+    "experiments/independent_evaluation/configs/10_guarded_empirical_inference_contract.json": "3ec4bbcced32027ec536479dac884858de0051c5f07e24ef1404e041af8c36e7",
+    "experiments/independent_evaluation/configs/11_final_readiness_contract.json": "ed4a8ddadce036152c4de7fb5d7331206f9d42595ac4cf7854c545b825967592"
+  }
+}

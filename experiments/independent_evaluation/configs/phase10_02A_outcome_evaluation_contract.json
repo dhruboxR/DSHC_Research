@@ -1,0 +1,48 @@
+{
+  "research_name": "DSHC",
+  "phase": 10,
+  "step": "02A",
+  "outcome_evaluator_implemented": true,
+  "synthetic_outcome_validation_completed": true,
+  "all_test_predictions_locked_before_outcomes": true,
+  "core_adjustment_covariates": [
+    "log_word_count",
+    "gold_child_cardinality",
+    "mean_gold_label_training_prevalence",
+    "any_training_absent_gold_label"
+  ],
+  "primary_error_target": "child_exact_set_error",
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "backoff_costs": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "review_costs": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "primary_backoff_cost": 0.5,
+  "primary_review_cost": 0.5,
+  "expected_test_records": 1726,
+  "statistical_analysis_runner_complete": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/scripts/phase10_02A_outcome_evaluator.py": "cce8c14ce872108ee7e35b026e060bff6b071027f602932c0cab33582ea036cd",
+    "experiments/independent_evaluation/scripts/phase10_02_outer_test_runner.py": "f76adda0c8a1fd0dc2c4e2a5bfcab9896321617d0699d56509c56202318d59f2",
+    "experiments/independent_evaluation/configs/phase10_02_outer_test_runner_contract.json": "c1b209b4ac5227451466a637bd19a4e92cc26d4016a47a68ac3c4318b71b383c",
+    "dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+    "experiments/independent_evaluation/configs/07_independent_association_contract.json": "872cc25cddecaaba3a2c0198b863c1426a509a396d9b727d246d0820fcc1ec8f",
+    "experiments/independent_evaluation/configs/phase10_01_calibration_transfer_contract.json": "165a2a3c1e160aa932c8bf944d8ab637f9157e4576993ffbc1fd326133a84e93"
+  }
+}

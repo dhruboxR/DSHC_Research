@@ -1,0 +1,4 @@
+outer_fold,records,fine_eligible,parent_eligible,automated_eligible,fine_coverage_ceiling,automated_coverage_ceiling,coverage_80_feasible
+1,562,108,200,200,0.19217081850533807,0.35587188612099646,False
+2,507,117,210,210,0.23076923076923078,0.41420118343195267,False
+3,657,236,338,338,0.3592085235920852,0.5144596651445966,False

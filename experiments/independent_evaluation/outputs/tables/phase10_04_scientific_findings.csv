@@ -1,0 +1,9 @@
+id,finding,evidence,role
+F01,Primary classification limitation,Child micro-F1=0.293677; empty child rate=0.732908; exact-set error=0.807068,HELD_OUT_DESCRIPTIVE
+F02,Primary adjusted association not estimable,QUASI_COMPLETE_SEPARATION,PRIMARY_H1
+F03,Positive exploratory association,A01 RD=0.078817; A04 RD range=0.044820 to 0.046213; A05 RD=0.046797,EXPLORATORY_POINT_ESTIMATES
+F04,Incremental defect benefit not supported,"H2 AP gain=-0.000534; adjusted CI=[-0.001442, 0.000200]",PRIMARY_H2
+F05,Equal-component sensitivity,Weighted AP gain=-0.000271; negative subset profiles=11/11,SECONDARY_SENSITIVITY
+F06,Primary selective coverage limitation,Pooled ceiling=0.433372; common ceiling=0.355872; 80% feasible folds=0/3,PRIMARY_H3_FEASIBILITY
+F07,Lower-coverage policy sensitivity,Feasible descriptive comparisons=3; positive S05 risk reductions=0,DESCRIPTIVE_ONLY
+F08,Empirical threshold transfer,Policies exceeding transferred risk targets=2/6,SECONDARY_CALIBRATION

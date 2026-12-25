@@ -1,0 +1,2517 @@
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+00 | WORKSPACE INITIALIZATION AND PROTOCOL AUDIT
+========================================================================
+
+========================================================================
+00 | FINAL PHASE 9 WORKSPACE SUMMARY
+========================================================================
+Phase 8 manifests verified   : 20
+Inherited artifacts verified : 310
+Frozen artifacts verified    : 422
+Frozen evaluation utilities  : 3
+Inherited requirements       : 10
+Proposed implementation steps: 11
+Validation checks            : 1572
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Phase 8 scientific closure   : APPROVED
+Phase 9 workspace             : INITIALIZED
+Frozen protocol               : RECOVERED
+Baseline amendment            : VERIFIED
+Primary classifier            : B02
+Primary defect predictor      : D02
+Primary error comparison      : E03 VS E04
+Primary selective comparison  : S04 VS S05
+Primary coverage target       : 80%
+Inference architecture        : PENDING
+Additional model training      : BLOCKED
+Independent prediction         : BLOCKED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access    : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified      : NO
+
+========================================================================
+00 | PHASE 9 WORKSPACE INITIALIZATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+01 | INDEPENDENT INFERENCE ARCHITECTURE
+========================================================================
+
+========================================================================
+01 | FINAL INDEPENDENT INFERENCE ARCHITECTURE SUMMARY
+========================================================================
+Inherited artifacts verified : 12
+Frozen artifacts verified    : 422
+Inference stages             : 11
+Leakage prevention rules     : 15
+Practical effect criteria    : 5
+Approval evidence candidates : 3
+Validation checks            : 915
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Inference architecture        : REGISTERED
+Synthetic partition isolation : VALIDATED
+Original loader                : PRESERVED
+Reserved partition mapping     : PENDING
+Calibration reconciliation     : PENDING
+Practical effect approval      : PENDING RECONCILIATION
+Actual partition isolation     : NOT EVALUATED
+Primary classifier             : B02 PRESERVED
+Primary defect predictor       : D02 PRESERVED
+Primary hypotheses H1/H2/H3     : UNTESTED
+Additional model training       : BLOCKED
+Independent prediction          : BLOCKED
+Formal hypothesis testing       : BLOCKED
+Reserved calibration access     : BLOCKED
+Outer test access               : BLOCKED
+Frozen artifacts modified       : NO
+
+========================================================================
+01 | INDEPENDENT INFERENCE ARCHITECTURE COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+01A | FINAL PARTITION RECONCILIATION
+========================================================================
+
+========================================================================
+01A | FINAL PARTITION RECONCILIATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Primary requirements         : 1726
+Primary development slots    : 2573
+Primary calibration slots    : 879
+Primary outer test slots     : 1726
+Partition profiles           : 18
+Isolation checks             : 54
+Protocol evidence records    : 13
+Validation checks            : 978
+Failed validation checks     : 0
+
+PRIMARY PARTITION PROFILES
+partition   calibration  test  train
+outer_fold                          
+1                   304   562    860
+2                   285   507    934
+3                   290   657    779
+
+REGISTERED CALIBRATION EVIDENCE
+Compare methods at matched coverage budgets.
+Report actual held-out coverage when using
+thresholds selected on reserved calibration data.
+
+### Sensitivity analysis
+
+No model configuration is selected using outer test outcomes.
+Gold annotations are not operational prediction inputs.
+Calibration and test groups remain protected.
+Formal statistical power and risk guarantees are not established.
+
+
+
+RESEARCH STATUS
+Partition mapping             : RECONCILED
+Project isolation             : PASS
+Leakage-component isolation   : PASS
+Primary test population       : VERIFIED
+Practical effect approval     : PENDING RECONCILIATION
+Calibration operations        : PENDING RECONCILIATION
+Requirement text loaded       : NO
+Gold outcomes loaded          : NO
+Additional model training     : NO
+Independent prediction        : BLOCKED
+Formal hypothesis testing     : BLOCKED
+Frozen artifacts modified     : NO
+
+========================================================================
+01A | FINAL PARTITION RECONCILIATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+01B | PRACTICAL EFFECT AND CALIBRATION RECONCILIATION
+========================================================================
+
+========================================================================
+01B | FINAL SCIENTIFIC PROTOCOL RECONCILIATION
+========================================================================
+Frozen artifacts verified    : 422
+Primary hypotheses           : 3
+Decision constraints         : 5
+Calibration operation rules  : 10
+Bootstrap policy checks      : 12
+Validation checks            : 1328
+Failed validation checks     : 0
+
+RESEARCH STATUS
+AP11 discrepancy             : RECONCILED
+Practical effect approval    : PENDING APPROVAL
+Calibration scope approval   : PENDING APPROVAL
+Calibration method details   : PENDING IMPLEMENTATION
+Primary classifier           : B02 PRESERVED
+Primary defect predictor     : D02 PRESERVED
+Primary coverage target      : 80% PRESERVED
+Bootstrap protocol           : PRESERVED
+Additional model training    : BLOCKED
+Independent prediction       : BLOCKED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+01B | PROTOCOL RECONCILIATION COMPLETED
+========================================================================
+python experiments/independent_evaluation/scripts/01B_practical_effect_calibration_reconciliation.py --approve-protocol
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+02 | INDEPENDENT BASE MODEL INTEGRATION
+========================================================================
+
+========================================================================
+02 | FINAL BASE MODEL INTEGRATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Original sources recovered   : 4
+Model interfaces recovered   : 10
+Refit registers discovered   : 1
+Candidate model records      : 3
+Final model artifacts verified: 3/6
+Validation checks            : 868
+Failed validation checks     : 0
+
+FINAL MODEL REGISTER
+model_id  outer_fold  selected_C  training_records                  status
+     B02           1        10.0             860.0 VERIFIED_REFIT_ARTIFACT
+     B02           2        10.0             934.0 VERIFIED_REFIT_ARTIFACT
+     B02           3        10.0             779.0 VERIFIED_REFIT_ARTIFACT
+     D02           1         NaN               NaN RECONCILIATION_REQUIRED
+     D02           2         NaN               NaN RECONCILIATION_REQUIRED
+     D02           3         NaN               NaN RECONCILIATION_REQUIRED
+
+RESEARCH STATUS
+Original model implementations: RECOVERED
+Final model provenance audit  : COMPLETED
+Final model artifact recovery : RECONCILIATION REQUIRED
+Guarded inference interface   : PENDING
+Synthetic inference validation: PENDING
+Additional model training     : NO
+Models deserialized           : NO
+Independent prediction        : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+========================================================================
+02 | BASE MODEL PROVENANCE AUDIT COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+02A | FINAL BASE MODEL REGISTRY RECONCILIATION
+========================================================================
+
+========================================================================
+02A | FINAL BASE MODEL RECONCILIATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+B02 final model identities   : 3/3
+D02 final model identities   : 3/3
+Fully verified final models  : 6/6
+Training evidence records    : 3
+Validation checks            : 904
+Failed validation checks     : 0
+
+RECONCILED FINAL MODEL REGISTER
+model_id  outer_fold  selected_C  training_records   status
+     B02           1        10.0               860 VERIFIED
+     B02           2        10.0               934 VERIFIED
+     B02           3        10.0               779 VERIFIED
+     D02           1        10.0               860 VERIFIED
+     D02           2        10.0               934 VERIFIED
+     D02           3        10.0               779 VERIFIED
+
+RESEARCH STATUS
+Original B02 models          : PRESERVED
+Original D02 models          : RECOVERED
+Final model provenance       : VERIFIED
+Model deserialization        : PENDING
+Synthetic inference          : PENDING
+Additional model training    : NO
+Independent prediction       : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+02A | FINAL BASE MODEL RECONCILIATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+02B | SERIALIZATION AND INFERENCE INTERFACE INSPECTION
+========================================================================
+
+SOURCE: 04_tfidf_logistic_classification_baseline.py
+from pathlib import Path
+from datetime import datetime
+import hashlib
+import json
+import py_compile
+import time
+import warnings
+import gc
+import numpy as np
+import pandas as pd
+import joblib
+from sklearn.metrics import f1_score
+from dshc_dataset_loader import FrozenDatasetLoader
+from dshc_training_preprocessing import training_target_profile, threshold_probabilities, TrainingOnlyTransformer
+from dshc_logistic_baseline import LogisticClassificationBaseline
+from dataclasses import replace
+
+SOURCE: 05_specification_defect_baselines.py
+from pathlib import Path
+from datetime import datetime
+from dataclasses import replace
+import hashlib
+import json
+import time
+import warnings
+import gc
+import numpy as np
+import pandas as pd
+import joblib
+from sklearn.linear_model import LogisticRegression
+from sklearn.exceptions import ConvergenceWarning
+from sklearn.metrics import average_precision_score, roc_auc_score, f1_score, precision_score, recall_score, balanced_accuracy_score, matthews_corrcoef, brier_score_loss, log_loss
+from dshc_dataset_loader import FrozenDatasetLoader
+from dshc_training_preprocessing import TrainingOnlyTransformer, training_target_profile
+from dshc_defect_baselines import DefectBaseline
+
+SOURCE: dshc_training_preprocessing.py
+import numpy as np
+import pandas as pd
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.preprocessing import StandardScaler
+
+CLASS: TrainingOnlyTransformer
+  __init__(self, representation)
+def __init__(self, representation):
+
+        if representation not in (
+            "tfidf",
+            "linguistic"
+        ):
+            raise ValueError("Unknown representation.")
+
+        self.representation = representation
+
+        self._fitted = False
+
+        self.estimator = None
+  fit(self, batch)
+  _validate_transform_batch(self, batch)
+def _validate_transform_batch(self, batch):
+
+        if not self._fitted:
+            raise RuntimeError("Transformer not fitted.")
+
+        if batch_context(batch) != self._context:
+            raise PermissionError(
+                "Batch does not match fitted partition."
+            )
+
+        ids = set(batch.metadata["requirementID"])
+
+        if batch.role == self._fit_role:
+
+            if tuple(
+                batch.metadata["requirementID"]
+            ) != self._fit_order:
+                raise PermissionError(
+                    "Training batch identity mismatch."
+                )
+
+            return
+
+        expected_role = EXPECTED_VALIDATION_ROLES.get(
+            self._fit_role
+        )
+
+        if batch.role != expected_role:
+            raise PermissionError(
+                "Unexpected transformation role."
+            )
+
+        projects = set(
+            batch.metadata["projectID"]
+        )
+
+        groups = set(
+            batch.metadata["leakage_group"]
+        )
+
+        if not ids.isdisjoint(self._fit_ids):
+            raise PermissionError("Requirement overlap.")
+
+        if not projects.isdisjoint(self._fit_projects):
+            raise PermissionError("Project overlap.")
+
+        if not groups.isdisjoint(self._fit_groups):
+            raise PermissionError("Component overlap.")
+  transform(self, batch)
+def transform(self, batch):
+
+        self._validate_transform_batch(batch)
+
+        if self.representation == "tfidf":
+
+            return self.estimator.transform(
+                batch.text.tolist()
+            )
+
+        if list(
+            batch.linguistic_features.columns
+        ) != self._feature_columns:
+            raise ValueError("Feature order mismatch.")
+
+        return self.estimator.transform(
+            batch.linguistic_features
+        )
+  fit_transform(self, batch)
+  feature_count(self)
+
+SOURCE: dshc_dataset_loader.py
+from pathlib import Path
+from dataclasses import dataclass
+import hashlib
+import json
+import pandas as pd
+
+CLASS: DatasetBatch
+  size(self)
+  fit_allowed(self)
+  require_fit(self)
+
+CLASS: FrozenDatasetLoader
+  __init__(self)
+def __init__(self):
+
+        self._release_path = (
+            FREEZE / "DSHC_v1_release_manifest.json"
+        )
+
+        release = json.loads(
+            self._release_path.read_text()
+        )
+
+        assert release["release_id"] == "DSHC_v1"
+        assert release["dataset_frozen"] is True
+
+        digest = hashlib.sha256(
+            json.dumps(
+                release["artifacts"],
+                sort_keys=True,
+                ensure_ascii=False
+            ).encode("utf-8")
+        ).hexdigest()
+
+        if digest != EXPECTED_INVENTORY_HASH:
+            raise RuntimeError("Frozen inventory changed.")
+
+        self._inventory = {
+            item["path"]: item["sha256"]
+            for item in release["artifacts"]
+        }
+
+        self._authorization_path = (
+            WORK /
+            "configs/00_experimental_authorization.json"
+        )
+
+        initialization = json.loads(
+            (
+                WORK /
+                "outputs/validated/"
+                "00_baseline_workspace_initialization_manifest.json"
+            ).read_text()
+        )
+
+        self._authorization_hash = next(
+            item["sha256"]
+            for item in initialization["exported_artifacts"]
+            if item["path"] ==
+            "experiments/baselines/configs/"
+            "00_experimental_authorization.json"
+        )
+
+        self._assert_authorized()
+
+        self.taxonomy = self._read_json(
+            "03_hierarchical_taxonomy.json"
+        )
+
+        self.classification_columns = (
+            self.taxonomy["parent_target_columns"]
+            + self.taxonomy["child_target_columns"]
+        )
+
+        self.feature_columns = self._read_json(
+            "07_text_feature_definition.json"
+        )["feature_columns"]
+
+        self._outer = self._read_csv(
+            "splits",
+            STAGES["outer"]["file"]
+        )
+  _assert_authorized(self)
+  _verified_path(self, relative)
+  _read_json(self, filename)
+  _read_csv(self, directory, filename)
+  load(self, outer_fold, stage, role, population='primary', task='classification', crossfit_fold=None, tuning_fold=None)
+
+========================================================================
+Models loaded: NO
+Training performed: NO
+Reserved data accessed: NO
+Frozen artifacts modified: NO
+========================================================================
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+02B | GUARDED BASE MODEL INFERENCE
+========================================================================
+B02/Fold 1 | Loaded=PASS | Synthetic=PASS | Repeat difference=0.00e+00
+B02/Fold 2 | Loaded=PASS | Synthetic=PASS | Repeat difference=0.00e+00
+B02/Fold 3 | Loaded=PASS | Synthetic=PASS | Repeat difference=0.00e+00
+D02/Fold 1 | Loaded=PASS | Synthetic=PASS | Repeat difference=0.00e+00
+D02/Fold 2 | Loaded=PASS | Synthetic=PASS | Repeat difference=0.00e+00
+D02/Fold 3 | Loaded=PASS | Synthetic=PASS | Repeat difference=0.00e+00
+
+========================================================================
+02B | FINAL GUARDED BASE MODEL INFERENCE SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Final models deserialized    : 6/6
+Synthetic requirements       : 4
+Synthetic model-record pairs : 24
+Prediction guards validated  : 42
+Hierarchical output dimensions: 49
+Validation checks            : 1503
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Original B02 models          : REUSED
+Original D02 models          : REUSED
+Model deserialization        : VALIDATED
+Synthetic component inference: VALIDATED
+Constant-target restoration  : VALIDATED
+Original prediction guards   : PRESERVED
+Additional model training    : NO
+Independent inference adapter: PENDING
+Independent prediction       : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Frozen artifacts modified    : NO
+
+========================================================================
+02B | GUARDED BASE MODEL INFERENCE COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+02C | PARTITION-BOUND INFERENCE ADAPTER
+========================================================================
+B02/Fold 1 | Training identities=PASS | Adapter=PASS
+B02/Fold 2 | Training identities=PASS | Adapter=PASS
+B02/Fold 3 | Training identities=PASS | Adapter=PASS
+D02/Fold 1 | Training identities=PASS | Adapter=PASS
+D02/Fold 2 | Training identities=PASS | Adapter=PASS
+D02/Fold 3 | Training identities=PASS | Adapter=PASS
+
+========================================================================
+02C | FINAL PARTITION-BOUND INFERENCE SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Partition populations        : 9
+Exact model training matches : 6/6
+Partition guard checks       : 69
+Validation checks            : 1077
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Base model provenance        : VALIDATED
+Exact training identities    : VALIDATED
+Partition metadata guards    : VALIDATED
+Target-free synthetic adapter: VALIDATED
+Empirical inference loader   : PENDING
+Original model guards        : PRESERVED
+Additional model training    : NO
+Reserved requirement text    : NOT LOADED
+Gold outcomes                : NOT LOADED
+Independent prediction       : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+02C | PARTITION-BOUND INFERENCE COMPLETED
+========================================================================
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+03 | INDEPENDENT ERROR ESTIMATOR INTEGRATION
+========================================================================
+E03/Fold 1 | Loaded=PASS | Synthetic=PASS
+E04/Fold 1 | Loaded=PASS | Synthetic=PASS
+E03/Fold 2 | Loaded=PASS | Synthetic=PASS
+E04/Fold 2 | Loaded=PASS | Synthetic=PASS
+E03/Fold 3 | Loaded=PASS | Synthetic=PASS
+E04/Fold 3 | Loaded=PASS | Synthetic=PASS
+
+========================================================================
+03 | FINAL ERROR ESTIMATOR INTEGRATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Error estimators deserialized : 6/6
+Matched feature profiles     : 3
+Synthetic model-record pairs : 24
+Prediction guard checks      : 30
+Feature utility interfaces   : 6
+Validation checks            : 1033
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Original E03/E04 models      : REUSED
+Model provenance            : VERIFIED
+Canonical feature schemas   : VALIDATED
+Matched scaling             : IDENTICAL
+Synthetic numerical inference: VALIDATED
+Operational feature adapter  : PENDING
+Additional model training    : NO
+Primary hypothesis H2        : UNTESTED
+Independent prediction       : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+03 | ERROR ESTIMATOR INTEGRATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+03A | OPERATIONAL FEATURE RECONSTRUCTION
+========================================================================
+Fold 1 | Feature reconstruction=PASS | Error inference=PASS
+Fold 2 | Feature reconstruction=PASS | Error inference=PASS
+Fold 3 | Feature reconstruction=PASS | Error inference=PASS
+
+========================================================================
+03A | FINAL OPERATIONAL FEATURE SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Feature matrices reconstructed: 6
+Matched fold profiles        : 3
+Synthetic model-record pairs : 24
+Conventional feature dimensions: 155
+Defect-informed dimensions   : 156
+Validation checks            : 990
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Original feature utilities   : REUSED
+Canonical feature schemas    : REPRODUCED
+E03/E04 shared features      : IDENTICAL
+Defect intervention          : VALIDATED
+Synthetic error inference    : COMPLETED
+Empirical linguistic inputs  : NOT LOADED
+Additional model training    : NO
+Independent prediction       : BLOCKED
+Primary hypothesis H2        : UNTESTED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+03A | OPERATIONAL FEATURE RECONSTRUCTION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+04 | INDEPENDENT ACTION-RISK INTEGRATION
+========================================================================
+Fold 1 | Four action-risk models=PASS
+Fold 2 | Four action-risk models=PASS
+Fold 3 | Four action-risk models=PASS
+
+========================================================================
+04 | FINAL ACTION-RISK INTEGRATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Action-risk models recovered : 12/12
+Matched action comparisons   : 6
+Synthetic risk slots          : 48
+Eligible synthetic scores    : 30
+Ineligible synthetic slots   : 18
+Prediction guard checks      : 60
+Validation checks            : 1210
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Original AR01-AR04 models    : REUSED
+Frozen Ridge configuration   : PRESERVED
+Eligible-only scaling        : VALIDATED
+Matched action availability  : VALIDATED
+Synthetic risk inference     : COMPLETED
+Candidate-derived eligibility: PENDING
+Primary comparison           : S04 VS S05
+Primary coverage target      : 80% PRESERVED
+Additional model training     : NO
+Independent evaluation       : BLOCKED
+Primary hypothesis H3         : UNTESTED
+Reserved calibration access  : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+04 | ACTION-RISK INTEGRATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+04A | INTEGRATED SELECTIVE POLICY VALIDATION
+========================================================================
+Fold 1 | Candidates=PASS | Automated eligible=4/4 | Matched policies=PASS
+Fold 2 | Candidates=PASS | Automated eligible=2/4 | Matched policies=PASS
+Fold 3 | Candidates=PASS | Automated eligible=3/4 | Matched policies=PASS
+
+========================================================================
+04A | FINAL INTEGRATED SELECTIVE POLICY SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Synthetic candidate slots    : 12
+Action risk slots            : 48
+Policy evaluations           : 24
+Feasible evaluations         : 16
+Infeasible evaluations       : 8
+Matched policy comparisons   : 12
+Controlled fixture risk      : 0.2500
+Validation checks            : 1111
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Frozen candidate utility     : REUSED
+Candidate-derived eligibility: VALIDATED
+Matched action availability  : VALIDATED
+Minimum-risk selection       : VALIDATED
+Coverage infeasibility       : VALIDATED
+Controlled synthetic loss    : VALIDATED
+Primary S04/S05 comparison   : PRESERVED
+Primary coverage target      : 80% PRESERVED
+Additional model training    : NO
+Independent evaluation       : BLOCKED
+Primary hypothesis H3        : UNTESTED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+04A | INTEGRATED SELECTIVE POLICY COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+05 | SECONDARY POLICY AND CALIBRATION RECONCILIATION
+========================================================================
+
+========================================================================
+05 | FINAL SECONDARY POLICY RECONCILIATION
+========================================================================
+Frozen artifacts verified    : 422
+Registered comparisons       : 6
+Metric definitions recovered : 6
+Synthetic metric checks      : 7
+Secondary strategy records   : 12
+Validation checks            : 918
+Failed validation checks     : 0
+
+CONTROLLED METRIC RESULTS
+               metric  expected  observed status
+             coverage     0.500     0.500   PASS
+          review_rate     0.500     0.500   PASS
+       selective_risk     0.250     0.250   PASS
+          specificity     0.500     0.500   PASS
+ correct_child_recall     0.250     0.250   PASS
+         backoff_rate     0.500     0.500   PASS
+overall_decision_cost     0.375     0.375   PASS
+
+SYNTHETIC CALIBRATION RESULT
+{'feasible': True, 'threshold': 0.6245762711864407, 'records': 38, 'coverage': 0.6333333333333333, 'empirical_risk': 0.2473684210526316}
+
+RECOVERED SECONDARY STRATEGIES
+S00 {"method_id": "S00", "method": "Nonselective fine-grained classifier", "risk_source": "NONE", "backoff_allowed": "False", "role": "FULL_COVERAGE_REFERENCE"}
+S01 {"method_id": "S01", "method": "Entropy-based abstention", "risk_source": "E00", "backoff_allowed": "False", "role": "UNCERTAINTY_BASELINE"}
+S02 {"method_id": "S02", "method": "Control-based abstention", "risk_source": "E03", "backoff_allowed": "False", "role": "MATCHED_CONTROL"}
+S03 {"method_id": "S03", "method": "Defect-informed abstention", "risk_source": "E04", "backoff_allowed": "False", "role": "DEFECT_INCREMENT"}
+S04 {"method_id": "S04", "method": "Control-based hierarchical back-off", "risk_source": "E03", "backoff_allowed": "True", "role": "HIERARCHICAL_CONTROL"}
+S05 {"method_id": "S05", "method": "Defect-informed hierarchical back-off", "risk_source": "E04", "backoff_allowed": "True", "role": "DSHC_CANDIDATE"}
+S00 {"method_id": "S00", "action_policy": "FINE_CHILD_ONLY", "ranking": "NONE", "estimators": "[]"}
+S01 {"method_id": "S01", "action_policy": "FINE_CHILD_ONLY_OR_REVIEW", "ranking": "E00", "estimators": "['E00']"}
+S02 {"method_id": "S02", "action_policy": "FINE_CHILD_ONLY_OR_REVIEW", "ranking": "E03", "estimators": "['E03']"}
+S03 {"method_id": "S03", "action_policy": "FINE_CHILD_ONLY_OR_REVIEW", "ranking": "E04", "estimators": "['E04']"}
+S04 {"method_id": "S04", "action_policy": "FINE_PARENT_OR_REVIEW", "ranking": "SELECTED_ACTION_RISK", "estimators": "['AR01', 'AR02']"}
+S05 {"method_id": "S05", "action_policy": "FINE_PARENT_OR_REVIEW", "ranking": "SELECTED_ACTION_RISK", "estimators": "['AR03', 'AR04']"}
+
+RESEARCH STATUS
+Specificity definition       : RECONCILED
+Correct-child recall         : RECONCILED
+Controlled metric validation : COMPLETED
+Calibration utility          : RECOVERED
+Synthetic calibration        : EXECUTED
+Secondary policy integration : PENDING
+Common-range AURC            : PENDING
+Probability recalibration    : PENDING
+Primary S04/S05 comparison   : PRESERVED
+Primary coverage target      : 80% PRESERVED
+Additional model training    : NO
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+05 | SECONDARY POLICY RECONCILIATION COMPLETED
+========================================================================
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+05A | SECONDARY SELECTIVE POLICY IMPLEMENTATION
+========================================================================
+Fold 1 | E00=PASS | Secondary policies=PASS
+Fold 2 | E00=PASS | Secondary policies=PASS
+Fold 3 | E00=PASS | Secondary policies=PASS
+
+========================================================================
+05A | FINAL SECONDARY SELECTIVE POLICY SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Original E00 models recovered : 3/3
+Registered selective policies: 6
+Additional FINE-only ablations: 2
+Nonselective reference profiles: 3
+Secondary policy evaluations : 60
+Feasible evaluations         : 30
+Infeasible evaluations       : 30
+Paired strategy comparisons   : 60
+Unauthorized role checks      : 45
+Validation checks            : 1426
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Nonselective S00 reference   : SYNTHETIC VALIDATED
+Child-only S01-S03 policies  : IMPLEMENTED
+Primary S04/S05 policies     : PRESERVED
+FINE-only ablations          : IMPLEMENTED
+Matched coverage             : VALIDATED
+Common-range AURC            : PENDING
+Probability recalibration    : PENDING
+Additional model training    : NO
+Independent evaluation       : BLOCKED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+05A | SECONDARY SELECTIVE POLICY COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+05B | AURC AND CALIBRATION INTEGRATION
+========================================================================
+
+========================================================================
+05B | FINAL AURC AND CALIBRATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Registered coverage grid      : [0.6, 0.7, 0.9, 1.0]
+Controlled common range       : 0.20 - 0.80
+Controlled S04 AURC           : 0.2400
+Controlled S05 AURC           : 0.1200
+Controlled area difference    : 0.1200
+Synthetic calibration threshold: 0.624576
+Synthetic calibration coverage: 0.6333
+Separate evaluation coverage : 0.45
+Validation checks            : 887
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Common-range AURC            : SYNTHETIC VALIDATED
+AURC convention approval     : PENDING
+Frozen threshold utility     : REUSED
+Threshold transfer           : SYNTHETIC VALIDATED
+Empirical calibration target : PENDING
+Probability recalibration    : PENDING
+Formal risk guarantee        : NOT ESTABLISHED
+Primary coverage target      : 80% PRESERVED
+Additional model training    : NO
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+05B | AURC AND CALIBRATION INTEGRATION COMPLETED
+========================================================================
+
+
+(.venv-transformers) dhrubo_roy@dhruboxR-IDG-3-15ARH7:~/ACRS_CONFERENCE_RESEARCH$ python experiments/independent_evaluation/scripts/05C_probability_recalibration_protocol.py --approve-protocol
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+05C | PROBABILITY RECALIBRATION PROTOCOL
+========================================================================
+
+========================================================================
+05C | FINAL CALIBRATION PROTOCOL SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Complete coverage grid       : [0.6, 0.7, 0.8, 0.9, 1.0]
+Proposed risk targets        : [0.25, 0.5, 0.75]
+Synthetic recalibrators      : 6
+Infeasibility cases validated: 4
+Prediction guard checks      : 24
+Validation checks            : 930
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Probability recalibration    : SYNTHETIC VALIDATED
+AURC convention              : APPROVED
+Calibration risk targets     : APPROVED
+Recalibration protocol       : APPROVED
+Primary H2 probabilities     : UNCHANGED
+Primary action-risk scores   : UNCHANGED
+Formal risk guarantee        : NOT ESTABLISHED
+Empirical model training     : NO
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+05C | CALIBRATION PROTOCOL REVIEW COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+06 | ANNOTATION AND LOSS SENSITIVITY
+========================================================================
+
+========================================================================
+06 | FINAL ANNOTATION AND LOSS SENSITIVITY SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Annotation sources recovered : 34
+Loss sensitivity combinations: 9
+Validation checks            : 1002
+Failed validation checks     : 0
+
+CONTROLLED LOSS SENSITIVITY
+ backoff_cost  review_cost  selective_risk  overall_decision_cost
+         0.25         0.25           0.125                 0.1875
+         0.25         0.50           0.125                 0.3125
+         0.25         0.75           0.125                 0.4375
+         0.50         0.25           0.250                 0.2500
+         0.50         0.50           0.250                 0.3750
+         0.50         0.75           0.250                 0.5000
+         0.75         0.25           0.375                 0.3125
+         0.75         0.50           0.375                 0.4375
+         0.75         0.75           0.375                 0.5625
+
+FROZEN ANNOTATION SPECIFICATION
+{
+  "primary_annotation_reference": "Audited UTF-8 candidate derived from the local current dataset release",
+  "primary_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "released_annotations_preserved": true,
+  "original_rater_annotations_used_as_primary": false,
+  "original_rater_reliability_transferred_to_release": false,
+  "codebook_release_identity_verified": false,
+  "codebook_checksum_mismatch_accepted_as_limitation": true,
+  "independent_annotation_correctness_established": false,
+  "defect_roles": {
+    "non_conformance": "PRIMARY",
+    "non_singularity": "SECONDARY_CONDITIONAL",
+    "ambiguity_cue_present": "EXPLORATORY"
+  },
+  "mandatory_sensitivity_populations": {
+    "non_conformance": {
+      "unchanged_consensus_preserved_records": 1468
+    },
+    "non_singularity": {
+      "unchanged_consensus_preserved_records": 1043
+    },
+    "ambiguity_cue_present": {
+      "unchanged_consensus_preserved_records": 979
+    }
+  },
+  "ambiguity_reference_policy": "Keep benchmark, expert artifact, sample key and current release reference versions separate.",
+  "sensitivity_interpretation": "Consensus-preserved subsets are selected populations and may differ in classification difficulty.",
+  "annotation_revision_causes_established": false,
+  "annotation_version_policy_approved": true
+}
+
+RESEARCH STATUS
+Annotation version policy    : RECOVERED
+Annotation subset alignment  : PENDING
+Hierarchical loss sensitivity: SYNTHETIC VALIDATED
+Review cost sensitivity      : SYNTHETIC VALIDATED
+Primary loss configuration   : PRESERVED
+Additional model training    : NO
+Empirical sensitivity analysis: NOT PERFORMED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+06 | ANNOTATION AND LOSS SENSITIVITY COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+06A | ANNOTATION SENSITIVITY INTEGRATION
+========================================================================
+
+========================================================================
+06A | FINAL ANNOTATION SENSITIVITY SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Registered annotation subsets: 3
+Aggregate support profiles    : 3
+Partition support profiles    : 27
+Inherited sensitivity analyses: 12
+Synthetic subset profiles     : 9
+Subset guard checks           : 63
+Validation checks            : 1002
+Failed validation checks     : 0
+
+ANNOTATION SUBSET SUPPORT
+               defect  records  projects  candidate_pct
+      non_conformance     1468        81      85.052144
+      non_singularity     1043        80      60.428737
+ambiguity_cue_present      979        77      56.720742
+
+RESEARCH STATUS
+Annotation membership schemas: RECONCILED
+Aggregate subset support     : VERIFIED
+Synthetic subset alignment   : VALIDATED
+Operational membership inputs: PROHIBITED
+Empirical subset alignment   : PENDING
+Additional model training    : NO
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+========================================================================
+06A | ANNOTATION SENSITIVITY INTEGRATION COMPLETED
+========================================================================
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+07 | INDEPENDENT ASSOCIATION INTEGRATION
+========================================================================
+
+========================================================================
+07 | FINAL ASSOCIATION INTEGRATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Synthetic association records: 600
+A02 core covariates           : 4
+A03 extended covariates       : 7
+Estimable model profiles      : 9
+Separation sensitivity models: 15
+Infeasibility cases validated : 5
+Validation checks            : 947
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Original A01-A05 utilities    : REUSED
+Primary A02 specification     : PRESERVED
+Structural separation         : SYNTHETIC VALIDATED
+Undefined primary estimates   : PRESERVED
+Penalized sensitivity         : SYNTHETIC VALIDATED
+Supported-label sensitivity   : SYNTHETIC VALIDATED
+Empirical association fitting : NOT PERFORMED
+Primary hypothesis H1         : UNTESTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+========================================================================
+07 | ASSOCIATION INTEGRATION COMPLETED
+========================================================================
+
+
+ ========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+08 | CLUSTER STATISTICAL INTEGRATION
+========================================================================
+Frozen bootstrap interface: (groups, strata, statistic, n_bootstrap=10000, confidence=0.95, seed=2026, minimum_valid_fraction=0.95)
+Frozen bootstrap result fields: ['point_estimate', 'requested_replicates', 'valid_replicates', 'undefined_replicates', 'valid_fraction', 'ci_lower', 'ci_upper', 'interval_available']
+
+========================================================================
+08 | FINAL STATISTICAL INTEGRATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Synthetic records            : 300
+Synthetic leakage components : 30
+Primary estimands validated  : 3/3
+Final registered replicates  : 10000
+Validation checks            : 895
+Failed validation checks     : 0
+
+SYNTHETIC INFERENCE VALIDATION
+hypothesis  point_estimate  valid_replicates  requested_replicates  undefined_replicates
+        H1        0.166667               100                   100                     0
+        H2        0.413588              1000                  1000                     0
+        H3        0.250000              1000                  1000                     0
+
+RESEARCH STATUS
+Original bootstrap utilities  : REUSED
+Paired cluster resampling     : VALIDATED
+H1 adjusted bootstrap         : SYNTHETIC VALIDATED
+H2 paired AP bootstrap        : SYNTHETIC VALIDATED
+H3 matched coverage bootstrap : SYNTHETIC VALIDATED
+Bonferroni intervals          : VALIDATED
+Equal-component weighting     : PENDING
+Empirical statistical inference: NOT PERFORMED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified     : NO
+
+========================================================================
+08 | STATISTICAL INTEGRATION COMPLETED
+========================================================================
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+08A | EQUAL-COMPONENT WEIGHTING AND DECISION GATES
+========================================================================
+
+========================================================================
+08A | FINAL EQUAL-COMPONENT AND DECISION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Synthetic records            : 90
+Synthetic components         : 15
+Weighted metric profiles     : 4
+Weighted selective profiles  : 6
+Decision gate cases          : 13
+Validation checks            : 1313
+Failed validation checks     : 0
+
+SYNTHETIC WEIGHTED INFERENCE
+hypothesis  point_estimate  valid_replicates  ci_lower  ci_upper
+        H2        0.336986              1000  0.186171  0.470312
+        H3        0.250000              1000  0.250000  0.250000
+
+RESEARCH STATUS
+Equal-component weights          : VALIDATED
+Repeated bootstrap occurrences   : VALIDATED
+Weighted H2 inference            : SYNTHETIC VALIDATED
+Weighted H3 inference            : SYNTHETIC VALIDATED
+Weighted H1 refitting            : PENDING
+Sensitivity convention approval  : PENDING
+Frozen scientific decisions      : INTEGRATED
+H3 selective constraints         : VALIDATED
+Primary weighting                : PRESERVED
+Primary hypotheses H1/H2/H3      : UNTESTED
+Empirical inference              : NOT PERFORMED
+Reserved calibration access      : BLOCKED
+Outer test access                : BLOCKED
+Frozen artifacts modified        : NO
+
+========================================================================
+08A | SYNTHETIC WEIGHTING VALIDATION COMPLETED
+========================================================================
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+08B | WEIGHTED ASSOCIATION AND SENSITIVITY APPROVAL
+========================================================================
+
+========================================================================
+08B | FINAL WEIGHTED ASSOCIATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Inherited artifacts verified : 7
+Synthetic records            : 210
+Synthetic components         : 15
+Error handling cases         : 4
+Bootstrap replicates/interval: 100
+Validation checks            : 883
+Failed validation checks     : 0
+
+SYNTHETIC ASSOCIATION RESULTS
+              model    status  risk_difference  adjusted_odds_ratio
+       A02_ORIGINAL ESTIMABLE         0.225335             2.774990
+    A02_UNIT_WEIGHT ESTIMABLE         0.225335             2.774990
+A02_EQUAL_COMPONENT ESTIMABLE         0.210923             2.676666
+
+RESEARCH STATUS
+Weighted A02 regression            : SYNTHETIC VALIDATED
+Unit-weight A02 reproduction       : PASS
+Component duplication invariance   : PASS
+Weighted bootstrap refitting       : VALIDATED
+Structural separation handling     : VALIDATED
+SA06 sensitivity integration       : SYNTHETIC COMPLETED
+Sensitivity convention             : PENDING APPROVAL
+Primary requirement weighting      : PRESERVED
+Primary hypotheses H1/H2/H3        : UNTESTED
+Empirical inference                : NOT PERFORMED
+Formal hypothesis testing          : BLOCKED
+Reserved calibration access        : BLOCKED
+Outer test access                  : BLOCKED
+Frozen artifacts modified          : NO
+
+========================================================================
+08B | WEIGHTED ASSOCIATION COMPLETED
+======================================================================== 
+python experiments/independent_evaluation/scripts/08B_weighted_association_sensitivity.py --approve-protocol
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+09 | END-TO-END SYNTHETIC PIPELINE VALIDATION
+========================================================================
+
+Outer fold 1 | Pipeline integration
+
+Outer fold 2 | Pipeline integration
+
+Outer fold 3 | Pipeline integration
+
+========================================================================
+09 | FINAL END-TO-END SYNTHETIC SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Registered models loaded     : 24
+Synthetic requirements       : 8
+Synthetic prediction records : 24
+Selective policy evaluations : 24
+Statistical inference jobs   : 6
+Validation checks            : 1091
+Failed validation checks     : 0
+
+SYNTHETIC COVERAGE PROFILES
+ outer_fold policy  coverage  eligible_records  required_records  feasible  risk
+          1    S04       0.8                 5                 7     False   NaN
+          1    S05       0.8                 5                 7     False   NaN
+          2    S04       0.8                 5                 7     False   NaN
+          2    S05       0.8                 5                 7     False   NaN
+          3    S04       0.8                 6                 7     False   NaN
+          3    S05       0.8                 6                 7     False   NaN
+
+SYNTHETIC INFERENCE RESULTS
+hypothesis  confidence  point_estimate  valid_replicates  interval_available
+        H1    0.950000             NaN                 0               False
+        H2    0.950000        0.000612               100                True
+        H3    0.950000             NaN                 0               False
+        H1    0.983333             NaN                 0               False
+        H2    0.983333        0.000612               100                True
+        H3    0.983333             NaN                 0               False
+
+RESEARCH STATUS
+Base model inference                 : VALIDATED
+Operational feature reconstruction   : VALIDATED
+Defect-informed error prediction     : VALIDATED
+Action-risk inference                : VALIDATED
+Matched selective decisions          : VALIDATED
+Statistical inference interfaces     : VALIDATED
+Scientific evidence rules            : INTEGRATED
+Primary specifications               : PRESERVED
+End-to-end synthetic pipeline        : COMPLETED
+Empirical evaluation                 : NOT PERFORMED
+Primary hypotheses H1/H2/H3          : UNTESTED
+Guarded empirical loader             : PENDING
+Reserved calibration access          : BLOCKED
+Outer test access                    : BLOCKED
+Frozen artifacts modified            : NO
+
+========================================================================
+09 | END-TO-END SYNTHETIC VALIDATION COMPLETED
+========================================================================
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+10 | GUARDED EMPIRICAL INFERENCE INTEGRATION
+========================================================================
+
+Registered primary partition profiles
+ outer_fold        role  records  projects  components
+          1       train      860        41          38
+          1 calibration      304        11          11
+          1        test      562        30          26
+          2       train      934        46          40
+          2 calibration      285        10          10
+          2        test      507        26          25
+          3       train      779        44          41
+          3 calibration      290        12          10
+          3        test      657        26          24
+
+========================================================================
+10 | FINAL GUARDED EMPIRICAL LOADER SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Registered partition groups  : 9
+Registered primary records   : 1726
+Registered calibration slots  : 879
+Registered outer test slots   : 1726
+Empirical access guard checks: 13
+Synthetic access checks      : 18
+Empirical content reads      : 0
+Validation checks            : 931
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Guarded empirical loader           : IMPLEMENTED
+Partition membership checks        : VALIDATED
+Separate role authorization        : VALIDATED
+Calibration completion lock        : SYNTHETIC VALIDATED
+Prediction-before-outcome policy   : SYNTHETIC VALIDATED
+Operational gold exclusion         : VALIDATED
+Prediction mutation detection      : VALIDATED
+Empirical model runner             : PENDING
+Empirical calibration execution    : PENDING
+Reserved requirement text          : NOT LOADED
+Gold outcomes                      : NOT LOADED
+Independent prediction             : BLOCKED
+Primary hypotheses H1/H2/H3        : UNTESTED
+Formal hypothesis testing          : BLOCKED
+Reserved calibration access        : BLOCKED
+Outer test access                  : BLOCKED
+Frozen artifacts modified          : NO
+
+========================================================================
+10 | GUARDED EMPIRICAL LOADER COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+10A | GUARDED MODEL INFERENCE ADAPTER
+========================================================================
+Outer fold 1 | Guarded synthetic inference
+Outer fold 2 | Guarded synthetic inference
+Outer fold 3 | Guarded synthetic inference
+
+========================================================================
+10A | FINAL GUARDED MODEL INFERENCE SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Registered models executed   : 24
+Synthetic requirements       : 8
+Synthetic prediction records : 24
+Score reproduction checks    : 27
+Persistent prediction locks  : 3
+Empirical content reads      : 0
+Validation checks            : 534
+Failed validation checks     : 0
+
+SYNTHETIC PIPELINE PROFILES
+ outer_fold  records  prediction_columns  fine_eligible  parent_eligible  prediction_lock_verified
+          1        8                 221              3                5                      True
+          2        8                 221              3                5                      True
+          3        8                 221              3                6                      True
+
+RESEARCH STATUS
+Guarded primary model runner         : IMPLEMENTED
+Original pipeline reproduction       : PASS
+Complete primary prediction schema   : VALIDATED
+Persistent prediction checksums      : VALIDATED
+Prediction overwrite protection      : IMPLEMENTED
+Operational gold exclusion           : PRESERVED
+Empirical inference                  : NOT PERFORMED
+Secondary E00 integration            : PENDING
+Empirical calibration execution      : PENDING
+Formal hypothesis testing            : BLOCKED
+Primary hypotheses H1/H2/H3          : UNTESTED
+Reserved calibration access          : BLOCKED
+Outer test access                    : BLOCKED
+Frozen artifacts modified            : NO
+
+========================================================================
+10A | GUARDED MODEL INFERENCE COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+10B | SECONDARY AND CALIBRATION INTEGRATION
+========================================================================
+Calibration fold 1 | Records=40 | Locked
+Calibration fold 2 | Records=40 | Locked
+Calibration fold 3 | Records=40 | Locked
+
+========================================================================
+10B | FINAL SECONDARY CALIBRATION SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Registered models executed   : 27
+Synthetic calibration records: 120
+Registered selective policies: 6
+Additional ablations         : 2
+Recalibration jobs           : 6
+Threshold calibration jobs   : 18
+Available recalibrators       : 6
+Feasible thresholds           : 4
+Empirical content reads      : 0
+Validation checks            : 489
+Failed validation checks     : 0
+
+SYNTHETIC RECALIBRATION PROFILES
+ outer_fold estimator status  records    slope
+          1       E03 FITTED       40 1.233897
+          1       E04 FITTED       40 1.229711
+          2       E03 FITTED       40 0.671921
+          2       E04 FITTED       40 0.350285
+          3       E03 FITTED       40 1.071755
+          3       E04 FITTED       40 1.065794
+
+RESEARCH STATUS
+Secondary E00 inference               : VALIDATED
+All selective strategy definitions    : INTEGRATED
+FINE-only ablations                   : INTEGRATED
+Secondary probability recalibration   : SYNTHETIC VALIDATED
+Calibration threshold selection       : SYNTHETIC VALIDATED
+Calibration completion locking        : VALIDATED
+Empirical calibration runner          : IMPLEMENTED
+Primary H2 probabilities              : PRESERVED
+Primary action-risk estimates         : PRESERVED
+Empirical calibration execution       : NOT PERFORMED
+Primary hypotheses H1/H2/H3           : UNTESTED
+Reserved calibration access           : BLOCKED
+Outer test access                     : BLOCKED
+Frozen artifacts modified             : NO
+
+========================================================================
+10B | SECONDARY CALIBRATION INTEGRATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+11 | FINAL READINESS AND STAGED AUTHORIZATION
+========================================================================
+
+========================================================================
+11 | FINAL CALIBRATION READINESS SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Inherited artifacts verified : 32
+Registered model artifacts   : 27
+Readiness gates passed       : 13/13
+Primary calibration slots    : 879
+Primary outer test slots     : 1726
+Outstanding requirements     : 8
+Validation checks            : 1315
+Failed validation checks     : 0
+
+CALIBRATION READINESS GATES
+                           readiness_gate status
+             G01_Frozen_release_integrity   PASS
+        G02_Original_partition_protection   PASS
+      G03_Inherited_integration_integrity   PASS
+     G04_Partition_identity_and_isolation   PASS
+         G05_Scientific_criteria_approved   PASS
+        G06_Primary_comparisons_preserved   PASS
+       G07_All_registered_models_verified   PASS
+       G08_End_to_end_inference_validated   PASS
+        G09_Calibration_protocol_approved   PASS
+ G10_Equal_component_sensitivity_approved   PASS
+G11_Guarded_access_and_prediction_locking   PASS
+         G12_Calibration_runner_validated   PASS
+         G13_No_prior_empirical_execution   PASS
+
+RESEARCH STATUS
+Frozen release integrity              : PASS
+Primary specification                 : PRESERVED
+Primary model artifacts               : VERIFIED
+Synthetic inference integration       : COMPLETED
+Calibration runner readiness          : READY
+Reserved calibration approval         : PENDING APPROVAL
+Empirical calibration execution       : NOT PERFORMED
+Outer test runner                     : PENDING
+Outer test access                     : BLOCKED
+Formal hypothesis testing             : BLOCKED
+Primary hypotheses H1/H2/H3           : UNTESTED
+Complete scientific evaluation        : PENDING
+Frozen artifacts modified             : NO
+
+========================================================================
+11 | CALIBRATION READINESS REVIEW COMPLETED
+========================================================================
+python experiments/independent_evaluation/scripts/11_final_readiness_authorization.py --approve-calibration
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 9 | INDEPENDENT EVALUATION INTEGRATION
+12 | FIGURES AND RESEARCH DOCUMENTATION
+========================================================================
+
+========================================================================
+12 | FINAL DOCUMENTATION SUMMARY
+========================================================================
+Readiness gates verified     : 13/13
+Model registry verified      : 27/27
+Figures generated            : 4
+Figure resolution            : 300 DPI
+README generated             : YES
+README figure links          : VERIFIED
+Additional model training    : NO
+Empirical evaluation         : NOT PERFORMED BY THIS SCRIPT
+Frozen artifacts modified    : NO
+
+GENERATED FIGURES
+12_01_primary_partition_distribution.png
+12_02_registered_model_architecture.png
+12_03_synthetic_coverage_feasibility.png
+12_04_calibration_readiness_validation.png
+
+README: experiments/independent_evaluation/README.md
+
+========================================================================
+12 | PHASE 9 DOCUMENTATION COMPLETED
+========================================================================
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+00 | RESERVED CALIBRATION EXECUTION
+========================================================================
+
+PREFLIGHT PASSED
+Frozen artifacts verified: 422
+Calibration authorization: VERIFIED
+Outer test authorization : ABSENT
+Expected calibration slots: 879
+
+EMPIRICAL CALIBRATION STARTED
+
+Calibration fold 1 | Records=304 | Locked
+Calibration fold 2 | Records=285 | Locked
+Calibration fold 3 | Records=290 | Locked
+
+EMPIRICAL CALIBRATION RESULTS
+Fold 1 | E03 | FITTED | Slope=0.4986523964877752
+Fold 1 | E04 | FITTED | Slope=0.5049567230441149
+Fold 1 | S04 | Target=0.25 | Feasible=True | Coverage=0.3684210526315789
+Fold 1 | S04 | Target=0.5 | Feasible=True | Coverage=0.4309210526315789
+Fold 1 | S04 | Target=0.75 | Feasible=True | Coverage=0.4309210526315789
+Fold 1 | S05 | Target=0.25 | Feasible=True | Coverage=0.3684210526315789
+Fold 1 | S05 | Target=0.5 | Feasible=True | Coverage=0.4309210526315789
+Fold 1 | S05 | Target=0.75 | Feasible=True | Coverage=0.4309210526315789
+Fold 2 | E03 | FITTED | Slope=0.579151063988589
+Fold 2 | E04 | FITTED | Slope=0.5411655285937567
+Fold 2 | S04 | Target=0.25 | Feasible=True | Coverage=0.23508771929824562
+Fold 2 | S04 | Target=0.5 | Feasible=True | Coverage=0.5087719298245614
+Fold 2 | S04 | Target=0.75 | Feasible=True | Coverage=0.5087719298245614
+Fold 2 | S05 | Target=0.25 | Feasible=True | Coverage=0.23859649122807017
+Fold 2 | S05 | Target=0.5 | Feasible=True | Coverage=0.5087719298245614
+Fold 2 | S05 | Target=0.75 | Feasible=True | Coverage=0.5087719298245614
+Fold 3 | E03 | FITTED | Slope=0.4609894332180494
+Fold 3 | E04 | FITTED | Slope=0.46012205078946866
+Fold 3 | S04 | Target=0.25 | Feasible=True | Coverage=0.25862068965517243
+Fold 3 | S04 | Target=0.5 | Feasible=True | Coverage=0.4068965517241379
+Fold 3 | S04 | Target=0.75 | Feasible=True | Coverage=0.4068965517241379
+Fold 3 | S05 | Target=0.25 | Feasible=True | Coverage=0.2655172413793103
+Fold 3 | S05 | Target=0.5 | Feasible=True | Coverage=0.4068965517241379
+Fold 3 | S05 | Target=0.75 | Feasible=True | Coverage=0.4068965517241379
+
+========================================================================
+00 | FINAL EMPIRICAL CALIBRATION SUMMARY
+========================================================================
+Frozen artifacts verified     : 422
+Calibration folds completed   : 3/3
+Calibration records           : 879
+Recalibration jobs            : 6
+Available recalibrators       : 6
+Threshold calibration jobs    : 18
+Feasible thresholds           : 18
+Locked artifacts verified     : 9
+Execution seconds             : 3.07
+Validation checks             : 1955
+Failed validation checks      : 0
+
+CALIBRATION COMPLETION CHECKSUM
+8669410f218aba125d5475984eba9420bd8c96673f667739cc0c522c44860d35
+
+RESEARCH STATUS
+Reserved calibration execution : COMPLETED
+Calibration parameters         : LOCKED
+Primary model retraining       : NO
+Primary H2 probabilities       : PRESERVED
+Primary action-risk scores     : PRESERVED
+Formal risk guarantee          : NOT ESTABLISHED
+Outer test runner              : PENDING
+Outer test access              : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing      : BLOCKED
+Frozen artifacts modified      : NO
+
+========================================================================
+00 | EMPIRICAL CALIBRATION COMPLETED
+========================================================================
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+01 | CALIBRATION RESULTS ASSESSMENT
+========================================================================
+/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/scripts/phase10_01_calibration_assessment.py:226: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+Calibration fold 1: VERIFIED
+/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/scripts/phase10_01_calibration_assessment.py:226: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+Calibration fold 2: VERIFIED
+/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/scripts/phase10_01_calibration_assessment.py:226: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  predictions = pd.read_csv(
+Calibration fold 3: VERIFIED
+
+========================================================================
+01 | FINAL CALIBRATION ASSESSMENT SUMMARY
+========================================================================
+Locked artifacts verified    : 9
+Calibration records          : 879
+Recalibration profiles       : 6
+Threshold profiles           : 18
+Pooled calibration profiles   : 6
+Figures generated             : 2
+Validation checks             : 185
+Failed validation checks      : 0
+
+CALIBRATION POPULATION PROFILES
+ outer_fold  records  automated_eligible  maximum_coverage  coverage_80_feasible
+          1      304                 131           0.43092                 False
+          2      285                 145           0.50877                 False
+          3      290                 118           0.40690                 False
+
+POOLED CALIBRATION RESULTS
+ target_risk policy  population  retained_records  pooled_coverage  pooled_empirical_risk
+     0.25000    S04         879               254          0.28896                0.24738
+     0.25000    S05         879               257          0.29238                0.24935
+     0.50000    S04         879               394          0.44824                0.33450
+     0.50000    S05         879               394          0.44824                0.33703
+     0.75000    S04         879               394          0.44824                0.33450
+     0.75000    S05         879               394          0.44824                0.33703
+
+MATCHED RISK-TARGET COVERAGE COMPARISON
+ target_risk      S04      S05  coverage_difference_S05_minus_S04
+    0.250000 0.288965 0.292378                           0.003413
+    0.500000 0.448237 0.448237                           0.000000
+    0.750000 0.448237 0.448237                           0.000000
+
+RESEARCH STATUS
+Calibration assessment         : COMPLETED
+Calibration parameters         : VERIFIED AND LOCKED
+Threshold transfer             : REGISTERED
+Primary specifications         : PRESERVED
+Independent predictive benefit : NOT ESTABLISHED
+Formal risk guarantee          : NOT ESTABLISHED
+Additional model training      : NO
+Outer test runner              : PENDING
+Outer test access              : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing      : BLOCKED
+Frozen artifacts modified      : NO
+
+========================================================================
+01 | CALIBRATION ASSESSMENT COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02 | FINAL OUTER TEST RUNNER
+========================================================================
+Calibration replay fold 1: PASS | Policy jobs=77
+Calibration replay fold 2: PASS | Policy jobs=77
+Calibration replay fold 3: PASS | Policy jobs=77
+
+========================================================================
+02 | FINAL OUTER TEST RUNNER SUMMARY
+========================================================================
+Calibration artifacts verified : 9
+Calibration replay records     : 879
+Replay policy jobs             : 231
+Registered fixed coverage      : 5
+Descriptive coverage levels    : 5
+Locked threshold transfer jobs : 18
+Expected test records          : 1726
+Validation checks              : 579
+Failed validation checks       : 0
+
+PRIMARY COVERAGE REPLAY
+ outer_fold policy  target  selection_valid  actual_coverage
+          1    S04     0.8            False              NaN
+          1    S05     0.8            False              NaN
+          2    S04     0.8            False              NaN
+          2    S05     0.8            False              NaN
+          3    S04     0.8            False              NaN
+          3    S05     0.8            False              NaN
+
+RESEARCH STATUS
+Outer test prediction runner   : IMPLEMENTED
+Calibration transfer           : VALIDATED
+Fixed-coverage selection       : VALIDATED
+Prediction locking             : IMPLEMENTED
+Operational covariates         : SYNTHETIC VALIDATED
+Outcome evaluation runner      : PENDING
+Primary specifications         : PRESERVED
+Additional model training      : NO
+Outer test data accessed       : NO
+Outer test access              : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+
+========================================================================
+02 | OUTER TEST RUNNER VALIDATION COMPLETED
+========================================================================
+
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02A | OUTCOME EVALUATION RUNNER
+========================================================================
+
+========================================================================
+02A | FINAL OUTCOME EVALUATION SUMMARY
+========================================================================
+Hierarchical dimensions       : 49
+Core H1 covariates            : 4
+Synthetic outcome records     : 3
+Synthetic policy profiles     : 3
+Loss sensitivity profiles     : 27
+Validation checks             : 99
+Failed validation checks      : 0
+
+SYNTHETIC POLICY METRICS
+   job_id  selection_valid  selective_risk  specificity  correct_child_recall  overall_decision_cost
+    valid             True        0.250000          0.5              0.333333               0.333333
+  invalid            False             NaN          NaN                   NaN                    NaN
+reference             True        0.666667          1.0              0.333333               0.666667
+
+RESEARCH STATUS
+Outcome evaluator              : IMPLEMENTED
+H1 supervision reconstruction  : VALIDATED
+H2 exact-set error outcomes    : VALIDATED
+H3 hierarchical metrics        : VALIDATED
+Loss sensitivity               : VALIDATED
+Statistical analysis runner    : PENDING
+Outer test outcomes loaded     : NO
+Outer test access              : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing      : BLOCKED
+
+========================================================================
+02A | OUTCOME EVALUATION VALIDATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02B | PRIMARY STATISTICAL INFERENCE
+========================================================================
+Evaluating H1 adjusted association...
+Evaluating H2 incremental average precision...
+Evaluating H3 matched hierarchical risk...
+
+========================================================================
+02B | FINAL STATISTICAL INFERENCE SUMMARY
+========================================================================
+Evaluation mode              : SYNTHETIC
+Evaluation records           : 300
+Primary hypothesis profiles  : 3
+Bootstrap replicates         : 100
+Registered final replicates  : 10000
+Adjusted confidence          : 0.9833333333333333
+Validation checks            : 35
+Failed validation checks     : 0
+
+PRIMARY INFERENCE RESULTS
+hypothesis model_status  point_estimate  ci95_lower  ci95_upper  adjusted_ci_lower  adjusted_ci_upper  valid_replicates
+        H1    ESTIMABLE        0.252120    0.155376    0.342564           0.144027           0.359152               100
+        H2    ESTIMABLE        0.338879    0.238434    0.456106           0.231217           0.458822               100
+        H3    ESTIMABLE        0.250000    0.250000    0.250000           0.250000           0.250000               100
+
+RESEARCH STATUS
+Primary statistical runner    : IMPLEMENTED
+Conditional cluster bootstrap : VALIDATED
+Multiplicity adjustment       : VALIDATED
+H3 decision constraints       : INTEGRATED
+Primary specifications        : PRESERVED
+Additional predictive training: NO
+Secondary analysis runner     : PENDING
+Outer test access             : BLOCKED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing     : BLOCKED
+
+========================================================================
+02B | STATISTICAL INFERENCE COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02C | SECONDARY PERFORMANCE EVALUATION
+========================================================================
+
+========================================================================
+02C | FINAL SECONDARY EVALUATION SUMMARY
+========================================================================
+Evaluation mode              : SYNTHETIC
+Evaluation records           : 300
+Classification profiles      : 8
+Probability profiles         : 24
+Pooled selective profiles    : 10
+Common-range comparisons     : 5
+Pooled cost profiles         : 90
+Validation checks            : 179
+Failed validation checks     : 0
+
+POOLED PROBABILITY PROFILES
+           model  average_precision    auroc  brier_score  log_loss
+             D02           1.000000 1.000000     0.040000  0.223144
+             E00           0.453333 0.500000     0.250000  0.693147
+             E03           0.642960 0.702385     0.220769  0.658725
+             E04           0.981840 0.984308     0.096935  0.338856
+E03_RECALIBRATED           0.642960 0.702385     0.218749  0.628041
+E04_RECALIBRATED           0.981840 0.984308     0.115040  0.396658
+
+COMMON-RANGE AURC PROFILES
+     reference     comparison  common_grid_points  minimum_coverage  maximum_coverage  reference_aurc  comparison_aurc  aurc_reduction                       status
+           S04            S05                   2               0.6               0.7            0.04             0.03            0.01                    ESTIMABLE
+           S02            S03                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+           S02            S04                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+           S03            S05                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+AR01_FINE_ONLY AR03_FINE_ONLY                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+
+RESEARCH STATUS
+Classification metrics        : INTEGRATED
+Probability metrics           : INTEGRATED
+Probability recalibration     : INTEGRATED
+Pooled selective metrics      : INTEGRATED
+Common-range AURC             : VALIDATED
+Loss cost sensitivity         : VALIDATED
+Primary specifications        : PRESERVED
+Additional model training     : NO
+Remaining sensitivity runner  : PENDING
+Outer test access             : BLOCKED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing     : BLOCKED
+
+========================================================================
+02C | SECONDARY EVALUATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02D | SENSITIVITY ANALYSIS INTEGRATION
+========================================================================
+Sensitivity SA01_UNCHANGED_TEXT: 257 records
+Sensitivity SA02_CONSENSUS_PRESERVED: 250 records
+Sensitivity SA02_UNCHANGED_CONSENSUS_PRESERVED: 215 records
+Sensitivity SA03_EXCLUDE_DUPLICATES: 266 records
+Sensitivity SA03_ONE_RECORD_PER_NORMALIZED_TEXT: 270 records
+Sensitivity SA04_EXCLUDE_CLASSIFICATION_CONFLICTS: 272 records
+Sensitivity SA04_EXCLUDE_NONCONFORMANCE_CONFLICTS: 276 records
+Sensitivity SA04_EXCLUDE_TASK_SPECIFIC_CONFLICTS: 251 records
+Sensitivity SA04_EXCLUDE_ALL_ANNOTATION_CONFLICTS: 236 records
+Sensitivity SA08_TRAINING_SUPPORTED_LABELS: 141 records
+Equal-component inference: H1
+Equal-component inference: H2
+Equal-component inference: H3
+
+========================================================================
+02D | FINAL SENSITIVITY INTEGRATION SUMMARY
+========================================================================
+Evaluation mode              : SYNTHETIC
+Evaluation records           : 300
+Subset profiles              : 11
+Component influence profiles : 30
+Weighted hypothesis profiles : 3
+Registered sensitivities     : 12
+Validation checks            : 26
+Failed validation checks     : 0
+
+EQUAL-COMPONENT INFERENCE
+hypothesis  point_estimate  ci95_lower  ci95_upper  valid_replicates
+        H1        0.252120    0.155376    0.342564               100
+        H2        0.338879    0.238434    0.456106               100
+        H3        0.250000    0.250000    0.250000               100
+
+SENSITIVITY REGISTER
+sensitivity_id                               analysis      implementation_status
+          SA01                         Unchanged text            EVALUATION_ONLY
+          SA02         Consensus-preserved annotation  PRIMARY_DEFECT_EVALUATION
+          SA03                    Duplicate exclusion            EVALUATION_ONLY
+          SA04                     Conflict exclusion            EVALUATION_ONLY
+          SA05             Pilot-inclusive population REQUIRES_SEPARATE_APPROVAL
+          SA06              Equal-component weighting            EVALUATION_ONLY
+          SA07                Leave-one-component-out            EVALUATION_ONLY
+          SA08              Training-supported labels            EVALUATION_ONLY
+          SA09 Alternative defect training population REQUIRES_SEPARATE_APPROVAL
+          SA10               Backoff and review costs             INTEGRATED_02C
+          SA11              Additional training seeds REQUIRES_SEPARATE_APPROVAL
+          SA12           Alternative defect variables REQUIRES_SEPARATE_APPROVAL
+
+RESEARCH STATUS
+Annotation subset evaluation   : INTEGRATED
+Duplicate sensitivity          : INTEGRATED
+Conflict sensitivity           : INTEGRATED
+Equal-component inference      : INTEGRATED
+Component influence evaluation : INTEGRATED
+Supported-label sensitivity    : INTEGRATED
+Backoff and review sensitivity  : INTEGRATED
+Training-dependent extensions  : PENDING DECISION
+Exploratory A04 sensitivity     : PENDING
+Primary specifications         : PRESERVED
+Outer test access              : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing      : BLOCKED
+
+========================================================================
+02D | SENSITIVITY INTEGRATION COMPLETED
+========================================================================
+
+
+
+
+(.venv-transformers) dhrubo_roy@dhruboxR-IDG-3-15ARH7:~/ACRS_CONFERENCE_RESEARCH$ python experiments/independent_evaluation/scripts/phase10_02E_association_sensitivity.py --approve-scope
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02E | ASSOCIATION SENSITIVITY INTEGRATION
+========================================================================
+
+========================================================================
+02E | FINAL ASSOCIATION SENSITIVITY SUMMARY
+========================================================================
+Evaluation mode              : SYNTHETIC
+Evaluation records           : 300
+Association profiles         : 20
+Regularization candidates    : 3
+Deferred sensitivity studies : 4
+Validation checks            : 65
+Failed validation checks     : 0
+
+POOLED ASSOCIATION SENSITIVITY
+model    C  records    status  risk_difference
+  A01  NaN      300 ESTIMABLE         0.244898
+  A03  NaN      300 ESTIMABLE         0.260912
+  A04  0.1      300 ESTIMABLE         0.220316
+  A04  1.0      300 ESTIMABLE         0.248492
+  A04 10.0      300 ESTIMABLE         0.251752
+
+RESEARCH STATUS
+Original association utilities : REUSED
+Primary A02 specification      : PRESERVED
+A01/A03 secondary analyses     : INTEGRATED
+A04 penalized sensitivity      : INTEGRATED
+A05 supported-label analysis    : INTEGRATED IN 02D
+Exploratory scope approval      : APPROVED
+Training-dependent extensions   : DEFERRED
+Additional predictive training  : NO
+Outer test access               : BLOCKED
+Primary hypotheses H1/H2/H3     : UNTESTED
+Formal hypothesis testing       : BLOCKED
+
+========================================================================
+02E | ASSOCIATION SENSITIVITY INTEGRATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+03 | FINAL OUTER TEST READINESS AND AUTHORIZATION
+========================================================================
+Frozen release integrity: PASS
+Locked calibration artifacts: PASS
+outer_test_runner: VERIFIED
+outcome_runner: VERIFIED
+statistical_runner: VERIFIED
+secondary_runner: VERIFIED
+sensitivity_runner: VERIFIED
+association_sensitivity_runner: VERIFIED
+
+========================================================================
+03 | FINAL OUTER TEST READINESS SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Locked calibration artifacts : 9
+Evaluation runners verified  : 6
+Inherited validation reports : 7
+Expected outer test records  : 1726
+Outer test folds             : 3
+Registered bootstrap samples : 10000
+Deferred sensitivity studies : 4
+Validation checks            : 546
+Failed validation checks     : 0
+
+READINESS CONTRACT CHECKSUM
+46496ec475e7d7562ce625451e946d0991b6dbfe2ceb255e3c2a9fa5979b5ffb
+
+RESEARCH STATUS
+Frozen release integrity       : PASS
+Calibration parameters         : LOCKED
+Evaluation architecture        : VALIDATED
+Primary specifications         : PRESERVED
+Outer test readiness           : READY
+Outer test authorization       : PENDING APPROVAL
+Prediction execution           : NOT PERFORMED
+Outer test outcomes loaded     : NO
+Additional predictive training : NO
+Primary hypotheses H1/H2/H3     : UNTESTED
+Frozen artifacts modified      : NO
+
+========================================================================
+03 | FINAL OUTER TEST READINESS COMPLETED
+========================================================================
+(.venv-transformers) dhrubo_roy@dhruboxR-IDG-3-15ARH7:~/ACRS_CONFERENCE_RESEARCH$ python experiments/independent_evaluation/scripts/phase10_03_outer_test_authorization.py --approve-test
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+03 | FINAL OUTER TEST READINESS AND AUTHORIZATION
+========================================================================
+Frozen release integrity: PASS
+Locked calibration artifacts: PASS
+outer_test_runner: VERIFIED
+outcome_runner: VERIFIED
+statistical_runner: VERIFIED
+secondary_runner: VERIFIED
+sensitivity_runner: VERIFIED
+association_sensitivity_runner: VERIFIED
+
+========================================================================
+03 | FINAL OUTER TEST READINESS SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Locked calibration artifacts : 9
+Evaluation runners verified  : 6
+Inherited validation reports : 7
+Expected outer test records  : 1726
+Outer test folds             : 3
+Registered bootstrap samples : 10000
+Deferred sensitivity studies : 4
+Validation checks            : 548
+Failed validation checks     : 0
+
+READINESS CONTRACT CHECKSUM
+46496ec475e7d7562ce625451e946d0991b6dbfe2ceb255e3c2a9fa5979b5ffb
+
+OUTER TEST AUTHORIZATION CHECKSUM
+ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701
+
+RESEARCH STATUS
+Frozen release integrity       : PASS
+Calibration parameters         : LOCKED
+Evaluation architecture        : VALIDATED
+Primary specifications         : PRESERVED
+Outer test readiness           : READY
+Outer test authorization       : APPROVED
+Prediction execution           : NOT PERFORMED
+Outer test outcomes loaded     : NO
+Additional predictive training : NO
+Primary hypotheses H1/H2/H3     : UNTESTED
+Frozen artifacts modified      : NO
+
+========================================================================
+03 | FINAL OUTER TEST READINESS COMPLETED
+========================================================================
+
+
+source ~/Unofficial\ Thesis/.venv-transformers/bin/activate
+
+python experiments/independent_evaluation/scripts/phase10_02_outer_test_runner.py \
+--execute \
+--authorization-sha256 ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02 | FINAL OUTER TEST RUNNER
+========================================================================
+Outer test fold 1: 562 predictions locked
+Outer test fold 2: 507 predictions locked
+Outer test fold 3: 657 predictions locked
+
+All outer test predictions locked.
+Outer test outcomes loaded: NO
+Completion checksum: 44fb3cccfa406f029fdd96ee48fff15087eabaf30bce22934f8887d0f7779c73
+
+
+(.venv-transformers) dhrubo_roy@dhruboxR-IDG-3-15ARH7:~/ACRS_CONFERENCE_RESEARCH$ cd ~/ACRS_CONFERENCE_RESEARCH
+
+source ~/Unofficial\ Thesis/.venv-transformers/bin/activate
+
+python experiments/independent_evaluation/scripts/phase10_02A_outcome_evaluator.py \
+--execute \
+--authorization-sha256 ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701 \
+--prediction-manifest-sha256 44fb3cccfa406f029fdd96ee48fff15087eabaf30bce22934f8887d0f7779c73
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02A | OUTCOME EVALUATION RUNNER
+========================================================================
+Outer fold 1: 562 outcomes evaluated
+Outer fold 2: 507 outcomes evaluated
+Outer fold 3: 657 outcomes evaluated
+Outcome evaluation completed.
+Outcome checksum: 8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61
+
+
+
+(.venv-transformers) dhrubo_roy@dhruboxR-IDG-3-15ARH7:~/ACRS_CONFERENCE_RESEARCH$ cd ~/ACRS_CONFERENCE_RESEARCH
+
+source ~/Unofficial\ Thesis/.venv-transformers/bin/activate
+
+python experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py \
+--execute \
+--authorization-sha256 ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701 \
+--outcome-manifest-sha256 8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02B | PRIMARY STATISTICAL INFERENCE
+========================================================================
+Evaluating H1 adjusted association...
+Evaluating H2 incremental average precision...
+Evaluating H3 matched hierarchical risk...
+
+========================================================================
+02B | FINAL STATISTICAL INFERENCE SUMMARY
+========================================================================
+Evaluation mode              : EMPIRICAL
+Evaluation records           : 1726
+Primary hypothesis profiles  : 3
+Bootstrap replicates         : 10000
+Registered final replicates  : 10000
+Adjusted confidence          : 0.9833333333333333
+Validation checks            : 67
+Failed validation checks     : 0
+
+PRIMARY INFERENCE RESULTS
+hypothesis                model_status  point_estimate  ci95_lower  ci95_upper  adjusted_ci_lower  adjusted_ci_upper  valid_replicates
+        H1   QUASI_COMPLETE_SEPARATION             NaN         NaN         NaN                NaN                NaN                 0
+        H2                   ESTIMABLE       -0.000534   -0.001244    0.000117          -0.001442             0.0002             10000
+        H3 PRIMARY_COVERAGE_INFEASIBLE             NaN         NaN         NaN                NaN                NaN                 0
+
+RESEARCH STATUS
+Primary statistical runner    : IMPLEMENTED
+Conditional cluster bootstrap : VALIDATED
+Multiplicity adjustment       : VALIDATED
+H3 decision constraints       : INTEGRATED
+Primary specifications        : PRESERVED
+Additional predictive training: NO
+
+========================================================================
+02B | STATISTICAL INFERENCE COMPLETED
+========================================================================
+
+
+python experiments/independent_evaluation/scripts/phase10_02C_secondary_evaluation.py \
+--execute \
+--authorization-sha256 ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701 \
+--outcome-manifest-sha256 8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02C | SECONDARY PERFORMANCE EVALUATION
+========================================================================
+
+========================================================================
+02C | FINAL SECONDARY EVALUATION SUMMARY
+========================================================================
+Evaluation mode              : EMPIRICAL
+Evaluation records           : 1726
+Classification profiles      : 8
+Probability profiles         : 24
+Pooled selective profiles    : 77
+Common-range comparisons     : 5
+Pooled cost profiles         : 693
+Validation checks            : 863
+Failed validation checks     : 0
+
+POOLED PROBABILITY PROFILES
+           model  average_precision    auroc  brier_score  log_loss
+             D02           0.954422 0.923866     0.107124  0.346391
+             E00           0.869243 0.652445     0.146448  0.468934
+             E03           0.976805 0.939649     0.078948  0.339522
+             E04           0.976271 0.939438     0.079900  0.345345
+E03_RECALIBRATED           0.984259 0.939217     0.069459  0.255032
+E04_RECALIBRATED           0.983695 0.938566     0.069933  0.252766
+
+COMMON-RANGE AURC PROFILES
+     reference     comparison  common_grid_points  minimum_coverage  maximum_coverage  reference_aurc  comparison_aurc  aurc_reduction                       status
+           S04            S05                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+           S02            S03                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+           S02            S04                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+           S03            S05                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+AR01_FINE_ONLY AR03_FINE_ONLY                   0               NaN               NaN             NaN              NaN             NaN INSUFFICIENT_COMMON_COVERAGE
+
+RESEARCH STATUS
+Classification metrics        : INTEGRATED
+Probability metrics           : INTEGRATED
+Probability recalibration     : INTEGRATED
+Pooled selective metrics      : INTEGRATED
+Common-range AURC             : VALIDATED
+Loss cost sensitivity         : VALIDATED
+Primary specifications        : PRESERVED
+Additional model training     : NO
+
+========================================================================
+02C | SECONDARY EVALUATION COMPLETED
+========================================================================
+
+
+
+
+python experiments/independent_evaluation/scripts/phase10_02D_sensitivity_evaluation.py \
+--execute \
+--authorization-sha256 ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701 \
+--outcome-manifest-sha256 8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02D | SENSITIVITY ANALYSIS INTEGRATION
+========================================================================
+/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/scripts/phase10_02D_sensitivity_evaluation.py:468: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  sums = frame.assign(
+Sensitivity SA01_UNCHANGED_TEXT: 1501 records
+Sensitivity SA02_CONSENSUS_PRESERVED: 1685 records
+Sensitivity SA02_UNCHANGED_CONSENSUS_PRESERVED: 1468 records
+Sensitivity SA03_EXCLUDE_DUPLICATES: 1640 records
+Sensitivity SA03_ONE_RECORD_PER_NORMALIZED_TEXT: 1689 records
+Sensitivity SA04_EXCLUDE_CLASSIFICATION_CONFLICTS: 1708 records
+Sensitivity SA04_EXCLUDE_NONCONFORMANCE_CONFLICTS: 1724 records
+Sensitivity SA04_EXCLUDE_TASK_SPECIFIC_CONFLICTS: 1706 records
+Sensitivity SA04_EXCLUDE_ALL_ANNOTATION_CONFLICTS: 1676 records
+Sensitivity SA08_TRAINING_SUPPORTED_LABELS: 1705 records
+Equal-component inference: H1
+Equal-component inference: H2
+Equal-component inference: H3
+
+========================================================================
+02D | FINAL SENSITIVITY INTEGRATION SUMMARY
+========================================================================
+Evaluation mode              : EMPIRICAL
+Evaluation records           : 1726
+Subset profiles              : 11
+Component influence profiles : 75
+Weighted hypothesis profiles : 3
+Registered sensitivities     : 12
+Validation checks            : 76
+Failed validation checks     : 0
+
+EQUAL-COMPONENT INFERENCE
+hypothesis  point_estimate  ci95_lower  ci95_upper  valid_replicates
+        H1             NaN         NaN         NaN                 0
+        H2       -0.000271   -0.001409    0.000514             10000
+        H3             NaN         NaN         NaN                 0
+
+SENSITIVITY REGISTER
+sensitivity_id                               analysis      implementation_status
+          SA01                         Unchanged text            EVALUATION_ONLY
+          SA02         Consensus-preserved annotation  PRIMARY_DEFECT_EVALUATION
+          SA03                    Duplicate exclusion            EVALUATION_ONLY
+          SA04                     Conflict exclusion            EVALUATION_ONLY
+          SA05             Pilot-inclusive population REQUIRES_SEPARATE_APPROVAL
+          SA06              Equal-component weighting            EVALUATION_ONLY
+          SA07                Leave-one-component-out            EVALUATION_ONLY
+          SA08              Training-supported labels            EVALUATION_ONLY
+          SA09 Alternative defect training population REQUIRES_SEPARATE_APPROVAL
+          SA10               Backoff and review costs             INTEGRATED_02C
+          SA11              Additional training seeds REQUIRES_SEPARATE_APPROVAL
+          SA12           Alternative defect variables REQUIRES_SEPARATE_APPROVAL
+
+RESEARCH STATUS
+Annotation subset evaluation   : INTEGRATED
+Duplicate sensitivity          : INTEGRATED
+Conflict sensitivity           : INTEGRATED
+Equal-component inference      : INTEGRATED
+Component influence evaluation : INTEGRATED
+Supported-label sensitivity    : INTEGRATED
+Backoff and review sensitivity  : INTEGRATED
+Training-dependent extensions  : PENDING DECISION
+Exploratory A04 sensitivity     : PENDING
+Primary specifications         : PRESERVED
+
+========================================================================
+02D | SENSITIVITY INTEGRATION COMPLETED
+========================================================================
+
+
+python experiments/independent_evaluation/scripts/phase10_02E_association_sensitivity.py \
+--execute \
+--authorization-sha256 ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701 \
+--outcome-manifest-sha256 8d3c22852df6bc20e9a4c7aa4f54bd84c3a67024c0df1364170f166d4a557f61
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+02E | ASSOCIATION SENSITIVITY INTEGRATION
+========================================================================
+
+========================================================================
+02E | FINAL ASSOCIATION SENSITIVITY SUMMARY
+========================================================================
+Evaluation mode              : EMPIRICAL
+Evaluation records           : 1726
+Association profiles         : 20
+Regularization candidates    : 3
+Deferred sensitivity studies : 4
+Validation checks            : 75
+Failed validation checks     : 0
+
+POOLED ASSOCIATION SENSITIVITY
+model    C  records                    status  risk_difference
+  A01  NaN     1726                 ESTIMABLE         0.078817
+  A03  NaN     1726 QUASI_COMPLETE_SEPARATION              NaN
+  A04  0.1     1726                 ESTIMABLE         0.044820
+  A04  1.0     1726                 ESTIMABLE         0.046075
+  A04 10.0     1726                 ESTIMABLE         0.046213
+
+RESEARCH STATUS
+Original association utilities : REUSED
+Primary A02 specification      : PRESERVED
+A01/A03 secondary analyses     : INTEGRATED
+A04 penalized sensitivity      : INTEGRATED
+A05 supported-label analysis    : INTEGRATED IN 02D
+Exploratory scope approval      : APPROVED
+Training-dependent extensions   : DEFERRED
+Additional predictive training  : NO
+
+========================================================================
+02E | ASSOCIATION SENSITIVITY INTEGRATION COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+04 | INTEGRATED SCIENTIFIC FINDINGS
+========================================================================
+
+========================================================================
+04 | FINAL INTEGRATED FINDINGS SUMMARY
+========================================================================
+Held-out requirements        : 1726
+Leakage components           : 75
+Empirical validation checks  : 1081
+Integrated result tables     : 12
+Scientific findings          : 8
+Research limitations         : 14
+Validation checks            : 124
+Failed validation checks     : 0
+
+COVERAGE CEILINGS
+ outer_fold  records  fine_eligible  parent_eligible  automated_eligible  fine_coverage_ceiling  automated_coverage_ceiling  coverage_80_feasible
+          1      562            108              200                 200               0.192171                    0.355872                 False
+          2      507            117              210                 210               0.230769                    0.414201                 False
+          3      657            236              338                 338               0.359209                    0.514460                 False
+
+TRAINING LABEL SUPPORT
+ any_training_absent_gold_label  records  error_records  error_rate
+                              0     1705           1372    0.804692
+                              1       21             21    1.000000
+
+MATCHED DESCRIPTIVE RESULTS
+ coverage_target  actual_coverage  retained_records  S04_risk  S05_risk  risk_reduction_S04_minus_S05  specificity_loss  correct_child_recall_loss    analysis_role
+             0.1         0.100811               174  0.337883  0.346504                     -0.008621          0.005618                   0.001031 DESCRIPTIVE_ONLY
+             0.2         0.201043               347  0.368996  0.376201                     -0.007205          0.019943                   0.003094 DESCRIPTIVE_ONLY
+             0.3         0.301275               520  0.389744  0.391667                     -0.001923          0.007634                   0.002063 DESCRIPTIVE_ONLY
+
+COMPONENT INFLUENCE
+count    75.000000
+mean     -0.000532
+std       0.000053
+min      -0.000604
+25%      -0.000544
+50%      -0.000537
+75%      -0.000535
+max      -0.000235
+
+PRIMARY SCIENTIFIC DECISIONS
+hypothesis                model_status                    primary_decision
+        H1   QUASI_COMPLETE_SEPARATION                       NOT_ESTIMABLE
+        H2                   ESTIMABLE REGISTERED_SUCCESS_CRITERIA_NOT_MET
+        H3 PRIMARY_COVERAGE_INFEASIBLE                       NOT_ESTIMABLE
+
+RESEARCH STATUS
+Empirical evaluation          : COMPLETED
+Scientific findings           : CONSOLIDATED
+Negative findings             : PRESERVED
+Deferred extensions           : DOCUMENTED
+Additional model training     : NO
+Publication figures           : PENDING
+Phase 10 scientific closure   : PENDING
+Frozen artifacts modified     : NO
+
+Integrated manifest checksum:
+c1dde191bc8ec381513fe7365b9efc41fab7372236f93faa8103e825d30921ec
+
+========================================================================
+04 | INTEGRATED SCIENTIFIC FINDINGS COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+05 | PUBLICATION FIGURES AND TABLES
+========================================================================
+
+========================================================================
+05 | FINAL PUBLICATION ARTIFACT SUMMARY
+========================================================================
+Integrated manifest verified : YES
+Publication figures          : 7
+High-resolution PNG files    : 7
+Vector PDF files             : 7
+Publication result tables    : 5
+Total artifacts generated    : 19
+
+GENERATED FIGURES
+phase10_05_01_hierarchical_classification.png
+phase10_05_02_coverage_ceiling.png
+phase10_05_03_primary_H2_inference.png
+phase10_05_04_error_detection_calibration.png
+phase10_05_05_selective_risk_threshold_transfer.png
+phase10_05_06_association_label_support.png
+phase10_05_07_H2_robustness.png
+
+RESEARCH STATUS
+Empirical evaluation          : COMPLETED
+Integrated scientific results : COMPLETED
+Publication figures           : GENERATED
+Publication tables            : GENERATED
+Negative findings             : PRESERVED
+Additional model training     : NO
+Phase 10 scientific closure   : PENDING
+Frozen artifacts modified     : NO
+
+Publication manifest checksum:
+2a808ad8cd396ab4ba0f1485592b8322af5cd6f77222a4eeb756c0089edbf74d
+
+========================================================================
+05 | PUBLICATION FIGURES AND TABLES COMPLETED
+========================================================================
+
+
+========================================================================
+DSHC RESEARCH
+PHASE 10 | INDEPENDENT EMPIRICAL EVALUATION
+06 | FINAL SCIENTIFIC CLOSURE
+========================================================================
+
+========================================================================
+06 | FINAL SCIENTIFIC CLOSURE SUMMARY
+========================================================================
+Frozen artifacts verified    : 422
+Unique artifact paths verified: 528
+Held-out requirements        : 1726
+Leakage components           : 75
+Primary hypothesis decisions : 3
+Integrated scientific findings: 8
+Research limitations         : 14
+Publication figures          : 7
+Publication tables           : 5
+Deferred sensitivity studies : 4
+Validation checks            : 564
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Empirical evaluation          : COMPLETED
+Negative findings             : PRESERVED
+Publication artifact integrity: PASS
+Phase 10 README               : GENERATED
+Additional predictive training: NO
+Scientific closure            : PENDING APPROVAL
+Frozen artifacts modified     : NO
+
+========================================================================
+06 | SCIENTIFIC CLOSURE REVIEW COMPLETED
+========================================================================

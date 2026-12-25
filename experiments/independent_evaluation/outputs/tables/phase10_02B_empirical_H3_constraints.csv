@@ -1,0 +1,3 @@
+point_estimate,requested_replicates,valid_replicates,undefined_replicates,bootstrap_performed,valid_fraction,ci95_lower,ci95_upper,adjusted_ci_lower,adjusted_ci_upper,interval_available,metric,maximum_permitted_loss,point_tolerance_pass
+,10000,0,0,False,,,,,,False,specificity,0.05,False
+,10000,0,0,False,,,,,,False,correct_child_recall,0.02,False

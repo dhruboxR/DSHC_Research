@@ -1,0 +1,15 @@
+limitation
+Single-corpus evaluation; no external generalization claim.
+Primary conditional population of product-quality requirements.
+Historical annotation reliability is not transferable.
+Released annotation correctness is not independently established.
+Structural separation prevents primary H1 estimation.
+Exploratory penalized associations lack confirmatory intervals.
+Primary B02 classification has limited child recall.
+Primary 80% selective coverage is infeasible.
+No registered common-range AURC estimate is available.
+Prediction-only bootstrap excludes complete retraining variability.
+Empirical calibration provides no formal risk guarantee.
+"SA05, SA09, SA11 and SA12 were explicitly deferred."
+Protocol follows prior corpus exploration; not independent preregistration.
+"Practical effect criteria are planning assumptions, not practitioner-validated."

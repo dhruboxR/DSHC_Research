@@ -1,0 +1,864 @@
+check,passed
+Explicit empirical authorization verified,True
+Inherited inference checksum: experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py,True
+Inherited inference checksum: experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json,True
+Inherited inference checksum: dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json,True
+Inherited inference checksum: experiments/independent_evaluation/configs/07_independent_association_contract.json,True
+Inherited inference checksum: experiments/independent_evaluation/configs/08B_weighted_association_sensitivity_contract.json,True
+Inherited inference checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference.py,True
+Inherited inference checksum: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py,True
+Inherited inference checksum: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Secondary evaluator checksum bound,True
+Secondary contract checksum bound,True
+Secondary source verified: experiments/independent_evaluation/scripts/phase10_02C_secondary_evaluation.py,True
+Secondary source verified: experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py,True
+Secondary source verified: experiments/independent_evaluation/configs/phase10_02B_statistical_inference_contract.json,True
+Secondary source verified: experiments/independent_evaluation/configs/05C_final_calibration_protocol.json,True
+Secondary source verified: experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json,True
+Verified outcome artifact: test_outer_01_evaluation_supervision.csv,True
+Verified outcome artifact: test_outer_01_policy_results.csv,True
+Verified outcome artifact: test_outer_01_loss_sensitivity.csv,True
+Verified outcome artifact: test_outer_02_evaluation_supervision.csv,True
+Verified outcome artifact: test_outer_02_policy_results.csv,True
+Verified outcome artifact: test_outer_02_loss_sensitivity.csv,True
+Verified outcome artifact: test_outer_03_evaluation_supervision.csv,True
+Verified outcome artifact: test_outer_03_policy_results.csv,True
+Verified outcome artifact: test_outer_03_loss_sensitivity.csv,True
+Three fold-specific loss sensitivity files,True
+Complete empirical policy evaluation,True
+Complete empirical cost sensitivity,True
+1/parent: matched classification schema,True
+1/parent: binary classification outputs,True
+1/child: matched classification schema,True
+1/child: binary classification outputs,True
+2/parent: matched classification schema,True
+2/parent: binary classification outputs,True
+2/child: matched classification schema,True
+2/child: binary classification outputs,True
+3/parent: matched classification schema,True
+3/parent: binary classification outputs,True
+3/child: matched classification schema,True
+3/child: binary classification outputs,True
+POOLED/parent: matched classification schema,True
+POOLED/parent: binary classification outputs,True
+POOLED/child: matched classification schema,True
+POOLED/child: binary classification outputs,True
+1/D02: probability columns available,True
+Probability metric inputs aligned,True
+1/E00: probability columns available,True
+Probability metric inputs aligned,True
+1/E03: probability columns available,True
+Probability metric inputs aligned,True
+1/E04: probability columns available,True
+Probability metric inputs aligned,True
+1/E03_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+1/E04_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+2/D02: probability columns available,True
+Probability metric inputs aligned,True
+2/E00: probability columns available,True
+Probability metric inputs aligned,True
+2/E03: probability columns available,True
+Probability metric inputs aligned,True
+2/E04: probability columns available,True
+Probability metric inputs aligned,True
+2/E03_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+2/E04_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+3/D02: probability columns available,True
+Probability metric inputs aligned,True
+3/E00: probability columns available,True
+Probability metric inputs aligned,True
+3/E03: probability columns available,True
+Probability metric inputs aligned,True
+3/E04: probability columns available,True
+Probability metric inputs aligned,True
+3/E03_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+3/E04_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+POOLED/D02: probability columns available,True
+Probability metric inputs aligned,True
+POOLED/E00: probability columns available,True
+Probability metric inputs aligned,True
+POOLED/E03: probability columns available,True
+Probability metric inputs aligned,True
+POOLED/E04: probability columns available,True
+Probability metric inputs aligned,True
+POOLED/E03_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+POOLED/E04_RECALIBRATED: probability columns available,True
+Probability metric inputs aligned,True
+AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: three fold profiles,True
+AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: three fold profiles,True
+AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: three fold profiles,True
+AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: three fold profiles,True
+AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: three fold profiles,True
+AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: three fold profiles,True
+AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: three fold profiles,True
+AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: three fold profiles,True
+AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: three fold profiles,True
+AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: three fold profiles,True
+AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: three fold profiles,True
+AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: three fold profiles,True
+AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: three fold profiles,True
+AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: three fold profiles,True
+AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: three fold profiles,True
+AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: three fold profiles,True
+AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: three fold profiles,True
+AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: three fold profiles,True
+AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: three fold profiles,True
+AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: three fold profiles,True
+S00/NONSELECTIVE_REFERENCE/1.0: three fold profiles,True
+S01/DESCRIPTIVE_FIXED_COVERAGE/0.1: three fold profiles,True
+S01/DESCRIPTIVE_FIXED_COVERAGE/0.2: three fold profiles,True
+S01/DESCRIPTIVE_FIXED_COVERAGE/0.3: three fold profiles,True
+S01/DESCRIPTIVE_FIXED_COVERAGE/0.4: three fold profiles,True
+S01/DESCRIPTIVE_FIXED_COVERAGE/0.5: three fold profiles,True
+S01/REGISTERED_FIXED_COVERAGE/0.6: three fold profiles,True
+S01/REGISTERED_FIXED_COVERAGE/0.7: three fold profiles,True
+S01/REGISTERED_FIXED_COVERAGE/0.8: three fold profiles,True
+S01/REGISTERED_FIXED_COVERAGE/0.9: three fold profiles,True
+S01/REGISTERED_FIXED_COVERAGE/1.0: three fold profiles,True
+S02/DESCRIPTIVE_FIXED_COVERAGE/0.1: three fold profiles,True
+S02/DESCRIPTIVE_FIXED_COVERAGE/0.2: three fold profiles,True
+S02/DESCRIPTIVE_FIXED_COVERAGE/0.3: three fold profiles,True
+S02/DESCRIPTIVE_FIXED_COVERAGE/0.4: three fold profiles,True
+S02/DESCRIPTIVE_FIXED_COVERAGE/0.5: three fold profiles,True
+S02/REGISTERED_FIXED_COVERAGE/0.6: three fold profiles,True
+S02/REGISTERED_FIXED_COVERAGE/0.7: three fold profiles,True
+S02/REGISTERED_FIXED_COVERAGE/0.8: three fold profiles,True
+S02/REGISTERED_FIXED_COVERAGE/0.9: three fold profiles,True
+S02/REGISTERED_FIXED_COVERAGE/1.0: three fold profiles,True
+S03/DESCRIPTIVE_FIXED_COVERAGE/0.1: three fold profiles,True
+S03/DESCRIPTIVE_FIXED_COVERAGE/0.2: three fold profiles,True
+S03/DESCRIPTIVE_FIXED_COVERAGE/0.3: three fold profiles,True
+S03/DESCRIPTIVE_FIXED_COVERAGE/0.4: three fold profiles,True
+S03/DESCRIPTIVE_FIXED_COVERAGE/0.5: three fold profiles,True
+S03/REGISTERED_FIXED_COVERAGE/0.6: three fold profiles,True
+S03/REGISTERED_FIXED_COVERAGE/0.7: three fold profiles,True
+S03/REGISTERED_FIXED_COVERAGE/0.8: three fold profiles,True
+S03/REGISTERED_FIXED_COVERAGE/0.9: three fold profiles,True
+S03/REGISTERED_FIXED_COVERAGE/1.0: three fold profiles,True
+S04/CALIBRATION_THRESHOLD_TRANSFER/0.25: three fold profiles,True
+S04/CALIBRATION_THRESHOLD_TRANSFER/0.5: three fold profiles,True
+S04/CALIBRATION_THRESHOLD_TRANSFER/0.75: three fold profiles,True
+S04/DESCRIPTIVE_FIXED_COVERAGE/0.1: three fold profiles,True
+S04/DESCRIPTIVE_FIXED_COVERAGE/0.2: three fold profiles,True
+S04/DESCRIPTIVE_FIXED_COVERAGE/0.3: three fold profiles,True
+S04/DESCRIPTIVE_FIXED_COVERAGE/0.4: three fold profiles,True
+S04/DESCRIPTIVE_FIXED_COVERAGE/0.5: three fold profiles,True
+S04/REGISTERED_FIXED_COVERAGE/0.6: three fold profiles,True
+S04/REGISTERED_FIXED_COVERAGE/0.7: three fold profiles,True
+S04/REGISTERED_FIXED_COVERAGE/0.8: three fold profiles,True
+S04/REGISTERED_FIXED_COVERAGE/0.9: three fold profiles,True
+S04/REGISTERED_FIXED_COVERAGE/1.0: three fold profiles,True
+S05/CALIBRATION_THRESHOLD_TRANSFER/0.25: three fold profiles,True
+S05/CALIBRATION_THRESHOLD_TRANSFER/0.5: three fold profiles,True
+S05/CALIBRATION_THRESHOLD_TRANSFER/0.75: three fold profiles,True
+S05/DESCRIPTIVE_FIXED_COVERAGE/0.1: three fold profiles,True
+S05/DESCRIPTIVE_FIXED_COVERAGE/0.2: three fold profiles,True
+S05/DESCRIPTIVE_FIXED_COVERAGE/0.3: three fold profiles,True
+S05/DESCRIPTIVE_FIXED_COVERAGE/0.4: three fold profiles,True
+S05/DESCRIPTIVE_FIXED_COVERAGE/0.5: three fold profiles,True
+S05/REGISTERED_FIXED_COVERAGE/0.6: three fold profiles,True
+S05/REGISTERED_FIXED_COVERAGE/0.7: three fold profiles,True
+S05/REGISTERED_FIXED_COVERAGE/0.8: three fold profiles,True
+S05/REGISTERED_FIXED_COVERAGE/0.9: three fold profiles,True
+S05/REGISTERED_FIXED_COVERAGE/1.0: three fold profiles,True
+Loss sensitivity jobs completely aligned,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True
+Sensitivity profile contains three folds,True

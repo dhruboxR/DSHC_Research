@@ -1,0 +1,580 @@
+check,passed
+Outer test authorization absent,True
+Outer test predictions absent,True
+Calibration completion unchanged,True
+Calibration completion locked,True
+Calibration transfer registered,True
+Transfer bound to calibration completion,True
+Primary coverage unchanged,True
+Calibration artifact verified: calibration_outer_01_parameters.json,True
+Calibration artifact verified: calibration_outer_01_predictions.csv,True
+Calibration artifact verified: calibration_outer_01_receipt.json,True
+Calibration artifact verified: calibration_outer_02_parameters.json,True
+Calibration artifact verified: calibration_outer_02_predictions.csv,True
+Calibration artifact verified: calibration_outer_02_receipt.json,True
+Calibration artifact verified: calibration_outer_03_parameters.json,True
+Calibration artifact verified: calibration_outer_03_predictions.csv,True
+Calibration artifact verified: calibration_outer_03_receipt.json,True
+Nine calibration artifacts verified,True
+Transfer source verified: calibration_outer_01_parameters.json,True
+Transfer source verified: calibration_outer_01_predictions.csv,True
+Transfer source verified: calibration_outer_01_receipt.json,True
+Transfer source verified: calibration_outer_02_parameters.json,True
+Transfer source verified: calibration_outer_02_predictions.csv,True
+Transfer source verified: calibration_outer_02_receipt.json,True
+Transfer source verified: calibration_outer_03_parameters.json,True
+Transfer source verified: calibration_outer_03_predictions.csv,True
+Transfer source verified: calibration_outer_03_receipt.json,True
+Assessment artifact verified: phase10_01_recalibration_parameters.csv,True
+Assessment artifact verified: phase10_01_calibration_threshold_profiles.csv,True
+Assessment artifact verified: phase10_01_calibration_population_profiles.csv,True
+Assessment artifact verified: phase10_01_pooled_calibration_results.csv,True
+Assessment artifact verified: phase10_01_calibration_policy_comparison.csv,True
+Assessment artifact verified: phase10_01_probability_recalibration_slopes.png,True
+Assessment artifact verified: phase10_01_empirical_threshold_coverage.png,True
+Registered calibration file: calibration_outer_01_parameters.json,True
+Registered calibration file: calibration_outer_01_predictions.csv,True
+Registered calibration file: calibration_outer_02_parameters.json,True
+Registered calibration file: calibration_outer_02_predictions.csv,True
+Registered calibration file: calibration_outer_03_parameters.json,True
+Registered calibration file: calibration_outer_03_predictions.csv,True
+Original calibration implementation verified,True
+Deterministic lexical tie-breaking,True
+Exact feasible budget,True
+Infeasible primary budget preserved,True
+Operational metadata aligned,True
+Required H1 operational features available,True
+Operational covariates finite,True
+Word count positive,True
+Binary linguistic covariate: contains_mandatory_modal,True
+Binary linguistic covariate: contains_weak_modal,True
+Binary linguistic covariate: contains_and,True
+H1 log word count transformation,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 1: matched primary eligibility,True
+Fold 1/S00/NONSELECTIVE_REFERENCE/1.0: invalid budget retains no records,True
+S01: valid preferred actions,True
+S01: eligible risk alignment,True
+S01: unavailable risks are NaN,True
+S01: bounded eligible risks,True
+Exact retained count: 1/S01/0.1,True
+Fold 1/S01/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 1/S01/0.2,True
+Fold 1/S01/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 1/S01/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 1/S01/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 1/S01/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 1/S01/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 1/S01/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 1/S01/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 1/S01/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 1/S01/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S02: valid preferred actions,True
+S02: eligible risk alignment,True
+S02: unavailable risks are NaN,True
+S02: bounded eligible risks,True
+Exact retained count: 1/S02/0.1,True
+Fold 1/S02/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 1/S02/0.2,True
+Fold 1/S02/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 1/S02/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 1/S02/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 1/S02/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 1/S02/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 1/S02/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 1/S02/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 1/S02/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 1/S02/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S03: valid preferred actions,True
+S03: eligible risk alignment,True
+S03: unavailable risks are NaN,True
+S03: bounded eligible risks,True
+Exact retained count: 1/S03/0.1,True
+Fold 1/S03/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 1/S03/0.2,True
+Fold 1/S03/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 1/S03/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 1/S03/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 1/S03/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 1/S03/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 1/S03/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 1/S03/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 1/S03/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 1/S03/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Exact retained count: 1/S04/0.1,True
+Fold 1/S04/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 1/S04/0.2,True
+Fold 1/S04/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 1/S04/0.3,True
+Fold 1/S04/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Exact retained count: 1/S04/0.4,True
+Fold 1/S04/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 1/S04/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 1/S04/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 1/S04/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 1/S04/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 1/S04/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 1/S04/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Exact retained count: 1/S05/0.1,True
+Fold 1/S05/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 1/S05/0.2,True
+Fold 1/S05/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 1/S05/0.3,True
+Fold 1/S05/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Exact retained count: 1/S05/0.4,True
+Fold 1/S05/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 1/S05/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 1/S05/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 1/S05/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 1/S05/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 1/S05/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 1/S05/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+AR01_FINE_ONLY: valid preferred actions,True
+AR01_FINE_ONLY: eligible risk alignment,True
+AR01_FINE_ONLY: unavailable risks are NaN,True
+AR01_FINE_ONLY: bounded eligible risks,True
+Exact retained count: 1/AR01_FINE_ONLY/0.1,True
+Fold 1/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 1/AR01_FINE_ONLY/0.2,True
+Fold 1/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 1/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+AR03_FINE_ONLY: valid preferred actions,True
+AR03_FINE_ONLY: eligible risk alignment,True
+AR03_FINE_ONLY: unavailable risks are NaN,True
+AR03_FINE_ONLY: bounded eligible risks,True
+Exact retained count: 1/AR03_FINE_ONLY/0.1,True
+Fold 1/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 1/AR03_FINE_ONLY/0.2,True
+Fold 1/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 1/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 1/S04/CALIBRATION_THRESHOLD_TRANSFER/0.25: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 1/S04/CALIBRATION_THRESHOLD_TRANSFER/0.5: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 1/S04/CALIBRATION_THRESHOLD_TRANSFER/0.75: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 1/S05/CALIBRATION_THRESHOLD_TRANSFER/0.25: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 1/S05/CALIBRATION_THRESHOLD_TRANSFER/0.5: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 1/S05/CALIBRATION_THRESHOLD_TRANSFER/0.75: invalid budget retains no records,True
+Fold 1/E03: valid recalibrated probabilities,True
+Fold 1/E04: valid recalibrated probabilities,True
+Fold 1: unique policy jobs,True
+Fold 1: complete policy jobs,True
+Fold 1: unique transfer replay,True
+Fold 1/S04/0.25: locked threshold coverage reproduced,True
+Fold 1: unique transfer replay,True
+Fold 1/S04/0.5: locked threshold coverage reproduced,True
+Fold 1: unique transfer replay,True
+Fold 1/S04/0.75: locked threshold coverage reproduced,True
+Fold 1: unique transfer replay,True
+Fold 1/S05/0.25: locked threshold coverage reproduced,True
+Fold 1: unique transfer replay,True
+Fold 1/S05/0.5: locked threshold coverage reproduced,True
+Fold 1: unique transfer replay,True
+Fold 1/S05/0.75: locked threshold coverage reproduced,True
+Fold 1: complete decision records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 2: matched primary eligibility,True
+Fold 2/S00/NONSELECTIVE_REFERENCE/1.0: invalid budget retains no records,True
+S01: valid preferred actions,True
+S01: eligible risk alignment,True
+S01: unavailable risks are NaN,True
+S01: bounded eligible risks,True
+Exact retained count: 2/S01/0.1,True
+Fold 2/S01/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 2/S01/0.2,True
+Fold 2/S01/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 2/S01/0.3,True
+Fold 2/S01/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 2/S01/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 2/S01/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 2/S01/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 2/S01/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 2/S01/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 2/S01/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 2/S01/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S02: valid preferred actions,True
+S02: eligible risk alignment,True
+S02: unavailable risks are NaN,True
+S02: bounded eligible risks,True
+Exact retained count: 2/S02/0.1,True
+Fold 2/S02/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 2/S02/0.2,True
+Fold 2/S02/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 2/S02/0.3,True
+Fold 2/S02/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 2/S02/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 2/S02/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 2/S02/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 2/S02/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 2/S02/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 2/S02/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 2/S02/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S03: valid preferred actions,True
+S03: eligible risk alignment,True
+S03: unavailable risks are NaN,True
+S03: bounded eligible risks,True
+Exact retained count: 2/S03/0.1,True
+Fold 2/S03/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 2/S03/0.2,True
+Fold 2/S03/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 2/S03/0.3,True
+Fold 2/S03/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 2/S03/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 2/S03/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 2/S03/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 2/S03/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 2/S03/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 2/S03/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 2/S03/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Exact retained count: 2/S04/0.1,True
+Fold 2/S04/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 2/S04/0.2,True
+Fold 2/S04/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 2/S04/0.3,True
+Fold 2/S04/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Exact retained count: 2/S04/0.4,True
+Fold 2/S04/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Exact retained count: 2/S04/0.5,True
+Fold 2/S04/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 2/S04/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 2/S04/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 2/S04/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 2/S04/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 2/S04/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Exact retained count: 2/S05/0.1,True
+Fold 2/S05/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 2/S05/0.2,True
+Fold 2/S05/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 2/S05/0.3,True
+Fold 2/S05/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Exact retained count: 2/S05/0.4,True
+Fold 2/S05/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Exact retained count: 2/S05/0.5,True
+Fold 2/S05/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 2/S05/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 2/S05/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 2/S05/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 2/S05/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 2/S05/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+AR01_FINE_ONLY: valid preferred actions,True
+AR01_FINE_ONLY: eligible risk alignment,True
+AR01_FINE_ONLY: unavailable risks are NaN,True
+AR01_FINE_ONLY: bounded eligible risks,True
+Exact retained count: 2/AR01_FINE_ONLY/0.1,True
+Fold 2/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 2/AR01_FINE_ONLY/0.2,True
+Fold 2/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 2/AR01_FINE_ONLY/0.3,True
+Fold 2/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 2/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 2/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 2/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 2/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 2/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 2/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 2/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+AR03_FINE_ONLY: valid preferred actions,True
+AR03_FINE_ONLY: eligible risk alignment,True
+AR03_FINE_ONLY: unavailable risks are NaN,True
+AR03_FINE_ONLY: bounded eligible risks,True
+Exact retained count: 2/AR03_FINE_ONLY/0.1,True
+Fold 2/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 2/AR03_FINE_ONLY/0.2,True
+Fold 2/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 2/AR03_FINE_ONLY/0.3,True
+Fold 2/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 2/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 2/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 2/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 2/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 2/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 2/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 2/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 2/S04/CALIBRATION_THRESHOLD_TRANSFER/0.25: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 2/S04/CALIBRATION_THRESHOLD_TRANSFER/0.5: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 2/S04/CALIBRATION_THRESHOLD_TRANSFER/0.75: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 2/S05/CALIBRATION_THRESHOLD_TRANSFER/0.25: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 2/S05/CALIBRATION_THRESHOLD_TRANSFER/0.5: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 2/S05/CALIBRATION_THRESHOLD_TRANSFER/0.75: invalid budget retains no records,True
+Fold 2/E03: valid recalibrated probabilities,True
+Fold 2/E04: valid recalibrated probabilities,True
+Fold 2: unique policy jobs,True
+Fold 2: complete policy jobs,True
+Fold 2: unique transfer replay,True
+Fold 2/S04/0.25: locked threshold coverage reproduced,True
+Fold 2: unique transfer replay,True
+Fold 2/S04/0.5: locked threshold coverage reproduced,True
+Fold 2: unique transfer replay,True
+Fold 2/S04/0.75: locked threshold coverage reproduced,True
+Fold 2: unique transfer replay,True
+Fold 2/S05/0.25: locked threshold coverage reproduced,True
+Fold 2: unique transfer replay,True
+Fold 2/S05/0.5: locked threshold coverage reproduced,True
+Fold 2: unique transfer replay,True
+Fold 2/S05/0.75: locked threshold coverage reproduced,True
+Fold 2: complete decision records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 3: matched primary eligibility,True
+Fold 3/S00/NONSELECTIVE_REFERENCE/1.0: invalid budget retains no records,True
+S01: valid preferred actions,True
+S01: eligible risk alignment,True
+S01: unavailable risks are NaN,True
+S01: bounded eligible risks,True
+Exact retained count: 3/S01/0.1,True
+Fold 3/S01/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 3/S01/0.2,True
+Fold 3/S01/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 3/S01/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 3/S01/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 3/S01/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 3/S01/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 3/S01/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 3/S01/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 3/S01/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 3/S01/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S02: valid preferred actions,True
+S02: eligible risk alignment,True
+S02: unavailable risks are NaN,True
+S02: bounded eligible risks,True
+Exact retained count: 3/S02/0.1,True
+Fold 3/S02/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 3/S02/0.2,True
+Fold 3/S02/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 3/S02/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 3/S02/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 3/S02/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 3/S02/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 3/S02/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 3/S02/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 3/S02/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 3/S02/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S03: valid preferred actions,True
+S03: eligible risk alignment,True
+S03: unavailable risks are NaN,True
+S03: bounded eligible risks,True
+Exact retained count: 3/S03/0.1,True
+Fold 3/S03/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 3/S03/0.2,True
+Fold 3/S03/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 3/S03/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 3/S03/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 3/S03/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 3/S03/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 3/S03/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 3/S03/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 3/S03/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 3/S03/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Exact retained count: 3/S04/0.1,True
+Fold 3/S04/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 3/S04/0.2,True
+Fold 3/S04/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 3/S04/0.3,True
+Fold 3/S04/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Exact retained count: 3/S04/0.4,True
+Fold 3/S04/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 3/S04/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 3/S04/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 3/S04/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 3/S04/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 3/S04/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 3/S04/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Exact retained count: 3/S05/0.1,True
+Fold 3/S05/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 3/S05/0.2,True
+Fold 3/S05/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Exact retained count: 3/S05/0.3,True
+Fold 3/S05/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Exact retained count: 3/S05/0.4,True
+Fold 3/S05/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 3/S05/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 3/S05/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 3/S05/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 3/S05/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 3/S05/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 3/S05/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+AR01_FINE_ONLY: valid preferred actions,True
+AR01_FINE_ONLY: eligible risk alignment,True
+AR01_FINE_ONLY: unavailable risks are NaN,True
+AR01_FINE_ONLY: bounded eligible risks,True
+Exact retained count: 3/AR01_FINE_ONLY/0.1,True
+Fold 3/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 3/AR01_FINE_ONLY/0.2,True
+Fold 3/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 3/AR01_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+AR03_FINE_ONLY: valid preferred actions,True
+AR03_FINE_ONLY: eligible risk alignment,True
+AR03_FINE_ONLY: unavailable risks are NaN,True
+AR03_FINE_ONLY: bounded eligible risks,True
+Exact retained count: 3/AR03_FINE_ONLY/0.1,True
+Fold 3/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.1: invalid budget retains no records,True
+Exact retained count: 3/AR03_FINE_ONLY/0.2,True
+Fold 3/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.2: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.3: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.4: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/DESCRIPTIVE_FIXED_COVERAGE/0.5: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.6: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.7: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.8: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/0.9: invalid budget retains no records,True
+Fold 3/AR03_FINE_ONLY/REGISTERED_FIXED_COVERAGE/1.0: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 3/S04/CALIBRATION_THRESHOLD_TRANSFER/0.25: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 3/S04/CALIBRATION_THRESHOLD_TRANSFER/0.5: invalid budget retains no records,True
+S04: valid preferred actions,True
+S04: eligible risk alignment,True
+S04: unavailable risks are NaN,True
+S04: bounded eligible risks,True
+Fold 3/S04/CALIBRATION_THRESHOLD_TRANSFER/0.75: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 3/S05/CALIBRATION_THRESHOLD_TRANSFER/0.25: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 3/S05/CALIBRATION_THRESHOLD_TRANSFER/0.5: invalid budget retains no records,True
+S05: valid preferred actions,True
+S05: eligible risk alignment,True
+S05: unavailable risks are NaN,True
+S05: bounded eligible risks,True
+Fold 3/S05/CALIBRATION_THRESHOLD_TRANSFER/0.75: invalid budget retains no records,True
+Fold 3/E03: valid recalibrated probabilities,True
+Fold 3/E04: valid recalibrated probabilities,True
+Fold 3: unique policy jobs,True
+Fold 3: complete policy jobs,True
+Fold 3: unique transfer replay,True
+Fold 3/S04/0.25: locked threshold coverage reproduced,True
+Fold 3: unique transfer replay,True
+Fold 3/S04/0.5: locked threshold coverage reproduced,True
+Fold 3: unique transfer replay,True
+Fold 3/S04/0.75: locked threshold coverage reproduced,True
+Fold 3: unique transfer replay,True
+Fold 3/S05/0.25: locked threshold coverage reproduced,True
+Fold 3: unique transfer replay,True
+Fold 3/S05/0.5: locked threshold coverage reproduced,True
+Fold 3: unique transfer replay,True
+Fold 3/S05/0.75: locked threshold coverage reproduced,True
+Fold 3: complete decision records,True
+All calibration replay jobs completed,True
+Six primary feasibility profiles,True

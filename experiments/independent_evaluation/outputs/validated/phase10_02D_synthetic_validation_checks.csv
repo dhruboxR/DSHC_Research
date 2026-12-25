@@ -1,0 +1,27 @@
+check,passed
+Outer test authorization absent,True
+Empirical outcomes absent,True
+Frozen release identity verified,True
+Unique frozen source: 02_sensitivity_population_membership.csv,True
+Frozen source checksum: 02_sensitivity_population_membership.csv,True
+Unique frozen source: 04_duplicate_sensitivity_membership.csv,True
+Frozen source checksum: 04_duplicate_sensitivity_membership.csv,True
+Unique frozen source: 04_duplicate_sensitivity_summary.csv,True
+Frozen source checksum: 04_duplicate_sensitivity_summary.csv,True
+Frozen membership schema: 02_sensitivity_population_membership.csv,True
+Frozen membership schema: 04_duplicate_sensitivity_membership.csv,True
+Inherited statistical source verified: experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py,True
+Inherited statistical source verified: experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json,True
+Inherited statistical source verified: dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json,True
+Inherited statistical source verified: experiments/independent_evaluation/configs/07_independent_association_contract.json,True
+Inherited statistical source verified: experiments/independent_evaluation/configs/08B_weighted_association_sensitivity_contract.json,True
+Inherited statistical source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference.py,True
+Inherited statistical source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py,True
+Inherited statistical source verified: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Weighted association function recovered,True
+Every leakage component has equal total weight,True
+Sensitivity policy eligibility matched,True
+Eleven subset profiles including primary reference,True
+All three weighted hypothesis profiles,True
+One influence profile per leakage component,True
+Weighted H3 controlled result reproduced,True

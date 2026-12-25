@@ -1,0 +1,4 @@
+job_id,outer_fold,policy,mode,selection_valid,retained_records,actual_coverage,selective_risk,loss_sum,specificity,correct_child_recall,backoff_rate,review_rate,overall_decision_cost,emitted_child_count,emitted_label_count,correct_child_count,gold_child_count,backoff_count
+valid,1,S04,SYNTHETIC,True,2,0.6666666666666666,0.25,0.5,0.5,0.3333333333333333,0.5,0.33333333333333337,0.3333333333333333,1.0,2.0,1.0,3,1.0
+invalid,1,S05,SYNTHETIC,False,0,,,,,,,,,,,,3,
+reference,1,S00,SYNTHETIC,True,3,1.0,0.6666666666666666,2.0,1.0,0.3333333333333333,0.0,0.0,0.6666666666666666,1.0,1.0,1.0,3,0.0

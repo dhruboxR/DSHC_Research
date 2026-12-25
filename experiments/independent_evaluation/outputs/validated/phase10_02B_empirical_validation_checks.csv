@@ -1,0 +1,68 @@
+check,passed
+Frozen release checksum,True
+Unique frozen utility: dshc_statistical_inference.py,True
+Frozen utility verified: dshc_statistical_inference.py,True
+Unique frozen utility: dshc_selective_policy.py,True
+Frozen utility verified: dshc_selective_policy.py,True
+Original adjusted association implementation verified,True
+Explicit execution hashes supplied,True
+Outer test authorization checksum,True
+Formal hypothesis testing explicitly authorized,True
+Statistical implementation bound,True
+Statistical contract bound,True
+Registered inference source verified: experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py,True
+Registered inference source verified: experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json,True
+Registered inference source verified: dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json,True
+Registered inference source verified: experiments/independent_evaluation/configs/07_independent_association_contract.json,True
+Registered inference source verified: experiments/independent_evaluation/configs/08B_weighted_association_sensitivity_contract.json,True
+Registered inference source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference.py,True
+Registered inference source verified: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py,True
+Registered inference source verified: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Completed outcome manifest checksum,True
+Complete independent outcome evaluation,True
+Original prediction manifest unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Original locked prediction artifact unchanged,True
+Verified outcome artifact: test_outer_01_evaluation_supervision.csv,True
+Verified outcome artifact: test_outer_01_policy_results.csv,True
+Verified outcome artifact: test_outer_01_loss_sensitivity.csv,True
+Verified outcome artifact: test_outer_02_evaluation_supervision.csv,True
+Verified outcome artifact: test_outer_02_policy_results.csv,True
+Verified outcome artifact: test_outer_02_loss_sensitivity.csv,True
+Verified outcome artifact: test_outer_03_evaluation_supervision.csv,True
+Verified outcome artifact: test_outer_03_policy_results.csv,True
+Verified outcome artifact: test_outer_03_loss_sensitivity.csv,True
+Three independent supervision files,True
+Every primary requirement evaluated once,True
+Exact held-out fold sizes,True
+Leakage components isolated across test folds,True
+H2 probabilities finite and bounded,True
+Bootstrap valid sample count reproduced,True
+Bootstrap point estimate reproduced,True
+S04: preferred action validity,True
+S04: eligibility alignment,True
+S04: selected action losses available,True
+S05: preferred action validity,True
+S05: eligibility alignment,True
+S05: selected action losses available,True
+H3 matched action availability,True
+Six registered H3 primary profiles,True
+Infeasible locked primary comparison preserved,True
+No previous statistical output: phase10_02B_empirical_primary_inference.csv,True
+No previous statistical output: phase10_02B_empirical_H3_constraints.csv,True

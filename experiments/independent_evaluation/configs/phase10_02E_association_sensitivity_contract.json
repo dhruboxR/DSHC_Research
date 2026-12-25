@@ -1,0 +1,46 @@
+{
+  "A04_C_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "A04_hyperparameter_selection": false,
+  "A04_role": "EXPLORATORY_ONLY",
+  "A05_integration": "PHASE10_02D",
+  "deferred_extensions": {
+    "SA05": "Pilot-inclusive population",
+    "SA09": "Alternative defect training population",
+    "SA11": "Additional training seeds",
+    "SA12": "Alternative defect variables"
+  },
+  "empirical_evaluation_authorized": false,
+  "evaluation_scopes": [
+    "POOLED",
+    "FOLD_1",
+    "FOLD_2",
+    "FOLD_3"
+  ],
+  "primary_estimator_penalized": false,
+  "primary_hypothesis": "H1",
+  "primary_model": "A02",
+  "primary_model_changed": false,
+  "research_name": "DSHC",
+  "secondary_inference": "POINT_ESTIMATES_ONLY",
+  "secondary_models": [
+    "A01",
+    "A03",
+    "A04"
+  ],
+  "source_artifacts": {
+    "experiments/defect_error_association/configs/07_separation_sensitivity_contract.json": "e18a506b64c274fe047c4973176a6ee16f247c3c7ad80b48596547b8268c6fa0",
+    "experiments/defect_error_association/scripts/dshc_adjusted_association.py": "59156edaaec7d21cde10d40d41755666bd41e5ccb2e3200edd92e43428ff462f",
+    "experiments/defect_error_association/scripts/dshc_sensitivity_association.py": "31a9664efdae823f8dd3fbf9c7603930e4edf1f81dcfe9e549ab494624dbc5d7",
+    "experiments/defect_error_association/scripts/dshc_unadjusted_association.py": "a8b57d520dbb041d453ba70d9af9f9fab12ce26ad2ae03aa077f8444f6dc6ceb",
+    "experiments/independent_evaluation/configs/07_independent_association_contract.json": "872cc25cddecaaba3a2c0198b863c1426a509a396d9b727d246d0820fcc1ec8f",
+    "experiments/independent_evaluation/configs/phase10_02B_statistical_inference_contract.json": "ebb624739489b2e28c6f955c7c41e6074fc9e46a1e24c3575abdca6e193eb998",
+    "experiments/independent_evaluation/configs/phase10_02D_sensitivity_evaluation_contract.json": "a547dfca28e992ea9046b0025a44f309a7b2abb477acca9973c3446d51e8fc48",
+    "experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py": "1c57aa327f6cb80ed21f54c2dac260ea57c9f87980a3733e194b93a97490b15b",
+    "experiments/independent_evaluation/scripts/phase10_02E_association_sensitivity.py": "8d224cd8e5ef3582d0f4c59e48103e5049585f61b069797e6ee6b7c976773c3b"
+  },
+  "synthetic_validation_completed": true
+}

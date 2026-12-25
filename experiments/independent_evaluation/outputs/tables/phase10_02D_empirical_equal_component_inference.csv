@@ -1,0 +1,4 @@
+point_estimate,requested_replicates,valid_replicates,undefined_replicates,bootstrap_performed,valid_fraction,ci95_lower,ci95_upper,adjusted_ci_lower,adjusted_ci_upper,interval_available,hypothesis,weighting,analysis_role
+,10000,0,0,False,,,,,,False,H1,EQUAL_COMPONENT,SECONDARY_SENSITIVITY
+-0.00027149889727673404,10000,10000,0,True,1.0,-0.0014088653587867614,0.0005136044125334303,-0.001758584923780569,0.0006515408876990888,True,H2,EQUAL_COMPONENT,SECONDARY_SENSITIVITY
+,10000,0,0,False,,,,,,False,H3,EQUAL_COMPONENT,SECONDARY_SENSITIVITY

@@ -1,0 +1,13 @@
+sensitivity_id,analysis,implementation_status
+SA01,Unchanged text,EVALUATION_ONLY
+SA02,Consensus-preserved annotation,PRIMARY_DEFECT_EVALUATION
+SA03,Duplicate exclusion,EVALUATION_ONLY
+SA04,Conflict exclusion,EVALUATION_ONLY
+SA05,Pilot-inclusive population,REQUIRES_SEPARATE_APPROVAL
+SA06,Equal-component weighting,EVALUATION_ONLY
+SA07,Leave-one-component-out,EVALUATION_ONLY
+SA08,Training-supported labels,EVALUATION_ONLY
+SA09,Alternative defect training population,REQUIRES_SEPARATE_APPROVAL
+SA10,Backoff and review costs,INTEGRATED_02C
+SA11,Additional training seeds,REQUIRES_SEPARATE_APPROVAL
+SA12,Alternative defect variables,REQUIRES_SEPARATE_APPROVAL

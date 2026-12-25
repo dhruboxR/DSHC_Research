@@ -1,0 +1,95 @@
+{
+  "outer_fold": 3,
+  "records": 290,
+  "prediction_columns": 234,
+  "prediction_receipt": {
+    "outer_fold": 3,
+    "role": "calibration",
+    "records": 290,
+    "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/predictions/locked/calibration_outer_03_predictions.csv",
+    "sha256": "e5672cc22161c12ad7442711faf9ad38b793e51792f5c70cd970fe7e6dcc6ccb"
+  },
+  "recalibrators": {
+    "E03": {
+      "outer_fold": 3,
+      "estimator": "E03",
+      "status": "FITTED",
+      "records": 290,
+      "slope": 0.4609894332180494,
+      "intercept": -0.5773639655022563
+    },
+    "E04": {
+      "outer_fold": 3,
+      "estimator": "E04",
+      "status": "FITTED",
+      "records": 290,
+      "slope": 0.46012205078946866,
+      "intercept": -0.5780906252677038
+    }
+  },
+  "thresholds": [
+    {
+      "outer_fold": 3,
+      "policy": "S04",
+      "target_risk": 0.25,
+      "feasible": true,
+      "threshold": 0.6078939472048692,
+      "records": 75,
+      "coverage": 0.25862068965517243,
+      "empirical_risk": 0.2422222222222222
+    },
+    {
+      "outer_fold": 3,
+      "policy": "S04",
+      "target_risk": 0.5,
+      "feasible": true,
+      "threshold": 1.0,
+      "records": 118,
+      "coverage": 0.4068965517241379,
+      "empirical_risk": 0.3538135593220339
+    },
+    {
+      "outer_fold": 3,
+      "policy": "S04",
+      "target_risk": 0.75,
+      "feasible": true,
+      "threshold": 1.0,
+      "records": 118,
+      "coverage": 0.4068965517241379,
+      "empirical_risk": 0.3538135593220339
+    },
+    {
+      "outer_fold": 3,
+      "policy": "S05",
+      "target_risk": 0.25,
+      "feasible": true,
+      "threshold": 0.6327627806219885,
+      "records": 77,
+      "coverage": 0.2655172413793103,
+      "empirical_risk": 0.2489177489177489
+    },
+    {
+      "outer_fold": 3,
+      "policy": "S05",
+      "target_risk": 0.5,
+      "feasible": true,
+      "threshold": 1.0,
+      "records": 118,
+      "coverage": 0.4068965517241379,
+      "empirical_risk": 0.3538135593220339
+    },
+    {
+      "outer_fold": 3,
+      "policy": "S05",
+      "target_risk": 0.75,
+      "feasible": true,
+      "threshold": 1.0,
+      "records": 118,
+      "coverage": 0.4068965517241379,
+      "empirical_risk": 0.3538135593220339
+    }
+  ],
+  "S00_mean_loss": 0.8022988505747126,
+  "primary_probabilities_modified": false,
+  "primary_action_risks_modified": false
+}

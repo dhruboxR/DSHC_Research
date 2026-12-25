@@ -1,0 +1,100 @@
+check,passed
+Outer test authorization absent,True
+Outer test outcomes absent,True
+Frozen release checksum verified,True
+Unique frozen artifact: 03_hierarchical_taxonomy.json,True
+Frozen artifact verified: 03_hierarchical_taxonomy.json,True
+Unique frozen artifact: 07_text_feature_definition.json,True
+Frozen artifact verified: 07_text_feature_definition.json,True
+All operational H1 features registered,True
+Frozen taxonomy dimensions preserved,True
+Child taxonomy mapping reconciled,True
+Prediction runner implementation registered,True
+Inherited runner source verified: experiments/independent_evaluation/scripts/phase10_02_outer_test_runner.py,True
+Inherited runner source verified: experiments/independent_evaluation/configs/phase10_01_calibration_transfer_contract.json,True
+Inherited runner source verified: experiments/independent_evaluation/outputs/validated/phase10_calibration_completion_manifest.json,True
+Inherited runner source verified: experiments/independent_evaluation/configs/11_calibration_execution_authorization.json,True
+Inherited runner source verified: experiments/independent_evaluation/scripts/10B_secondary_calibration_integration.py,True
+Inherited runner source verified: experiments/independent_evaluation/scripts/10A_guarded_model_inference.py,True
+Inherited runner source verified: experiments/independent_evaluation/scripts/10_guarded_empirical_inference.py,True
+Inherited runner source verified: experiments/independent_evaluation/configs/10_guarded_empirical_inference_contract.json,True
+Inherited runner source verified: experiments/independent_evaluation/configs/11_final_readiness_contract.json,True
+Evaluation population aligned,True
+Exact metadata alignment: covariates,True
+Exact metadata alignment: targets,True
+Gold classification schema preserved,True
+Valid binary classification targets,True
+Training prevalence values valid,True
+Primary gold child sets nonempty,True
+Record 0: child candidate reproduced,True
+Record 0: FINE eligibility reproduced,True
+Record 0: PARENT eligibility reproduced,True
+Record 0/FINE/0.25: bounded hierarchical loss,True
+Record 0/FINE/0.5: bounded hierarchical loss,True
+Record 0/FINE/0.75: bounded hierarchical loss,True
+Record 0/PARENT/0.25: bounded hierarchical loss,True
+Record 0/PARENT/0.5: bounded hierarchical loss,True
+Record 0/PARENT/0.75: bounded hierarchical loss,True
+Record 0/CHILD_ONLY/0.25: bounded hierarchical loss,True
+Record 0/CHILD_ONLY/0.5: bounded hierarchical loss,True
+Record 0/CHILD_ONLY/0.75: bounded hierarchical loss,True
+Record 1: child candidate reproduced,True
+Record 1: FINE eligibility reproduced,True
+Record 1: PARENT eligibility reproduced,True
+Record 1/PARENT/0.25: bounded hierarchical loss,True
+Record 1/PARENT/0.5: bounded hierarchical loss,True
+Record 1/PARENT/0.75: bounded hierarchical loss,True
+Record 1/CHILD_ONLY/0.25: bounded hierarchical loss,True
+Record 1/CHILD_ONLY/0.5: bounded hierarchical loss,True
+Record 1/CHILD_ONLY/0.75: bounded hierarchical loss,True
+Record 2: child candidate reproduced,True
+Record 2: FINE eligibility reproduced,True
+Record 2: PARENT eligibility reproduced,True
+Record 2/CHILD_ONLY/0.25: bounded hierarchical loss,True
+Record 2/CHILD_ONLY/0.5: bounded hierarchical loss,True
+Record 2/CHILD_ONLY/0.75: bounded hierarchical loss,True
+Exact-set error fixture,True
+Gold training prevalence fixture,True
+Exact FINE loss fixture,True
+Parent backoff loss fixture,True
+Empty child prediction loss fixture,True
+Unique policy jobs,True
+Complete decision population,True
+valid: decision identity aligned,True
+valid: retention is binary,True
+valid: decision consistency,True
+valid: retained count reproduced,True
+valid: achieved coverage reconciled,True
+Valid fine-grained action,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Parent action restricted to S04/S05,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+invalid: decision identity aligned,True
+invalid: retention is binary,True
+invalid: decision consistency,True
+invalid: retained count reproduced,True
+invalid: infeasible placeholder,True
+reference: decision identity aligned,True
+reference: retention is binary,True
+reference: decision consistency,True
+reference: retained count reproduced,True
+reference: achieved coverage reconciled,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Selected action loss available,True
+Selective risk fixture,True
+Specificity fixture,True
+Correct-child recall fixture,True
+Review cost fixture,True
+Infeasible risk remains undefined,True
+All nine loss combinations evaluated per job,True

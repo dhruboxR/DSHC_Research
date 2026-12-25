@@ -1,0 +1,53 @@
+{
+  "research_name": "DSHC",
+  "mode": "EMPIRICAL",
+  "status": "CALIBRATION_LOCKED",
+  "completed_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "records": 879,
+  "exported_artifacts": [
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/validated/calibration/calibration_outer_01_parameters.json",
+      "sha256": "d412a4190f067f5b947839134efdef73ee439120c43c68f20d887cdc0e2bad9a"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/predictions/locked/calibration_outer_01_predictions.csv",
+      "sha256": "1fcb2809a4759723adc0b3de838d6df95cce33db7b3367afcaa9455d875b77f1"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/predictions/locked/calibration_outer_01_receipt.json",
+      "sha256": "b428de10e718023933a8833c1c6f96b6a382e8fdb2e15d9349edb7b9ce472026"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/validated/calibration/calibration_outer_02_parameters.json",
+      "sha256": "a6a8f1982d9865d58d2189a84dfbc01e6e55d2fad44efb053434779a8e1151de"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/predictions/locked/calibration_outer_02_predictions.csv",
+      "sha256": "4dec6cdc0da2805fcc3524d29f8faee8ebfcf9fc2ce36ff5c018a3861fd8cfcb"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/predictions/locked/calibration_outer_02_receipt.json",
+      "sha256": "e915a47555afe82984cda2557638579760ee9d2600bc0b97ebb8a804e6ce1c01"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/validated/calibration/calibration_outer_03_parameters.json",
+      "sha256": "df85791ed05f2d99599b46d87f2b53b16e031bd93cecde953b8dab603d569bd8"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/predictions/locked/calibration_outer_03_predictions.csv",
+      "sha256": "e5672cc22161c12ad7442711faf9ad38b793e51792f5c70cd970fe7e6dcc6ccb"
+    },
+    {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/outputs/predictions/locked/calibration_outer_03_receipt.json",
+      "sha256": "1bb669a2e000e4e8a051266007451ce5d7f92ae0faf94bf5cd7c224ddb3ce0da"
+    }
+  ],
+  "outer_test_outcomes_loaded": false,
+  "primary_probabilities_modified": false,
+  "primary_action_risks_modified": false,
+  "formal_risk_guarantee": false
+}

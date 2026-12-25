@@ -1,0 +1,36 @@
+check,passed
+Outer test authorization absent,True
+Empirical outcome evaluation absent,True
+Frozen release checksum,True
+Unique frozen utility: dshc_statistical_inference.py,True
+Frozen utility verified: dshc_statistical_inference.py,True
+Unique frozen utility: dshc_selective_policy.py,True
+Frozen utility verified: dshc_selective_policy.py,True
+Original adjusted association implementation verified,True
+Bootstrap valid sample count reproduced,True
+Bootstrap point estimate reproduced,True
+H2 probabilities finite and bounded,True
+Bootstrap valid sample count reproduced,True
+Bootstrap point estimate reproduced,True
+S04: preferred action validity,True
+S04: eligibility alignment,True
+S04: selected action losses available,True
+S05: preferred action validity,True
+S05: eligibility alignment,True
+S05: selected action losses available,True
+H3 matched action availability,True
+Bootstrap valid sample count reproduced,True
+Bootstrap point estimate reproduced,True
+Bootstrap valid sample count reproduced,True
+Bootstrap point estimate reproduced,True
+Bootstrap valid sample count reproduced,True
+Bootstrap point estimate reproduced,True
+Known synthetic H3 risk reduction,True
+S04: preferred action validity,True
+S04: eligibility alignment,True
+S04: selected action losses available,True
+S05: preferred action validity,True
+S05: eligibility alignment,True
+S05: selected action losses available,True
+H3 matched action availability,True
+Infeasible H3 remains undefined,True

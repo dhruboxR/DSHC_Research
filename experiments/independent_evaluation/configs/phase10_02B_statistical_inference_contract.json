@@ -1,0 +1,45 @@
+{
+  "research_name": "DSHC",
+  "phase": 10,
+  "step": "02B",
+  "primary_statistical_runner_implemented": true,
+  "synthetic_inference_validated": true,
+  "hypotheses": [
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "minimum_practical_effects": {
+    "H1": 0.03,
+    "H2": 0.03,
+    "H3": 0.02
+  },
+  "primary_coverage": 0.8,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "bootstrap_unit": "leakage_group",
+  "bootstrap_stratification": "outer_fold",
+  "minimum_valid_fraction": 0.95,
+  "ordinary_confidence": 0.95,
+  "adjusted_confidence": 0.9833333333333333,
+  "primary_weighting": "REQUIREMENT_WEIGHTED",
+  "association_refitted_per_replicate": true,
+  "prediction_models_refitted": false,
+  "H3_fixed_coverage_recomputed_per_replicate": true,
+  "H3_specificity_tolerance": 0.05,
+  "H3_correct_child_recall_tolerance": 0.02,
+  "undefined_estimates_preserved": true,
+  "secondary_analysis_runner_complete": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py": "1c57aa327f6cb80ed21f54c2dac260ea57c9f87980a3733e194b93a97490b15b",
+    "experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json": "0edff614a206bfc3252496cd4004ccb5c006dd789c1bcb66909c92b8a587deeb",
+    "dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+    "experiments/independent_evaluation/configs/07_independent_association_contract.json": "872cc25cddecaaba3a2c0198b863c1426a509a396d9b727d246d0820fcc1ec8f",
+    "experiments/independent_evaluation/configs/08B_weighted_association_sensitivity_contract.json": "a9b19601110ddad347c3cfee58bd4630104adadac64dfacc4dcd0c89a65c9c05",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference.py": "134545e84bccb948b73afeb9efcbee89fbd4d255a6fc87326ace29a3134295ae",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py": "e5f7d7df631c045a246495b6c879d95fd847d8973292e8f67f7916405ec5feed",
+    "experiments/defect_error_association/scripts/dshc_adjusted_association.py": "59156edaaec7d21cde10d40d41755666bd41e5ccb2e3200edd92e43428ff462f"
+  }
+}

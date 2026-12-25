@@ -1,0 +1,16 @@
+{
+  "A04_exploratory_evaluation_approved": true,
+  "additional_model_training_authorized": false,
+  "approved": true,
+  "contract_sha256": "41ac897b862349b83465554554f6cde2751555a04b3f2387888721fa6e0d0d12",
+  "deferred_extensions_accepted": [
+    "SA05",
+    "SA09",
+    "SA11",
+    "SA12"
+  ],
+  "deferred_extensions_completed": false,
+  "outer_test_access_authorized": false,
+  "primary_model_changed": false,
+  "research_name": "DSHC"
+}

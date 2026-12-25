@@ -1,0 +1,73 @@
+{
+  "research_name": "DSHC",
+  "phase": 10,
+  "step": "02C",
+  "secondary_evaluator_implemented": true,
+  "synthetic_metrics_validated": true,
+  "classification_levels": [
+    "parent",
+    "child"
+  ],
+  "probability_models": [
+    "D02",
+    "E00",
+    "E03",
+    "E04",
+    "E03_RECALIBRATED",
+    "E04_RECALIBRATED"
+  ],
+  "aurc_coverage_grid": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "aurc_convention": "Unnormalized trapezoidal area on common feasible registered nominal coverage grid",
+  "aurc_minimum_points": 2,
+  "aurc_extrapolation": false,
+  "secondary_auc_comparisons": [
+    [
+      "S04",
+      "S05"
+    ],
+    [
+      "S02",
+      "S03"
+    ],
+    [
+      "S02",
+      "S04"
+    ],
+    [
+      "S03",
+      "S05"
+    ],
+    [
+      "AR01_FINE_ONLY",
+      "AR03_FINE_ONLY"
+    ]
+  ],
+  "backoff_costs": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "review_costs": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "primary_comparisons_modified": false,
+  "primary_coverage_modified": false,
+  "additional_sensitivity_runner_complete": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/scripts/phase10_02C_secondary_evaluation.py": "5a5720e9e72e11be1a1d807e4aaea0615d4a312616439d35c8e41c4465ece296",
+    "experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py": "1c57aa327f6cb80ed21f54c2dac260ea57c9f87980a3733e194b93a97490b15b",
+    "experiments/independent_evaluation/configs/phase10_02B_statistical_inference_contract.json": "ebb624739489b2e28c6f955c7c41e6074fc9e46a1e24c3575abdca6e193eb998",
+    "experiments/independent_evaluation/configs/05C_final_calibration_protocol.json": "f6917c8d55cd32413f15ad1ca465edf73f61752da2ee7c0a8f2e9c1a0471da8c",
+    "experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json": "0edff614a206bfc3252496cd4004ccb5c006dd789c1bcb66909c92b8a587deeb"
+  }
+}

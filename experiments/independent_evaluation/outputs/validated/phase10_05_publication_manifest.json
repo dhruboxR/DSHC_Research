@@ -1,0 +1,103 @@
+{
+  "research_name": "DSHC",
+  "status": "PUBLICATION_ARTIFACTS_GENERATED",
+  "figures": 7,
+  "png_files": 7,
+  "pdf_files": 7,
+  "publication_tables": 5,
+  "additional_model_training": false,
+  "primary_specifications_changed": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/phase10_04_integrated_findings_manifest.json": "c1dde191bc8ec381513fe7365b9efc41fab7372236f93faa8103e825d30921ec",
+    "experiments/independent_evaluation/outputs/tables/phase10_02B_empirical_primary_inference.csv": "0f92c938475e9096b1a3d6df536a2eb6253b4b63b4977a3dea4f148c86edfc12",
+    "experiments/independent_evaluation/outputs/tables/phase10_02C_empirical_classification_metrics.csv": "46c792283794aa3ec94adac954e2b7fc7da26b87a53c68bda11c7a6182a06374",
+    "experiments/independent_evaluation/outputs/tables/phase10_02C_empirical_probability_metrics.csv": "ea8595cae20edc5fc5f835b6557717a1c7869f3ece65bdd5eddd5f2b578d0d61",
+    "experiments/independent_evaluation/outputs/tables/phase10_04_coverage_ceiling.csv": "6624096ec40a897a95a4ebffa543c4458ff46d43f6f8d988d974cba788ffcc64",
+    "experiments/independent_evaluation/outputs/tables/phase10_04_matched_descriptive_policies.csv": "37a2198235d1b9825d168d9ccba09ad0e0481e5e836eea8d9ec811c442640fa2",
+    "experiments/independent_evaluation/outputs/tables/phase10_04_threshold_transfer.csv": "79e0b5efce4a60ac9c70403a235f24be51fb3e761dc662e36670454f37311de2",
+    "experiments/independent_evaluation/outputs/tables/phase10_04_training_label_support.csv": "75fcd4a61ebcc32ccc84a97eb1347a8ae74eca1e19d2c574ba78030e50c226a9",
+    "experiments/independent_evaluation/outputs/tables/phase10_02E_empirical_association_results.csv": "a45533649c4b57cacd9c7e715a1c8686fa246432b6dc9c0d46227601ab6252b5",
+    "experiments/independent_evaluation/outputs/tables/phase10_02D_empirical_subset_results.csv": "a9f81198a05c5549b61ddc16267ef88ff10ec859d746ee55ffc51fb3ad12c541",
+    "experiments/independent_evaluation/outputs/tables/phase10_02D_empirical_equal_component_inference.csv": "4036298e1984a8ffc3abd970041a5cfd93307ad0384e7ed17df46be3b4c6eeb9",
+    "experiments/independent_evaluation/outputs/tables/phase10_02D_empirical_component_influence.csv": "08c74431342387e3fd15f8897123d862df65073507d3b166c4c73369b6e65cea",
+    "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/experiments/independent_evaluation/scripts/phase10_05_publication_figures.py": "77ca747eefebf0d582d5d400ca20b88c05d19f61c06d1164caf0978c7f0c0cde"
+  },
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_01_hierarchical_classification.png",
+      "sha256": "aa9ed8de0ab8a256d5d862fe1ec5f5a2f2830bbd055083a9cbaecc2f4c2a4099"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_01_hierarchical_classification.pdf",
+      "sha256": "9c44b8da67be969594c111b0a2e0fab32534cb94541c69c51884d49603ddbeda"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_02_coverage_ceiling.png",
+      "sha256": "576d34b94ad61b6a92efd735275e338f500280f35f158bbf5881d76fcfca5bf1"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_02_coverage_ceiling.pdf",
+      "sha256": "85d8ac94e039f0d86c827c50b03b427a80b7bc4f08312c10203d1410c524f5c0"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_03_primary_H2_inference.png",
+      "sha256": "fcc737fe936d8fef3414d6651d2ce085c91192d3f708af61680ea5c338740382"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_03_primary_H2_inference.pdf",
+      "sha256": "f95ffc0ddb73c2ded436ac00b21098f3e49f0cc37ef7cccc04c11870592cbd5d"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_04_error_detection_calibration.png",
+      "sha256": "dfb84973bf3deefe68c1efc462ba89c9e3104aa6b059ad6158d80584e34d7e04"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_04_error_detection_calibration.pdf",
+      "sha256": "b1b8efd6f17c460ec1cea9447ac17be537fac1331d3b1ee2c29d3b7ec1e08a23"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_05_selective_risk_threshold_transfer.png",
+      "sha256": "98158006b193254ed1341881e6566e9650ae1efcf204fdd458482047791829f2"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_05_selective_risk_threshold_transfer.pdf",
+      "sha256": "e52dab337200b348f6673101638e05c3505db7a9d456b2a6c6624bd5c4ff1c79"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_06_association_label_support.png",
+      "sha256": "a2b24def5d4fe4ac57af18cd1f922cc796774e3b20b2e0261bbc53622e689d2d"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_06_association_label_support.pdf",
+      "sha256": "477222a9f65770f936d34f5c0e65c71444dbbd12e58d20a73276f548eb7f9464"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_07_H2_robustness.png",
+      "sha256": "55ad808fd535fc5116560f23bc08c44fe29318b72f9bf3a160507e2ffcd83d4b"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/figures/phase10_05_07_H2_robustness.pdf",
+      "sha256": "c5b26983ac9a705fc1169b71751edd19b6c53ebdbf1678e16e94deb93953f75f"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/phase10_05_paper_01_primary_hypotheses.csv",
+      "sha256": "32cde14bf78285dbea683e6a1f97f4e5b49df8bd96bcaba3040eb325e5d34f05"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/phase10_05_paper_02_hierarchical_classification.csv",
+      "sha256": "eb242dc457137854896a15fbea5e9b14d9b6574a04406c2a88bdf587ec8369c5"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/phase10_05_paper_03_probability_performance.csv",
+      "sha256": "7a353bcf63981c00e85612b51fd3e956f8c8c03736099e0390436322ef522dfa"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/phase10_05_paper_04_matched_selective_comparison.csv",
+      "sha256": "37a2198235d1b9825d168d9ccba09ad0e0481e5e836eea8d9ec811c442640fa2"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/phase10_05_paper_05_exploratory_association.csv",
+      "sha256": "e187eb824deb5b833bf25b85e8481e18ef4ee934517ed433038347f66d2fb705"
+    }
+  ]
+}

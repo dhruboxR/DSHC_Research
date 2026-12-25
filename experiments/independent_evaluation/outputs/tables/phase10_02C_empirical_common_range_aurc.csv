@@ -1,0 +1,6 @@
+reference,comparison,common_grid_points,minimum_coverage,maximum_coverage,reference_aurc,comparison_aurc,aurc_reduction,status
+S04,S05,0,,,,,,INSUFFICIENT_COMMON_COVERAGE
+S02,S03,0,,,,,,INSUFFICIENT_COMMON_COVERAGE
+S02,S04,0,,,,,,INSUFFICIENT_COMMON_COVERAGE
+S03,S05,0,,,,,,INSUFFICIENT_COMMON_COVERAGE
+AR01_FINE_ONLY,AR03_FINE_ONLY,0,,,,,,INSUFFICIENT_COMMON_COVERAGE

@@ -1,0 +1,186 @@
+check,passed
+Calibration completion checksum verified,True
+Calibration status locked,True
+All three folds completed,True
+Protected condition: outer_test_outcomes_loaded,True
+Protected condition: primary_probabilities_modified,True
+Protected condition: primary_action_risks_modified,True
+Outer test authorization absent,True
+Locked artifact checksum: calibration_outer_01_parameters.json,True
+Unique artifact registration: calibration_outer_01_parameters.json,True
+Locked artifact checksum: calibration_outer_01_predictions.csv,True
+Unique artifact registration: calibration_outer_01_predictions.csv,True
+Locked artifact checksum: calibration_outer_01_receipt.json,True
+Unique artifact registration: calibration_outer_01_receipt.json,True
+Locked artifact checksum: calibration_outer_02_parameters.json,True
+Unique artifact registration: calibration_outer_02_parameters.json,True
+Locked artifact checksum: calibration_outer_02_predictions.csv,True
+Unique artifact registration: calibration_outer_02_predictions.csv,True
+Locked artifact checksum: calibration_outer_02_receipt.json,True
+Unique artifact registration: calibration_outer_02_receipt.json,True
+Locked artifact checksum: calibration_outer_03_parameters.json,True
+Unique artifact registration: calibration_outer_03_parameters.json,True
+Locked artifact checksum: calibration_outer_03_predictions.csv,True
+Unique artifact registration: calibration_outer_03_predictions.csv,True
+Locked artifact checksum: calibration_outer_03_receipt.json,True
+Unique artifact registration: calibration_outer_03_receipt.json,True
+Nine locked calibration artifacts,True
+Unique registered artifact: calibration_outer_01_parameters.json,True
+Unique registered artifact: calibration_outer_01_predictions.csv,True
+Fold 1: exact population,True
+Fold 1: requirement identifiers unique,True
+Fold 1: calibration role preserved,True
+Fold 1: outer fold preserved,True
+Fold 1: matched action availability,True
+Fold 1: matched recalibration models,True
+Fold 1/E03: fitted status,True
+Fold 1/E03: valid parameters,True
+Fold 1/E04: fitted status,True
+Fold 1/E04: valid parameters,True
+Fold 1: valid registered job,True
+Fold 1/S04/0.25: feasible,True
+Fold 1/S04/0.25: retained count,True
+Fold 1/S04/0.25: coverage reproduced,True
+Fold 1/S04/0.25: risk target satisfied,True
+Fold 1/S04/0.25: minimum support,True
+Fold 1: valid registered job,True
+Fold 1/S04/0.5: feasible,True
+Fold 1/S04/0.5: retained count,True
+Fold 1/S04/0.5: coverage reproduced,True
+Fold 1/S04/0.5: risk target satisfied,True
+Fold 1/S04/0.5: minimum support,True
+Fold 1: valid registered job,True
+Fold 1/S04/0.75: feasible,True
+Fold 1/S04/0.75: retained count,True
+Fold 1/S04/0.75: coverage reproduced,True
+Fold 1/S04/0.75: risk target satisfied,True
+Fold 1/S04/0.75: minimum support,True
+Fold 1: valid registered job,True
+Fold 1/S05/0.25: feasible,True
+Fold 1/S05/0.25: retained count,True
+Fold 1/S05/0.25: coverage reproduced,True
+Fold 1/S05/0.25: risk target satisfied,True
+Fold 1/S05/0.25: minimum support,True
+Fold 1: valid registered job,True
+Fold 1/S05/0.5: feasible,True
+Fold 1/S05/0.5: retained count,True
+Fold 1/S05/0.5: coverage reproduced,True
+Fold 1/S05/0.5: risk target satisfied,True
+Fold 1/S05/0.5: minimum support,True
+Fold 1: valid registered job,True
+Fold 1/S05/0.75: feasible,True
+Fold 1/S05/0.75: retained count,True
+Fold 1/S05/0.75: coverage reproduced,True
+Fold 1/S05/0.75: risk target satisfied,True
+Fold 1/S05/0.75: minimum support,True
+Fold 1: complete threshold grid,True
+Unique registered artifact: calibration_outer_02_parameters.json,True
+Unique registered artifact: calibration_outer_02_predictions.csv,True
+Fold 2: exact population,True
+Fold 2: requirement identifiers unique,True
+Fold 2: calibration role preserved,True
+Fold 2: outer fold preserved,True
+Fold 2: matched action availability,True
+Fold 2: matched recalibration models,True
+Fold 2/E03: fitted status,True
+Fold 2/E03: valid parameters,True
+Fold 2/E04: fitted status,True
+Fold 2/E04: valid parameters,True
+Fold 2: valid registered job,True
+Fold 2/S04/0.25: feasible,True
+Fold 2/S04/0.25: retained count,True
+Fold 2/S04/0.25: coverage reproduced,True
+Fold 2/S04/0.25: risk target satisfied,True
+Fold 2/S04/0.25: minimum support,True
+Fold 2: valid registered job,True
+Fold 2/S04/0.5: feasible,True
+Fold 2/S04/0.5: retained count,True
+Fold 2/S04/0.5: coverage reproduced,True
+Fold 2/S04/0.5: risk target satisfied,True
+Fold 2/S04/0.5: minimum support,True
+Fold 2: valid registered job,True
+Fold 2/S04/0.75: feasible,True
+Fold 2/S04/0.75: retained count,True
+Fold 2/S04/0.75: coverage reproduced,True
+Fold 2/S04/0.75: risk target satisfied,True
+Fold 2/S04/0.75: minimum support,True
+Fold 2: valid registered job,True
+Fold 2/S05/0.25: feasible,True
+Fold 2/S05/0.25: retained count,True
+Fold 2/S05/0.25: coverage reproduced,True
+Fold 2/S05/0.25: risk target satisfied,True
+Fold 2/S05/0.25: minimum support,True
+Fold 2: valid registered job,True
+Fold 2/S05/0.5: feasible,True
+Fold 2/S05/0.5: retained count,True
+Fold 2/S05/0.5: coverage reproduced,True
+Fold 2/S05/0.5: risk target satisfied,True
+Fold 2/S05/0.5: minimum support,True
+Fold 2: valid registered job,True
+Fold 2/S05/0.75: feasible,True
+Fold 2/S05/0.75: retained count,True
+Fold 2/S05/0.75: coverage reproduced,True
+Fold 2/S05/0.75: risk target satisfied,True
+Fold 2/S05/0.75: minimum support,True
+Fold 2: complete threshold grid,True
+Unique registered artifact: calibration_outer_03_parameters.json,True
+Unique registered artifact: calibration_outer_03_predictions.csv,True
+Fold 3: exact population,True
+Fold 3: requirement identifiers unique,True
+Fold 3: calibration role preserved,True
+Fold 3: outer fold preserved,True
+Fold 3: matched action availability,True
+Fold 3: matched recalibration models,True
+Fold 3/E03: fitted status,True
+Fold 3/E03: valid parameters,True
+Fold 3/E04: fitted status,True
+Fold 3/E04: valid parameters,True
+Fold 3: valid registered job,True
+Fold 3/S04/0.25: feasible,True
+Fold 3/S04/0.25: retained count,True
+Fold 3/S04/0.25: coverage reproduced,True
+Fold 3/S04/0.25: risk target satisfied,True
+Fold 3/S04/0.25: minimum support,True
+Fold 3: valid registered job,True
+Fold 3/S04/0.5: feasible,True
+Fold 3/S04/0.5: retained count,True
+Fold 3/S04/0.5: coverage reproduced,True
+Fold 3/S04/0.5: risk target satisfied,True
+Fold 3/S04/0.5: minimum support,True
+Fold 3: valid registered job,True
+Fold 3/S04/0.75: feasible,True
+Fold 3/S04/0.75: retained count,True
+Fold 3/S04/0.75: coverage reproduced,True
+Fold 3/S04/0.75: risk target satisfied,True
+Fold 3/S04/0.75: minimum support,True
+Fold 3: valid registered job,True
+Fold 3/S05/0.25: feasible,True
+Fold 3/S05/0.25: retained count,True
+Fold 3/S05/0.25: coverage reproduced,True
+Fold 3/S05/0.25: risk target satisfied,True
+Fold 3/S05/0.25: minimum support,True
+Fold 3: valid registered job,True
+Fold 3/S05/0.5: feasible,True
+Fold 3/S05/0.5: retained count,True
+Fold 3/S05/0.5: coverage reproduced,True
+Fold 3/S05/0.5: risk target satisfied,True
+Fold 3/S05/0.5: minimum support,True
+Fold 3: valid registered job,True
+Fold 3/S05/0.75: feasible,True
+Fold 3/S05/0.75: retained count,True
+Fold 3/S05/0.75: coverage reproduced,True
+Fold 3/S05/0.75: risk target satisfied,True
+Fold 3/S05/0.75: minimum support,True
+Fold 3: complete threshold grid,True
+Six recalibration profiles,True
+Eighteen threshold profiles,True
+Locked artifact unchanged: calibration_outer_01_parameters.json,True
+Locked artifact unchanged: calibration_outer_01_predictions.csv,True
+Locked artifact unchanged: calibration_outer_01_receipt.json,True
+Locked artifact unchanged: calibration_outer_02_parameters.json,True
+Locked artifact unchanged: calibration_outer_02_predictions.csv,True
+Locked artifact unchanged: calibration_outer_02_receipt.json,True
+Locked artifact unchanged: calibration_outer_03_parameters.json,True
+Locked artifact unchanged: calibration_outer_03_predictions.csv,True
+Locked artifact unchanged: calibration_outer_03_receipt.json,True
+Calibration completion unchanged,True

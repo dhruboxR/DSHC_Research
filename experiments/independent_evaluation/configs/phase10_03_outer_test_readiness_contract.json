@@ -1,0 +1,73 @@
+{
+  "adjusted_confidence": 0.9833333333333333,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026,
+  "calibration_completion_sha256": "8669410f218aba125d5475984eba9420bd8c96673f667739cc0c522c44860d35",
+  "deferred_extensions": [
+    "SA05",
+    "SA09",
+    "SA11",
+    "SA12"
+  ],
+  "expected_fold_records": {
+    "1": 562,
+    "2": 507,
+    "3": 657
+  },
+  "expected_test_records": 1726,
+  "frozen_release_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "minimum_valid_bootstrap_fraction": 0.95,
+  "ordinary_confidence": 0.95,
+  "prediction_before_outcomes_required": true,
+  "primary_association_model": "A02",
+  "primary_classifier": "B02",
+  "primary_coverage": 0.8,
+  "primary_defect_predictor": "D02",
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_hypotheses": [
+    "H1",
+    "H2",
+    "H3"
+  ],
+  "primary_model_retraining_allowed": false,
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "prior_outer_test_execution": false,
+  "research_name": "DSHC",
+  "source_artifacts": {
+    "dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+    "experiments/independent_evaluation/configs/10_guarded_empirical_inference_contract.json": "3ec4bbcced32027ec536479dac884858de0051c5f07e24ef1404e041af8c36e7",
+    "experiments/independent_evaluation/configs/11_calibration_execution_authorization.json": "ba0f3649851c70ac4b79f404ba9d59e22a208f06c1a7791c008efa9e4f70c0f6",
+    "experiments/independent_evaluation/configs/11_final_readiness_contract.json": "ed4a8ddadce036152c4de7fb5d7331206f9d42595ac4cf7854c545b825967592",
+    "experiments/independent_evaluation/configs/phase10_01_calibration_transfer_contract.json": "165a2a3c1e160aa932c8bf944d8ab637f9157e4576993ffbc1fd326133a84e93",
+    "experiments/independent_evaluation/configs/phase10_02A_outcome_evaluation_contract.json": "0edff614a206bfc3252496cd4004ccb5c006dd789c1bcb66909c92b8a587deeb",
+    "experiments/independent_evaluation/configs/phase10_02B_statistical_inference_contract.json": "ebb624739489b2e28c6f955c7c41e6074fc9e46a1e24c3575abdca6e193eb998",
+    "experiments/independent_evaluation/configs/phase10_02C_secondary_evaluation_contract.json": "fc591647fca4e28df4a3629a3211ecca52a2e8674f6e4b0dc5b7f03c92d6f286",
+    "experiments/independent_evaluation/configs/phase10_02D_sensitivity_evaluation_contract.json": "a547dfca28e992ea9046b0025a44f309a7b2abb477acca9973c3446d51e8fc48",
+    "experiments/independent_evaluation/configs/phase10_02E_association_sensitivity_contract.json": "41ac897b862349b83465554554f6cde2751555a04b3f2387888721fa6e0d0d12",
+    "experiments/independent_evaluation/configs/phase10_02E_exploratory_scope_approval.json": "cc2ee9a48bdedc75c87ff208b9ea3af03a2afaf1fec4a14386ee8c351efb6d85",
+    "experiments/independent_evaluation/configs/phase10_02_outer_test_runner_contract.json": "c1b209b4ac5227451466a637bd19a4e92cc26d4016a47a68ac3c4318b71b383c",
+    "experiments/independent_evaluation/outputs/tables/phase10_02E_synthetic_validation_checks.csv": "6e35546754fc8cd287af80d9ea4f9548b04207b26382d138f3ee7d28c6c3b93d",
+    "experiments/independent_evaluation/outputs/validated/11_final_readiness_manifest.json": "6f0d0f9daf7b15c9fbcc97fae7b5af71a3553b9f0856a8560014bb5a122de467",
+    "experiments/independent_evaluation/outputs/validated/phase10_01_calibration_validation_checks.csv": "ffd42da23e53f9bbb64e470b9e517669a693798eff3078286e6d56d03ed3f943",
+    "experiments/independent_evaluation/outputs/validated/phase10_02A_outcome_validation_checks.csv": "178862f49f385ecbb496f1b47aeba5a9e9d34b5fa075286d2dfe616f97678898",
+    "experiments/independent_evaluation/outputs/validated/phase10_02B_synthetic_validation_checks.csv": "966881685f480786a8b2f7666d67b88d6a863b34191e2824c2f963c63ce91b31",
+    "experiments/independent_evaluation/outputs/validated/phase10_02C_synthetic_validation_checks.csv": "7dae52fab3eb323f143a1bd483ff385d6e67cb79c25ea11799549ef625748ae9",
+    "experiments/independent_evaluation/outputs/validated/phase10_02D_synthetic_validation_checks.csv": "e4b43f72ee525282f807c5cbe7fa79c3c1d70fdb535c71ec4d8148dc862198fe",
+    "experiments/independent_evaluation/outputs/validated/phase10_02_runner_validation_checks.csv": "436e82eb95320e2fe3619f9c269ac519e5a101c53a2bb1ccbbb4cb7703667b2c",
+    "experiments/independent_evaluation/outputs/validated/phase10_calibration_completion_manifest.json": "8669410f218aba125d5475984eba9420bd8c96673f667739cc0c522c44860d35",
+    "experiments/independent_evaluation/scripts/phase10_02A_outcome_evaluator.py": "cce8c14ce872108ee7e35b026e060bff6b071027f602932c0cab33582ea036cd",
+    "experiments/independent_evaluation/scripts/phase10_02B_statistical_inference.py": "1c57aa327f6cb80ed21f54c2dac260ea57c9f87980a3733e194b93a97490b15b",
+    "experiments/independent_evaluation/scripts/phase10_02C_secondary_evaluation.py": "5a5720e9e72e11be1a1d807e4aaea0615d4a312616439d35c8e41c4465ece296",
+    "experiments/independent_evaluation/scripts/phase10_02D_sensitivity_evaluation.py": "5d8f0cb99611595b6118d282a4973db3bfe142a740d8cf0df5d8cb97431313da",
+    "experiments/independent_evaluation/scripts/phase10_02E_association_sensitivity.py": "8d224cd8e5ef3582d0f4c59e48103e5049585f61b069797e6ee6b7c976773c3b",
+    "experiments/independent_evaluation/scripts/phase10_02_outer_test_runner.py": "f76adda0c8a1fd0dc2c4e2a5bfcab9896321617d0699d56509c56202318d59f2",
+    "experiments/independent_evaluation/scripts/phase10_03_outer_test_authorization.py": "1e3e186d8130416cb4f081e94d1e630e2635fc5ccd106c9fe0cf9114f9972159"
+  },
+  "status": "READY_FOR_OUTER_TEST"
+}

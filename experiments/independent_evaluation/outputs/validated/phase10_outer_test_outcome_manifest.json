@@ -1,0 +1,52 @@
+{
+  "research_name": "DSHC",
+  "status": "OUTER_TEST_OUTCOMES_EVALUATED",
+  "records": 1726,
+  "completed_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "prediction_manifest_sha256": "44fb3cccfa406f029fdd96ee48fff15087eabaf30bce22934f8887d0f7779c73",
+  "authorization_sha256": "ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701",
+  "additional_model_training_performed": false,
+  "formal_hypothesis_testing_completed": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_evaluation_supervision.csv",
+      "sha256": "f88b652750eda4ec7a127e3e7ed642862c9554713166a62316933cc6763d33a0"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_policy_results.csv",
+      "sha256": "f919332bd5e0df1df9088d606e7e840157f7bef957f3dae8bf8d84f5ff9087c4"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_01_loss_sensitivity.csv",
+      "sha256": "184b85a442f8d621bb1bf5c06eb3e4681639f53f14e504dceb03c983e3ca80d0"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_evaluation_supervision.csv",
+      "sha256": "5a6d1f608badf0052b289942cab7cff5a587d6cdaef63e27bd51ea8bd89b2e92"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_policy_results.csv",
+      "sha256": "aa2707b4465be3cbce417e8dc5c55e322ab296321b8dbbcca88aaf9f67148ce3"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_02_loss_sensitivity.csv",
+      "sha256": "c842ad4a5916846707272e63af8548cbb53e08269e633baf98cd1d14271d9da5"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_evaluation_supervision.csv",
+      "sha256": "aabc6a65dad08b64f55e5adcfccf10fd37d1fd17e75be6f501ae5695b69eef95"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_policy_results.csv",
+      "sha256": "9e99ad12fd54cb791bc530c80203145861e19248707857fdf05ba676c9e13bd8"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/outer_test/test_outer_03_loss_sensitivity.csv",
+      "sha256": "2e263ab2ccbae159dc9a4b6bcc517ac0a91f78e2820350f27560aa742771fa05"
+    }
+  ]
+}

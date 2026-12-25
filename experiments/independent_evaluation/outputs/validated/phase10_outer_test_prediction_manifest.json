@@ -1,0 +1,91 @@
+{
+  "research_name": "DSHC",
+  "status": "OUTER_TEST_PREDICTIONS_LOCKED",
+  "completed_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "records": 1726,
+  "outer_test_outcomes_loaded": false,
+  "primary_probabilities_modified": false,
+  "primary_action_risks_modified": false,
+  "additional_model_training_performed": false,
+  "calibration_completion_sha256": "8669410f218aba125d5475984eba9420bd8c96673f667739cc0c522c44860d35",
+  "authorization_sha256": "ac0ff624f20b6b02359856d08fcd5323110cd34435e8181035c0299f26e5d701",
+  "runner_contract_sha256": "c1b209b4ac5227451466a637bd19a4e92cc26d4016a47a68ac3c4318b71b383c",
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_operational_covariates.csv",
+      "sha256": "c30b4d32556a4547eaf3f78c64ad8b255f78bae342b2145c2be16a8415132eb7"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_policy_jobs.csv",
+      "sha256": "c78a24ac0c4d87ad2c5189f5251ae460608e023da9c8e0dbb96e1d26307faf92"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_policy_decisions.csv",
+      "sha256": "2a121449a2a7e8a6ae0c30c95c2f9b4e91ac42cbc536d1cd2d58365eb002ac64"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_recalibrated_probabilities.csv",
+      "sha256": "7fc2ae1702fc5100b95d3169a47868e03fc53963e2f45ce79fa996bc0e93d39b"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_predictions.csv",
+      "sha256": "a4543e680c71246258070c23fd29af5e86e15aa16a922ff8589d9b4109c56a23"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_01_receipt.json",
+      "sha256": "3ec12433cb61b419340897d0c44e82dc6920fff12542dc9e4e2ed9581c8c3db2"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_operational_covariates.csv",
+      "sha256": "9846877370c37ed2d443e166bb9d24dbe74d86ea311b97125924c1cf853aa6cc"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_policy_jobs.csv",
+      "sha256": "bd16a7609f8ae184593ecfdb4d5f54368375b73ba2693e73c4da99a72963b8f8"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_policy_decisions.csv",
+      "sha256": "61900c1fcdfd092853733fae5fe9bd2cae4b9451d5c7e3b568ffe3cdf2fec6e9"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_recalibrated_probabilities.csv",
+      "sha256": "ba062772eedf62f36e09c2b2b5180bce3b3d1272dcbddabbc4dd4f553e8c7667"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_predictions.csv",
+      "sha256": "59be16e1b468e995739226d8386b976e58cf7d80d5a75d57f50e9d6881fdbda3"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_02_receipt.json",
+      "sha256": "d4606f8043405f9ec66eeab85dd22ccd86e2c97091def61e70b7ad457ab8ae9c"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_operational_covariates.csv",
+      "sha256": "e1494582419f688ae2a6673fe28c4cb945bae02a66e454dd2cc7a1102ef3afa3"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_policy_jobs.csv",
+      "sha256": "45df38c31930a919cbbd26bdf403ca776802680763a5bdba867d32a4f586db41"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_policy_decisions.csv",
+      "sha256": "8f27de7163676b4a130c511845166afc6012554bdf5430f3c67ab216f6dc6800"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_recalibrated_probabilities.csv",
+      "sha256": "a0feada4e672d0476a481087587f3ab671e088bb50b1fd948b88a11567757518"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_predictions.csv",
+      "sha256": "94c4b5362bcb092d78886e04b2c6fe5e355e31ecb0c999aa4b26f7cc42789c7a"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/predictions/locked/test_outer_03_receipt.json",
+      "sha256": "b9564494e9ca8b2421643d6dc0f152bb79c49012709568cbef3a050ed627473c"
+    }
+  ]
+}
