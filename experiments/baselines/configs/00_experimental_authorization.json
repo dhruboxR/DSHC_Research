@@ -1,0 +1,19 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "frozen_release": "DSHC_v1",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "data_source_policy": "Read experimental inputs from the verified frozen release only",
+  "frozen_artifact_modification_allowed": false,
+  "baseline_implementation_allowed": true,
+  "development_only_validation_allowed": true,
+  "development_only_model_fitting_allowed": true,
+  "outer_test_prediction_allowed": false,
+  "outer_test_metric_computation_allowed": false,
+  "calibration_based_model_selection_allowed": false,
+  "full_transformer_execution_allowed": false,
+  "gold_annotations_as_operational_inputs_allowed": false,
+  "model_selection_uses_outer_test": false,
+  "model_outputs_directory": "experiments/baselines/models",
+  "experimental_outputs_directory": "experiments/baselines/outputs"
+}

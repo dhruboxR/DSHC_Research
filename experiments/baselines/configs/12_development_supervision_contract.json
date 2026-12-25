@@ -1,0 +1,39 @@
+{
+  "research_name": "DSHC",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_error_target": "child_exact_set_error",
+  "primary_error_estimators": [
+    "E03",
+    "E04"
+  ],
+  "feature_dimensions": {
+    "E00": 1,
+    "E01": 116,
+    "E02": 126,
+    "E03": 155,
+    "E04": 156
+  },
+  "metadata_columns": [
+    "outer_fold",
+    "crossfit_fold",
+    "requirementID",
+    "projectID",
+    "leakage_group"
+  ],
+  "metadata_used_as_predictors": false,
+  "error_targets_used_as_predictors": false,
+  "gold_defect_annotations_used_as_predictors": false,
+  "primary_error_target_both_classes_verified": true,
+  "outer_fold_specific_training_required": true,
+  "pooling_outer_development_folds_allowed": false,
+  "constant_feature_removal_performed": false,
+  "feature_scaling_performed": false,
+  "frozen_specifications_located": true,
+  "frozen_specification_semantic_review_pending": true,
+  "same_data_meta_estimator_evaluation_is_unbiased": false,
+  "error_estimator_training_performed": false,
+  "formal_statistical_power_established": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false
+}

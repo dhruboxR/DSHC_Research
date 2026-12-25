@@ -1,0 +1,7 @@
+outer_fold,crossfit_fold,representation,training_records,holdout_records,feature_dimensions,training_only_fit,holdout_fit_performed
+1,1,tfidf,600,260,2884,True,False
+1,1,linguistic,600,260,29,True,False
+2,1,tfidf,646,288,2862,True,False
+2,1,linguistic,646,288,29,True,False
+3,1,tfidf,532,247,2497,True,False
+3,1,linguistic,532,247,29,True,False

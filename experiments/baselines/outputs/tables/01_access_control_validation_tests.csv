@@ -1,0 +1,38 @@
+test,status
+Phase 4 initialization validated,PASS
+Frozen release manifest unchanged,PASS
+Frozen inventory checksum aligned,PASS
+Fold 1: all population/task combinations,PASS
+Fold 2: all population/task combinations,PASS
+Fold 3: all population/task combinations,PASS
+Fold 1: complete crossfit coverage,PASS
+Fold 1: nested tuning isolation,PASS
+Fold 1: final refit tuning isolation,PASS
+Fold 2: complete crossfit coverage,PASS
+Fold 2: nested tuning isolation,PASS
+Fold 2: final refit tuning isolation,PASS
+Fold 3: complete crossfit coverage,PASS
+Fold 3: nested tuning isolation,PASS
+Fold 3: final refit tuning isolation,PASS
+Fold 1: additional population crossfit isolation,PASS
+Fold 2: additional population crossfit isolation,PASS
+Fold 3: additional population crossfit isolation,PASS
+Primary OOF slot count,PASS
+Primary OOF slots unique within outer folds,PASS
+Loader OOF slots match frozen specification,PASS
+Fold 1: outer test access denied,PASS
+Fold 1: reserved calibration access denied,PASS
+Fold 2: outer test access denied,PASS
+Fold 2: reserved calibration access denied,PASS
+Fold 3: outer test access denied,PASS
+Fold 3: reserved calibration access denied,PASS
+Invalid outer fold rejected,PASS
+Alternative defect population classification rejected,PASS
+Missing crossfit identifier rejected,PASS
+Missing nested tuning identifier rejected,PASS
+Crossfit holdout fitting permission denied,PASS
+Operational text input contains no annotation columns,PASS
+Linguistic feature allowlist preserved,PASS
+Raw gold annotation fields excluded from features,PASS
+All 422 frozen artifacts remain unchanged,PASS
+Frozen release manifest preserved,PASS

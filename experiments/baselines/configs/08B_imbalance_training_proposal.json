@@ -1,0 +1,48 @@
+{
+  "research_name": "DSHC",
+  "script": "08B",
+  "status": "PROPOSED_NOT_APPROVED",
+  "original_baseline_preserved": true,
+  "candidates": {
+    "B03": "Unweighted masked BCE",
+    "B03_W1": "Square-root positive weighting capped at 10",
+    "B03_W2": "Inverse-frequency positive weighting capped at 10"
+  },
+  "weight_source": "Current training partition only",
+  "constant_target_policy": "Original masked fallback policy",
+  "fixed_parameters": {
+    "epochs": 5,
+    "learning_rate": 2e-05,
+    "batch_size": 8,
+    "gradient_accumulation": 2,
+    "max_sequence_length": 256,
+    "precision": "bf16",
+    "seed": 42,
+    "threshold": 0.5
+  },
+  "proposed_initial_experiment": {
+    "outer_fold": 1,
+    "crossfit_fold": 1,
+    "evaluation_scope": "Nested development validation",
+    "tuning_folds": [
+      1,
+      2,
+      3
+    ],
+    "candidates": 3,
+    "total_training_jobs": 9
+  },
+  "primary_diagnostic_metric": "Child micro-F1",
+  "secondary_diagnostic_metrics": [
+    "Child macro-F1",
+    "Child macro AP",
+    "Empty child prediction rate",
+    "Child exact-set error rate"
+  ],
+  "exploratory_amendment": true,
+  "loss_configuration_selected": false,
+  "threshold_selected": false,
+  "outer_test_access": false,
+  "reserved_calibration_access": false,
+  "full_transformer_budget_authorized": false
+}

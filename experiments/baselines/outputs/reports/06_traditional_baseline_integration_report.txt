@@ -1,0 +1,158 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+06 | TRADITIONAL BASELINE INTEGRATION
+================================================================================
+Execution time: 2026-12-13T00:21:01.220977
+
+1. INHERITED ARTIFACT VERIFICATION
+Script 00 validation passed                                      : PASS
+Script 01 validation passed                                      : PASS
+Script 02 validation passed                                      : PASS
+Script 03 validation passed                                      : PASS
+Script 04 validation passed                                      : PASS
+Script 05 validation passed                                      : PASS
+Frozen release manifest unchanged                                : PASS
+Inherited artifacts verified: 172
+Frozen artifacts verified: 422
+
+2. LOAD DEVELOPMENT PREDICTIONS
+Frozen OOF slot count                                            : PASS
+Frozen OOF slots unique                                          : PASS
+B01: matched classification OOF slots                            : PASS
+B02: matched classification OOF slots                            : PASS
+B01 and B02 gold classifications identical                       : PASS
+
+3. CLASSIFICATION PREDICTION CONTRACT
+B01: valid probability matrix                                    : PASS
+B01: threshold consistency                                       : PASS
+B01: binary support masks                                        : PASS
+B01: constant-target fallbacks                                   : PASS
+B01: gold columns excluded                                       : PASS
+B02: valid probability matrix                                    : PASS
+B02: threshold consistency                                       : PASS
+B02: binary support masks                                        : PASS
+B02: constant-target fallbacks                                   : PASS
+B02: gold columns excluded                                       : PASS
+Matched classifier training-support masks                        : PASS
+Matched classifier training prevalence                           : PASS
+
+4. DEFECT PREDICTION CONTRACT
+Expected defect prediction record count                          : PASS
+non_conformance: valid gold outcomes                             : PASS
+D00/non_conformance: complete valid predictions                  : PASS
+D00/non_conformance: threshold consistency                       : PASS
+D01/non_conformance: complete valid predictions                  : PASS
+D01/non_conformance: threshold consistency                       : PASS
+D02/non_conformance: complete valid predictions                  : PASS
+D02/non_conformance: threshold consistency                       : PASS
+non_singularity: valid gold outcomes                             : PASS
+D00/non_singularity: complete valid predictions                  : PASS
+D00/non_singularity: threshold consistency                       : PASS
+D01/non_singularity: complete valid predictions                  : PASS
+D01/non_singularity: threshold consistency                       : PASS
+D02/non_singularity: complete valid predictions                  : PASS
+D02/non_singularity: threshold consistency                       : PASS
+ambiguity_cue_present: valid gold outcomes                       : PASS
+D00/ambiguity_cue_present: complete valid predictions            : PASS
+D00/ambiguity_cue_present: threshold consistency                 : PASS
+D01/ambiguity_cue_present: complete valid predictions            : PASS
+D01/ambiguity_cue_present: threshold consistency                 : PASS
+D02/ambiguity_cue_present: complete valid predictions            : PASS
+D02/ambiguity_cue_present: threshold consistency                 : PASS
+
+5. SAVED CROSSFIT MODEL REPRODUCTION
+Outer 1, crossfit 1: reproduction                                : PASS
+Outer 1, crossfit 2: reproduction                                : PASS
+Outer 1, crossfit 3: reproduction                                : PASS
+Outer 2, crossfit 1: reproduction                                : PASS
+Outer 2, crossfit 2: reproduction                                : PASS
+Outer 2, crossfit 3: reproduction                                : PASS
+Outer 3, crossfit 1: reproduction                                : PASS
+Outer 3, crossfit 2: reproduction                                : PASS
+Outer 3, crossfit 3: reproduction                                : PASS
+All 90 serialized crossfit estimators reproduced                 : PASS
+
+6. FINAL DEVELOPMENT MODEL BOUNDARIES
+Outer 1: final development boundaries                            : PASS
+Outer 2: final development boundaries                            : PASS
+Outer 3: final development boundaries                            : PASS
+All 30 final development models verified                         : PASS
+
+7. MATCHED DEVELOPMENT PREDICTION CONTRACT
+Matched operational and gold rows aligned                        : PASS
+Operational table excludes raw gold targets                      : PASS
+Operational table complete                                       : PASS
+Gold table complete                                              : PASS
+Matched development slots: 2573
+Operational table columns: 406
+Gold outcome columns: 57
+
+8. CLASSIFICATION ERROR DIAGNOSTICS
+outer_fold  B01__child_exact_set_error  B01__empty_child  B01__omission  B01__commission  B02__child_exact_set_error  B02__empty_child  B02__omission  B02__commission
+         1                         1.0               1.0            1.0              0.0                      0.7988            0.6988         0.7988           0.0965
+         2                         1.0               1.0            1.0              0.0                      0.8469            0.7944         0.8469           0.0460
+         3                         1.0               1.0            1.0              0.0                      0.9153            0.8703         0.9153           0.0334
+
+9. BASELINE COMPARISON FIGURES
+Saved figure: 06_classification_baseline_child_micro_f1.png
+Saved figure: 06_classification_empty_child_predictions.png
+Saved figure: 06_defect_baseline_average_precision.png
+Saved figure: 06_defect_baseline_auroc.png
+
+10. BASELINE INTEGRATION POLICY
+
+11. FINAL ARTIFACT PRESERVATION
+Inherited baseline artifacts preserved                           : PASS
+All 422 frozen artifacts preserved                               : PASS
+Frozen release manifest preserved                                : PASS
+
+================================================================================
+06 | FINAL TRADITIONAL BASELINE INTEGRATION SUMMARY
+================================================================================
+Inherited artifacts verified    : 172
+Frozen artifacts verified       : 422
+Classification baselines        : 2
+Defect baselines                : 3
+Matched development OOF slots   : 2573
+Crossfit estimators reproduced  : 90
+Final models verified           : 30
+Figures generated               : 4
+Validation checks               : 67
+Failed validation checks        : 0
+
+RESEARCH STATUS
+Traditional baseline integration : COMPLETED
+Prediction reproducibility       : PASS
+Final model training boundaries  : PASS
+Matched prediction contract      : VALIDATED
+Gold outcome separation          : PASS
+Transformer feasibility          : PENDING
+Error-estimator training         : NOT STARTED
+Reserved calibration access      : BLOCKED
+Outer test access                : BLOCKED
+Frozen artifacts modified        : NO
+Research hypotheses tested       : NO
+
+SAVED OUTPUTS
+experiments/baselines/outputs/predictions/integrated/fold_1/06_traditional_operational_predictions.csv
+experiments/baselines/outputs/metrics/integrated/fold_1/06_traditional_gold_outcomes.csv
+experiments/baselines/outputs/predictions/integrated/fold_2/06_traditional_operational_predictions.csv
+experiments/baselines/outputs/metrics/integrated/fold_2/06_traditional_gold_outcomes.csv
+experiments/baselines/outputs/predictions/integrated/fold_3/06_traditional_operational_predictions.csv
+experiments/baselines/outputs/metrics/integrated/fold_3/06_traditional_gold_outcomes.csv
+experiments/baselines/outputs/metrics/06_development_classification_error_diagnostics.csv
+experiments/baselines/outputs/tables/06_development_error_summary.csv
+experiments/baselines/outputs/figures/06_classification_baseline_child_micro_f1.png
+experiments/baselines/outputs/figures/06_classification_empty_child_predictions.png
+experiments/baselines/outputs/figures/06_defect_baseline_average_precision.png
+experiments/baselines/outputs/figures/06_defect_baseline_auroc.png
+experiments/baselines/configs/06_traditional_integration_policy.json
+experiments/baselines/outputs/tables/06_crossfit_model_reproduction.csv
+experiments/baselines/outputs/tables/06_final_model_boundary_validation.csv
+experiments/baselines/outputs/tables/06_traditional_integration_validation_tests.csv
+experiments/baselines/outputs/validated/06_traditional_baseline_integration_manifest.json
+
+================================================================================
+06 | TRADITIONAL BASELINE INTEGRATION COMPLETED
+================================================================================

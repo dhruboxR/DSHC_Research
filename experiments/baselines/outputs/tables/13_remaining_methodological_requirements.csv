@@ -1,0 +1,15 @@
+requirement_id,requirement,status
+R01,Frozen feature policy semantic reconciliation,PENDING
+R02,Adjusted defect-error association implementation,PENDING
+R03,Error estimator fitting on fold-specific OOF data,PENDING
+R04,Secondary and exploratory error estimator variants,PENDING
+R05,Hierarchical action candidate validation,PENDING
+R06,Action-specific risk estimator training,PENDING
+R07,Selective coverage and hierarchical loss evaluation,PENDING
+R08,Common-range AURC integration,PENDING
+R09,OOF versus final-refit score shift assessment,PENDING
+R10,Authorized reserved calibration execution,PENDING
+R11,Coordinated outer test execution,PENDING
+R12,Cluster-aware statistical inference,PENDING
+R13,Sensitivity and robustness experiments,PENDING
+R14,Transformer and joint-model scope review,PENDING

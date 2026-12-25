@@ -1,0 +1,27 @@
+{
+  "exploratory_training_approved": true,
+  "primary_protocol_amendment_approved": false,
+  "candidates": [
+    "B03",
+    "B03_W1",
+    "B03_W2"
+  ],
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "outer_fold": 1,
+  "crossfit_fold": 1,
+  "tuning_folds": [
+    1,
+    2,
+    3
+  ],
+  "epochs": 5,
+  "learning_rate": 2e-05,
+  "precision": "bf16",
+  "seed": 42,
+  "threshold": 0.5,
+  "best_epoch_selection": false,
+  "loss_configuration_selected": false,
+  "weighted_scores_assumed_calibrated": false,
+  "eligible_for_primary_oof_integration": false,
+  "outer_test_access": false
+}

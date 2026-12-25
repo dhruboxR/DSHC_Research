@@ -1,0 +1,8 @@
+model,issue,evidence,status
+B03,Prediction collapse,All final nested child predictions empty,UNRESOLVED
+B03_W1,Persistent prediction collapse,Mean empty rate approximately 96.28%,UNRESOLVED
+B03_W2,Category concentration,Only 2-3 child categories emitted per fold,UNRESOLVED
+B03_W2,Probability interpretation,Weighted BCE scores not validated as probabilities,UNRESOLVED
+B02,Frequent label omission,High empty prediction rates across development folds,DOCUMENTED
+B02,Hyperparameter search boundary,C=10 selected in all 12 configurations,DOCUMENTED
+ALL,Development-only evidence,Independent outer test evaluation not executed,DOCUMENTED

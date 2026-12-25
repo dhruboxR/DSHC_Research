@@ -1,0 +1,48 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "08A",
+  "diagnostic_records": 260,
+  "classification_dimensions": 49,
+  "models_compared": [
+    "B01",
+    "B02",
+    "B03_pilot"
+  ],
+  "label_diagnostic_records": 147,
+  "threshold_diagnostic_records": 33,
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 209,
+  "all_validation_checks_passed": true,
+  "diagnostics_completed": true,
+  "threshold_selected": false,
+  "registered_threshold_modified": false,
+  "training_loss_modified": false,
+  "model_retraining_performed": false,
+  "full_transformer_budget_authorized": false,
+  "outer_test_execution_authorized": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/tables/08A_per_label_ranking_diagnostics.csv",
+      "sha256": "300ab2591fe3c0ee1f5016208f297558f2d0387f9764775ad40b8ca96a3dde15"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08A_ranking_summary.csv",
+      "sha256": "2c7700d34334de70a7a93b23942d3e33f7263a7bce68894de866e0d0bba07b3b"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08A_probability_distribution.csv",
+      "sha256": "1fc61bc1239d3e7821d30c5e703c513de71ac507df103833028a0a9f3c7c9d55"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08A_masked_loss_decomposition.csv",
+      "sha256": "f8a89ba9f2d44adc2d904f0829802ab6c0af1ee57b3a25469ee5b35c9c988661"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08A_exploratory_threshold_diagnostics.csv",
+      "sha256": "133ebd41f693f2d722012894b7d7478791416f59b2cd8d3b20edb953e26096db"
+    }
+  ]
+}

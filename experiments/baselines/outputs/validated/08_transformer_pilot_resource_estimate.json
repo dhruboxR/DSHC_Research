@@ -1,0 +1,15 @@
+{
+  "pilot_epochs": 5,
+  "pilot_training_records": 600,
+  "pilot_validation_records": 260,
+  "mean_epoch_training_seconds": 4.806556394200015,
+  "mean_epoch_evaluation_seconds": 0.4318026171999918,
+  "pilot_training_seconds": 24.032781971000077,
+  "pilot_evaluation_seconds": 2.159013085999959,
+  "peak_allocated_vram_mib": 1584.94287109375,
+  "peak_reserved_vram_mib": 1686.0,
+  "minimum_available_system_ram_gib": 1.7286758422851562,
+  "rough_120_job_classifier_hours": 0.8730598352333345,
+  "rough_480_job_transformer_hours": 3.492239340933338,
+  "estimate_scope": "Unadjusted pilot-equivalent jobs; not final budget"
+}

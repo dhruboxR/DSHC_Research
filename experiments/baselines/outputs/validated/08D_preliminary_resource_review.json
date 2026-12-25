@@ -1,0 +1,9 @@
+{
+  "mean_nested_pilot_job_seconds": 17.378587602333383,
+  "rough_120_job_nested_equivalent_hours": 0.5792862534111128,
+  "rough_480_job_nested_equivalent_hours": 2.3171450136444514,
+  "original_600_record_pilot_training_seconds": 24.032781971000077,
+  "maximum_weighted_pilot_allocated_vram_mib": 1584.943359375,
+  "full_budget_approved": false,
+  "estimate_limitation": "Pilot-equivalent jobs only; partition-size adjustment and execution overhead pending."
+}

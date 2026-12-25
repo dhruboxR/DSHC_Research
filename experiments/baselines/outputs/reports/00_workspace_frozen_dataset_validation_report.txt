@@ -1,0 +1,241 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+00 | WORKSPACE AND FROZEN DATASET VALIDATION
+================================================================================
+Execution time: 2026-12-13T00:03:12.436358
+
+1. WORKSPACE INITIALIZATION
+--------------------------------------------------------------------------------
+READY | experiments/baselines/scripts
+READY | experiments/baselines/configs
+READY | experiments/baselines/models
+READY | experiments/baselines/checkpoints
+READY | experiments/baselines/logs
+READY | experiments/baselines/outputs/reports
+READY | experiments/baselines/outputs/tables
+READY | experiments/baselines/outputs/figures
+READY | experiments/baselines/outputs/validated
+READY | experiments/baselines/outputs/predictions
+READY | experiments/baselines/outputs/metrics
+Frozen dataset directory exists                                  : PASS
+Release manifest exists                                          : PASS
+Final scientific approval manifest exists                        : PASS
+
+2. SCIENTIFIC APPROVAL VERIFICATION
+--------------------------------------------------------------------------------
+Correct frozen release identifier                                : PASS
+Explicit researcher approval recorded                            : PASS
+Scientific protocol approved                                     : PASS
+Annotation polarity approved                                     : PASS
+Annotation-version policy finalized                              : PASS
+Dataset freeze completed                                         : PASS
+Baseline implementation authorized                               : PASS
+Development-only validation authorized                           : PASS
+Outer test execution remains unauthorized                        : PASS
+Full transformer budget remains unauthorized                     : PASS
+
+3. FROZEN ARTIFACT INTEGRITY
+--------------------------------------------------------------------------------
+Frozen artifact count                                            : PASS
+Frozen inventory checksum                                        : PASS
+Frozen artifact paths are unique                                 : PASS
+All frozen artifacts available                                   : PASS
+All frozen artifact sizes match                                  : PASS
+All frozen artifact checksums match                              : PASS
+No unexpected files inside frozen release                        : PASS
+Verified frozen artifacts: 422
+
+4. SOURCE DATASET VERIFICATION
+--------------------------------------------------------------------------------
+Frozen source checksum verified                                  : PASS
+full_corpus: expected records                                    : PASS
+full_corpus: expected projects                                   : PASS
+full_corpus: unique identifiers                                  : PASS
+primary: expected records                                        : PASS
+primary: expected projects                                       : PASS
+primary: unique identifiers                                      : PASS
+alternative_defect: expected records                             : PASS
+alternative_defect: expected projects                            : PASS
+alternative_defect: unique identifiers                           : PASS
+pilot_inclusive: expected records                                : PASS
+pilot_inclusive: expected projects                               : PASS
+pilot_inclusive: unique identifiers                              : PASS
+        population  records  projects
+       full_corpus     3650        88
+           primary     1726        82
+alternative_defect     3281        85
+   pilot_inclusive     1861        85
+
+5. FROZEN TARGET CONTRACT
+--------------------------------------------------------------------------------
+Nine parent dimensions                                           : PASS
+Forty child dimensions                                           : PASS
+Classification targets unique and aligned                        : PASS
+Defect targets unique and aligned                                : PASS
+Classification targets binary                                    : PASS
+Defect targets binary                                            : PASS
+Gold hierarchy consistency                                       : PASS
+Unsupported documented category preserved                        : PASS
+Classification output dimensions: 49
+Defect output dimensions: 3
+
+6. FROZEN PARTITION CONTRACT
+--------------------------------------------------------------------------------
+Outer assignment count                                           : PASS
+Outer assignment uniqueness                                      : PASS
+Three outer folds                                                : PASS
+Nine cross-fitting designs                                       : PASS
+Twenty-seven nested tuning designs                               : PASS
+Nine final refit tuning designs                                  : PASS
+Primary OOF slot count                                           : PASS
+Fold 1: project separation                                       : PASS
+Fold 1: component separation                                     : PASS
+Fold 2: project separation                                       : PASS
+Fold 2: component separation                                     : PASS
+Fold 3: project separation                                       : PASS
+Fold 3: component separation                                     : PASS
+outer_fold   partition  primary_records  projects  components
+         1       train              860        41          38
+         1 calibration              304        11          11
+         1        test              562        30          26
+         2       train              934        46          40
+         2 calibration              285        10          10
+         2        test              507        26          25
+         3       train              779        44          41
+         3 calibration              290        12          10
+         3        test              657        26          24
+
+7. PYTHON ENVIRONMENT AUDIT
+--------------------------------------------------------------------------------
+python_version           : 3.14.4
+python_executable        : /home/dhrubo_roy/Unofficial Thesis/.venv-transformers/bin/python
+virtual_environment      : /home/dhrubo_roy/Unofficial Thesis/.venv-transformers
+operating_system         : Linux-7.0.0-48-generic-x86_64-with-glibc2.43
+machine                  : x86_64
+processor                : 
+logical_cpu_count        : 12
+Virtual environment active                                       : PASS
+     package      version  available  required_for_initial_baselines
+       numpy        2.5.4       True                            True
+      pandas        3.1.1       True                            True
+       scipy       1.18.1       True                            True
+scikit-learn        1.9.1       True                            True
+  matplotlib       3.11.2       True                            True
+      joblib        1.6.0       True                            True
+       torch 2.14.1+cu130       True                           False
+transformers       5.22.1       True                           False
+    datasets        5.1.0       True                           False
+  accelerate       1.15.0       True                           False
+ safetensors        0.8.0       True                           False
+ statsmodels                   False                           False
+      psutil        7.2.2       True                           False
+Required traditional ML packages installed                       : PASS
+
+8. HARDWARE INVENTORY
+--------------------------------------------------------------------------------
+logical_cpus: 12
+disk_total_gib: 467.347
+disk_free_gib: 325.236
+cuda_available: True
+gpu_devices: [{'index': 0, 'name': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'vram_gib': 5.638, 'compute_capability': [8, 9]}]
+ram_total_gib: 6.447
+ram_available_gib: 1.583
+torch_version: 2.14.1+cu130
+torch_cuda_version: 13.0
+
+NVIDIA GPU INVENTORY
+name, driver_version, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 4050 Laptop GPU, 595.112.07, 6141 MiB, 5759 MiB
+
+Hardware inventory does not establish transformer training feasibility.
+
+9. EXPERIMENTAL AUTHORIZATION CONTRACT
+--------------------------------------------------------------------------------
+research_name: DSHC
+phase: 4
+frozen_release: DSHC_v1
+frozen_inventory_sha256: 997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9
+data_source_policy: Read experimental inputs from the verified frozen release only
+frozen_artifact_modification_allowed: False
+baseline_implementation_allowed: True
+development_only_validation_allowed: True
+development_only_model_fitting_allowed: True
+outer_test_prediction_allowed: False
+outer_test_metric_computation_allowed: False
+calibration_based_model_selection_allowed: False
+full_transformer_execution_allowed: False
+gold_annotations_as_operational_inputs_allowed: False
+model_selection_uses_outer_test: False
+model_outputs_directory: experiments/baselines/models
+experimental_outputs_directory: experiments/baselines/outputs
+
+10. FROZEN IMPLEMENTATION CONTRACT
+--------------------------------------------------------------------------------
+Primary defect is non-conformance                                : PASS
+Primary error comparison preserved                               : PASS
+Primary selective comparison preserved                           : PASS
+Incremental feature contract preserved                           : PASS
+Active module exists: dshc_evaluation_metrics.py                 : PASS
+Compilation PASS: dshc_evaluation_metrics.py
+Active module exists: dshc_statistical_inference_v2.py           : PASS
+Compilation PASS: dshc_statistical_inference_v2.py
+Active module exists: dshc_selective_policy_v2.py                : PASS
+Compilation PASS: dshc_selective_policy_v2.py
+
+11. FINAL FROZEN DATASET PRESERVATION
+--------------------------------------------------------------------------------
+All frozen artifacts remain unchanged                            : PASS
+Original frozen source remains unchanged                         : PASS
+
+12. SAVE WORKSPACE ARTIFACTS
+--------------------------------------------------------------------------------
+
+================================================================================
+00 | FINAL BASELINE WORKSPACE SUMMARY
+================================================================================
+Frozen release              : DSHC_v1
+Frozen artifacts verified   : 422
+Primary requirements        : 1726
+Primary projects            : 82
+Primary leakage components  : 75
+Classification dimensions   : 49
+Outer folds                 : 3
+Nested partition designs    : 45
+Primary OOF slots           : 2573
+Validation checks           : 65
+Failed validation checks    : 0
+
+RESEARCH STATUS
+Phase 3 closure                  : COMPLETED
+Phase 4 workspace                : INITIALIZED
+Frozen dataset integrity         : PASS
+Environment inventory            : COMPLETED
+Hardware inventory               : COMPLETED
+Baseline implementation          : AUTHORIZED
+Development-only validation      : AUTHORIZED
+Dataset loader                   : PENDING
+Traditional baseline training    : PENDING
+Transformer feasibility          : PENDING
+Outer test execution             : NOT AUTHORIZED
+Full transformer budget          : NOT APPROVED
+Model training                   : NO
+Frozen artifacts modified        : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+experiments/baselines/outputs/tables/00_frozen_artifact_integrity.csv
+experiments/baselines/outputs/tables/00_population_profiles.csv
+experiments/baselines/outputs/tables/00_partition_profiles.csv
+experiments/baselines/outputs/tables/00_environment_packages.csv
+experiments/baselines/outputs/tables/00_active_module_inventory.csv
+experiments/baselines/outputs/tables/00_workspace_validation_checks.csv
+experiments/baselines/outputs/validated/00_environment_inventory.json
+experiments/baselines/outputs/validated/00_hardware_inventory.json
+experiments/baselines/configs/00_experimental_authorization.json
+experiments/baselines/outputs/validated/00_baseline_workspace_initialization_manifest.json
+experiments/baselines/outputs/reports/00_workspace_frozen_dataset_validation_report.txt
+
+================================================================================
+00 | BASELINE WORKSPACE INITIALIZATION COMPLETED
+================================================================================

@@ -1,0 +1,4 @@
+outer_fold,selected_C,development_records,trainable_targets,vocabulary_size,model_path,model_sha256,outer_test_predictions_generated
+1,10.0,860,47,3703,experiments/baselines/models/B02/04_B02_outer_01_final.joblib,091ab21c5b223ea280c038f7fc9786696d5dc0d9d56f39276f28b5b90067254c,False
+2,10.0,934,48,4067,experiments/baselines/models/B02/04_B02_outer_02_final.joblib,489d9b406de3ed90d0bdb66d79bad77936ec468744da4b9aab5d8f0003f6987a,False
+3,10.0,779,43,3480,experiments/baselines/models/B02/04_B02_outer_03_final.joblib,7f8e5ea9ab617db1af7eca68ddb9795264a6c0e3f54494f9a02e177f91295055,False

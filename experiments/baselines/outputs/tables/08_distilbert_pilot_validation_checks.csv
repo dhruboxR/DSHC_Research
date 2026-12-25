@@ -1,0 +1,33 @@
+check,status
+Script 00 validation,PASS
+Script 01 validation,PASS
+Script 02 validation,PASS
+Script 03 validation,PASS
+Script 04 validation,PASS
+Script 05 validation,PASS
+Script 06 validation,PASS
+Script 07 validation,PASS
+Frozen release manifest unchanged,PASS
+Registered transformer configuration passed,PASS
+Checkpoint available,PASS
+CUDA available,PASS
+BF16 supported,PASS
+Full transformer budget remains unauthorized,PASS
+Pretrained checkpoint checksums verified,PASS
+Pilot training records,PASS
+Pilot validation records,PASS
+Training/validation separation: requirementID,PASS
+Training/validation separation: projectID,PASS
+Training/validation separation: leakage_group,PASS
+All 49 target dimensions retained,PASS
+At least one trainable target,PASS
+Minimum initial RAM available,PASS
+All five epochs completed,PASS
+All optimizer steps completed,PASS
+All training losses finite,PASS
+Final probability dimensions,PASS
+Final probabilities finite and valid,PASS
+Constant-target fallbacks preserved,PASS
+Inherited artifacts preserved,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

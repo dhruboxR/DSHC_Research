@@ -1,0 +1,4 @@
+candidate,tuning_fold,validation_records,gold_active_child_labels,predicted_active_child_labels,total_child_predictions,mean_predicted_cardinality,mean_gold_cardinality,dominant_predicted_label,dominant_label_prediction_share,predicted_category_fraction
+B03_W2,1,217,31,2,226,1.0414746543778801,1.1474654377880185,child__FS.APP,0.7035398230088495,0.06451612903225806
+B03_W2,2,205,26,3,240,1.170731707317073,1.0829268292682928,child__FS.APP,0.6208333333333333,0.11538461538461539
+B03_W2,3,178,28,2,176,0.9887640449438202,1.2584269662921348,child__FS.APP,0.9943181818181818,0.07142857142857142

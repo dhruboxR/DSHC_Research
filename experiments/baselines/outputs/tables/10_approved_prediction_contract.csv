@@ -1,0 +1,4 @@
+outer_fold,development_records,classifier,defect_predictor,classification_dimensions,primary_defect
+1,860,B02,D02,49,non_conformance
+2,934,B02,D02,49,non_conformance
+3,779,B02,D02,49,non_conformance

@@ -1,0 +1,68 @@
+check,status
+Script 00 validation passed,PASS
+Script 01 validation passed,PASS
+Script 02 validation passed,PASS
+Script 03 validation passed,PASS
+Script 04 validation passed,PASS
+Script 05 validation passed,PASS
+Frozen release manifest unchanged,PASS
+Frozen OOF slot count,PASS
+Frozen OOF slots unique,PASS
+B01: matched classification OOF slots,PASS
+B02: matched classification OOF slots,PASS
+B01 and B02 gold classifications identical,PASS
+B01: valid probability matrix,PASS
+B01: threshold consistency,PASS
+B01: binary support masks,PASS
+B01: constant-target fallbacks,PASS
+B01: gold columns excluded,PASS
+B02: valid probability matrix,PASS
+B02: threshold consistency,PASS
+B02: binary support masks,PASS
+B02: constant-target fallbacks,PASS
+B02: gold columns excluded,PASS
+Matched classifier training-support masks,PASS
+Matched classifier training prevalence,PASS
+Expected defect prediction record count,PASS
+non_conformance: valid gold outcomes,PASS
+D00/non_conformance: complete valid predictions,PASS
+D00/non_conformance: threshold consistency,PASS
+D01/non_conformance: complete valid predictions,PASS
+D01/non_conformance: threshold consistency,PASS
+D02/non_conformance: complete valid predictions,PASS
+D02/non_conformance: threshold consistency,PASS
+non_singularity: valid gold outcomes,PASS
+D00/non_singularity: complete valid predictions,PASS
+D00/non_singularity: threshold consistency,PASS
+D01/non_singularity: complete valid predictions,PASS
+D01/non_singularity: threshold consistency,PASS
+D02/non_singularity: complete valid predictions,PASS
+D02/non_singularity: threshold consistency,PASS
+ambiguity_cue_present: valid gold outcomes,PASS
+D00/ambiguity_cue_present: complete valid predictions,PASS
+D00/ambiguity_cue_present: threshold consistency,PASS
+D01/ambiguity_cue_present: complete valid predictions,PASS
+D01/ambiguity_cue_present: threshold consistency,PASS
+D02/ambiguity_cue_present: complete valid predictions,PASS
+D02/ambiguity_cue_present: threshold consistency,PASS
+"Outer 1, crossfit 1: reproduction",PASS
+"Outer 1, crossfit 2: reproduction",PASS
+"Outer 1, crossfit 3: reproduction",PASS
+"Outer 2, crossfit 1: reproduction",PASS
+"Outer 2, crossfit 2: reproduction",PASS
+"Outer 2, crossfit 3: reproduction",PASS
+"Outer 3, crossfit 1: reproduction",PASS
+"Outer 3, crossfit 2: reproduction",PASS
+"Outer 3, crossfit 3: reproduction",PASS
+All 90 serialized crossfit estimators reproduced,PASS
+Outer 1: final development boundaries,PASS
+Outer 2: final development boundaries,PASS
+Outer 3: final development boundaries,PASS
+All 30 final development models verified,PASS
+Matched operational and gold rows aligned,PASS
+Operational table excludes raw gold targets,PASS
+Operational table complete,PASS
+Gold table complete,PASS
+Inherited baseline artifacts preserved,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

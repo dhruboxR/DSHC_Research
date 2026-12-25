@@ -1,0 +1,114 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "08",
+  "created_at": "2026-12-13T00:26:44.375323",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 194,
+  "pilot_training_records": 600,
+  "pilot_validation_records": 260,
+  "epochs_completed": 5,
+  "optimizer_steps_completed": 190,
+  "final_epoch_metrics": {
+    "validation_loss": 0.22323894179784334,
+    "parent_micro_f1": 0.0,
+    "child_micro_f1": 0.0,
+    "child_macro_f1": 0.0,
+    "child_exact_set_error_rate": 1.0,
+    "empty_child_prediction_rate": 1.0
+  },
+  "resource_estimate": {
+    "pilot_epochs": 5,
+    "pilot_training_records": 600,
+    "pilot_validation_records": 260,
+    "mean_epoch_training_seconds": 4.806556394200015,
+    "mean_epoch_evaluation_seconds": 0.4318026171999918,
+    "pilot_training_seconds": 24.032781971000077,
+    "pilot_evaluation_seconds": 2.159013085999959,
+    "peak_allocated_vram_mib": 1584.94287109375,
+    "peak_reserved_vram_mib": 1686.0,
+    "minimum_available_system_ram_gib": 1.7286758422851562,
+    "rough_120_job_classifier_hours": 0.8730598352333345,
+    "rough_480_job_transformer_hours": 3.492239340933338,
+    "estimate_scope": "Unadjusted pilot-equivalent jobs; not final budget"
+  },
+  "validation_checks": 32,
+  "all_validation_checks_passed": true,
+  "full_epoch_pilot_feasibility_established": true,
+  "development_pilot_training_completed": true,
+  "pilot_checkpoint_saved": true,
+  "primary_transformer_configuration_selected": false,
+  "complete_transformer_oof_predictions_generated": false,
+  "full_transformer_budget_authorized": false,
+  "outer_test_execution_authorized": false,
+  "outer_test_predictions_generated": false,
+  "calibration_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "execution_seconds": 32.674020349999864,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/configs/08_distilbert_pilot_configuration.json",
+      "sha256": "8ea4f281f06fd9e21b5f97c84674328b7a3243135f8000ecc41b155405f4a777"
+    },
+    {
+      "path": "experiments/baselines/models/B03_pilot/config.json",
+      "sha256": "ca3b866ee542660ad223cec86cbe23dfb769f7555d0c70ad732114def7999bad"
+    },
+    {
+      "path": "experiments/baselines/models/B03_pilot/model.safetensors",
+      "sha256": "542a3bf8d0e157ec8c7249a32927b9909084e9ca99c99ad78d63dea7b30db647"
+    },
+    {
+      "path": "experiments/baselines/models/B03_pilot/tokenizer.json",
+      "sha256": "0d3aef594edd5f9b53e7f814277a9171dc70ff93eb66bda6e01f7aa53997d963"
+    },
+    {
+      "path": "experiments/baselines/models/B03_pilot/tokenizer_config.json",
+      "sha256": "04c4c3f8c445a1415ccbb7578053de0d66aeeb2f34b2bee6073e599cf39a0516"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/08_distilbert_pilot_epoch_performance.png",
+      "sha256": "d4d300abaae326e1fbf8fd206cdee996eac06a4e8989e00fa16db23522779e6a"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/08_distilbert_pilot_learning_curves.png",
+      "sha256": "1d2433ca249152959ad9b9716a453979c73d67a18292d67595f2f25eda69cbbd"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/08_matched_pilot_baseline_comparison.png",
+      "sha256": "2f1199c8c27fb7b138f9d8b2e8f7c903e97046e2f0dd4f65f745a87bde58491c"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/08_B03_pilot_gold_outcomes.csv",
+      "sha256": "3aa9026bca6da00e21c2ccaa256ee7e134cb373aa6dc6151b8fe8dff7f89a3f7"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/08_matched_pilot_baseline_comparison.csv",
+      "sha256": "399405797f78529c37669771d7c8a25e2f10f981ad4d95457da49307186275d4"
+    },
+    {
+      "path": "experiments/baselines/outputs/predictions/08_B03_pilot_predictions.csv",
+      "sha256": "5031e49935f5fe53f92485b02c4429d5ba7f555fd7d19b667ef2802bf2b453e8"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08_B03_pilot_epoch_history.csv",
+      "sha256": "8e87a4b1b8a6dc39611480b7dc30589b07a239e9003afc4bf3809cb9e6646d60"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08_distilbert_pilot_validation_checks.csv",
+      "sha256": "f2c0c29a0200a803cc7198136c949786636994c2f6759267d5ba00e5bcf2a6e8"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08_pilot_training_target_support.csv",
+      "sha256": "58984d6c6cbca4bf266bc0eb2dde2b7e66e9ee4ed045db08925a68b49ee54adf"
+    },
+    {
+      "path": "experiments/baselines/outputs/validated/08_transformer_pilot_resource_estimate.json",
+      "sha256": "5788943d9e786c855da3b706ef8e6fea3db9965cb09547e43cf1bd30250f35ad"
+    }
+  ]
+}

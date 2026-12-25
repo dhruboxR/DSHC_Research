@@ -1,0 +1,16 @@
+{
+  "model_id": "B01",
+  "name": "Classification prevalence baseline",
+  "population": "primary",
+  "threshold": 0.5,
+  "probability_estimator": "Training label prevalence",
+  "text_features_used": false,
+  "gold_holdout_values_used_for_prediction": false,
+  "hyperparameter_search": false,
+  "classification_dimensions": 49,
+  "constant_target_policy": "Training prevalence",
+  "empty_child_predictions_retained": true,
+  "outer_test_access": false,
+  "calibration_access": false,
+  "evaluation_scope": "Development OOF only"
+}

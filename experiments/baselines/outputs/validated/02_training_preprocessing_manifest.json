@@ -1,0 +1,57 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "02",
+  "created_at": "2026-12-13T00:09:17.639432",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "frozen_artifacts_verified": 422,
+  "training_designs_audited": 48,
+  "training_population_task_profiles": 240,
+  "target_support_records": 5136,
+  "feature_transformation_profiles": 6,
+  "validation_checks": 73,
+  "all_validation_checks_passed": true,
+  "training_target_policy_implemented": true,
+  "prevalence_utility_implemented": true,
+  "tfidf_transformation_implemented": true,
+  "linguistic_scaling_implemented": true,
+  "preprocessing_leakage_guards_validated": true,
+  "classification_dimensions": 49,
+  "defect_dimensions": 3,
+  "linguistic_dimensions": 29,
+  "frozen_artifacts_modified": false,
+  "preprocessing_transformers_fitted": true,
+  "classifier_training_performed": false,
+  "defect_model_training_performed": false,
+  "model_training_performed": false,
+  "actual_oof_predictions_generated": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/scripts/dshc_training_preprocessing.py",
+      "sha256": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84"
+    },
+    {
+      "path": "experiments/baselines/configs/02_training_preprocessing_configuration.json",
+      "sha256": "9da0b15c0c5b23565fa81e66236a829b3a235585814451267abd655004e4b948"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/02_training_target_support.csv",
+      "sha256": "e8673ebc932683a59752f503fb2a07a9bce8ea2abba5c23efe75cb6542ba7e3d"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/02_training_target_support_summary.csv",
+      "sha256": "4f90ff3637309b637ae350d246ef2faec81deda589318f6ee0cc3e972a8a18a6"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/02_feature_transformation_profiles.csv",
+      "sha256": "d72e564b3b31c9e5dc4dbc8fa59fd06a735ff4acfff689d36f3296e74c6a94b5"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/02_preprocessing_validation_tests.csv",
+      "sha256": "7122c8127349eca60ccf011d48e83b605e6dc372b735357c6b33e3b8cc126377"
+    }
+  ]
+}

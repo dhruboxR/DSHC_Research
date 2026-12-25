@@ -1,0 +1,74 @@
+test,status
+Phase 4 initialization passed,PASS
+Dataset loader validation passed,PASS
+Dataset loader implemented,PASS
+Frozen release manifest preserved,PASS
+All 48 training designs audited,PASS
+All 240 population/task training profiles audited,PASS
+Target support accounting reconciled,PASS
+Prevalence remains within probability range,PASS
+Constant targets receive deterministic fallback,PASS
+Trainable targets have no fixed fallback,PASS
+All-negative target detected,PASS
+All-positive target detected,PASS
+Trainable target detected,PASS
+Training-only prevalence reconstruction,PASS
+Full probability dimensions restored,PASS
+Absent-positive probability fixed at zero,PASS
+Absent-negative probability fixed at one,PASS
+Trainable probabilities preserved,PASS
+Thresholded predictions correct,PASS
+Exact threshold follows greater-or-equal rule,PASS
+All-constant target matrix handled,PASS
+Invalid probability values rejected,PASS
+Fold 1: tfidf training alignment,PASS
+Fold 1: tfidf holdout alignment,PASS
+Fold 1: tfidf feature alignment,PASS
+Fold 1: TF-IDF vocabulary limit,PASS
+Fold 1: tfidf fitted state preserved,PASS
+Fold 1: tfidf finite features,PASS
+Fold 1: linguistic training alignment,PASS
+Fold 1: linguistic holdout alignment,PASS
+Fold 1: linguistic feature alignment,PASS
+Fold 1: linguistic dimensions preserved,PASS
+Fold 1: training features centered,PASS
+Fold 1: linguistic fitted state preserved,PASS
+Fold 1: linguistic finite features,PASS
+Fold 2: tfidf training alignment,PASS
+Fold 2: tfidf holdout alignment,PASS
+Fold 2: tfidf feature alignment,PASS
+Fold 2: TF-IDF vocabulary limit,PASS
+Fold 2: tfidf fitted state preserved,PASS
+Fold 2: tfidf finite features,PASS
+Fold 2: linguistic training alignment,PASS
+Fold 2: linguistic holdout alignment,PASS
+Fold 2: linguistic feature alignment,PASS
+Fold 2: linguistic dimensions preserved,PASS
+Fold 2: training features centered,PASS
+Fold 2: linguistic fitted state preserved,PASS
+Fold 2: linguistic finite features,PASS
+Fold 3: tfidf training alignment,PASS
+Fold 3: tfidf holdout alignment,PASS
+Fold 3: tfidf feature alignment,PASS
+Fold 3: TF-IDF vocabulary limit,PASS
+Fold 3: tfidf fitted state preserved,PASS
+Fold 3: tfidf finite features,PASS
+Fold 3: linguistic training alignment,PASS
+Fold 3: linguistic holdout alignment,PASS
+Fold 3: linguistic feature alignment,PASS
+Fold 3: linguistic dimensions preserved,PASS
+Fold 3: training features centered,PASS
+Fold 3: linguistic fitted state preserved,PASS
+Fold 3: linguistic finite features,PASS
+Holdout target prevalence fitting denied,PASS
+Holdout TF-IDF fitting denied,PASS
+Holdout linguistic scaling fitting denied,PASS
+Cross-outer-fold transformation denied,PASS
+Cross-crossfit-fold transformation denied,PASS
+Accidental transformer refitting denied,PASS
+Nested validation TF-IDF fitting denied,PASS
+Nested training and validation features aligned,PASS
+Nested transformation uses only nested fit records,PASS
+Nested transformer cannot access crossfit holdout,PASS
+All 422 frozen artifacts remain unchanged,PASS
+Frozen release manifest unchanged,PASS

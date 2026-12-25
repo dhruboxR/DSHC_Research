@@ -1,0 +1,55 @@
+test,status
+Script 00 validation passed,PASS
+Script 01 validation passed,PASS
+Script 02 validation passed,PASS
+Frozen release manifest unchanged,PASS
+"Outer 1, crossfit 1: probability dimensions",PASS
+"Outer 1, crossfit 1: training prevalence reconciled",PASS
+"Outer 1, crossfit 1: probabilities valid",PASS
+"Outer 1, crossfit 1: constant target fallback",PASS
+"Outer 1, crossfit 2: probability dimensions",PASS
+"Outer 1, crossfit 2: training prevalence reconciled",PASS
+"Outer 1, crossfit 2: probabilities valid",PASS
+"Outer 1, crossfit 2: constant target fallback",PASS
+"Outer 1, crossfit 3: probability dimensions",PASS
+"Outer 1, crossfit 3: training prevalence reconciled",PASS
+"Outer 1, crossfit 3: probabilities valid",PASS
+"Outer 1, crossfit 3: constant target fallback",PASS
+"Outer 2, crossfit 1: probability dimensions",PASS
+"Outer 2, crossfit 1: training prevalence reconciled",PASS
+"Outer 2, crossfit 1: probabilities valid",PASS
+"Outer 2, crossfit 1: constant target fallback",PASS
+"Outer 2, crossfit 2: probability dimensions",PASS
+"Outer 2, crossfit 2: training prevalence reconciled",PASS
+"Outer 2, crossfit 2: probabilities valid",PASS
+"Outer 2, crossfit 2: constant target fallback",PASS
+"Outer 2, crossfit 3: probability dimensions",PASS
+"Outer 2, crossfit 3: training prevalence reconciled",PASS
+"Outer 2, crossfit 3: probabilities valid",PASS
+"Outer 2, crossfit 3: constant target fallback",PASS
+"Outer 3, crossfit 1: probability dimensions",PASS
+"Outer 3, crossfit 1: training prevalence reconciled",PASS
+"Outer 3, crossfit 1: probabilities valid",PASS
+"Outer 3, crossfit 1: constant target fallback",PASS
+"Outer 3, crossfit 2: probability dimensions",PASS
+"Outer 3, crossfit 2: training prevalence reconciled",PASS
+"Outer 3, crossfit 2: probabilities valid",PASS
+"Outer 3, crossfit 2: constant target fallback",PASS
+"Outer 3, crossfit 3: probability dimensions",PASS
+"Outer 3, crossfit 3: training prevalence reconciled",PASS
+"Outer 3, crossfit 3: probabilities valid",PASS
+"Outer 3, crossfit 3: constant target fallback",PASS
+Expected OOF prediction count,PASS
+Unique OOF predictions within outer folds,PASS
+OOF predictions match frozen slots,PASS
+Gold targets and predictions aligned,PASS
+Gold target columns excluded from prediction file,PASS
+All prediction dimensions preserved,PASS
+Holdout prevalence fitting denied,PASS
+Accidental refitting denied,PASS
+Cross-fold prediction denied,PASS
+Outer test access denied,PASS
+Reserved calibration access denied,PASS
+Predictions independent of holdout text and targets,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

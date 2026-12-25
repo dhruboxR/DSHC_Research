@@ -1,0 +1,35 @@
+============================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+08B | IMBALANCE WEIGHT FEASIBILITY
+============================================================================
+
+Inherited artifacts verified: 214
+Frozen artifacts verified: 422
+
+TRAINING-ONLY WEIGHT DISTRIBUTION
+ level  trainable_targets  median_W1  mean_W1  maximum_W1  median_W2  mean_W2  maximum_W2
+ child                894     8.3267   7.5343        10.0       10.0   9.7042        10.0
+parent                230     3.5518   3.9509        10.0       10.0   8.0791        10.0
+
+CAPPING DIAGNOSTICS
+parent | B03_W1_weight | Capped=10/230 | 4.35%
+parent | B03_W2_weight | Capped=131/230 | 56.96%
+child | B03_W1_weight | Capped=331/894 | 37.02%
+child | B03_W2_weight | Capped=844/894 | 94.41%
+
+Inherited artifact preservation: PASS
+Frozen artifact preservation: PASS
+
+============================================================================
+08B | FINAL IMBALANCE WEIGHT FEASIBILITY SUMMARY
+============================================================================
+Nested training designs audited : 27
+Weight audit records            : 1323
+Trainable target records        : 1124
+Candidate loss configurations   : 3
+Proposed pilot training jobs    : 9
+Original B03 preserved          : YES
+Protocol amendment              : PROPOSED
+Model retraining                : NO
+Outer test access               : BLOCKED

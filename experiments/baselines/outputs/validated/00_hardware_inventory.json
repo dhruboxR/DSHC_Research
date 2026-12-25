@@ -1,0 +1,23 @@
+{
+  "logical_cpus": 12,
+  "disk_total_gib": 467.347,
+  "disk_free_gib": 325.236,
+  "cuda_available": true,
+  "gpu_devices": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "vram_gib": 5.638,
+      "compute_capability": [
+        8,
+        9
+      ]
+    }
+  ],
+  "ram_total_gib": 6.447,
+  "ram_available_gib": 1.583,
+  "torch_version": "2.14.1+cu130",
+  "torch_cuda_version": "13.0",
+  "nvidia_smi_returncode": 0,
+  "nvidia_smi_output": "name, driver_version, memory.total [MiB], memory.free [MiB]\nNVIDIA GeForce RTX 4050 Laptop GPU, 595.112.07, 6141 MiB, 5759 MiB"
+}

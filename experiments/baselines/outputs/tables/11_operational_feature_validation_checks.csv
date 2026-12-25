@@ -1,0 +1,133 @@
+check,status
+All fifteen prerequisite scripts completed,PASS
+Frozen release manifest unchanged,PASS
+All 422 frozen artifacts verified,PASS
+Approved amendment checksum verified,PASS
+Scientific baseline approval recorded,PASS
+B02 primary classifier approved,PASS
+D02 primary defect predictor approved,PASS
+Development feature implementation authorized,PASS
+Outer test and calibration remain blocked,PASS
+Entropy endpoints and midpoint correct,PASS
+Binary entropy symmetry,PASS
+Unsupported targets excluded from uncertainty,PASS
+Trainable fraction correct,PASS
+Top-two probability margin correct,PASS
+Single trainable target margin handled,PASS
+No trainable targets handled deterministically,PASS
+Prediction cardinality at threshold correct,PASS
+Predicted label prevalence controls correct,PASS
+Empty prediction controls correct,PASS
+Classification taxonomy contains 49 targets,PASS
+Linguistic controls contain 29 features,PASS
+"Outer 1, crossfit 1: unique matched identifiers",PASS
+"Outer 1, crossfit 1: training prevalence reconciled",PASS
+"Outer 1, crossfit 1: training support reconciled",PASS
+"Outer 1, crossfit 1: E03/E04 shared features identical",PASS
+"Outer 1, crossfit 1: E04 adds only predicted defect",PASS
+"Outer 1, crossfit 1: E03 independent of defect scores",PASS
+"Outer 1, crossfit 1: E04 defect intervention isolated",PASS
+"Outer 1, crossfit 2: unique matched identifiers",PASS
+"Outer 1, crossfit 2: training prevalence reconciled",PASS
+"Outer 1, crossfit 2: training support reconciled",PASS
+"Outer 1, crossfit 2: E03/E04 shared features identical",PASS
+"Outer 1, crossfit 2: E04 adds only predicted defect",PASS
+"Outer 1, crossfit 2: E03 independent of defect scores",PASS
+"Outer 1, crossfit 2: E04 defect intervention isolated",PASS
+"Outer 1, crossfit 3: unique matched identifiers",PASS
+"Outer 1, crossfit 3: training prevalence reconciled",PASS
+"Outer 1, crossfit 3: training support reconciled",PASS
+"Outer 1, crossfit 3: E03/E04 shared features identical",PASS
+"Outer 1, crossfit 3: E04 adds only predicted defect",PASS
+"Outer 1, crossfit 3: E03 independent of defect scores",PASS
+"Outer 1, crossfit 3: E04 defect intervention isolated",PASS
+Fold 1/E00: dimensions,PASS
+Fold 1/E00: unique records,PASS
+Fold 1/E01: dimensions,PASS
+Fold 1/E01: unique records,PASS
+Fold 1/E02: dimensions,PASS
+Fold 1/E02: unique records,PASS
+Fold 1/E03: dimensions,PASS
+Fold 1/E03: unique records,PASS
+Fold 1/E04: dimensions,PASS
+Fold 1/E04: unique records,PASS
+"Outer 2, crossfit 1: unique matched identifiers",PASS
+"Outer 2, crossfit 1: training prevalence reconciled",PASS
+"Outer 2, crossfit 1: training support reconciled",PASS
+"Outer 2, crossfit 1: E03/E04 shared features identical",PASS
+"Outer 2, crossfit 1: E04 adds only predicted defect",PASS
+"Outer 2, crossfit 1: E03 independent of defect scores",PASS
+"Outer 2, crossfit 1: E04 defect intervention isolated",PASS
+"Outer 2, crossfit 2: unique matched identifiers",PASS
+"Outer 2, crossfit 2: training prevalence reconciled",PASS
+"Outer 2, crossfit 2: training support reconciled",PASS
+"Outer 2, crossfit 2: E03/E04 shared features identical",PASS
+"Outer 2, crossfit 2: E04 adds only predicted defect",PASS
+"Outer 2, crossfit 2: E03 independent of defect scores",PASS
+"Outer 2, crossfit 2: E04 defect intervention isolated",PASS
+"Outer 2, crossfit 3: unique matched identifiers",PASS
+"Outer 2, crossfit 3: training prevalence reconciled",PASS
+"Outer 2, crossfit 3: training support reconciled",PASS
+"Outer 2, crossfit 3: E03/E04 shared features identical",PASS
+"Outer 2, crossfit 3: E04 adds only predicted defect",PASS
+"Outer 2, crossfit 3: E03 independent of defect scores",PASS
+"Outer 2, crossfit 3: E04 defect intervention isolated",PASS
+Fold 2/E00: dimensions,PASS
+Fold 2/E00: unique records,PASS
+Fold 2/E01: dimensions,PASS
+Fold 2/E01: unique records,PASS
+Fold 2/E02: dimensions,PASS
+Fold 2/E02: unique records,PASS
+Fold 2/E03: dimensions,PASS
+Fold 2/E03: unique records,PASS
+Fold 2/E04: dimensions,PASS
+Fold 2/E04: unique records,PASS
+"Outer 3, crossfit 1: unique matched identifiers",PASS
+"Outer 3, crossfit 1: training prevalence reconciled",PASS
+"Outer 3, crossfit 1: training support reconciled",PASS
+"Outer 3, crossfit 1: E03/E04 shared features identical",PASS
+"Outer 3, crossfit 1: E04 adds only predicted defect",PASS
+"Outer 3, crossfit 1: E03 independent of defect scores",PASS
+"Outer 3, crossfit 1: E04 defect intervention isolated",PASS
+"Outer 3, crossfit 2: unique matched identifiers",PASS
+"Outer 3, crossfit 2: training prevalence reconciled",PASS
+"Outer 3, crossfit 2: training support reconciled",PASS
+"Outer 3, crossfit 2: E03/E04 shared features identical",PASS
+"Outer 3, crossfit 2: E04 adds only predicted defect",PASS
+"Outer 3, crossfit 2: E03 independent of defect scores",PASS
+"Outer 3, crossfit 2: E04 defect intervention isolated",PASS
+"Outer 3, crossfit 3: unique matched identifiers",PASS
+"Outer 3, crossfit 3: training prevalence reconciled",PASS
+"Outer 3, crossfit 3: training support reconciled",PASS
+"Outer 3, crossfit 3: E03/E04 shared features identical",PASS
+"Outer 3, crossfit 3: E04 adds only predicted defect",PASS
+"Outer 3, crossfit 3: E03 independent of defect scores",PASS
+"Outer 3, crossfit 3: E04 defect intervention isolated",PASS
+Fold 3/E00: dimensions,PASS
+Fold 3/E00: unique records,PASS
+Fold 3/E01: dimensions,PASS
+Fold 3/E01: unique records,PASS
+Fold 3/E02: dimensions,PASS
+Fold 3/E02: unique records,PASS
+Fold 3/E03: dimensions,PASS
+Fold 3/E03: unique records,PASS
+Fold 3/E04: dimensions,PASS
+Fold 3/E04: unique records,PASS
+All 2573 development slots processed,PASS
+E00: registered feature count,PASS
+E00: prohibited raw columns excluded,PASS
+E01: registered feature count,PASS
+E01: prohibited raw columns excluded,PASS
+E02: registered feature count,PASS
+E02: prohibited raw columns excluded,PASS
+E03: registered feature count,PASS
+E03: prohibited raw columns excluded,PASS
+E04: registered feature count,PASS
+E04: prohibited raw columns excluded,PASS
+E04 schema extends E03 by exactly one feature,PASS
+E02 extends E01 by ten structure controls,PASS
+E03 extends E02 by 29 linguistic controls,PASS
+Expected feature profile count,PASS
+Inherited artifacts preserved,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

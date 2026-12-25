@@ -1,0 +1,104 @@
+==============================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+08D | MATCHED TRANSFORMER BASELINE ASSESSMENT
+==============================================================================
+Execution time: 2026-12-13T00:37:08.365532
+
+1. ARTIFACT INTEGRITY
+Frozen release manifest unchanged                             : PASS
+Inherited artifacts verified: 226
+Frozen artifacts verified: 422
+
+2. LOAD MATCHED EXPERIMENTAL RESULTS
+Nine matched B02 tuning results available                     : PASS
+Nine transformer pilot results available                      : PASS
+Transformer final epoch fixed at five                         : PASS
+Transformer predictions unique                                : PASS
+
+3. MATCHED VALIDATION PARTITIONS
+Fold 1: B02 training size reconciled                          : PASS
+Fold 1: B02 validation size reconciled                        : PASS
+B03/Fold 1: prediction identifiers                            : PASS
+B03/Fold 1: child F1 reproduced                               : PASS
+B03_W1/Fold 1: prediction identifiers                         : PASS
+B03_W1/Fold 1: child F1 reproduced                            : PASS
+B03_W2/Fold 1: prediction identifiers                         : PASS
+B03_W2/Fold 1: child F1 reproduced                            : PASS
+Fold 2: B02 training size reconciled                          : PASS
+Fold 2: B02 validation size reconciled                        : PASS
+B03/Fold 2: prediction identifiers                            : PASS
+B03/Fold 2: child F1 reproduced                               : PASS
+B03_W1/Fold 2: prediction identifiers                         : PASS
+B03_W1/Fold 2: child F1 reproduced                            : PASS
+B03_W2/Fold 2: prediction identifiers                         : PASS
+B03_W2/Fold 2: child F1 reproduced                            : PASS
+Fold 3: B02 training size reconciled                          : PASS
+Fold 3: B02 validation size reconciled                        : PASS
+B03/Fold 3: prediction identifiers                            : PASS
+B03/Fold 3: child F1 reproduced                               : PASS
+B03_W1/Fold 3: prediction identifiers                         : PASS
+B03_W1/Fold 3: child F1 reproduced                            : PASS
+B03_W2/Fold 3: prediction identifiers                         : PASS
+B03_W2/Fold 3: child F1 reproduced                            : PASS
+
+4. MATCHED BASELINE COMPARISON
+candidate  parent_micro_f1  child_micro_f1  child_macro_f1  child_exact_set_error_rate  empty_child_prediction_rate
+ B02_C0.1           0.2565          0.0000          0.0000                      1.0000                       1.0000
+   B02_C1           0.2895          0.1060          0.0073                      0.9339                       0.9214
+  B02_C10           0.4034          0.2240          0.0148                      0.8439                       0.7667
+      B03           0.2444          0.0000          0.0000                      1.0000                       1.0000
+   B03_W1           0.2444          0.0486          0.0038                      0.9693                       0.9628
+   B03_W2           0.3706          0.3237          0.0189                      0.6969                       0.0341
+
+Per-fold child micro-F1:
+candidate    B02_C0.1  B02_C1  B02_C10  B03  B03_W1  B03_W2
+tuning_fold                                                
+1                 0.0  0.0827   0.2119  0.0  0.0690  0.3074
+2                 0.0  0.1097   0.2624  0.0  0.0000  0.3636
+3                 0.0  0.1255   0.1976  0.0  0.0769  0.3000
+
+EXPLORATORY W2 COMPARISON
+Best registered B02: B02_C10
+B02 mean child micro-F1: 0.2240
+W2 mean child micro-F1: 0.3237
+Micro-F1 difference: +0.0997
+Macro-F1 difference: +0.0041
+Exact-set error reduction: +0.1469
+
+5. LABEL DIVERSITY DIAGNOSTICS
+candidate  tuning_fold  validation_records  gold_active_child_labels  predicted_active_child_labels  total_child_predictions  mean_predicted_cardinality  mean_gold_cardinality dominant_predicted_label  dominant_label_prediction_share
+   B03_W2            1                 217                        31                              2                      226                      1.0415                 1.1475            child__FS.APP                           0.7035
+   B03_W2            2                 205                        26                              3                      240                      1.1707                 1.0829            child__FS.APP                           0.6208
+   B03_W2            3                 178                        28                              2                      176                      0.9888                 1.2584            child__FS.APP                           0.9943
+
+6. COMPARISON FIGURES
+
+7. PRELIMINARY COMPUTATIONAL REVIEW
+mean_nested_pilot_job_seconds: 17.378587602333383
+rough_120_job_nested_equivalent_hours: 0.5792862534111128
+rough_480_job_nested_equivalent_hours: 2.3171450136444514
+original_600_record_pilot_training_seconds: 24.032781971000077
+maximum_weighted_pilot_allocated_vram_mib: 1584.943359375
+full_budget_approved: False
+estimate_limitation: Pilot-equivalent jobs only; partition-size adjustment and execution overhead pending.
+
+9. ARTIFACT PRESERVATION
+Inherited artifacts preserved                                 : PASS
+All 422 frozen artifacts preserved                            : PASS
+Frozen release manifest preserved                             : PASS
+
+==============================================================================
+08D | FINAL MATCHED BASELINE ASSESSMENT
+==============================================================================
+Matched nested folds          : 3
+Configurations compared       : 6
+Comparison records           : 18
+Validation checks            : 32
+W2 micro-F1 difference       : +0.0997
+W2 macro-F1 difference       : +0.0041
+Figures generated             : 3
+Additional model training     : NO
+Primary loss selection        : PENDING
+Full transformer budget       : NOT APPROVED
+Outer test access             : BLOCKED

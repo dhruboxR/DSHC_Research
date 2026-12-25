@@ -1,0 +1,53 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "07",
+  "created_at": "2026-12-13T00:23:20.080058",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 188,
+  "validation_checks": 11,
+  "all_validation_checks_passed": true,
+  "hardware_inventory_completed": true,
+  "checkpoint_revision_verified": true,
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "tokenization_profiles": 3,
+  "benchmark_configurations": 6,
+  "successful_benchmarks": 6,
+  "registered_configuration_smoke_test_passed": true,
+  "synthetic_optimizer_steps_performed": true,
+  "research_model_training_performed": false,
+  "transformer_research_models_saved": false,
+  "full_transformer_budget_authorized": false,
+  "outer_test_execution_authorized": false,
+  "calibration_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/validated/07_transformer_hardware_inventory.json",
+      "sha256": "b97871a687804e7d6ee9d72f357e10a9d76e13c3adf14f26df466f4b9b37ce77"
+    },
+    {
+      "path": "experiments/baselines/outputs/validated/07_checkpoint_manifest.json",
+      "sha256": "61ba788d6ceac5854473c200100d1e0b0faa5c4b5c5dbaca37c7bb51c90e6789"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/07_development_token_length_profiles.csv",
+      "sha256": "30823e62e59e139b39d14e5b09a724d88ba782a3958fd19f83bf151bbc9fe2da"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/07_transformer_training_step_benchmarks.csv",
+      "sha256": "7772aac557f2a9b32992fb480bcecd74bc91022bef0775c910f8d7a534903bf7"
+    },
+    {
+      "path": "experiments/baselines/outputs/validated/07_transformer_feasibility_assessment.json",
+      "sha256": "df87eb0b5e9ac1398173d36569f6c7430bf105df7358abb066870ff9b711df0b"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/07_transformer_feasibility_validation_checks.csv",
+      "sha256": "a9d33fde785fa0e8d04e4e4d0d249852208c73e86e2f0ba158fae3d0c2d395e5"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+check,status
+Script 00 validation,PASS
+Script 01 validation,PASS
+Script 02 validation,PASS
+Script 03 validation,PASS
+Script 04 validation,PASS
+Script 05 validation,PASS
+Script 06 validation,PASS
+Script 07 validation,PASS
+Script 08A validation,PASS
+Script 08B validation,PASS
+Script 08C validation,PASS
+Script 08D validation,PASS
+Script 08 validation,PASS
+Script 09 validation,PASS
+All fourteen prerequisite scripts completed,PASS
+Frozen release manifest unchanged,PASS
+All 422 frozen artifacts verified,PASS
+Proposal remains unapproved,PASS
+Proposed primary classifier is B02,PASS
+Proposed primary defect predictor is D02,PASS
+Primary defect remains non-conformance,PASS
+Unchanged policy: research_question_changes,PASS
+Unchanged policy: dataset_changes,PASS
+Unchanged policy: partition_changes,PASS
+Unchanged policy: classification_threshold_changes,PASS
+Unchanged policy: primary_error_comparison_changes,PASS
+Unchanged policy: primary_selective_comparison_changes,PASS
+B02 complete development OOF available,PASS
+B02 eligible for development integration,PASS
+D02 non-conformance metrics available,PASS
+Transformer category concentration documented,PASS
+Fold 1: correct development records,PASS
+Fold 1: prediction and gold alignment,PASS
+Fold 1: unique development identifiers,PASS
+Fold 1: B02 probability dimensions,PASS
+Fold 1: D02 non-conformance prediction available,PASS
+Fold 1: no raw defect outcomes in operational table,PASS
+Fold 2: correct development records,PASS
+Fold 2: prediction and gold alignment,PASS
+Fold 2: unique development identifiers,PASS
+Fold 2: B02 probability dimensions,PASS
+Fold 2: D02 non-conformance prediction available,PASS
+Fold 2: no raw defect outcomes in operational table,PASS
+Fold 3: correct development records,PASS
+Fold 3: prediction and gold alignment,PASS
+Fold 3: unique development identifiers,PASS
+Fold 3: B02 probability dimensions,PASS
+Fold 3: D02 non-conformance prediction available,PASS
+Fold 3: no raw defect outcomes in operational table,PASS
+Original outer test prediction remains prohibited,PASS
+Original outer test metric computation prohibited,PASS
+Original full transformer execution prohibited,PASS
+Inherited artifacts preserved,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS
+Original authorization configuration preserved,PASS

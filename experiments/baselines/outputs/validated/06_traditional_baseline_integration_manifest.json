@@ -1,0 +1,97 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "06",
+  "created_at": "2026-12-13T00:21:07.666219",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "verified_inherited_artifacts": 172,
+  "frozen_artifacts_verified": 422,
+  "traditional_classification_baselines": 2,
+  "traditional_defect_baselines": 3,
+  "matched_development_oof_slots": 2573,
+  "serialized_crossfit_estimators_reproduced": 90,
+  "final_development_models_verified": 30,
+  "operational_prediction_columns": 406,
+  "gold_outcome_columns": 57,
+  "figures_generated": 4,
+  "validation_checks": 67,
+  "all_validation_checks_passed": true,
+  "traditional_baseline_integration_completed": true,
+  "matched_development_prediction_contract_validated": true,
+  "gold_outcomes_separated": true,
+  "uncertainty_features_computed": false,
+  "error_estimators_trained": false,
+  "transformer_training_performed": false,
+  "outer_test_predictions_generated": false,
+  "outer_test_execution_authorized": false,
+  "calibration_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/predictions/integrated/fold_1/06_traditional_operational_predictions.csv",
+      "sha256": "a03172e5c95042c78f5ebfbab30194b4019d7bd3dc6a08d11a0db2fd99907683"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/integrated/fold_1/06_traditional_gold_outcomes.csv",
+      "sha256": "b51012c486860651c209c6a75d0e71b4d734412a9f1998568c2b6fe30adb2885"
+    },
+    {
+      "path": "experiments/baselines/outputs/predictions/integrated/fold_2/06_traditional_operational_predictions.csv",
+      "sha256": "413fd6340fe1175083fe006e49b921972d4498e492495e9414ec126630075b3b"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/integrated/fold_2/06_traditional_gold_outcomes.csv",
+      "sha256": "870098f63fdd5085e0ba1384b542cfd3134aee545f9bdb20acc3be5dd202bdad"
+    },
+    {
+      "path": "experiments/baselines/outputs/predictions/integrated/fold_3/06_traditional_operational_predictions.csv",
+      "sha256": "44f895648e513fb51aa6ca56532b61f226955699f46fe50b47247e184d9d4a96"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/integrated/fold_3/06_traditional_gold_outcomes.csv",
+      "sha256": "ea905eaedbde8e300b1306e3e49168dd31b94a380176f6df8235151a128b3f5a"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/06_development_classification_error_diagnostics.csv",
+      "sha256": "1f87ab4838ee6bd9cf8619aa8b920568f9b9a95b64f1b05fa21636f2347f293e"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/06_development_error_summary.csv",
+      "sha256": "9bca26a730ebfa7663044bca329a1da2f505dc86798fea8e183e4ce242457084"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/06_classification_baseline_child_micro_f1.png",
+      "sha256": "1fe9aa2774e9ad24987a9a285c3d4e79090da84ba6ac1ebcb3f749b56096b126"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/06_classification_empty_child_predictions.png",
+      "sha256": "96ce8f4fc820158e3f2b049c6bb60f886aeeb61a4999ab98fcd5690e5a17dbfb"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/06_defect_baseline_average_precision.png",
+      "sha256": "32eeced237aca6b550b3e0418d8a679d128b1746ef6f91169c04bfbac752cd66"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/06_defect_baseline_auroc.png",
+      "sha256": "450666b057ed14a06d84fd02c1ea26ed61d05a9e49feef69b51400f82ecb9ecc"
+    },
+    {
+      "path": "experiments/baselines/configs/06_traditional_integration_policy.json",
+      "sha256": "cd940c43420e9b4fdd649264f428785e25764783728cd55db57bc702533f005a"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/06_crossfit_model_reproduction.csv",
+      "sha256": "3cbf7aebf5b1609d75af88e2a117229222b172a52b43a01d0608e051a49d0be1"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/06_final_model_boundary_validation.csv",
+      "sha256": "27da6b9e6590fb9ad25ff6a24c8e421bed42ebe732d626687204abd12793c3b8"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/06_traditional_integration_validation_tests.csv",
+      "sha256": "1540ad681155f73720597f7fb0ef5c68dd38831fe01fd7613093d419c5eb398f"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+07 | TRANSFORMER HARDWARE AND CHECKPOINT FEASIBILITY
+================================================================================
+Execution time: 2026-12-13T00:23:03.574226
+
+1. INHERITED ARTIFACT VERIFICATION
+Script 00 validation                                        : PASS
+Script 01 validation                                        : PASS
+Script 02 validation                                        : PASS
+Script 03 validation                                        : PASS
+Script 04 validation                                        : PASS
+Script 05 validation                                        : PASS
+Script 06 validation                                        : PASS
+Frozen release manifest unchanged                           : PASS
+Inherited artifacts verified: 188
+Frozen artifacts verified: 422
+
+2. HARDWARE AND PRECISION INVENTORY
+torch_version: 2.14.1+cu130
+cuda_version: 13.0
+cuda_available: True
+ram_total_gib: 6.446746826171875
+ram_available_gib: 1.8231048583984375
+gpu_name: NVIDIA GeForce RTX 4050 Laptop GPU
+gpu_total_memory_mib: 5772.8125
+gpu_free_memory_mib: 5671.0
+compute_capability: [8, 9]
+bf16_supported: True
+
+3. CHECKPOINT REVISION VERIFICATION
+Checkpoint: distilbert/distilbert-base-uncased
+Revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+Local checkpoint: /home/dhrubo_roy/.cache/huggingface/hub/models--distilbert--distilbert-base-uncased/snapshots/12040accade4e8a0f71eabdb258fecc2e7e948be
+
+4. DEVELOPMENT TOKENIZATION ANALYSIS
+ outer_fold  records  mean_tokens  median_tokens  p95_tokens  p99_tokens  maximum_tokens  over_128_tokens  over_256_tokens  truncated_at_256_pct
+          1      860      30.8360           24.0        73.0      120.05             224                6                0                   0.0
+          2      934      30.6916           25.0        69.0       96.00             224                3                0                   0.0
+          3      779      31.9949           27.0        67.1      102.22             179                3                0                   0.0
+
+5. SYNTHETIC TRAINING-STEP BENCHMARK
+Batch=2 | Precision=fp32 | Status=PASS | Peak VRAM=1303.42431640625 MiB
+Batch=2 | Precision=fp16 | Status=PASS | Peak VRAM=1303.30078125 MiB
+Batch=4 | Precision=fp16 | Status=PASS | Peak VRAM=1367.05908203125 MiB
+Batch=8 | Precision=fp16 | Status=PASS | Peak VRAM=1581.833984375 MiB
+Batch=4 | Precision=bf16 | Status=PASS | Peak VRAM=1367.0576171875 MiB
+Batch=8 | Precision=bf16 | Status=PASS | Peak VRAM=1581.83251953125 MiB
+
+6. FEASIBILITY ASSESSMENT
+Registered batch configuration passed smoke testing.
+Smoke-test success does not establish full-epoch or full-budget feasibility.
+
+7. ARTIFACT PRESERVATION
+Inherited artifacts preserved                               : PASS
+All 422 frozen artifacts preserved                          : PASS
+Frozen release manifest unchanged                           : PASS
+
+================================================================================
+07 | FINAL TRANSFORMER FEASIBILITY SUMMARY
+================================================================================
+Inherited artifacts verified : 188
+Frozen artifacts verified    : 422
+Checkpoint available         : True
+Checkpoint revision          : 12040accade4e8a0f71eabdb258fecc2e7e948be
+CUDA available               : True
+Benchmark configurations     : 6
+Successful configurations    : 6
+Registered configuration     : True
+Validation checks            : 11
+Execution seconds            : 16.51
+
+RESEARCH STATUS
+Hardware inventory           : COMPLETED
+Full-epoch feasibility       : PENDING
+Transformer research training: NO
+Full transformer budget      : NOT APPROVED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO
+
+SAVED OUTPUTS
+experiments/baselines/outputs/validated/07_transformer_hardware_inventory.json
+experiments/baselines/outputs/validated/07_checkpoint_manifest.json
+experiments/baselines/outputs/tables/07_development_token_length_profiles.csv
+experiments/baselines/outputs/tables/07_transformer_training_step_benchmarks.csv
+experiments/baselines/outputs/validated/07_transformer_feasibility_assessment.json
+experiments/baselines/outputs/tables/07_transformer_feasibility_validation_checks.csv
+experiments/baselines/outputs/validated/07_transformer_feasibility_manifest.json
+
+================================================================================
+07 | TRANSFORMER FEASIBILITY ASSESSMENT COMPLETED
+================================================================================

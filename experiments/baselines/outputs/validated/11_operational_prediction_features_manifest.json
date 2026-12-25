@@ -1,0 +1,117 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "11",
+  "created_at": "2026-12-13T00:44:10.117307",
+  "verified_inherited_artifacts": 250,
+  "frozen_artifacts_verified": 422,
+  "approved_primary_classifier": "B02",
+  "approved_primary_defect_predictor": "D02",
+  "development_oof_slots": 2573,
+  "feature_dimensions": {
+    "E00": 1,
+    "E01": 116,
+    "E02": 126,
+    "E03": 155,
+    "E04": 156
+  },
+  "feature_files_generated": 15,
+  "feature_profile_records": 45,
+  "operational_feature_module_implemented": true,
+  "uncertainty_features_implemented": true,
+  "predicted_structure_features_implemented": true,
+  "linguistic_controls_integrated": true,
+  "matched_E03_E04_features_validated": true,
+  "gold_targets_excluded_from_features": true,
+  "validation_checks": 132,
+  "all_validation_checks_passed": true,
+  "error_estimators_trained": false,
+  "model_training_performed": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "full_transformer_budget_authorized": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/scripts/dshc_operational_features.py",
+      "sha256": "64c8197e8f7ece7c2db6944dac588720f0710dbefffb2237916333bb4a8dd116"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_1/11_E00_development_features.csv",
+      "sha256": "cbda1759dcb17a51fd0cb854e46816a1b719f8a72c751230fa2c06b0f2d8c537"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_1/11_E01_development_features.csv",
+      "sha256": "e4f75282e7f5e18d265dc57d9d1dece33a1cd74ef7ee2ff2ea680bf00f660896"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_1/11_E02_development_features.csv",
+      "sha256": "290c20d8366661d50470f25e0e9e81a2e85b8b6a0d8a076d452b2714e4d07085"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_1/11_E03_development_features.csv",
+      "sha256": "3e19f6d3b425a4d077bfe90fe29c448b15a920a526d075f94c8839c345a78bd8"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_1/11_E04_development_features.csv",
+      "sha256": "8671f02e361ef6cdff2fcde429fc0d09d6c0c847c696c161bf50322487cef92c"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_2/11_E00_development_features.csv",
+      "sha256": "39c91b3dcece436e83a84b29bea1759a38162b9058718726916793f9b9c80604"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_2/11_E01_development_features.csv",
+      "sha256": "b56b31a65d17de594ad285c87d3d97af7e6c827ca721a261490eec4a93ee8a87"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_2/11_E02_development_features.csv",
+      "sha256": "cc6618aa4e230680b11094a5ec3bf14714ee7e324f5f17a103b9590fa2231d27"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_2/11_E03_development_features.csv",
+      "sha256": "fa5b6ee127ef3cdbfd5aeda057c906894291e22eeb23e1cd7dd18cb0d36ecb08"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_2/11_E04_development_features.csv",
+      "sha256": "7026654add8690d7ea93e2b4c1fae20559e8793f04998737e6f09749bff64d46"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_3/11_E00_development_features.csv",
+      "sha256": "2bf7df8f3dd2839797bf51e9f0707bbf4620286565178a983ddd5822d0da5893"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_3/11_E01_development_features.csv",
+      "sha256": "1daceb8780d57234409ed2d86771d041191d931a2c61755cb600b8d9d932cf87"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_3/11_E02_development_features.csv",
+      "sha256": "140df277ecc48468a912060ceca7f0e7ede55a6fd93f15b21f82ed98e181d72a"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_3/11_E03_development_features.csv",
+      "sha256": "ff40274e2fef4e12c971d53b0e3cb3ce8c9c0daa8ce34a7e14c588c2fdfcfbcd"
+    },
+    {
+      "path": "experiments/baselines/outputs/features/fold_3/11_E04_development_features.csv",
+      "sha256": "df45699d95d002faea8de4b86693457188a6ef0a63847efc015b4a05c1c8e935"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/11_operational_feature_profiles.csv",
+      "sha256": "2e52e83acb634d157be31feb461d9e7626087edc5a1f7e6117c8f384ba312756"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/11_operational_feature_register.csv",
+      "sha256": "430ece8395cdd2b6faabf884b046922504daa65aa90a63c0a44e4d7c7a6c4503"
+    },
+    {
+      "path": "experiments/baselines/configs/11_operational_feature_schema.json",
+      "sha256": "2df6ed377039cc6ca2237965e0b9ccb3bde805ccf8f46a6ac7fcac046d2b7223"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/11_operational_feature_validation_checks.csv",
+      "sha256": "667d405cc19eee758f97998e735581e535ec99a8684ce96499b3317ef2c2f93c"
+    }
+  ]
+}

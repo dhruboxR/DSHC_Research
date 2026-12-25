@@ -1,0 +1,104 @@
+check,status
+00_baseline_workspace_initialization_manifest.json,PASS
+01_frozen_dataset_loader_manifest.json,PASS
+02_training_preprocessing_manifest.json,PASS
+03_B01_prevalence_baseline_manifest.json,PASS
+04_B02_logistic_baseline_manifest.json,PASS
+05_defect_baselines_manifest.json,PASS
+06_traditional_baseline_integration_manifest.json,PASS
+07_transformer_feasibility_manifest.json,PASS
+08A_transformer_collapse_diagnostics_manifest.json,PASS
+08B_imbalance_weight_feasibility_manifest.json,PASS
+08C_imbalance_pilot_manifest.json,PASS
+08D_matched_transformer_assessment_manifest.json,PASS
+08_distilbert_pilot_manifest.json,PASS
+09_baseline_configuration_budget_review_manifest.json,PASS
+10_scientific_baseline_approval_manifest.json,PASS
+11_operational_prediction_features_manifest.json,PASS
+12_feature_error_target_validation_manifest.json,PASS
+13_phase4_readiness_manifest.json,PASS
+All 18 prerequisite scripts,PASS
+Original release manifest,PASS
+Frozen artifact count,PASS
+Frozen specification: 07_error_estimator_feature_sets.json,PASS
+Frozen specification: 07_error_estimator_configuration.json,PASS
+Frozen specification: 07_feature_numerical_policy.json,PASS
+Frozen specification: 07_text_feature_definition.json,PASS
+Frozen specification: 08_model_selection_metric_policy.json,PASS
+E00: exact frozen feature order,PASS
+E00: unique canonical columns,PASS
+E01: exact frozen feature order,PASS
+E01: unique canonical columns,PASS
+E02: exact frozen feature order,PASS
+E02: unique canonical columns,PASS
+E03: exact frozen feature order,PASS
+E03: unique canonical columns,PASS
+E04: exact frozen feature order,PASS
+E04: unique canonical columns,PASS
+58 E04 names reconciled,PASS
+Entropy base,PASS
+Entropy range,PASS
+Entropy endpoint convention,PASS
+Empty prediction frequency,PASS
+Trainable-only uncertainty,PASS
+OOF frequency scope,PASS
+Linguistic feature order,PASS
+No learned text transformations,PASS
+Frozen estimator configuration,PASS
+No in-sample performance reporting,PASS
+Primary comparison preserved,PASS
+Threshold preserved,PASS
+No gold operational features,PASS
+Fold 1/E00: values preserved,PASS
+Fold 1/E00: dimensions,PASS
+Fold 1/E00: saved values preserved,PASS
+Fold 1/E01: values preserved,PASS
+Fold 1/E01: dimensions,PASS
+Fold 1/E01: saved values preserved,PASS
+Fold 1/E02: values preserved,PASS
+Fold 1/E02: dimensions,PASS
+Fold 1/E02: saved values preserved,PASS
+Fold 1/E03: values preserved,PASS
+Fold 1/E03: dimensions,PASS
+Fold 1/E03: saved values preserved,PASS
+Fold 1/E04: values preserved,PASS
+Fold 1/E04: dimensions,PASS
+Fold 1/E04: saved values preserved,PASS
+Fold 1: canonical E03/E04 equality,PASS
+Fold 2/E00: values preserved,PASS
+Fold 2/E00: dimensions,PASS
+Fold 2/E00: saved values preserved,PASS
+Fold 2/E01: values preserved,PASS
+Fold 2/E01: dimensions,PASS
+Fold 2/E01: saved values preserved,PASS
+Fold 2/E02: values preserved,PASS
+Fold 2/E02: dimensions,PASS
+Fold 2/E02: saved values preserved,PASS
+Fold 2/E03: values preserved,PASS
+Fold 2/E03: dimensions,PASS
+Fold 2/E03: saved values preserved,PASS
+Fold 2/E04: values preserved,PASS
+Fold 2/E04: dimensions,PASS
+Fold 2/E04: saved values preserved,PASS
+Fold 2: canonical E03/E04 equality,PASS
+Fold 3/E00: values preserved,PASS
+Fold 3/E00: dimensions,PASS
+Fold 3/E00: saved values preserved,PASS
+Fold 3/E01: values preserved,PASS
+Fold 3/E01: dimensions,PASS
+Fold 3/E01: saved values preserved,PASS
+Fold 3/E02: values preserved,PASS
+Fold 3/E02: dimensions,PASS
+Fold 3/E02: saved values preserved,PASS
+Fold 3/E03: values preserved,PASS
+Fold 3/E03: dimensions,PASS
+Fold 3/E03: saved values preserved,PASS
+Fold 3/E04: values preserved,PASS
+Fold 3/E04: dimensions,PASS
+Fold 3/E04: saved values preserved,PASS
+Fold 3: canonical E03/E04 equality,PASS
+All registered estimator dimensions,PASS
+Approved baseline amendment,PASS
+Reserved partitions remain blocked,PASS
+Original frozen release preserved,PASS
+Inherited artifacts preserved,PASS

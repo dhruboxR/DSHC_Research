@@ -1,0 +1,15 @@
+{
+  "torch_version": "2.14.1+cu130",
+  "cuda_version": "13.0",
+  "cuda_available": true,
+  "ram_total_gib": 6.446746826171875,
+  "ram_available_gib": 1.8231048583984375,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_total_memory_mib": 5772.8125,
+  "gpu_free_memory_mib": 5671.0,
+  "compute_capability": [
+    8,
+    9
+  ],
+  "bf16_supported": true
+}

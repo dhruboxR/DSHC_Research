@@ -1,0 +1,15 @@
+{
+  "classification_training_jobs_per_seed": 120,
+  "classification_estimated_hours_per_seed": 0.6643558626476735,
+  "defect_training_jobs_per_seed": 360,
+  "total_transformer_jobs_per_seed": 480,
+  "approximate_total_hours_per_seed": 2.657423450590694,
+  "total_transformer_jobs_three_seeds": 1440,
+  "approximate_total_hours_three_seeds": 7.9722703517720825,
+  "planning_hours_per_seed_with_30pct_margin": 3.4546504857679023,
+  "planning_hours_three_seeds_with_30pct_margin": 10.363951457303708,
+  "estimate_excludes_additional_weighted_variants": true,
+  "estimate_excludes_alternative_defect_population": true,
+  "defect_costs_independently_benchmarked": false,
+  "full_transformer_budget_authorized": false
+}

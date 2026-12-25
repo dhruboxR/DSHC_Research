@@ -1,0 +1,13 @@
+gate_id,requirement,status
+G01,Frozen dataset loader,PASS
+G02,Traditional preprocessing,PASS
+G03,Traditional baseline integration,PASS
+G04,Matched development predictions,PASS
+G05,Scientific baseline approval,PASS
+G06,Operational uncertainty features,PASS
+G07,Prediction structure features,PASS
+G08,Linguistic feature integration,PASS
+G09,Matched E03/E04 feature contract,PASS
+G10,Primary error targets reconstructed,PASS
+G11,Primary error target trainability,PASS
+G12,Frozen feature specification semantic reconciliation,PENDING

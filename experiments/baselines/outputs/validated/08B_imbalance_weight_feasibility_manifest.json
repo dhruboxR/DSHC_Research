@@ -1,0 +1,34 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "08B",
+  "verified_inherited_artifacts": 214,
+  "frozen_artifacts_verified": 422,
+  "nested_training_designs_audited": 27,
+  "weight_audit_records": 1323,
+  "trainable_target_records": 1124,
+  "all_validation_checks_passed": true,
+  "imbalance_weight_audit_completed": true,
+  "protocol_amendment_proposed": true,
+  "protocol_amendment_approved": false,
+  "model_training_performed": false,
+  "loss_configuration_selected": false,
+  "full_transformer_budget_authorized": false,
+  "outer_test_execution_authorized": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/tables/08B_training_only_weight_audit.csv",
+      "sha256": "21fc1a9f211a4d926ccbda98d14d485539605eb48bedaa35afbecc8dc4fdd21e"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08B_weight_distribution_summary.csv",
+      "sha256": "aca106316f67d6a5df7cf94c66c8533529863866841851ff66a911973bca2904"
+    },
+    {
+      "path": "experiments/baselines/configs/08B_imbalance_training_proposal.json",
+      "sha256": "c26f6aabcc69de5d70b1af167be252dc07d2d377d2b6b8c844eaf5d0b2ddd76b"
+    }
+  ]
+}

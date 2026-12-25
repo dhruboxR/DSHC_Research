@@ -1,0 +1,40 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "frozen_release": "DSHC_v1",
+  "data_loader_module": "experiments/baselines/scripts/dshc_dataset_loader.py",
+  "supported_populations": [
+    "primary",
+    "alternative_defect",
+    "pilot_inclusive"
+  ],
+  "supported_tasks": [
+    "classification",
+    "defect"
+  ],
+  "classification_dimensions": 49,
+  "defect_dimensions": 3,
+  "linguistic_dimensions": 29,
+  "allowed_training_roles": [
+    "train",
+    "crossfit_fit",
+    "tuning_fit",
+    "refit_tuning_fit"
+  ],
+  "allowed_development_prediction_roles": [
+    "crossfit_holdout",
+    "tuning_validation",
+    "refit_tuning_validation"
+  ],
+  "reserved_calibration_access": false,
+  "outer_test_access": false,
+  "gold_targets_separated_from_text_inputs": true,
+  "metadata_separated_from_operational_features": true,
+  "fit_permission_check_required": true,
+  "frozen_files_modified": false,
+  "security_boundary": "Application-level experimental guardrails; not operating-system access isolation.",
+  "holdout_targets_available_for_development_evaluation": true,
+  "crossfit_holdout_for_hyperparameter_selection": false,
+  "crossfit_holdout_for_model_fitting": false,
+  "full_transformer_execution_authorized": false
+}

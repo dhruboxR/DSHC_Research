@@ -1,0 +1,6 @@
+model_id,evaluation_scope,evaluated_slots,evaluated_folds,mean_parent_micro_f1,mean_child_micro_f1,mean_child_macro_f1,mean_exact_set_error,mean_empty_prediction_rate,eligible_for_full_development_integration
+B01,Complete development OOF,2573,3,0.18777563563434044,0.0,0.0,1.0,1.0,True
+B02,Complete development OOF,2573,3,0.4073864228571136,0.22631487123469765,0.030059006496235764,0.8536694263713347,0.7878721185616738,True
+B03,Exploratory nested pilot,600,3,0.24439416792357968,0.0,0.0,1.0,1.0,False
+B03_W1,Exploratory nested pilot,600,3,0.24439416792357968,0.04862953138815208,0.003809523809523809,0.9693211826231036,0.962840228516198,False
+B03_W2,Exploratory nested pilot,600,3,0.3706269220975103,0.3236682615629984,0.018870964729606355,0.6969375697485033,0.03407700866218003,False

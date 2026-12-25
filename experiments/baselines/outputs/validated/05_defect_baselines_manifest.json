@@ -1,0 +1,527 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "05",
+  "created_at": "2026-12-13T00:18:45.659607",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 51,
+  "defect_baselines_implemented": [
+    "D00",
+    "D01",
+    "D02"
+  ],
+  "defect_targets": [
+    "non_conformance",
+    "non_singularity",
+    "ambiguity_cue_present"
+  ],
+  "primary_population": "primary",
+  "nested_tuning_configurations": 648,
+  "selected_logistic_configurations": 72,
+  "total_estimator_fits": 756,
+  "logistic_regression_fits": 720,
+  "saved_estimators": 108,
+  "development_oof_prediction_records": 23157,
+  "development_gold_records": 7719,
+  "development_metric_records": 108,
+  "convergence_warnings": 0,
+  "validation_checks": 156,
+  "all_validation_checks_passed": true,
+  "execution_seconds": 55.309048173000065,
+  "defect_model_training_performed": true,
+  "actual_oof_predictions_generated": true,
+  "transformer_training_performed": false,
+  "outer_test_execution_authorized": false,
+  "outer_test_predictions_generated": false,
+  "calibration_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/scripts/dshc_defect_baselines.py",
+      "sha256": "fae1f808a9ce0a27aa23d0e31af79bf686a82c7bb72213274e93b3a4088d8200"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_01.joblib",
+      "sha256": "5cee295a24a836c3380ef3ae7949e6f69612edb6f2bfa6b916edd8160af1a7d1"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_02.joblib",
+      "sha256": "0d0b84bf7634c89a1bc8a8972d00584a7eed64345aca3c2f580ae4a02a98d969"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_03.joblib",
+      "sha256": "3bb6def1b458b33e578af073042b55c84454471021e0c80c3dfa012de4ff8f96"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_01.joblib",
+      "sha256": "17fe4b299dcae74793352aa5f695c0141af4bf1024da16dda4bdec0898685bc2"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_02.joblib",
+      "sha256": "38f5e53a2c393036b36d2020f6f6af87698a80c49ea36d1f41fa7151253a7cdd"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_03.joblib",
+      "sha256": "fac776c5825f44831cc028eecc683c3740675e69ed858d0ed2b2ff9597a6d731"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_01.joblib",
+      "sha256": "fa5b21a1dd511aeaaf9c5f02475b1d23db2d4e54592a9bd08790df4353ac8fd7"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_02.joblib",
+      "sha256": "798da2cc01724c66e030a15e4d28128b9e6fece74a978d73a1fdd3ee9daf3bb6"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_03.joblib",
+      "sha256": "da83b0a3de4014a476c35b952e7fa01b1867189a44b3597ffb312e55b0f7e0f2"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_01.joblib",
+      "sha256": "8d78e13356fa65bd5f13cc4e8fa66934115a0a7c5ae33d4293904cccb230be49"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_02.joblib",
+      "sha256": "ca257b6399522c4e831ec4918bc57e1abc256ba9723ca929a1f85790a54574a5"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_03.joblib",
+      "sha256": "7965696e3b560704b804e1ad207df7277a1ec5187d8ec5842507ac2124333aff"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_01.joblib",
+      "sha256": "4eabca36e3ebcbde589d1709cfee64d0786046342abc725fb05f614894eeb73b"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_02.joblib",
+      "sha256": "618386b77f030d9222e2066e4ff5bd2eeacf607dd4c0c7299e93b12e75a86df4"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_03.joblib",
+      "sha256": "df728a7f5fbb72724099d029d943ba41eb43e32e30054ecf94b4019299ff1d03"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_01.joblib",
+      "sha256": "5670640ad66c504c1aa24e76e8912763e077294ef6fff363f163eea7c49d1d11"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_02.joblib",
+      "sha256": "91dbf0fc5c36e72327e7c3f8a624ed23055a4a26dcfde9d10d64d51506e94977"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_03.joblib",
+      "sha256": "b509ea3b1409a57126ba50910770afe1656d9af9d66ddc6c06cde5ba4cb1cb0a"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_01.joblib",
+      "sha256": "29063a5caac4d7e6fc49f99847e6666835512369ed48ed343e1f9e98c0e0f313"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_02.joblib",
+      "sha256": "d8978f0fc2d63e7bb9c12a7e2beda41e3759458aee5a381123a6ed4153b1482d"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_03.joblib",
+      "sha256": "75aff8bbc9a98d5c8f4bf4f5aebb73adfd25961ac17cb635531eb1c6da72a207"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_01.joblib",
+      "sha256": "37860831c74482cc9d9bd7310e0ae06f8eaa29996314e0608a84abdf56f28ca9"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_02.joblib",
+      "sha256": "f53a281a42be1417372654005f5f1e351c00a5aef8addbc445cc6beefa53ccf7"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_03.joblib",
+      "sha256": "fbac0221c2e7711695af568d22bdff48be6f28fe4000de73a0c55bae22cceb9a"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_01.joblib",
+      "sha256": "00717d678c53f73680842070a7ac18ddc6590d8c2c13dad3ca80b6f8cbf340d1"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_02.joblib",
+      "sha256": "c612f7b23f631e9677efe2a9d0c86e50ec7f43bb27666dee08cab860452df4ca"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_03.joblib",
+      "sha256": "dcd165f4bacc677384a8920734c8100875953bb18392059b7909e9d43b6e4da5"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_01.joblib",
+      "sha256": "81ae783cae5f9b7a5e001013cb99178d829fea93770d637a826d7f6a6939e2c2"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_02.joblib",
+      "sha256": "946bb79914247c22da31c6bfbbe070ec69bafe5dc6b86f2abe7426eee41c2ba3"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_03.joblib",
+      "sha256": "e888bf9cc2973f8c6af54a19bb926a7a2227308d15788cb49ac395e92ae17bc6"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_01.joblib",
+      "sha256": "d94f597b89e8b1e0487f88f84c2f51164e023e167ec00eb31466972436f01db6"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_02.joblib",
+      "sha256": "83f35d55cab0ae603010625708100e14f92ad89871b20e92235ebd01a875cfed"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_03.joblib",
+      "sha256": "8fb139e91a91d700bc897229374c03664b9eca877312546ebe6e5926c0dc7ee4"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_01.joblib",
+      "sha256": "1c232fd08795fc8769eb2c966ad0cf421c47536db7a4d2bee5c664d397bf2078"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_02.joblib",
+      "sha256": "11c9530a52733d82c25cb50032583c57def286caeb9868eecf9fedc3083e23c5"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_03.joblib",
+      "sha256": "437e847e4fb3272327644eed687a61f0fa8fd3aa3a769728cb8610eb772c33ee"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_01.joblib",
+      "sha256": "d0e2ef2d83cf4e11daa65033679b0bf4903ffd9bb6a16350c3d5564282db6a2b"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_02.joblib",
+      "sha256": "162e797ea013326545500a074724278ee86ff2068154710de126939a7207e9d1"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_03.joblib",
+      "sha256": "3f6fd2b1b3c4ae4247145849915a7be1fd5f202eef86ea26d301a78f03ed590d"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_01.joblib",
+      "sha256": "233fa5e19153bb1c4d0bf7c179595c1e80a9d3ba89a926cbc2ce0db169cfaed0"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_02.joblib",
+      "sha256": "1201cdda4ed6794574872b52ef27c792c2d904f6b8ea0157f22899ae9b2b3f99"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_03.joblib",
+      "sha256": "f643588017c1b920164eeaf02c26c9c0063499f2ee5f2b7583c2f0e1ab1a105f"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_01.joblib",
+      "sha256": "5496bdc9025f58a3d6aa0ee7363b49f110c2c9147680e221c04cba31c87bd5b1"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_02.joblib",
+      "sha256": "28fb3cd1a66c2b8a952f9a6aadc4f281e5693e749c45c263730a8f9794e25e70"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_03.joblib",
+      "sha256": "c38555a1df5be545df3a40864c63b4ca3149fdbd7542bbad51872325b042691e"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_01.joblib",
+      "sha256": "ff945c5314b47dd948080a674d52adb5b881ea558c3e8d2d3ea601a86600e0df"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_02.joblib",
+      "sha256": "59cc62e964391afdd532c3f87a60abc5551e1127bccd1dbe3786313eb6d7ee76"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_03.joblib",
+      "sha256": "69a66b014a38d6b046d0fdfde5af8fb89713e6f312174190f79b2a286e776dac"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_01.joblib",
+      "sha256": "5e34d19ed181625362eea4bdcd6861a252358c92d856a9e3e529d5ee2d898f4a"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_02.joblib",
+      "sha256": "581f1d1a3695ee65cc259a55808f7e7d877869bdc130e1e5b3c5d007162ff22c"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_03.joblib",
+      "sha256": "57584238457e842d697ce2607f979100f0838170f5743109f55b69f73b6f3d70"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_01.joblib",
+      "sha256": "0dde9ffd405177f7aae90c8409b7a68e70b03aef8a06e4c0a4b9c26bc462f009"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_02.joblib",
+      "sha256": "48a1b392f5a8055b158278cb1d79680c7223b1f1b26dca6516f50f4dcdd11762"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_03.joblib",
+      "sha256": "e666745afe37e44e2b4de509c49324cfb3dd5c0fd6a5b4105d8d62e09af620f7"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_01.joblib",
+      "sha256": "69e6c01761984145d9146b1f8b8d105ece0624e97f037e9fbf31d7111a80c867"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_02.joblib",
+      "sha256": "c893a95cfd75fef42538b03d162a1cc671f9675209ea45d0ee916bb478706c20"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_03.joblib",
+      "sha256": "dea11b5739b47d3c044391b6b94f9a3a9a310f11a506b3f3d9b8454b1041cbe2"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_01.joblib",
+      "sha256": "01e0880dbf960cfabff45d41b44ca27a5c15b96ff056f547de11f0e64fd8bb1b"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_02.joblib",
+      "sha256": "26fbb9c6987b256c046695da696850500f4f30661d331f01fcf5288acd73ef99"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_03.joblib",
+      "sha256": "1ce60982b23cc105c5d6c0afdf3d6e59cd823ff3d8e5e807d694df0247db3647"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_01.joblib",
+      "sha256": "2debc02a2859d2f9cd8f72655c456194a4f03914d010331e1911e14bf7aed2a2"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_02.joblib",
+      "sha256": "fed6dd1a88d42c7af2c59d705d9cad3be278b77f8b87e3a5f40bf689bb2ec135"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_03.joblib",
+      "sha256": "a72505fb840258d8b556e10bff35cee4a7e91448933f435aa8c8c573aa064559"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_01.joblib",
+      "sha256": "337e54dbf7b5cacef0209969c0e4e57e67508d26bcf36d679e429dba21e0a9a9"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_02.joblib",
+      "sha256": "1749ba36ccbd52224d0350f8717e0c553ec8084ae99fbeaed0d190b8e2c3d442"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_03.joblib",
+      "sha256": "72d2e5cd768f4944aef22d3b6171d08b2aef2f2033f56d4104d0b4f89f690bd9"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_01.joblib",
+      "sha256": "705ee66e58ab3d9a052a496c0a9cbf1e27c92ccf341b53cb6dc138946ba7e996"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_02.joblib",
+      "sha256": "dad469f889235e373851691bcaa5815b3016d9bd2d5777609aa0665eaae92252"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_03.joblib",
+      "sha256": "aedef70e26c7f7a6332fbef08956c68460656ece010d1a82576a689499eb5421"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_01.joblib",
+      "sha256": "1ccff429ad5f7984a58fbaa9810208810b267ae2803645bfd58450c2e6301156"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_02.joblib",
+      "sha256": "3f85aa454a043ae4d11338f142476f2e032161cefeeb0dc86cb99ff6976e633e"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_03.joblib",
+      "sha256": "e87e7750e10e527761105f00e315f9203ff875a90628ff751566d57d02a91611"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_01.joblib",
+      "sha256": "e04255cf83702287a45ac8b381f2ff535e04811035685fdd181c06b5b92e46bc"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_02.joblib",
+      "sha256": "7e0c83a6bcea2daee0beacb7062c1d1c542619da2591725022f2065c05781a56"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_03.joblib",
+      "sha256": "faf7a1ada2d7248edb8c6c4dd450ff48bbb13f71bea67d97a6f871d6bd7efeba"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_01.joblib",
+      "sha256": "5ab1c9b3caf308011714eb95238a79491bbb8a923f4b5c6a1e36fea8a0ed37fe"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_02.joblib",
+      "sha256": "9a0f6705989f002c5f74cd8cb4f3407179d2db72755e01e03a17ddf751fe33d8"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_03.joblib",
+      "sha256": "7fc0d39cdd6bd711df0900b553454bd3b2146d60ef6267f7b0ffa82b4c273f07"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_01.joblib",
+      "sha256": "095823b589a9ae8222f504d5c411a1bd39562f51f5b0d668dc9f0eab640c0ca8"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_02.joblib",
+      "sha256": "04551348d4d6b480e7b19c04c30623b38e6cd487a40d5eed7abbc213bb48a697"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_03.joblib",
+      "sha256": "5ddcbf2fb953551ec9ded807c2194faa4bb1ce24d338269432ce2ff8ed800cf7"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_01_final.joblib",
+      "sha256": "cd033a532fef9cec669bb15cb39e95a3fef2f3fd0b018ef30b43686be1a5a7be"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_02_final.joblib",
+      "sha256": "785f19c704a87d698e4e46587fc13bb657e328a227789ce37278ef62c63f6593"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_conformance_outer_03_final.joblib",
+      "sha256": "357557e8444cdefa367205edd786d3610174eb484f4ed5f5e95b3fb033b61b58"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_01_final.joblib",
+      "sha256": "ccbafc7925e36517633647bb8a893711cffe6f09ebfb1482e64a2e7c4fcec939"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_02_final.joblib",
+      "sha256": "220be486913809e283054ab495756f6835e117316d5e79b2e3265218fc818470"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_non_singularity_outer_03_final.joblib",
+      "sha256": "51abbac42f705b918edb940b14712940f9d4612c5fa3c4e9c6c00671f04c2e44"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_final.joblib",
+      "sha256": "40fd0eb06eac1d4d116eeffa5fce9025ff827b06f8d11c09149c395d1c03eafb"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_final.joblib",
+      "sha256": "5919af488cd33d925c55d21fd38392b68ba43d122c35b182d0655551d750d5e6"
+    },
+    {
+      "path": "experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_final.joblib",
+      "sha256": "cb0b44af0837c1ef3f048146547b228bbd776fb2085e225f9f1fd9302edcab97"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_01_final.joblib",
+      "sha256": "289f7c34bbe784f92e30c1d0819316827a0064805e6e7d3dc3fca654642e9eb5"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_02_final.joblib",
+      "sha256": "e2bdd52c3ad430af4b88773618b0460dc53658dcc734a76d24f54969e99cd18a"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_conformance_outer_03_final.joblib",
+      "sha256": "6c512695a645885038571c2e3d15cd274e3afd9d809876d9fabdf0a1e20a47ef"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_01_final.joblib",
+      "sha256": "b1688a64e1f394b7ab3aa8bac49ccb6ca5d849bb12077b13d30a3bf65398b392"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_02_final.joblib",
+      "sha256": "29471032d3ce0bedbdb4027fd4a5e1fb3c644b09a4bfeb86b6d99ef6e382e9f9"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_non_singularity_outer_03_final.joblib",
+      "sha256": "a4a9465a4bc8f2c0a6648683dcf63601693beef3f3903353f005e7683e596fed"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_final.joblib",
+      "sha256": "2aae7aadca64429f69bc9bf2acd5e03132f54f670fac4a05225bf30e2ad50c99"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_final.joblib",
+      "sha256": "c7dd4cafd84e2db492b2626f39abc9b2b380406c64f915c9bb0a6b70a2e1d792"
+    },
+    {
+      "path": "experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_final.joblib",
+      "sha256": "5b9c608c40c193d38d5914e5e0da812e14675ce9263a96c502afecd4a6ab3bb8"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib",
+      "sha256": "6abf58b2093e6c7f80e8877005456ff59c0fe3db1bf3ef645285f0925806999a"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib",
+      "sha256": "4b13f63f07ad7849933e39b79ac0742548a0deb711ca8357251e7301f84236d9"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib",
+      "sha256": "8f8361dd77cf31ccb94f3e4b76b891eb0a8b1c2a235c20c96eebeec932ef2625"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_01_final.joblib",
+      "sha256": "ae46389540652e90fa4583cc1a613727cc842e2cec868bc8924f8b983f9a6043"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_02_final.joblib",
+      "sha256": "1616dff095df3c84b34666b80674a8fa140851cb46c7a9f2047bd42c17b95fa2"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_non_singularity_outer_03_final.joblib",
+      "sha256": "665dbd396052a00ba1c848f4b6d8fd0d665e8ea83741230e9cce0aa6f9725ae4"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_final.joblib",
+      "sha256": "6f5e64a16e11e51368bd07aed96c42fb170b1ef7d553b242affe19f8dd48636e"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_final.joblib",
+      "sha256": "5c1a03f20ef3ba7ea0b08b40ce5b886773f3abb16de8392471767c2f7dc94b92"
+    },
+    {
+      "path": "experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_final.joblib",
+      "sha256": "7a4b3bfe2ca5b71b002bbd9e776333c79e504c7d4513b11ed9ad447f90501365"
+    },
+    {
+      "path": "experiments/baselines/configs/05_defect_baseline_configuration.json",
+      "sha256": "cb61d4d2d71264c43c2711674efa03e5b76f9fcda6cf477673f190d9bb9663bd"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/05_defect_nested_tuning_results.csv",
+      "sha256": "a4b121ef005bde339776df33e394ae253d5e59e4b555ca8dfea32b4280463fe9"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/05_defect_configuration_selection.csv",
+      "sha256": "a54feb0a6b3a6504373ba7cae4d6ded4f75999262babeb907d0f10680c16b69c"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/05_defect_fit_diagnostics.csv",
+      "sha256": "cf92c55f8d985bbc377f7a78e3c3f6c126b8ed691daf78d7d362613e56817750"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/05_defect_training_support.csv",
+      "sha256": "3d84e0c7fe78a18ffa909f6ca7c9b7e6bade335f9ece9b99c9708d10a247846b"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/05_defect_model_register.csv",
+      "sha256": "57cc26f1e6b5185f1b5bd2805ac6ef2f0f8ceca1c411a48f100900ecc71393d4"
+    },
+    {
+      "path": "experiments/baselines/outputs/predictions/05_defect_development_oof_predictions.csv",
+      "sha256": "16b7f19d5095017072a9bbec6132ab89830c0e7ec03c9de14ccbcbff9f825534"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/05_defect_development_oof_gold.csv",
+      "sha256": "7a80947e3a9a5532d5ecd52d104e651e9e5c839fb20c91b0c2a50b1ce3401a4e"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/05_defect_development_metrics.csv",
+      "sha256": "e4458f72d1ad3ba89a7b4654b5216445f012a20bb922a719a9f86348099b2f41"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/05_defect_mean_development_metrics.csv",
+      "sha256": "9f8b56d79ab6c9de764d544e941ba6b0c8770318733cc840c6599012d4fe1278"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/05_defect_matched_comparisons.csv",
+      "sha256": "e37733c5a6bfb728dd9209b39aa70f872a0d27664f3db1a505b5bd359832672c"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/05_defect_baseline_validation_tests.csv",
+      "sha256": "86cec817153b1a0b38732c69885db4e163e8e7c316b500d3410052b986dbab9f"
+    }
+  ]
+}

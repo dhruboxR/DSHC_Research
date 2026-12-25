@@ -1,0 +1,42 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "classification_target_dimensions": 49,
+  "defect_target_dimensions": 3,
+  "linguistic_feature_dimensions": 29,
+  "target_support_policy": {
+    "both_classes": "TRAINABLE",
+    "all_negative": "FIXED_PROBABILITY_ZERO",
+    "all_positive": "FIXED_PROBABILITY_ONE",
+    "remove_unsupported_evaluation_targets": false,
+    "supervised_loss_for_constant_targets": false
+  },
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "stop_words": null,
+    "lowercase": true,
+    "dtype": "float64"
+  },
+  "linguistic_scaling": {
+    "method": "StandardScaler",
+    "fit_scope": "CURRENT_TRAINING_PARTITION"
+  },
+  "classification_threshold": 0.5,
+  "defect_threshold": 0.5,
+  "threshold_rule": "GREATER_THAN_OR_EQUAL",
+  "preprocessing_refit_per_training_partition": true,
+  "validation_preprocessing_fit_allowed": false,
+  "cross_partition_transform_allowed": false,
+  "gold_labels_as_operational_features": false,
+  "reserved_calibration_access": false,
+  "outer_test_access": false,
+  "classifier_training_performed": false,
+  "transformer_models_loaded": false
+}

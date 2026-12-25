@@ -1,0 +1,13 @@
+requirement_id,requirement,status
+R01,Explicit primary baseline approval,PENDING
+R02,Operational uncertainty feature implementation,PENDING
+R03,Training-only linguistic control reconciliation,PENDING
+R04,Matched E03 and E04 feature matrices,PENDING
+R05,Adjusted defect-error association implementation,PENDING
+R06,Error estimator development fitting,PENDING
+R07,Selective action-risk estimator implementation,PENDING
+R08,Common-range AURC evaluation,PENDING
+R09,OOF versus final-refit score shift assessment,PENDING
+R10,Calibration and test execution authorization,PENDING
+R11,Final statistical inference integration,PENDING
+R12,Alternative defect population sensitivity,PENDING

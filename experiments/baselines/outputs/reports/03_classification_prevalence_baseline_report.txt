@@ -1,0 +1,143 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+03 | B01 CLASSIFICATION PREVALENCE BASELINE
+================================================================================
+Execution time: 2026-12-13T00:11:58.646488
+
+1. INHERITED ARTIFACT VERIFICATION
+--------------------------------------------------------------------------------
+Script 00 validation passed                                      : PASS
+Script 01 validation passed                                      : PASS
+Script 02 validation passed                                      : PASS
+Frozen release manifest unchanged                                : PASS
+Verified inherited artifacts: 20
+Verified frozen artifacts: 422
+
+2. CREATE REUSABLE B01 BASELINE
+--------------------------------------------------------------------------------
+Created: dshc_prevalence_baseline.py
+
+3. DEVELOPMENT METRIC UTILITIES
+--------------------------------------------------------------------------------
+
+4. GENERATE DEVELOPMENT OOF PREDICTIONS
+--------------------------------------------------------------------------------
+Outer 1, crossfit 1: probability dimensions                      : PASS
+Outer 1, crossfit 1: training prevalence reconciled              : PASS
+Outer 1, crossfit 1: probabilities valid                         : PASS
+Outer 1, crossfit 1: constant target fallback                    : PASS
+Outer 1, crossfit 1 | Fit=600 | Holdout=260 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 1, crossfit 2: probability dimensions                      : PASS
+Outer 1, crossfit 2: training prevalence reconciled              : PASS
+Outer 1, crossfit 2: probabilities valid                         : PASS
+Outer 1, crossfit 2: constant target fallback                    : PASS
+Outer 1, crossfit 2 | Fit=555 | Holdout=305 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 1, crossfit 3: probability dimensions                      : PASS
+Outer 1, crossfit 3: training prevalence reconciled              : PASS
+Outer 1, crossfit 3: probabilities valid                         : PASS
+Outer 1, crossfit 3: constant target fallback                    : PASS
+Outer 1, crossfit 3 | Fit=565 | Holdout=295 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 2, crossfit 1: probability dimensions                      : PASS
+Outer 2, crossfit 1: training prevalence reconciled              : PASS
+Outer 2, crossfit 1: probabilities valid                         : PASS
+Outer 2, crossfit 1: constant target fallback                    : PASS
+Outer 2, crossfit 1 | Fit=646 | Holdout=288 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 2, crossfit 2: probability dimensions                      : PASS
+Outer 2, crossfit 2: training prevalence reconciled              : PASS
+Outer 2, crossfit 2: probabilities valid                         : PASS
+Outer 2, crossfit 2: constant target fallback                    : PASS
+Outer 2, crossfit 2 | Fit=662 | Holdout=272 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 2, crossfit 3: probability dimensions                      : PASS
+Outer 2, crossfit 3: training prevalence reconciled              : PASS
+Outer 2, crossfit 3: probabilities valid                         : PASS
+Outer 2, crossfit 3: constant target fallback                    : PASS
+Outer 2, crossfit 3 | Fit=560 | Holdout=374 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 3, crossfit 1: probability dimensions                      : PASS
+Outer 3, crossfit 1: training prevalence reconciled              : PASS
+Outer 3, crossfit 1: probabilities valid                         : PASS
+Outer 3, crossfit 1: constant target fallback                    : PASS
+Outer 3, crossfit 1 | Fit=532 | Holdout=247 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 3, crossfit 2: probability dimensions                      : PASS
+Outer 3, crossfit 2: training prevalence reconciled              : PASS
+Outer 3, crossfit 2: probabilities valid                         : PASS
+Outer 3, crossfit 2: constant target fallback                    : PASS
+Outer 3, crossfit 2 | Fit=479 | Holdout=300 | Child micro-F1=0.0000 | Empty child rate=1.0000
+Outer 3, crossfit 3: probability dimensions                      : PASS
+Outer 3, crossfit 3: training prevalence reconciled              : PASS
+Outer 3, crossfit 3: probabilities valid                         : PASS
+Outer 3, crossfit 3: constant target fallback                    : PASS
+Outer 3, crossfit 3 | Fit=547 | Holdout=232 | Child micro-F1=0.0000 | Empty child rate=1.0000
+
+5. OOF PREDICTION INTEGRITY
+--------------------------------------------------------------------------------
+Expected OOF prediction count                                    : PASS
+Unique OOF predictions within outer folds                        : PASS
+OOF predictions match frozen slots                               : PASS
+Gold targets and predictions aligned                             : PASS
+Gold target columns excluded from prediction file                : PASS
+All prediction dimensions preserved                              : PASS
+
+6. ACCESS AND LEAKAGE GUARD TESTS
+--------------------------------------------------------------------------------
+Holdout prevalence fitting denied                                : PASS
+Accidental refitting denied                                      : PASS
+Cross-fold prediction denied                                     : PASS
+Outer test access denied                                         : PASS
+Reserved calibration access denied                               : PASS
+Predictions independent of holdout text and targets              : PASS
+
+7. DEVELOPMENT RESULTS
+--------------------------------------------------------------------------------
+ outer_fold  records  parent_micro_f1  child_micro_f1  child_macro_f1  hierarchical_micro_f1  child_exact_set_error_rate  empty_child_prediction_rate  child_brier_score
+          1      860           0.1867             0.0             0.0                 0.1029                         1.0                          1.0             0.0240
+          2      934           0.3766             0.0             0.0                 0.2289                         1.0                          1.0             0.0233
+          3      779           0.0000             0.0             0.0                 0.0000                         1.0                          1.0             0.0246
+
+These are development OOF results, not independent outer test results.
+The same requirement can appear in development OOF predictions under different outer folds.
+
+8. FROZEN DATASET PRESERVATION
+--------------------------------------------------------------------------------
+All 422 frozen artifacts preserved                               : PASS
+Frozen release manifest preserved                                : PASS
+
+================================================================================
+03 | FINAL B01 PREVALENCE BASELINE SUMMARY
+================================================================================
+Baseline model                 : B01
+Development estimators fitted : 9
+OOF predictions generated     : 2573
+Classification dimensions     : 49
+Metric records                : 12
+Validation checks             : 54
+Failed validation checks      : 0
+Frozen artifacts verified     : 422
+
+RESEARCH STATUS
+B01 implementation             : COMPLETED
+Development OOF predictions    : GENERATED
+Development evaluation         : COMPLETED
+Prevalence estimator fitting   : COMPLETED
+Text-based classifier training : NO
+Transformer training           : NO
+Reserved calibration access    : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO
+Research hypotheses tested     : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+experiments/baselines/scripts/dshc_prevalence_baseline.py
+experiments/baselines/configs/03_B01_prevalence_configuration.json
+experiments/baselines/outputs/predictions/03_B01_primary_development_oof_predictions.csv
+experiments/baselines/outputs/metrics/03_B01_primary_development_oof_gold.csv
+experiments/baselines/outputs/metrics/03_B01_primary_development_metrics.csv
+experiments/baselines/outputs/tables/03_B01_training_label_prevalence.csv
+experiments/baselines/outputs/tables/03_B01_validation_tests.csv
+experiments/baselines/outputs/validated/03_B01_prevalence_baseline_manifest.json
+experiments/baselines/outputs/reports/03_classification_prevalence_baseline_report.txt
+
+================================================================================
+03 | B01 PREVALENCE BASELINE COMPLETED
+================================================================================

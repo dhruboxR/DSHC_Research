@@ -1,0 +1,28 @@
+{
+  "checkpoint_available": true,
+  "checkpoint_revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "cuda_available": true,
+  "benchmark_configurations_tested": 6,
+  "successful_configurations": 6,
+  "registered_batch_size": 8,
+  "registered_gradient_accumulation": 2,
+  "registered_effective_batch_size": 16,
+  "registered_sequence_length": 256,
+  "registered_configuration_smoke_test_passed": true,
+  "candidate_pilot_configuration": {
+    "batch_size": 8,
+    "sequence_length": 256,
+    "precision": "bf16",
+    "gradient_accumulation_steps": 2,
+    "status": "PASS",
+    "peak_allocated_mib": 1581.83251953125,
+    "peak_reserved_mib": 1694.0,
+    "optimizer_step_seconds": 0.12234477200036054,
+    "loss": 0.6890845894813538,
+    "error": null
+  },
+  "full_epoch_feasibility_established": false,
+  "full_transformer_budget_authorized": false,
+  "research_model_saved": false,
+  "research_hypotheses_tested": false
+}

@@ -1,0 +1,33 @@
+{
+  "models": {
+    "D00": "Training prevalence",
+    "D01": "29 linguistic features and logistic regression",
+    "D02": "TF-IDF and logistic regression"
+  },
+  "targets": [
+    "non_conformance",
+    "non_singularity",
+    "ambiguity_cue_present"
+  ],
+  "primary_target": "non_conformance",
+  "primary_training_population": "primary",
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "solver": "lbfgs",
+  "regularization": "L2",
+  "l1_ratio": 0.0,
+  "max_iter": 2000,
+  "class_weight": null,
+  "random_state": 42,
+  "threshold": 0.5,
+  "selection_metric": "Mean nested validation average precision",
+  "independent_target_configuration_selection": true,
+  "undefined_tuning_metric_policy": "Candidate infeasible if any tuning-fold AP is undefined",
+  "tie_break": "First registered grid candidate",
+  "training_only_preprocessing": true,
+  "outer_test_access": false,
+  "calibration_access": false
+}

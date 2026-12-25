@@ -1,0 +1,16 @@
+outer_fold,estimator,records,dimensions,numerical_values_preserved
+1,E00,860,1,True
+1,E01,860,116,True
+1,E02,860,126,True
+1,E03,860,155,True
+1,E04,860,156,True
+2,E00,934,1,True
+2,E01,934,116,True
+2,E02,934,126,True
+2,E03,934,155,True
+2,E04,934,156,True
+3,E00,779,1,True
+3,E01,779,116,True
+3,E02,779,126,True
+3,E03,779,155,True
+3,E04,779,156,True

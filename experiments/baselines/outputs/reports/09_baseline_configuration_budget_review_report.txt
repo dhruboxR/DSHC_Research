@@ -1,0 +1,107 @@
+==============================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+09 | BASELINE CONFIGURATION AND BUDGET REVIEW
+==============================================================================
+Execution time: 2026-12-13T00:38:53.563452
+
+1. INHERITED ARTIFACT VERIFICATION
+Completed scripts verified: 13
+Inherited artifacts verified: 236
+Frozen artifacts verified: 422
+
+2. CLASSIFICATION BASELINE EVIDENCE
+model_id         evaluation_scope  evaluated_slots  evaluated_folds  mean_parent_micro_f1  mean_child_micro_f1  mean_child_macro_f1  mean_exact_set_error  mean_empty_prediction_rate  eligible_for_full_development_integration
+     B01 Complete development OOF             2573                3                0.1878               0.0000               0.0000                1.0000                      1.0000                                       True
+     B02 Complete development OOF             2573                3                0.4074               0.2263               0.0301                0.8537                      0.7879                                       True
+     B03 Exploratory nested pilot              600                3                0.2444               0.0000               0.0000                1.0000                      1.0000                                      False
+  B03_W1 Exploratory nested pilot              600                3                0.2444               0.0486               0.0038                0.9693                      0.9628                                      False
+  B03_W2 Exploratory nested pilot              600                3                0.3706               0.3237               0.0189                0.6969                      0.0341                                      False
+
+Different evaluation scopes must not be interpreted as a direct model ranking.
+
+3. DEFECT PREDICTION EVIDENCE
+               target model_id  average_precision  auroc     f1    mcc  brier_score         research_role
+ambiguity_cue_present      D00             0.6434 0.4517 0.7993 0.0000       0.2238           EXPLORATORY
+ambiguity_cue_present      D01             0.7439 0.5872 0.7772 0.0674       0.2242           EXPLORATORY
+ambiguity_cue_present      D02             0.7579 0.6182 0.7959 0.0927       0.2158           EXPLORATORY
+      non_conformance      D00             0.6320 0.3988 0.8062 0.0000       0.2267               PRIMARY
+      non_conformance      D01             0.9073 0.7801 0.7666 0.3181       0.1753               PRIMARY
+      non_conformance      D02             0.9434 0.8982 0.8820 0.5827       0.1203               PRIMARY
+      non_singularity      D00             0.3691 0.4641 0.0000 0.0000       0.2387 SECONDARY_CONDITIONAL
+      non_singularity      D01             0.7366 0.8467 0.6909 0.5163       0.1587 SECONDARY_CONDITIONAL
+      non_singularity      D02             0.5802 0.7097 0.5047 0.2619       0.2113 SECONDARY_CONDITIONAL
+
+4. TRANSFORMER LIMITATION REVIEW
+ tuning_fold  gold_active_child_labels  predicted_active_child_labels  predicted_category_fraction dominant_predicted_label  dominant_label_prediction_share
+           1                        31                              2                       0.0645            child__FS.APP                           0.7035
+           2                        26                              3                       0.1154            child__FS.APP                           0.6208
+           3                        28                              2                       0.0714            child__FS.APP                           0.9943
+
+5. PARTITION-ADJUSTED COMPUTATIONAL BUDGET
+classification_training_jobs_per_seed: 120
+classification_estimated_hours_per_seed: 0.6643558626476735
+defect_training_jobs_per_seed: 360
+total_transformer_jobs_per_seed: 480
+approximate_total_hours_per_seed: 2.657423450590694
+total_transformer_jobs_three_seeds: 1440
+approximate_total_hours_three_seeds: 7.9722703517720825
+planning_hours_per_seed_with_30pct_margin: 3.4546504857679023
+planning_hours_three_seeds_with_30pct_margin: 10.363951457303708
+estimate_excludes_additional_weighted_variants: True
+estimate_excludes_alternative_defect_population: True
+defect_costs_independently_benchmarked: False
+full_transformer_budget_authorized: False
+
+6. PROPOSED PRIMARY BASELINE DECISION
+model_id                             proposed_role   status
+     B01                     Prevalence comparator   RETAIN
+     B02           Primary classification fallback PROPOSED
+     B03 Original transformer feasibility evidence PRESERVE
+  B03_W1          Exploratory imbalance experiment PRESERVE
+  B03_W2            Optional transformer extension    DEFER
+     B04  Transformer hierarchy-closure comparator    DEFER
+     D00              Defect prevalence comparator   RETAIN
+     D01              Linguistic defect comparator   RETAIN
+     D02         Primary non-conformance predictor PROPOSED
+     D03             Transformer defect prediction    DEFER
+
+7. REMAINING IMPLEMENTATION REQUIREMENTS
+
+8. ARTIFACT PRESERVATION
+Inherited artifacts preserved: PASS
+Frozen artifacts preserved: PASS
+
+==============================================================================
+09 | FINAL BASELINE CONFIGURATION REVIEW
+==============================================================================
+Completed scripts verified     : 13
+Inherited artifacts verified   : 236
+Frozen artifacts verified      : 422
+Proposed primary classifier    : B02
+Proposed primary defect model  : D02
+Primary defect                 : NON-CONFORMANCE
+Estimated transformer jobs     : 480 per seed
+Estimated hours per seed       : 2.657
+
+RESEARCH STATUS
+Baseline decision review       : COMPLETED
+Primary baseline approval      : PENDING
+Protocol amendment             : PROPOSED
+Additional training            : NO
+Full transformer budget        : NOT APPROVED
+Reserved calibration access    : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO
+
+SAVED OUTPUTS
+experiments/baselines/outputs/tables/09_classification_evidence_register.csv
+experiments/baselines/outputs/tables/09_defect_evidence_register.csv
+experiments/baselines/outputs/tables/09_transformer_category_concentration.csv
+experiments/baselines/outputs/tables/09_baseline_limitation_register.csv
+experiments/baselines/outputs/tables/09_partition_adjusted_transformer_budget.csv
+experiments/baselines/outputs/validated/09_transformer_budget_assessment.json
+experiments/baselines/outputs/tables/09_proposed_baseline_decisions.csv
+experiments/baselines/configs/09_primary_baseline_decision_proposal.json
+experiments/baselines/outputs/tables/09_remaining_implementation_requirements.csv
+experiments/baselines/outputs/validated/09_baseline_configuration_budget_review_manifest.json

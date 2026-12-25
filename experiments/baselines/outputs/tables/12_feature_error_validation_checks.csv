@@ -1,0 +1,193 @@
+check,status
+All sixteen prerequisite scripts verified,PASS
+Frozen release manifest unchanged,PASS
+All frozen artifacts verified,PASS
+Approved baseline amendment preserved,PASS
+Development feature work authorized,PASS
+Reserved partitions remain blocked,PASS
+Unique frozen specification: 07_error_estimator_feature_sets.json,PASS
+Unique frozen specification: 07_error_estimator_configuration.json,PASS
+Unique frozen specification: 07_feature_numerical_policy.json,PASS
+Unique frozen specification: 07_text_feature_definition.json,PASS
+Unique frozen specification: 08_model_selection_metric_policy.json,PASS
+Registered E00-E04 dimensions preserved,PASS
+Metadata excluded from predictor schema,PASS
+Original prediction threshold preserved,PASS
+E04 adds exactly one defect feature,PASS
+Fold 1: operational/gold metadata aligned,PASS
+Fold 1: expected development population,PASS
+Fold 1/E00: exact feature schema,PASS
+Fold 1/E00: metadata aligned,PASS
+Fold 1/E00: numerical validity,PASS
+Fold 1/E01: exact feature schema,PASS
+Fold 1/E01: metadata aligned,PASS
+Fold 1/E01: numerical validity,PASS
+Fold 1/E02: exact feature schema,PASS
+Fold 1/E02: metadata aligned,PASS
+Fold 1/E02: numerical validity,PASS
+Fold 1/E03: exact feature schema,PASS
+Fold 1/E03: metadata aligned,PASS
+Fold 1/E03: numerical validity,PASS
+Fold 1/E04: exact feature schema,PASS
+Fold 1/E04: metadata aligned,PASS
+Fold 1/E04: numerical validity,PASS
+Fold 1: E03/E04 exact shared feature equality,PASS
+Outer 1/Crossfit 1: training-only prevalence,PASS
+Outer 1/Crossfit 1/E00: features reproduced,PASS
+Outer 1/Crossfit 1/E01: features reproduced,PASS
+Outer 1/Crossfit 1/E02: features reproduced,PASS
+Outer 1/Crossfit 1/E03: features reproduced,PASS
+Outer 1/Crossfit 1/E04: features reproduced,PASS
+Outer 1/Crossfit 1: classification gold reconciled,PASS
+Outer 1/Crossfit 1: stored classification decisions,PASS
+Outer 1/Crossfit 1: exact error decomposition,PASS
+Outer 1/Crossfit 1: nonempty gold child sets,PASS
+Outer 1/Crossfit 1: empty child implies exact error,PASS
+Outer 1/Crossfit 2: training-only prevalence,PASS
+Outer 1/Crossfit 2/E00: features reproduced,PASS
+Outer 1/Crossfit 2/E01: features reproduced,PASS
+Outer 1/Crossfit 2/E02: features reproduced,PASS
+Outer 1/Crossfit 2/E03: features reproduced,PASS
+Outer 1/Crossfit 2/E04: features reproduced,PASS
+Outer 1/Crossfit 2: classification gold reconciled,PASS
+Outer 1/Crossfit 2: stored classification decisions,PASS
+Outer 1/Crossfit 2: exact error decomposition,PASS
+Outer 1/Crossfit 2: nonempty gold child sets,PASS
+Outer 1/Crossfit 2: empty child implies exact error,PASS
+Outer 1/Crossfit 3: training-only prevalence,PASS
+Outer 1/Crossfit 3/E00: features reproduced,PASS
+Outer 1/Crossfit 3/E01: features reproduced,PASS
+Outer 1/Crossfit 3/E02: features reproduced,PASS
+Outer 1/Crossfit 3/E03: features reproduced,PASS
+Outer 1/Crossfit 3/E04: features reproduced,PASS
+Outer 1/Crossfit 3: classification gold reconciled,PASS
+Outer 1/Crossfit 3: stored classification decisions,PASS
+Outer 1/Crossfit 3: exact error decomposition,PASS
+Outer 1/Crossfit 3: nonempty gold child sets,PASS
+Outer 1/Crossfit 3: empty child implies exact error,PASS
+Fold 1: historical error metadata aligned,PASS
+Fold 1: child_exact_set_error reproduced,PASS
+Fold 1: child_omission reproduced,PASS
+Fold 1: child_commission reproduced,PASS
+Fold 1: empty_child_prediction reproduced,PASS
+Fold 1: primary error target trainable,PASS
+Fold 2: operational/gold metadata aligned,PASS
+Fold 2: expected development population,PASS
+Fold 2/E00: exact feature schema,PASS
+Fold 2/E00: metadata aligned,PASS
+Fold 2/E00: numerical validity,PASS
+Fold 2/E01: exact feature schema,PASS
+Fold 2/E01: metadata aligned,PASS
+Fold 2/E01: numerical validity,PASS
+Fold 2/E02: exact feature schema,PASS
+Fold 2/E02: metadata aligned,PASS
+Fold 2/E02: numerical validity,PASS
+Fold 2/E03: exact feature schema,PASS
+Fold 2/E03: metadata aligned,PASS
+Fold 2/E03: numerical validity,PASS
+Fold 2/E04: exact feature schema,PASS
+Fold 2/E04: metadata aligned,PASS
+Fold 2/E04: numerical validity,PASS
+Fold 2: E03/E04 exact shared feature equality,PASS
+Outer 2/Crossfit 1: training-only prevalence,PASS
+Outer 2/Crossfit 1/E00: features reproduced,PASS
+Outer 2/Crossfit 1/E01: features reproduced,PASS
+Outer 2/Crossfit 1/E02: features reproduced,PASS
+Outer 2/Crossfit 1/E03: features reproduced,PASS
+Outer 2/Crossfit 1/E04: features reproduced,PASS
+Outer 2/Crossfit 1: classification gold reconciled,PASS
+Outer 2/Crossfit 1: stored classification decisions,PASS
+Outer 2/Crossfit 1: exact error decomposition,PASS
+Outer 2/Crossfit 1: nonempty gold child sets,PASS
+Outer 2/Crossfit 1: empty child implies exact error,PASS
+Outer 2/Crossfit 2: training-only prevalence,PASS
+Outer 2/Crossfit 2/E00: features reproduced,PASS
+Outer 2/Crossfit 2/E01: features reproduced,PASS
+Outer 2/Crossfit 2/E02: features reproduced,PASS
+Outer 2/Crossfit 2/E03: features reproduced,PASS
+Outer 2/Crossfit 2/E04: features reproduced,PASS
+Outer 2/Crossfit 2: classification gold reconciled,PASS
+Outer 2/Crossfit 2: stored classification decisions,PASS
+Outer 2/Crossfit 2: exact error decomposition,PASS
+Outer 2/Crossfit 2: nonempty gold child sets,PASS
+Outer 2/Crossfit 2: empty child implies exact error,PASS
+Outer 2/Crossfit 3: training-only prevalence,PASS
+Outer 2/Crossfit 3/E00: features reproduced,PASS
+Outer 2/Crossfit 3/E01: features reproduced,PASS
+Outer 2/Crossfit 3/E02: features reproduced,PASS
+Outer 2/Crossfit 3/E03: features reproduced,PASS
+Outer 2/Crossfit 3/E04: features reproduced,PASS
+Outer 2/Crossfit 3: classification gold reconciled,PASS
+Outer 2/Crossfit 3: stored classification decisions,PASS
+Outer 2/Crossfit 3: exact error decomposition,PASS
+Outer 2/Crossfit 3: nonempty gold child sets,PASS
+Outer 2/Crossfit 3: empty child implies exact error,PASS
+Fold 2: historical error metadata aligned,PASS
+Fold 2: child_exact_set_error reproduced,PASS
+Fold 2: child_omission reproduced,PASS
+Fold 2: child_commission reproduced,PASS
+Fold 2: empty_child_prediction reproduced,PASS
+Fold 2: primary error target trainable,PASS
+Fold 3: operational/gold metadata aligned,PASS
+Fold 3: expected development population,PASS
+Fold 3/E00: exact feature schema,PASS
+Fold 3/E00: metadata aligned,PASS
+Fold 3/E00: numerical validity,PASS
+Fold 3/E01: exact feature schema,PASS
+Fold 3/E01: metadata aligned,PASS
+Fold 3/E01: numerical validity,PASS
+Fold 3/E02: exact feature schema,PASS
+Fold 3/E02: metadata aligned,PASS
+Fold 3/E02: numerical validity,PASS
+Fold 3/E03: exact feature schema,PASS
+Fold 3/E03: metadata aligned,PASS
+Fold 3/E03: numerical validity,PASS
+Fold 3/E04: exact feature schema,PASS
+Fold 3/E04: metadata aligned,PASS
+Fold 3/E04: numerical validity,PASS
+Fold 3: E03/E04 exact shared feature equality,PASS
+Outer 3/Crossfit 1: training-only prevalence,PASS
+Outer 3/Crossfit 1/E00: features reproduced,PASS
+Outer 3/Crossfit 1/E01: features reproduced,PASS
+Outer 3/Crossfit 1/E02: features reproduced,PASS
+Outer 3/Crossfit 1/E03: features reproduced,PASS
+Outer 3/Crossfit 1/E04: features reproduced,PASS
+Outer 3/Crossfit 1: classification gold reconciled,PASS
+Outer 3/Crossfit 1: stored classification decisions,PASS
+Outer 3/Crossfit 1: exact error decomposition,PASS
+Outer 3/Crossfit 1: nonempty gold child sets,PASS
+Outer 3/Crossfit 1: empty child implies exact error,PASS
+Outer 3/Crossfit 2: training-only prevalence,PASS
+Outer 3/Crossfit 2/E00: features reproduced,PASS
+Outer 3/Crossfit 2/E01: features reproduced,PASS
+Outer 3/Crossfit 2/E02: features reproduced,PASS
+Outer 3/Crossfit 2/E03: features reproduced,PASS
+Outer 3/Crossfit 2/E04: features reproduced,PASS
+Outer 3/Crossfit 2: classification gold reconciled,PASS
+Outer 3/Crossfit 2: stored classification decisions,PASS
+Outer 3/Crossfit 2: exact error decomposition,PASS
+Outer 3/Crossfit 2: nonempty gold child sets,PASS
+Outer 3/Crossfit 2: empty child implies exact error,PASS
+Outer 3/Crossfit 3: training-only prevalence,PASS
+Outer 3/Crossfit 3/E00: features reproduced,PASS
+Outer 3/Crossfit 3/E01: features reproduced,PASS
+Outer 3/Crossfit 3/E02: features reproduced,PASS
+Outer 3/Crossfit 3/E03: features reproduced,PASS
+Outer 3/Crossfit 3/E04: features reproduced,PASS
+Outer 3/Crossfit 3: classification gold reconciled,PASS
+Outer 3/Crossfit 3: stored classification decisions,PASS
+Outer 3/Crossfit 3: exact error decomposition,PASS
+Outer 3/Crossfit 3: nonempty gold child sets,PASS
+Outer 3/Crossfit 3: empty child implies exact error,PASS
+Fold 3: historical error metadata aligned,PASS
+Fold 3: child_exact_set_error reproduced,PASS
+Fold 3: child_omission reproduced,PASS
+Fold 3: child_commission reproduced,PASS
+Fold 3: empty_child_prediction reproduced,PASS
+Fold 3: primary error target trainable,PASS
+Primary error target trainable in all outer folds,PASS
+Expected error support profile count,PASS
+All 2573 development error targets reconstructed,PASS
+Inherited artifacts preserved,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

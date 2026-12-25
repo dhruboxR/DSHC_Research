@@ -1,0 +1,62 @@
+test,status
+Script 00 validation passed,PASS
+Script 01 validation passed,PASS
+Script 02 validation passed,PASS
+Script 03 validation passed,PASS
+Frozen release manifest unchanged,PASS
+"Outer 1, crossfit 1: output dimensions",PASS
+"Outer 1, crossfit 1: valid probabilities",PASS
+"Outer 1, crossfit 1: unsupported label fallback",PASS
+"Outer 1, crossfit 1: correct training boundaries",PASS
+"Outer 1, crossfit 2: output dimensions",PASS
+"Outer 1, crossfit 2: valid probabilities",PASS
+"Outer 1, crossfit 2: unsupported label fallback",PASS
+"Outer 1, crossfit 2: correct training boundaries",PASS
+"Outer 1, crossfit 3: output dimensions",PASS
+"Outer 1, crossfit 3: valid probabilities",PASS
+"Outer 1, crossfit 3: unsupported label fallback",PASS
+"Outer 1, crossfit 3: correct training boundaries",PASS
+"Outer 2, crossfit 1: output dimensions",PASS
+"Outer 2, crossfit 1: valid probabilities",PASS
+"Outer 2, crossfit 1: unsupported label fallback",PASS
+"Outer 2, crossfit 1: correct training boundaries",PASS
+"Outer 2, crossfit 2: output dimensions",PASS
+"Outer 2, crossfit 2: valid probabilities",PASS
+"Outer 2, crossfit 2: unsupported label fallback",PASS
+"Outer 2, crossfit 2: correct training boundaries",PASS
+"Outer 2, crossfit 3: output dimensions",PASS
+"Outer 2, crossfit 3: valid probabilities",PASS
+"Outer 2, crossfit 3: unsupported label fallback",PASS
+"Outer 2, crossfit 3: correct training boundaries",PASS
+"Outer 3, crossfit 1: output dimensions",PASS
+"Outer 3, crossfit 1: valid probabilities",PASS
+"Outer 3, crossfit 1: unsupported label fallback",PASS
+"Outer 3, crossfit 1: correct training boundaries",PASS
+"Outer 3, crossfit 2: output dimensions",PASS
+"Outer 3, crossfit 2: valid probabilities",PASS
+"Outer 3, crossfit 2: unsupported label fallback",PASS
+"Outer 3, crossfit 2: correct training boundaries",PASS
+"Outer 3, crossfit 3: output dimensions",PASS
+"Outer 3, crossfit 3: valid probabilities",PASS
+"Outer 3, crossfit 3: unsupported label fallback",PASS
+"Outer 3, crossfit 3: correct training boundaries",PASS
+Expected 2573 OOF predictions,PASS
+OOF predictions unique within outer fold,PASS
+Predictions match frozen OOF slots,PASS
+Gold and prediction identifiers aligned,PASS
+All 49 probability dimensions retained,PASS
+Gold labels excluded from prediction file,PASS
+All 108 tuning configurations evaluated,PASS
+All 12 model configurations selected,PASS
+Expected total classification pipeline fits,PASS
+Expected development metric records,PASS
+Three final development models saved,PASS
+B01 and B02 gold outcomes identical,PASS
+Holdout fitting prohibited,PASS
+Serialized model cannot be refitted,PASS
+Predictions independent of holdout gold values,PASS
+Serialized model reproduces OOF predictions,PASS
+Outer test access remains prohibited,PASS
+Reserved calibration access remains prohibited,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

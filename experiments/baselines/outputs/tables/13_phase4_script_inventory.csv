@@ -1,0 +1,19 @@
+script,description,type,status
+00,Workspace and dataset integrity,Planned,COMPLETED
+01,Frozen dataset loader,Planned,COMPLETED
+02,Training-only preprocessing,Planned,COMPLETED
+03,Prevalence classification baseline,Planned,COMPLETED
+04,Logistic classification baseline,Planned,COMPLETED
+05,Specification defect baselines,Planned,COMPLETED
+06,Traditional baseline integration,Planned,COMPLETED
+07,Transformer hardware feasibility,Planned,COMPLETED
+08,DistilBERT development pilot,Planned,COMPLETED
+08A,Prediction collapse diagnostics,Additional diagnostic,COMPLETED
+08B,Imbalance weight feasibility,Additional diagnostic,COMPLETED
+08C,Controlled imbalance experiments,Additional diagnostic,COMPLETED
+08D,Matched baseline assessment,Additional diagnostic,COMPLETED
+09,Baseline and budget review,Planned,COMPLETED
+10,Scientific baseline approval,Planned,COMPLETED
+11,Operational prediction features,Planned,COMPLETED
+12,Feature and error target validation,Planned,COMPLETED
+13,Final readiness assessment,Planned,SEMANTIC_REVIEW_PENDING

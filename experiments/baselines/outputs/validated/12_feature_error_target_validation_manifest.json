@@ -1,0 +1,69 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "12",
+  "created_at": "2026-12-13T00:46:18.753000",
+  "verified_inherited_artifacts": 270,
+  "frozen_artifacts_verified": 422,
+  "development_oof_slots": 2573,
+  "feature_configurations_validated": 5,
+  "feature_files_reconciled": 15,
+  "error_target_files_generated": 3,
+  "error_support_profiles": 60,
+  "feature_variability_profiles": 15,
+  "validation_checks": 192,
+  "all_validation_checks_passed": true,
+  "operational_features_reproduced": true,
+  "matched_E03_E04_contract_validated": true,
+  "primary_error_targets_reconstructed": true,
+  "primary_error_target_trainable_all_outer_folds": true,
+  "frozen_specification_semantic_review_pending": true,
+  "error_estimator_training_performed": false,
+  "model_training_performed": false,
+  "empirical_hypotheses_tested": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/validated/12_frozen_feature_specification_snapshot.json",
+      "sha256": "5f9e8609ca937f6c74774ccbf4c17c8d18cf2c5ebcf8db3ab47ef272e94b88f3"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/12_frozen_specification_register.csv",
+      "sha256": "c75e2d2b230d4a38fbb715f881bd436e94ed173369a20b3ca143e95dee815e82"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/error_targets/fold_1/12_development_error_targets.csv",
+      "sha256": "20ae44f92758d7d64e6f22831bfbb69d31ac70b0698a1c4874f84b280c79e830"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/error_targets/fold_2/12_development_error_targets.csv",
+      "sha256": "ea54d13d33a211d0894d7f4fdc027aff173f5e22b4c3d5a9f598e241e0cc0626"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/error_targets/fold_3/12_development_error_targets.csv",
+      "sha256": "d17147fd599fa4d7adf67256f4e14f579b42544b0cd2373a99bec5a0993acf11"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/12_error_target_support.csv",
+      "sha256": "92b173e6fe907ca6309a34bb1e503c9b27ca43815662777463935fb5ca59af15"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/12_primary_error_target_support.csv",
+      "sha256": "05dfdf42dd25a185be38c519f5b80d8c4b0c9df1d92180808d7cb4e7e3837a69"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/12_feature_variability_profiles.csv",
+      "sha256": "25cabfaad6d5d65663db62738398d56a57236b5046230258d6ae5a38b561df50"
+    },
+    {
+      "path": "experiments/baselines/configs/12_development_supervision_contract.json",
+      "sha256": "0daecebe811d6c2f1af07d22b0476155dd4e514d84ec5abcc373e58753f561c7"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/12_feature_error_validation_checks.csv",
+      "sha256": "9f7cf206e1a5b9a13ecbf4b927f70b79ba6e25491f66d22f45b5ff89517f6244"
+    }
+  ]
+}

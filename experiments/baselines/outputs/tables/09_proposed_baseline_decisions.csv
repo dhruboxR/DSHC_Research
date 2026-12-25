@@ -1,0 +1,11 @@
+model_id,proposed_role,status
+B01,Prevalence comparator,RETAIN
+B02,Primary classification fallback,PROPOSED
+B03,Original transformer feasibility evidence,PRESERVE
+B03_W1,Exploratory imbalance experiment,PRESERVE
+B03_W2,Optional transformer extension,DEFER
+B04,Transformer hierarchy-closure comparator,DEFER
+D00,Defect prevalence comparator,RETAIN
+D01,Linguistic defect comparator,RETAIN
+D02,Primary non-conformance predictor,PROPOSED
+D03,Transformer defect prediction,DEFER

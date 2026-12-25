@@ -1,0 +1,133 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+10 | SCIENTIFIC BASELINE DECISION AND PROTOCOL AMENDMENT
+================================================================================
+Execution time: 2026-12-12T18:41:55.725680+00:00
+
+1. INHERITED ARTIFACT VERIFICATION
+Script 00 validation                                            : PASS
+Script 01 validation                                            : PASS
+Script 02 validation                                            : PASS
+Script 03 validation                                            : PASS
+Script 04 validation                                            : PASS
+Script 05 validation                                            : PASS
+Script 06 validation                                            : PASS
+Script 07 validation                                            : PASS
+Script 08A validation                                           : PASS
+Script 08B validation                                           : PASS
+Script 08C validation                                           : PASS
+Script 08D validation                                           : PASS
+Script 08 validation                                            : PASS
+Script 09 validation                                            : PASS
+All fourteen prerequisite scripts completed                     : PASS
+Frozen release manifest unchanged                               : PASS
+All 422 frozen artifacts verified                               : PASS
+Inherited artifacts verified: 245
+
+2. BASELINE PROPOSAL REVIEW
+Proposal remains unapproved                                     : PASS
+Proposed primary classifier is B02                              : PASS
+Proposed primary defect predictor is D02                        : PASS
+Primary defect remains non-conformance                          : PASS
+Unchanged policy: research_question_changes                     : PASS
+Unchanged policy: dataset_changes                               : PASS
+Unchanged policy: partition_changes                             : PASS
+Unchanged policy: classification_threshold_changes              : PASS
+Unchanged policy: primary_error_comparison_changes              : PASS
+Unchanged policy: primary_selective_comparison_changes          : PASS
+
+3. DEVELOPMENT EVIDENCE
+B02 complete development OOF available                          : PASS
+B02 eligible for development integration                        : PASS
+D02 non-conformance metrics available                           : PASS
+Transformer category concentration documented                   : PASS
+B02_mean_child_micro_f1: 0.2263
+B02_mean_child_macro_f1: 0.0301
+B02_mean_exact_set_error: 0.8537
+B02_mean_empty_prediction_rate: 0.7879
+D02_non_conformance_average_precision: 0.9434
+D02_non_conformance_auroc: 0.8982
+D02_non_conformance_f1: 0.8820
+D02_non_conformance_brier_score: 0.1203
+W2_minimum_predicted_categories: 2.0000
+W2_maximum_predicted_categories: 3.0000
+
+4. DEVELOPMENT PREDICTION CONTRACT
+Fold 1: correct development records                             : PASS
+Fold 1: prediction and gold alignment                           : PASS
+Fold 1: unique development identifiers                          : PASS
+Fold 1: B02 probability dimensions                              : PASS
+Fold 1: D02 non-conformance prediction available                : PASS
+Fold 1: no raw defect outcomes in operational table             : PASS
+Fold 2: correct development records                             : PASS
+Fold 2: prediction and gold alignment                           : PASS
+Fold 2: unique development identifiers                          : PASS
+Fold 2: B02 probability dimensions                              : PASS
+Fold 2: D02 non-conformance prediction available                : PASS
+Fold 2: no raw defect outcomes in operational table             : PASS
+Fold 3: correct development records                             : PASS
+Fold 3: prediction and gold alignment                           : PASS
+Fold 3: unique development identifiers                          : PASS
+Fold 3: B02 probability dimensions                              : PASS
+Fold 3: D02 non-conformance prediction available                : PASS
+Fold 3: no raw defect outcomes in operational table             : PASS
+
+5. SCIENTIFIC DECISION REGISTER
+decision_id                                               decision   status
+       BD01                 B02 as primary classification fallback APPROVED
+       BD02               D02 as primary non-conformance predictor APPROVED
+       BD03                    Retain B01, D00 and D01 comparators APPROVED
+       BD04         Preserve original B03 and exploratory variants APPROVED
+       BD05                     Defer full transformer experiments APPROVED
+       BD06         Retain frozen taxonomy, targets and partitions APPROVED
+       BD07      Retain original research questions and hypotheses APPROVED
+       BD08      Retain original threshold and primary comparisons APPROVED
+       BD09 Restrict subsequent development to approved partitions APPROVED
+       BD10      Keep calibration and outer test execution blocked APPROVED
+
+7. RECORD VERSIONED PROTOCOL AMENDMENT
+Original outer test prediction remains prohibited               : PASS
+Original outer test metric computation prohibited               : PASS
+Original full transformer execution prohibited                  : PASS
+
+9. ARTIFACT PRESERVATION
+Inherited artifacts preserved                                   : PASS
+All 422 frozen artifacts preserved                              : PASS
+Frozen release manifest preserved                               : PASS
+Original authorization configuration preserved                  : PASS
+
+================================================================================
+10 | FINAL SCIENTIFIC BASELINE APPROVAL SUMMARY
+================================================================================
+Prerequisite scripts verified : 14
+Inherited artifacts verified : 245
+Frozen artifacts verified    : 422
+Scientific decisions approved: 10
+Validation checks            : 56
+
+RESEARCH STATUS
+Primary classifier           : B02
+Primary defect predictor     : D02
+Primary defect               : NON-CONFORMANCE
+Scientific baseline approval : APPROVED
+Baseline protocol amendment  : APPROVED
+Original protocol preserved  : YES
+Development feature work     : AUTHORIZED
+Full transformer budget      : NOT APPROVED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Model training               : NO
+Research hypotheses tested   : NO
+
+SAVED OUTPUTS
+experiments/baselines/configs/10_approved_baseline_amendment.json
+documentation/experimental_protocol/10_phase4_baseline_protocol_amendment.md
+experiments/baselines/outputs/tables/10_scientific_baseline_decision_register.csv
+experiments/baselines/outputs/tables/10_approved_prediction_contract.csv
+experiments/baselines/outputs/tables/10_scientific_approval_validation_checks.csv
+experiments/baselines/outputs/validated/10_scientific_baseline_approval_manifest.json
+
+================================================================================
+10 | SCIENTIFIC BASELINE APPROVAL COMPLETED
+================================================================================

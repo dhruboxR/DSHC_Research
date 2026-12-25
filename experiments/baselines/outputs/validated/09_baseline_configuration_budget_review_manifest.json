@@ -1,0 +1,61 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "09",
+  "verified_inherited_artifacts": 236,
+  "frozen_artifacts_verified": 422,
+  "completed_scripts_verified": 13,
+  "classification_evidence_consolidated": true,
+  "defect_evidence_consolidated": true,
+  "partition_adjusted_budget_completed": true,
+  "primary_baseline_decision_proposed": true,
+  "proposed_primary_classifier": "B02",
+  "proposed_primary_defect_model": "D02",
+  "primary_baseline_decision_approved": false,
+  "protocol_amendment_approved": false,
+  "all_validation_checks_passed": true,
+  "model_training_performed": false,
+  "full_transformer_budget_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/tables/09_classification_evidence_register.csv",
+      "sha256": "f6fb7ed1bc1d76198d6c62843bc57ae669a29ff350cf2f058acdd39e21342ff3"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/09_defect_evidence_register.csv",
+      "sha256": "0ecfd4ac802f06661b77f6f32224c8a97a2bfaea41217781d774f80fa9bece48"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/09_transformer_category_concentration.csv",
+      "sha256": "d06d23939607145dc322acef1c466267696059c85c754e06caea30a4a220cbac"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/09_baseline_limitation_register.csv",
+      "sha256": "ee55510d4408e10badce73d5187667e9f7b5042d94ef2a17f5d10dff9600631f"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/09_partition_adjusted_transformer_budget.csv",
+      "sha256": "0a6667a9dedcf8e3b2a93dc08a5007eac8005ac33116099a55b1342b58a52714"
+    },
+    {
+      "path": "experiments/baselines/outputs/validated/09_transformer_budget_assessment.json",
+      "sha256": "b769dd7af4a940502dcf0fa990b67bceac1183d1b10691286930feaa3d5480fb"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/09_proposed_baseline_decisions.csv",
+      "sha256": "a064956436e66359520fd61fb15591e0700674a65aae1fe14fdd46a50f4b3842"
+    },
+    {
+      "path": "experiments/baselines/configs/09_primary_baseline_decision_proposal.json",
+      "sha256": "373b5464590003eb3cef9c7b2047bfe52b307f76d50e2b19b42cdb770ac2d829"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/09_remaining_implementation_requirements.csv",
+      "sha256": "9ccabc570e750b6b807dd58fa1d4892fd438618a52e77ea49a9ec15e276b545d"
+    }
+  ]
+}

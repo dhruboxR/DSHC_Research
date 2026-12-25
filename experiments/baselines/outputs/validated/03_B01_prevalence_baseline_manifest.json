@@ -1,0 +1,56 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "03",
+  "model_id": "B01",
+  "created_at": "2026-12-13T00:12:00.421961",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 20,
+  "baseline_implemented": true,
+  "development_prevalence_estimators_fitted": 9,
+  "classification_dimensions": 49,
+  "development_oof_predictions": 2573,
+  "development_metric_records": 12,
+  "actual_oof_predictions_generated": true,
+  "validation_checks": 54,
+  "all_validation_checks_passed": true,
+  "text_based_model_training_performed": false,
+  "transformer_training_performed": false,
+  "outer_test_execution_authorized": false,
+  "outer_test_predictions_generated": false,
+  "calibration_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/scripts/dshc_prevalence_baseline.py",
+      "sha256": "9e194c68ced5ad6607484e37938120c8991ab87f7c5d8b674679a4eaaf8b0817"
+    },
+    {
+      "path": "experiments/baselines/configs/03_B01_prevalence_configuration.json",
+      "sha256": "3b563dc9ca78f5f5afb9b34923bfba0d6eea07008d4f0b9470fd1f1c6187be76"
+    },
+    {
+      "path": "experiments/baselines/outputs/predictions/03_B01_primary_development_oof_predictions.csv",
+      "sha256": "3036dce66a79fabecd62ebc9d4e34061a56894efc743cfb55e94b6e2ed0d0ebb"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/03_B01_primary_development_oof_gold.csv",
+      "sha256": "43682e3b265efe9c665d789e7f3cbcf5fba4e9f157b1acc90ef3c0d6e4f28470"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/03_B01_primary_development_metrics.csv",
+      "sha256": "846bddec0471059af712db2e874c76cfee70d417829ff8cafc397ac478d467e3"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/03_B01_training_label_prevalence.csv",
+      "sha256": "8e96aaf099ad0849cbbd6c14a9c33d4df951786856ef74732ab168396331b162"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/03_B01_validation_tests.csv",
+      "sha256": "63b85744fee3ade8596dd12b4591f32015d995d5fc8a7e0b899186d7081ab924"
+    }
+  ]
+}

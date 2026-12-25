@@ -1,0 +1,157 @@
+check,status
+Script 00 validation,PASS
+Script 01 validation,PASS
+Script 02 validation,PASS
+Script 03 validation,PASS
+Script 04 validation,PASS
+Frozen release manifest unchanged,PASS
+D00/non_conformance/1/1: valid OOF probabilities,PASS
+D00/non_conformance/1/2: valid OOF probabilities,PASS
+D00/non_conformance/1/3: valid OOF probabilities,PASS
+D00/non_conformance/2/1: valid OOF probabilities,PASS
+D00/non_conformance/2/2: valid OOF probabilities,PASS
+D00/non_conformance/2/3: valid OOF probabilities,PASS
+D00/non_conformance/3/1: valid OOF probabilities,PASS
+D00/non_conformance/3/2: valid OOF probabilities,PASS
+D00/non_conformance/3/3: valid OOF probabilities,PASS
+D00/non_singularity/1/1: valid OOF probabilities,PASS
+D00/non_singularity/1/2: valid OOF probabilities,PASS
+D00/non_singularity/1/3: valid OOF probabilities,PASS
+D00/non_singularity/2/1: valid OOF probabilities,PASS
+D00/non_singularity/2/2: valid OOF probabilities,PASS
+D00/non_singularity/2/3: valid OOF probabilities,PASS
+D00/non_singularity/3/1: valid OOF probabilities,PASS
+D00/non_singularity/3/2: valid OOF probabilities,PASS
+D00/non_singularity/3/3: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/1/1: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/1/2: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/1/3: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/2/1: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/2/2: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/2/3: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/3/1: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/3/2: valid OOF probabilities,PASS
+D00/ambiguity_cue_present/3/3: valid OOF probabilities,PASS
+D01/non_conformance/1/1: valid OOF probabilities,PASS
+D01/non_conformance/1/2: valid OOF probabilities,PASS
+D01/non_conformance/1/3: valid OOF probabilities,PASS
+D01/non_conformance/2/1: valid OOF probabilities,PASS
+D01/non_conformance/2/2: valid OOF probabilities,PASS
+D01/non_conformance/2/3: valid OOF probabilities,PASS
+D01/non_conformance/3/1: valid OOF probabilities,PASS
+D01/non_conformance/3/2: valid OOF probabilities,PASS
+D01/non_conformance/3/3: valid OOF probabilities,PASS
+D01/non_singularity/1/1: valid OOF probabilities,PASS
+D01/non_singularity/1/2: valid OOF probabilities,PASS
+D01/non_singularity/1/3: valid OOF probabilities,PASS
+D01/non_singularity/2/1: valid OOF probabilities,PASS
+D01/non_singularity/2/2: valid OOF probabilities,PASS
+D01/non_singularity/2/3: valid OOF probabilities,PASS
+D01/non_singularity/3/1: valid OOF probabilities,PASS
+D01/non_singularity/3/2: valid OOF probabilities,PASS
+D01/non_singularity/3/3: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/1/1: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/1/2: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/1/3: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/2/1: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/2/2: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/2/3: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/3/1: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/3/2: valid OOF probabilities,PASS
+D01/ambiguity_cue_present/3/3: valid OOF probabilities,PASS
+D02/non_conformance/1/1: valid OOF probabilities,PASS
+D02/non_conformance/1/2: valid OOF probabilities,PASS
+D02/non_conformance/1/3: valid OOF probabilities,PASS
+D02/non_conformance/2/1: valid OOF probabilities,PASS
+D02/non_conformance/2/2: valid OOF probabilities,PASS
+D02/non_conformance/2/3: valid OOF probabilities,PASS
+D02/non_conformance/3/1: valid OOF probabilities,PASS
+D02/non_conformance/3/2: valid OOF probabilities,PASS
+D02/non_conformance/3/3: valid OOF probabilities,PASS
+D02/non_singularity/1/1: valid OOF probabilities,PASS
+D02/non_singularity/1/2: valid OOF probabilities,PASS
+D02/non_singularity/1/3: valid OOF probabilities,PASS
+D02/non_singularity/2/1: valid OOF probabilities,PASS
+D02/non_singularity/2/2: valid OOF probabilities,PASS
+D02/non_singularity/2/3: valid OOF probabilities,PASS
+D02/non_singularity/3/1: valid OOF probabilities,PASS
+D02/non_singularity/3/2: valid OOF probabilities,PASS
+D02/non_singularity/3/3: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/1/1: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/1/2: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/1/3: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/2/1: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/2/2: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/2/3: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/3/1: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/3/2: valid OOF probabilities,PASS
+D02/ambiguity_cue_present/3/3: valid OOF probabilities,PASS
+D00/non_conformance: all 2573 OOF slots aligned,PASS
+D00/non_conformance: unique OOF predictions,PASS
+D00/non_singularity: all 2573 OOF slots aligned,PASS
+D00/non_singularity: unique OOF predictions,PASS
+D00/ambiguity_cue_present: all 2573 OOF slots aligned,PASS
+D00/ambiguity_cue_present: unique OOF predictions,PASS
+D01/non_conformance: all 2573 OOF slots aligned,PASS
+D01/non_conformance: unique OOF predictions,PASS
+D01/non_singularity: all 2573 OOF slots aligned,PASS
+D01/non_singularity: unique OOF predictions,PASS
+D01/ambiguity_cue_present: all 2573 OOF slots aligned,PASS
+D01/ambiguity_cue_present: unique OOF predictions,PASS
+D02/non_conformance: all 2573 OOF slots aligned,PASS
+D02/non_conformance: unique OOF predictions,PASS
+D02/non_singularity: all 2573 OOF slots aligned,PASS
+D02/non_singularity: unique OOF predictions,PASS
+D02/ambiguity_cue_present: all 2573 OOF slots aligned,PASS
+D02/ambiguity_cue_present: unique OOF predictions,PASS
+Total defect prediction records,PASS
+Gold defect outcome count,PASS
+Gold defect outcomes unique,PASS
+Gold defect values excluded from prediction file,PASS
+All 648 tuning configurations evaluated,PASS
+All 72 logistic configurations selected,PASS
+All 756 estimator fits completed,PASS
+All 108 final and crossfit estimators saved,PASS
+Development metric record count,PASS
+No single-class training cases encountered,PASS
+D00/non_conformance: serialization reproduced,PASS
+D00/non_conformance: gold-independent prediction,PASS
+D00/non_conformance: holdout fitting denied,PASS
+D00/non_conformance: refitting denied,PASS
+D00/non_singularity: serialization reproduced,PASS
+D00/non_singularity: gold-independent prediction,PASS
+D00/non_singularity: holdout fitting denied,PASS
+D00/non_singularity: refitting denied,PASS
+D00/ambiguity_cue_present: serialization reproduced,PASS
+D00/ambiguity_cue_present: gold-independent prediction,PASS
+D00/ambiguity_cue_present: holdout fitting denied,PASS
+D00/ambiguity_cue_present: refitting denied,PASS
+D01/non_conformance: serialization reproduced,PASS
+D01/non_conformance: gold-independent prediction,PASS
+D01/non_conformance: holdout fitting denied,PASS
+D01/non_conformance: refitting denied,PASS
+D01/non_singularity: serialization reproduced,PASS
+D01/non_singularity: gold-independent prediction,PASS
+D01/non_singularity: holdout fitting denied,PASS
+D01/non_singularity: refitting denied,PASS
+D01/ambiguity_cue_present: serialization reproduced,PASS
+D01/ambiguity_cue_present: gold-independent prediction,PASS
+D01/ambiguity_cue_present: holdout fitting denied,PASS
+D01/ambiguity_cue_present: refitting denied,PASS
+D02/non_conformance: serialization reproduced,PASS
+D02/non_conformance: gold-independent prediction,PASS
+D02/non_conformance: holdout fitting denied,PASS
+D02/non_conformance: refitting denied,PASS
+D02/non_singularity: serialization reproduced,PASS
+D02/non_singularity: gold-independent prediction,PASS
+D02/non_singularity: holdout fitting denied,PASS
+D02/non_singularity: refitting denied,PASS
+D02/ambiguity_cue_present: serialization reproduced,PASS
+D02/ambiguity_cue_present: gold-independent prediction,PASS
+D02/ambiguity_cue_present: holdout fitting denied,PASS
+D02/ambiguity_cue_present: refitting denied,PASS
+Outer test access blocked,PASS
+Reserved calibration access blocked,PASS
+Expected logistic regression fits,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

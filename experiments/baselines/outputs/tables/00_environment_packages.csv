@@ -1,0 +1,14 @@
+package,version,available,required_for_initial_baselines
+numpy,2.5.4,True,True
+pandas,3.1.1,True,True
+scipy,1.18.1,True,True
+scikit-learn,1.9.1,True,True
+matplotlib,3.11.2,True,True
+joblib,1.6.0,True,True
+torch,2.14.1+cu130,True,False
+transformers,5.22.1,True,False
+datasets,5.1.0,True,False
+accelerate,1.15.0,True,False
+safetensors,0.8.0,True,False
+statsmodels,,False,False
+psutil,7.2.2,True,False

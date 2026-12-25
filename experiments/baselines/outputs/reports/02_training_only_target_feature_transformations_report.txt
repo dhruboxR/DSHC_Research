@@ -1,0 +1,179 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+02 | TRAINING-ONLY TARGET AND FEATURE TRANSFORMATIONS
+================================================================================
+Execution time: 2026-12-13T00:09:02.286031
+
+1. INHERITED ARTIFACT VERIFICATION
+--------------------------------------------------------------------------------
+Phase 4 initialization passed                                    : PASS
+Dataset loader validation passed                                 : PASS
+Dataset loader implemented                                       : PASS
+Frozen release manifest preserved                                : PASS
+Verified inherited artifacts: 14
+Verified frozen artifacts: 422
+
+2. CREATE REUSABLE PREPROCESSING MODULE
+--------------------------------------------------------------------------------
+Created module: dshc_training_preprocessing.py
+
+3. TRAINING-ONLY TARGET SUPPORT AUDIT
+--------------------------------------------------------------------------------
+All 48 training designs audited                                  : PASS
+All 240 population/task training profiles audited                : PASS
+Target support accounting reconciled                             : PASS
+Prevalence remains within probability range                      : PASS
+Constant targets receive deterministic fallback                  : PASS
+Trainable targets have no fixed fallback                         : PASS
+
+Training target support summary:
+                                   absent_positive_targets  absent_negative_targets
+population         task                                                            
+alternative_defect defect                                0                        0
+pilot_inclusive    classification                      296                        0
+                   defect                                0                        0
+primary            classification                      296                        0
+                   defect                                0                        0
+
+4. PRIMARY OUTER DEVELOPMENT TARGET SUPPORT
+--------------------------------------------------------------------------------
+ outer_fold           task  records  target_dimensions  trainable_targets  absent_positive_targets  absent_negative_targets
+          1 classification      860                 49                 47                        2                        0
+          1         defect      860                  3                  3                        0                        0
+          2 classification      934                 49                 48                        1                        0
+          2         defect      934                  3                  3                        0                        0
+          3 classification      779                 49                 43                        6                        0
+          3         defect      779                  3                  3                        0                        0
+
+5. SYNTHETIC TARGET HANDLING TESTS
+--------------------------------------------------------------------------------
+All-negative target detected                                     : PASS
+All-positive target detected                                     : PASS
+Trainable target detected                                        : PASS
+Training-only prevalence reconstruction                          : PASS
+Full probability dimensions restored                             : PASS
+Absent-positive probability fixed at zero                        : PASS
+Absent-negative probability fixed at one                         : PASS
+Trainable probabilities preserved                                : PASS
+Thresholded predictions correct                                  : PASS
+Exact threshold follows greater-or-equal rule                    : PASS
+All-constant target matrix handled                               : PASS
+Invalid probability values rejected                              : PASS
+
+6. FEATURE TRANSFORMATION VALIDATION
+--------------------------------------------------------------------------------
+Fold 1: tfidf training alignment                                 : PASS
+Fold 1: tfidf holdout alignment                                  : PASS
+Fold 1: tfidf feature alignment                                  : PASS
+Fold 1: TF-IDF vocabulary limit                                  : PASS
+Fold 1: tfidf fitted state preserved                             : PASS
+Fold 1: tfidf finite features                                    : PASS
+Fold 1: linguistic training alignment                            : PASS
+Fold 1: linguistic holdout alignment                             : PASS
+Fold 1: linguistic feature alignment                             : PASS
+Fold 1: linguistic dimensions preserved                          : PASS
+Fold 1: training features centered                               : PASS
+Fold 1: linguistic fitted state preserved                        : PASS
+Fold 1: linguistic finite features                               : PASS
+Fold 2: tfidf training alignment                                 : PASS
+Fold 2: tfidf holdout alignment                                  : PASS
+Fold 2: tfidf feature alignment                                  : PASS
+Fold 2: TF-IDF vocabulary limit                                  : PASS
+Fold 2: tfidf fitted state preserved                             : PASS
+Fold 2: tfidf finite features                                    : PASS
+Fold 2: linguistic training alignment                            : PASS
+Fold 2: linguistic holdout alignment                             : PASS
+Fold 2: linguistic feature alignment                             : PASS
+Fold 2: linguistic dimensions preserved                          : PASS
+Fold 2: training features centered                               : PASS
+Fold 2: linguistic fitted state preserved                        : PASS
+Fold 2: linguistic finite features                               : PASS
+Fold 3: tfidf training alignment                                 : PASS
+Fold 3: tfidf holdout alignment                                  : PASS
+Fold 3: tfidf feature alignment                                  : PASS
+Fold 3: TF-IDF vocabulary limit                                  : PASS
+Fold 3: tfidf fitted state preserved                             : PASS
+Fold 3: tfidf finite features                                    : PASS
+Fold 3: linguistic training alignment                            : PASS
+Fold 3: linguistic holdout alignment                             : PASS
+Fold 3: linguistic feature alignment                             : PASS
+Fold 3: linguistic dimensions preserved                          : PASS
+Fold 3: training features centered                               : PASS
+Fold 3: linguistic fitted state preserved                        : PASS
+Fold 3: linguistic finite features                               : PASS
+
+Feature transformation profiles:
+ outer_fold  crossfit_fold representation  training_records  holdout_records  feature_dimensions  training_only_fit  holdout_fit_performed
+          1              1          tfidf               600              260                2884               True                  False
+          1              1     linguistic               600              260                  29               True                  False
+          2              1          tfidf               646              288                2862               True                  False
+          2              1     linguistic               646              288                  29               True                  False
+          3              1          tfidf               532              247                2497               True                  False
+          3              1     linguistic               532              247                  29               True                  False
+
+7. VALIDATION LEAKAGE GUARD TESTS
+--------------------------------------------------------------------------------
+Holdout target prevalence fitting denied                         : PASS
+Holdout TF-IDF fitting denied                                    : PASS
+Holdout linguistic scaling fitting denied                        : PASS
+Cross-outer-fold transformation denied                           : PASS
+Cross-crossfit-fold transformation denied                        : PASS
+Accidental transformer refitting denied                          : PASS
+Nested validation TF-IDF fitting denied                          : PASS
+
+8. NESTED TRANSFORMATION INTEGRATION
+--------------------------------------------------------------------------------
+Nested training and validation features aligned                  : PASS
+Nested transformation uses only nested fit records               : PASS
+Nested transformer cannot access crossfit holdout                : PASS
+
+9. PREPROCESSING CONFIGURATION
+--------------------------------------------------------------------------------
+
+10. FROZEN ARTIFACT PRESERVATION
+--------------------------------------------------------------------------------
+All 422 frozen artifacts remain unchanged                        : PASS
+Frozen release manifest unchanged                                : PASS
+
+11. SAVE VALIDATION ARTIFACTS
+--------------------------------------------------------------------------------
+
+================================================================================
+02 | FINAL TRAINING PREPROCESSING SUMMARY
+================================================================================
+Training designs audited       : 48
+Population/task profiles       : 240
+Target support records         : 5136
+Feature transformation profiles: 6
+Validation checks              : 73
+Failed validation checks       : 0
+Frozen artifacts verified      : 422
+
+RESEARCH STATUS
+Training-only target handling   : IMPLEMENTED
+Prevalence probability utility  : IMPLEMENTED
+Constant target fallback        : VALIDATED
+TF-IDF transformation           : VALIDATED
+Linguistic feature scaling      : VALIDATED
+Preprocessing leakage guards    : PASS
+Reserved calibration access     : BLOCKED
+Outer test access               : BLOCKED
+Frozen artifacts modified       : NO
+Predictive model training       : NO
+Actual OOF predictions          : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+experiments/baselines/scripts/dshc_training_preprocessing.py
+experiments/baselines/configs/02_training_preprocessing_configuration.json
+experiments/baselines/outputs/tables/02_training_target_support.csv
+experiments/baselines/outputs/tables/02_training_target_support_summary.csv
+experiments/baselines/outputs/tables/02_feature_transformation_profiles.csv
+experiments/baselines/outputs/tables/02_preprocessing_validation_tests.csv
+experiments/baselines/outputs/validated/02_training_preprocessing_manifest.json
+experiments/baselines/outputs/reports/02_training_only_target_feature_transformations_report.txt
+
+================================================================================
+02 | TRAINING PREPROCESSING VALIDATION COMPLETED
+================================================================================

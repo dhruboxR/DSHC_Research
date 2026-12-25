@@ -1,0 +1,66 @@
+check,status
+Frozen dataset directory exists,PASS
+Release manifest exists,PASS
+Final scientific approval manifest exists,PASS
+Correct frozen release identifier,PASS
+Explicit researcher approval recorded,PASS
+Scientific protocol approved,PASS
+Annotation polarity approved,PASS
+Annotation-version policy finalized,PASS
+Dataset freeze completed,PASS
+Baseline implementation authorized,PASS
+Development-only validation authorized,PASS
+Outer test execution remains unauthorized,PASS
+Full transformer budget remains unauthorized,PASS
+Frozen artifact count,PASS
+Frozen inventory checksum,PASS
+Frozen artifact paths are unique,PASS
+All frozen artifacts available,PASS
+All frozen artifact sizes match,PASS
+All frozen artifact checksums match,PASS
+No unexpected files inside frozen release,PASS
+Frozen source checksum verified,PASS
+full_corpus: expected records,PASS
+full_corpus: expected projects,PASS
+full_corpus: unique identifiers,PASS
+primary: expected records,PASS
+primary: expected projects,PASS
+primary: unique identifiers,PASS
+alternative_defect: expected records,PASS
+alternative_defect: expected projects,PASS
+alternative_defect: unique identifiers,PASS
+pilot_inclusive: expected records,PASS
+pilot_inclusive: expected projects,PASS
+pilot_inclusive: unique identifiers,PASS
+Nine parent dimensions,PASS
+Forty child dimensions,PASS
+Classification targets unique and aligned,PASS
+Defect targets unique and aligned,PASS
+Classification targets binary,PASS
+Defect targets binary,PASS
+Gold hierarchy consistency,PASS
+Unsupported documented category preserved,PASS
+Outer assignment count,PASS
+Outer assignment uniqueness,PASS
+Three outer folds,PASS
+Nine cross-fitting designs,PASS
+Twenty-seven nested tuning designs,PASS
+Nine final refit tuning designs,PASS
+Primary OOF slot count,PASS
+Fold 1: project separation,PASS
+Fold 1: component separation,PASS
+Fold 2: project separation,PASS
+Fold 2: component separation,PASS
+Fold 3: project separation,PASS
+Fold 3: component separation,PASS
+Virtual environment active,PASS
+Required traditional ML packages installed,PASS
+Primary defect is non-conformance,PASS
+Primary error comparison preserved,PASS
+Primary selective comparison preserved,PASS
+Incremental feature contract preserved,PASS
+Active module exists: dshc_evaluation_metrics.py,PASS
+Active module exists: dshc_statistical_inference_v2.py,PASS
+Active module exists: dshc_selective_policy_v2.py,PASS
+All frozen artifacts remain unchanged,PASS
+Original frozen source remains unchanged,PASS

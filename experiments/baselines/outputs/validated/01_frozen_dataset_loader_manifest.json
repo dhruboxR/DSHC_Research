@@ -1,0 +1,50 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "01",
+  "created_at": "2026-12-13T00:06:15.736293",
+  "frozen_release": "DSHC_v1",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "frozen_artifacts_verified": 422,
+  "validated_batch_profiles": 177,
+  "validation_checks": 37,
+  "all_validation_checks_passed": true,
+  "primary_oof_slots_verified": 2573,
+  "dataset_loader_implemented": true,
+  "dataset_loader_validated": true,
+  "partition_access_controls_implemented": true,
+  "classification_dimensions": 49,
+  "defect_dimensions": 3,
+  "linguistic_dimensions": 29,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "training_permission_guard_implemented": true,
+  "frozen_artifacts_modified": false,
+  "traditional_baselines_implemented": false,
+  "model_training_performed": false,
+  "actual_oof_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/scripts/dshc_dataset_loader.py",
+      "sha256": "cd96c6dd8ade1435e2972e7b92b477d27b82f2ba1124835c8ded9e72b8ab6712"
+    },
+    {
+      "path": "experiments/baselines/configs/01_dataset_loader_contract.json",
+      "sha256": "0f6d15c041ca7eafe4a927bb0ddfeabda174cad33335ced526a3cb6195eab005"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/01_dataset_loader_batch_profiles.csv",
+      "sha256": "0ac188971ac55f2dc65dcba85a5db569db5b356007c5cf038e386e3ef9bdec90"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/01_access_control_validation_tests.csv",
+      "sha256": "a63f5fad64fdd382a081b6b29bd089fa4d3c723c4dc85067a3d9a1c078c4714a"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/01_verified_primary_oof_slots.csv",
+      "sha256": "0e42a355ac36e4c574ef6a55b9bc683c05f7c9b3b9f4ebc192fabc1a271cd950"
+    }
+  ]
+}

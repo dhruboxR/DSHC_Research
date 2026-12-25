@@ -1,0 +1,309 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+04 | B02 TF-IDF AND LOGISTIC REGRESSION
+================================================================================
+Execution time: 2026-12-13T00:14:38.751266
+
+1. INHERITED ARTIFACT VERIFICATION
+--------------------------------------------------------------------------------
+Script 00 validation passed                                      : PASS
+Script 01 validation passed                                      : PASS
+Script 02 validation passed                                      : PASS
+Script 03 validation passed                                      : PASS
+Frozen release manifest unchanged                                : PASS
+Verified inherited artifacts: 27
+Verified frozen artifacts: 422
+
+2. CREATE REUSABLE LOGISTIC CLASSIFIER
+--------------------------------------------------------------------------------
+Created module: dshc_logistic_baseline.py
+
+3. NESTED HYPERPARAMETER TUNING
+--------------------------------------------------------------------------------
+
+4. DEVELOPMENT OOF GENERATION
+--------------------------------------------------------------------------------
+Outer=1 | Crossfit=1 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=1 | Tuning=1 | C=1.0 | Child F1=0.0827
+Outer=1 | Crossfit=1 | Tuning=1 | C=10.0 | Child F1=0.2119
+Outer=1 | Crossfit=1 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=1 | Tuning=2 | C=1.0 | Child F1=0.1097
+Outer=1 | Crossfit=1 | Tuning=2 | C=10.0 | Child F1=0.2624
+Outer=1 | Crossfit=1 | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=1 | Tuning=3 | C=1.0 | Child F1=0.1255
+Outer=1 | Crossfit=1 | Tuning=3 | C=10.0 | Child F1=0.1976
+SELECTED | Outer=1 | Crossfit=1 | C=10.0 | Mean F1=0.2240
+Outer 1, crossfit 1: output dimensions                           : PASS
+Outer 1, crossfit 1: valid probabilities                         : PASS
+Outer 1, crossfit 1: unsupported label fallback                  : PASS
+Outer 1, crossfit 1: correct training boundaries                 : PASS
+OOF | Outer 1, crossfit 1 | C=10.0 | Child micro-F1=0.3152
+Outer=1 | Crossfit=2 | Tuning=1 | C=0.1 | Child F1=0.1000
+Outer=1 | Crossfit=2 | Tuning=1 | C=1.0 | Child F1=0.2305
+Outer=1 | Crossfit=2 | Tuning=1 | C=10.0 | Child F1=0.3088
+Outer=1 | Crossfit=2 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=2 | Tuning=2 | C=1.0 | Child F1=0.1429
+Outer=1 | Crossfit=2 | Tuning=2 | C=10.0 | Child F1=0.2783
+Outer=1 | Crossfit=2 | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=2 | Tuning=3 | C=1.0 | Child F1=0.0469
+Outer=1 | Crossfit=2 | Tuning=3 | C=10.0 | Child F1=0.3385
+SELECTED | Outer=1 | Crossfit=2 | C=10.0 | Mean F1=0.3085
+Outer 1, crossfit 2: output dimensions                           : PASS
+Outer 1, crossfit 2: valid probabilities                         : PASS
+Outer 1, crossfit 2: unsupported label fallback                  : PASS
+Outer 1, crossfit 2: correct training boundaries                 : PASS
+OOF | Outer 1, crossfit 2 | C=10.0 | Child micro-F1=0.2420
+Outer=1 | Crossfit=3 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=3 | Tuning=1 | C=1.0 | Child F1=0.0380
+Outer=1 | Crossfit=3 | Tuning=1 | C=10.0 | Child F1=0.2283
+Outer=1 | Crossfit=3 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=3 | Tuning=2 | C=1.0 | Child F1=0.0276
+Outer=1 | Crossfit=3 | Tuning=2 | C=10.0 | Child F1=0.3059
+Outer=1 | Crossfit=3 | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=3 | Tuning=3 | C=1.0 | Child F1=0.0148
+Outer=1 | Crossfit=3 | Tuning=3 | C=10.0 | Child F1=0.0552
+SELECTED | Outer=1 | Crossfit=3 | C=10.0 | Mean F1=0.1964
+Outer 1, crossfit 3: output dimensions                           : PASS
+Outer 1, crossfit 3: valid probabilities                         : PASS
+Outer 1, crossfit 3: unsupported label fallback                  : PASS
+Outer 1, crossfit 3: correct training boundaries                 : PASS
+OOF | Outer 1, crossfit 3 | C=10.0 | Child micro-F1=0.3081
+Outer=2 | Crossfit=1 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=1 | Tuning=1 | C=1.0 | Child F1=0.0094
+Outer=2 | Crossfit=1 | Tuning=1 | C=10.0 | Child F1=0.1411
+Outer=2 | Crossfit=1 | Tuning=2 | C=0.1 | Child F1=0.1765
+Outer=2 | Crossfit=1 | Tuning=2 | C=1.0 | Child F1=0.1387
+Outer=2 | Crossfit=1 | Tuning=2 | C=10.0 | Child F1=0.1577
+Outer=2 | Crossfit=1 | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=1 | Tuning=3 | C=1.0 | Child F1=0.0000
+Outer=2 | Crossfit=1 | Tuning=3 | C=10.0 | Child F1=0.0938
+SELECTED | Outer=2 | Crossfit=1 | C=10.0 | Mean F1=0.1309
+Outer 2, crossfit 1: output dimensions                           : PASS
+Outer 2, crossfit 1: valid probabilities                         : PASS
+Outer 2, crossfit 1: unsupported label fallback                  : PASS
+Outer 2, crossfit 1: correct training boundaries                 : PASS
+OOF | Outer 2, crossfit 1 | C=10.0 | Child micro-F1=0.2375
+Outer=2 | Crossfit=2 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=2 | Tuning=1 | C=1.0 | Child F1=0.0000
+Outer=2 | Crossfit=2 | Tuning=1 | C=10.0 | Child F1=0.1618
+Outer=2 | Crossfit=2 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=2 | Tuning=2 | C=1.0 | Child F1=0.0893
+Outer=2 | Crossfit=2 | Tuning=2 | C=10.0 | Child F1=0.1629
+Outer=2 | Crossfit=2 | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=2 | Tuning=3 | C=1.0 | Child F1=0.0494
+Outer=2 | Crossfit=2 | Tuning=3 | C=10.0 | Child F1=0.1752
+SELECTED | Outer=2 | Crossfit=2 | C=10.0 | Mean F1=0.1666
+Outer 2, crossfit 2: output dimensions                           : PASS
+Outer 2, crossfit 2: valid probabilities                         : PASS
+Outer 2, crossfit 2: unsupported label fallback                  : PASS
+Outer 2, crossfit 2: correct training boundaries                 : PASS
+OOF | Outer 2, crossfit 2 | C=10.0 | Child micro-F1=0.1902
+Outer=2 | Crossfit=3 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=3 | Tuning=1 | C=1.0 | Child F1=0.0283
+Outer=2 | Crossfit=3 | Tuning=1 | C=10.0 | Child F1=0.1126
+Outer=2 | Crossfit=3 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=3 | Tuning=2 | C=1.0 | Child F1=0.0992
+Outer=2 | Crossfit=3 | Tuning=2 | C=10.0 | Child F1=0.2088
+Outer=2 | Crossfit=3 | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=3 | Tuning=3 | C=1.0 | Child F1=0.1368
+Outer=2 | Crossfit=3 | Tuning=3 | C=10.0 | Child F1=0.2488
+SELECTED | Outer=2 | Crossfit=3 | C=10.0 | Mean F1=0.1900
+Outer 2, crossfit 3: output dimensions                           : PASS
+Outer 2, crossfit 3: valid probabilities                         : PASS
+Outer 2, crossfit 3: unsupported label fallback                  : PASS
+Outer 2, crossfit 3: correct training boundaries                 : PASS
+OOF | Outer 2, crossfit 3 | C=10.0 | Child micro-F1=0.2791
+Outer=3 | Crossfit=1 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=1 | Tuning=1 | C=1.0 | Child F1=0.1084
+Outer=3 | Crossfit=1 | Tuning=1 | C=10.0 | Child F1=0.2918
+Outer=3 | Crossfit=1 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=1 | Tuning=2 | C=1.0 | Child F1=0.0139
+Outer=3 | Crossfit=1 | Tuning=2 | C=10.0 | Child F1=0.1595
+Outer=3 | Crossfit=1 | Tuning=3 | C=0.1 | Child F1=0.0795
+Outer=3 | Crossfit=1 | Tuning=3 | C=1.0 | Child F1=0.2271
+Outer=3 | Crossfit=1 | Tuning=3 | C=10.0 | Child F1=0.2674
+SELECTED | Outer=3 | Crossfit=1 | C=10.0 | Mean F1=0.2396
+Outer 3, crossfit 1: output dimensions                           : PASS
+Outer 3, crossfit 1: valid probabilities                         : PASS
+Outer 3, crossfit 1: unsupported label fallback                  : PASS
+Outer 3, crossfit 1: correct training boundaries                 : PASS
+OOF | Outer 3, crossfit 1 | C=10.0 | Child micro-F1=0.1736
+Outer=3 | Crossfit=2 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=2 | Tuning=1 | C=1.0 | Child F1=0.0000
+Outer=3 | Crossfit=2 | Tuning=1 | C=10.0 | Child F1=0.1045
+Outer=3 | Crossfit=2 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=2 | Tuning=2 | C=1.0 | Child F1=0.0000
+Outer=3 | Crossfit=2 | Tuning=2 | C=10.0 | Child F1=0.0558
+Outer=3 | Crossfit=2 | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=2 | Tuning=3 | C=1.0 | Child F1=0.0085
+Outer=3 | Crossfit=2 | Tuning=3 | C=10.0 | Child F1=0.1004
+SELECTED | Outer=3 | Crossfit=2 | C=10.0 | Mean F1=0.0869
+Outer 3, crossfit 2: output dimensions                           : PASS
+Outer 3, crossfit 2: valid probabilities                         : PASS
+Outer 3, crossfit 2: unsupported label fallback                  : PASS
+Outer 3, crossfit 2: correct training boundaries                 : PASS
+OOF | Outer 3, crossfit 2 | C=10.0 | Child micro-F1=0.1333
+Outer=3 | Crossfit=3 | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=3 | Tuning=1 | C=1.0 | Child F1=0.0241
+Outer=3 | Crossfit=3 | Tuning=1 | C=10.0 | Child F1=0.2105
+Outer=3 | Crossfit=3 | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=3 | Tuning=2 | C=1.0 | Child F1=0.0758
+Outer=3 | Crossfit=3 | Tuning=2 | C=10.0 | Child F1=0.2232
+Outer=3 | Crossfit=3 | Tuning=3 | C=0.1 | Child F1=0.0241
+Outer=3 | Crossfit=3 | Tuning=3 | C=1.0 | Child F1=0.2585
+Outer=3 | Crossfit=3 | Tuning=3 | C=10.0 | Child F1=0.2941
+SELECTED | Outer=3 | Crossfit=3 | C=10.0 | Mean F1=0.2426
+Outer 3, crossfit 3: output dimensions                           : PASS
+Outer 3, crossfit 3: valid probabilities                         : PASS
+Outer 3, crossfit 3: unsupported label fallback                  : PASS
+Outer 3, crossfit 3: correct training boundaries                 : PASS
+OOF | Outer 3, crossfit 3 | C=10.0 | Child micro-F1=0.1481
+
+5. FINAL DEVELOPMENT REFIT
+--------------------------------------------------------------------------------
+Outer=1 | Crossfit=None | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=None | Tuning=1 | C=1.0 | Child F1=0.2440
+Outer=1 | Crossfit=None | Tuning=1 | C=10.0 | Child F1=0.3152
+Outer=1 | Crossfit=None | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=None | Tuning=2 | C=1.0 | Child F1=0.1531
+Outer=1 | Crossfit=None | Tuning=2 | C=10.0 | Child F1=0.2420
+Outer=1 | Crossfit=None | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=1 | Crossfit=None | Tuning=3 | C=1.0 | Child F1=0.1289
+Outer=1 | Crossfit=None | Tuning=3 | C=10.0 | Child F1=0.3081
+SELECTED | Outer=1 | Crossfit=None | C=10.0 | Mean F1=0.2884
+REFIT | Outer=1 | C=10.0 | Records=860
+Outer=2 | Crossfit=None | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=None | Tuning=1 | C=1.0 | Child F1=0.0360
+Outer=2 | Crossfit=None | Tuning=1 | C=10.0 | Child F1=0.2375
+Outer=2 | Crossfit=None | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=None | Tuning=2 | C=1.0 | Child F1=0.0326
+Outer=2 | Crossfit=None | Tuning=2 | C=10.0 | Child F1=0.1902
+Outer=2 | Crossfit=None | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=2 | Crossfit=None | Tuning=3 | C=1.0 | Child F1=0.2116
+Outer=2 | Crossfit=None | Tuning=3 | C=10.0 | Child F1=0.2791
+SELECTED | Outer=2 | Crossfit=None | C=10.0 | Mean F1=0.2356
+REFIT | Outer=2 | C=10.0 | Records=934
+Outer=3 | Crossfit=None | Tuning=1 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=None | Tuning=1 | C=1.0 | Child F1=0.0214
+Outer=3 | Crossfit=None | Tuning=1 | C=10.0 | Child F1=0.1736
+Outer=3 | Crossfit=None | Tuning=2 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=None | Tuning=2 | C=1.0 | Child F1=0.0060
+Outer=3 | Crossfit=None | Tuning=2 | C=10.0 | Child F1=0.1333
+Outer=3 | Crossfit=None | Tuning=3 | C=0.1 | Child F1=0.0000
+Outer=3 | Crossfit=None | Tuning=3 | C=1.0 | Child F1=0.0533
+Outer=3 | Crossfit=None | Tuning=3 | C=10.0 | Child F1=0.1481
+SELECTED | Outer=3 | Crossfit=None | C=10.0 | Mean F1=0.1517
+REFIT | Outer=3 | C=10.0 | Records=779
+
+6. OOF PREDICTION RECONCILIATION
+--------------------------------------------------------------------------------
+Expected 2573 OOF predictions                                    : PASS
+OOF predictions unique within outer fold                         : PASS
+Predictions match frozen OOF slots                               : PASS
+Gold and prediction identifiers aligned                          : PASS
+All 49 probability dimensions retained                           : PASS
+Gold labels excluded from prediction file                        : PASS
+All 108 tuning configurations evaluated                          : PASS
+All 12 model configurations selected                             : PASS
+Expected total classification pipeline fits                      : PASS
+Expected development metric records                              : PASS
+Three final development models saved                             : PASS
+
+7. DEVELOPMENT BASELINE COMPARISON
+--------------------------------------------------------------------------------
+B01 and B02 gold outcomes identical                              : PASS
+model_id  outer_fold  records  parent_micro_f1  child_micro_f1  child_macro_f1  hierarchical_micro_f1  child_exact_set_error_rate  empty_child_prediction_rate  child_brier_score
+     B01           1      860           0.1867          0.0000          0.0000                 0.1029                      1.0000                       1.0000             0.0240
+     B02           1      860           0.4556          0.2866          0.0315                 0.3761                      0.7988                       0.6988             0.0211
+     B01           2      934           0.3766          0.0000          0.0000                 0.2289                      1.0000                       1.0000             0.0233
+     B02           2      934           0.4512          0.2415          0.0287                 0.3534                      0.8469                       0.7944             0.0207
+     B01           3      779           0.0000          0.0000          0.0000                 0.0000                      1.0000                       1.0000             0.0246
+     B02           3      779           0.3154          0.1508          0.0300                 0.2358                      0.9153                       0.8703             0.0225
+
+Development differences only:
+ outer_fold  B01_child_micro_f1  B02_child_micro_f1  child_micro_f1_difference  exact_set_error_reduction
+          1                 0.0              0.2866                     0.2866                     0.2012
+          2                 0.0              0.2415                     0.2415                     0.1531
+          3                 0.0              0.1508                     0.1508                     0.0847
+
+8. LEAKAGE AND SERIALIZATION TESTS
+--------------------------------------------------------------------------------
+Holdout fitting prohibited                                       : PASS
+Serialized model cannot be refitted                              : PASS
+Predictions independent of holdout gold values                   : PASS
+Serialized model reproduces OOF predictions                      : PASS
+Outer test access remains prohibited                             : PASS
+Reserved calibration access remains prohibited                   : PASS
+
+9. TRAINING CONVERGENCE REVIEW
+--------------------------------------------------------------------------------
+Classification pipeline fits: 120
+Individual binary models fitted: 5098
+Convergence warnings: 0
+
+10. SAVE DEVELOPMENT RESULTS
+--------------------------------------------------------------------------------
+
+11. FROZEN ARTIFACT PRESERVATION
+--------------------------------------------------------------------------------
+All 422 frozen artifacts preserved                               : PASS
+Frozen release manifest preserved                                : PASS
+
+================================================================================
+04 | FINAL B02 CLASSIFICATION BASELINE SUMMARY
+================================================================================
+Tuning configurations         : 108
+Classification pipeline fits  : 120
+Binary models fitted           : 5098
+Crossfit models saved          : 9
+Final development models saved : 3
+OOF predictions                : 2573
+Convergence warnings           : 0
+Validation checks              : 61
+Failed checks                  : 0
+Execution seconds              : 36.23
+
+RESEARCH STATUS
+B02 implementation             : COMPLETED
+Nested hyperparameter tuning   : COMPLETED
+Development OOF predictions    : GENERATED
+Final development models       : SAVED
+B01 versus B02 comparison      : COMPLETED
+Reserved calibration access    : BLOCKED
+Outer test access              : BLOCKED
+Transformer training           : NO
+Frozen artifacts modified      : NO
+Research hypotheses tested     : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+experiments/baselines/scripts/dshc_logistic_baseline.py
+experiments/baselines/models/B02/04_B02_outer_01_crossfit_01.joblib
+experiments/baselines/models/B02/04_B02_outer_01_crossfit_02.joblib
+experiments/baselines/models/B02/04_B02_outer_01_crossfit_03.joblib
+experiments/baselines/models/B02/04_B02_outer_02_crossfit_01.joblib
+experiments/baselines/models/B02/04_B02_outer_02_crossfit_02.joblib
+experiments/baselines/models/B02/04_B02_outer_02_crossfit_03.joblib
+experiments/baselines/models/B02/04_B02_outer_03_crossfit_01.joblib
+experiments/baselines/models/B02/04_B02_outer_03_crossfit_02.joblib
+experiments/baselines/models/B02/04_B02_outer_03_crossfit_03.joblib
+experiments/baselines/models/B02/04_B02_outer_01_final.joblib
+experiments/baselines/models/B02/04_B02_outer_02_final.joblib
+experiments/baselines/models/B02/04_B02_outer_03_final.joblib
+experiments/baselines/configs/04_B02_logistic_configuration.json
+experiments/baselines/outputs/tables/04_B02_nested_tuning_results.csv
+experiments/baselines/outputs/tables/04_B02_configuration_selection.csv
+experiments/baselines/outputs/tables/04_B02_training_target_support.csv
+experiments/baselines/outputs/tables/04_B02_fit_diagnostics.csv
+experiments/baselines/outputs/tables/04_B02_final_refit_register.csv
+experiments/baselines/outputs/metrics/04_B02_primary_development_metrics.csv
+experiments/baselines/outputs/metrics/04_B02_primary_development_oof_gold.csv
+experiments/baselines/outputs/metrics/04_B01_B02_development_comparison.csv
+experiments/baselines/outputs/predictions/04_B02_primary_development_oof_predictions.csv
+experiments/baselines/outputs/tables/04_B02_validation_tests.csv
+experiments/baselines/outputs/validated/04_B02_logistic_baseline_manifest.json
+
+================================================================================
+04 | B02 CLASSIFICATION BASELINE COMPLETED
+================================================================================

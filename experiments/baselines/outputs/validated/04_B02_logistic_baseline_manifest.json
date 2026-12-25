@@ -1,0 +1,131 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "04",
+  "model_id": "B02",
+  "created_at": "2026-12-13T00:15:14.979151",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 27,
+  "classification_dimensions": 49,
+  "tuning_configurations_evaluated": 108,
+  "classification_pipeline_fits": 120,
+  "binary_models_fitted": 5098,
+  "crossfit_models_saved": 9,
+  "final_development_models_saved": 3,
+  "development_oof_predictions": 2573,
+  "development_metric_records": 12,
+  "convergence_warnings": 0,
+  "validation_checks": 61,
+  "all_validation_checks_passed": true,
+  "execution_seconds": 36.22791875300027,
+  "baseline_implemented": true,
+  "model_training_performed": true,
+  "development_model_training_performed": true,
+  "actual_oof_predictions_generated": true,
+  "transformer_training_performed": false,
+  "outer_test_execution_authorized": false,
+  "outer_test_predictions_generated": false,
+  "calibration_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/scripts/dshc_logistic_baseline.py",
+      "sha256": "8054c2588fedca5913574381a909ead593a850a5a65de411377d52c8a889e74f"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_01_crossfit_01.joblib",
+      "sha256": "5c573838ce7c652291ca62959409796e5d908f4828567331b229ed32946d870e"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_01_crossfit_02.joblib",
+      "sha256": "2694952ca47efb27ff2ef95403cc83b9d79817be0d35067d6e0e355dc1579838"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_01_crossfit_03.joblib",
+      "sha256": "e2cd65c33f2ce02e2bfc58be8cf222bb2eea642c60bf7ed41f959cf9cc99f889"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_02_crossfit_01.joblib",
+      "sha256": "1c4c85eca00482d9b566de65e33e3276459213d7116487c0bf01bb8a8a25b8fb"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_02_crossfit_02.joblib",
+      "sha256": "0a2b9767dae03c11dc4bf2e854972a094d85588b40fa569cc3db82fc1750f75b"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_02_crossfit_03.joblib",
+      "sha256": "306f1ab886ddba883d8e36da21fc60f084eb076435c4e1e8d3ced5347fc57dd8"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_03_crossfit_01.joblib",
+      "sha256": "e6152ea6c21831634a5c6de8c846ad8ba3de9722251f2b7651f73192cc9dcaa7"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_03_crossfit_02.joblib",
+      "sha256": "781541ac6da57bc672df2a7ad9c98743ab603eaa24dae5a7f42b79951d0e57fa"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_03_crossfit_03.joblib",
+      "sha256": "29ba66da1a1e155a23a1e5694266862797225897d4f7bfced2726cd08889f19f"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_01_final.joblib",
+      "sha256": "091ab21c5b223ea280c038f7fc9786696d5dc0d9d56f39276f28b5b90067254c"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_02_final.joblib",
+      "sha256": "489d9b406de3ed90d0bdb66d79bad77936ec468744da4b9aab5d8f0003f6987a"
+    },
+    {
+      "path": "experiments/baselines/models/B02/04_B02_outer_03_final.joblib",
+      "sha256": "7f8e5ea9ab617db1af7eca68ddb9795264a6c0e3f54494f9a02e177f91295055"
+    },
+    {
+      "path": "experiments/baselines/configs/04_B02_logistic_configuration.json",
+      "sha256": "d251378d6f575984f3e2015b75ec2309c94d9f54e78bebb44293a22530739da1"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/04_B02_nested_tuning_results.csv",
+      "sha256": "013f7a469855b4b19ecd554c56207e0cf234c04981a19166b5659597e967e88b"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/04_B02_configuration_selection.csv",
+      "sha256": "593a78cadbccfb8c336beb5b5985904865f5e112afd45c41917a17b72f70d473"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/04_B02_training_target_support.csv",
+      "sha256": "5e86ebbe7e8154fc78fea17c7a1c63962d380bdae84d925de77bea76fba11484"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/04_B02_fit_diagnostics.csv",
+      "sha256": "1a9f62e0262241fa677aa7517f3daccf83e818bcc35967dc7384e229463632af"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/04_B02_final_refit_register.csv",
+      "sha256": "c0cf587a9e0ca7d3532e505a9d699ff99532bee95871b91758260c7f274389e0"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/04_B02_primary_development_metrics.csv",
+      "sha256": "2ad352dc51c33250603b076713d1d3377086223cc163720ba98fcaf23629eb3c"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/04_B02_primary_development_oof_gold.csv",
+      "sha256": "0b93f25305f64527fde88133d3f6faf67ce7e7ba0d1f1b8ea9db1951269eb8cb"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/04_B01_B02_development_comparison.csv",
+      "sha256": "f8c2885c692b7258144a8119595c8f9360a13ffadb3b219c2e0027e8b59d1495"
+    },
+    {
+      "path": "experiments/baselines/outputs/predictions/04_B02_primary_development_oof_predictions.csv",
+      "sha256": "529845847d924f3090cf3779c88703d958f94892472b5ebcb831486bfa87150d"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/04_B02_validation_tests.csv",
+      "sha256": "1f2545d594237096fdd81ed9d89184b6aa56480c68f484e0a64234b31ee8a56b"
+    }
+  ]
+}

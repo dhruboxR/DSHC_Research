@@ -1,0 +1,547 @@
+==============================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+05 | SPECIFICATION DEFECT PREDICTION BASELINES
+==============================================================================
+Execution time: 2026-12-13T00:17:50.350594
+
+1. INHERITED ARTIFACT VERIFICATION
+Script 00 validation                                          : PASS
+Script 01 validation                                          : PASS
+Script 02 validation                                          : PASS
+Script 03 validation                                          : PASS
+Script 04 validation                                          : PASS
+Frozen release manifest unchanged                             : PASS
+Verified inherited artifacts: 51
+Verified frozen artifacts: 422
+
+2. CREATE DEFECT PREDICTION MODULE
+Created: dshc_defect_baselines.py
+
+3. DEVELOPMENT OOF PREDICTIONS
+D00/non_conformance/1/1: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=1 | Crossfit=1 | AP=0.7500
+D00/non_conformance/1/2: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=1 | Crossfit=2 | AP=0.5902
+D00/non_conformance/1/3: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=1 | Crossfit=3 | AP=0.7288
+D00/non_conformance/2/1: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=2 | Crossfit=1 | AP=0.5069
+D00/non_conformance/2/2: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=2 | Crossfit=2 | AP=0.7904
+D00/non_conformance/2/3: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=2 | Crossfit=3 | AP=0.6070
+D00/non_conformance/3/1: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=3 | Crossfit=1 | AP=0.6802
+D00/non_conformance/3/2: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=3 | Crossfit=2 | AP=0.6500
+D00/non_conformance/3/3: valid OOF probabilities              : PASS
+OOF | D00 | non_conformance | Outer=3 | Crossfit=3 | AP=0.8276
+D00/non_singularity/1/1: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=1 | Crossfit=1 | AP=0.3808
+D00/non_singularity/1/2: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=1 | Crossfit=2 | AP=0.3672
+D00/non_singularity/1/3: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=1 | Crossfit=3 | AP=0.3898
+D00/non_singularity/2/1: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=2 | Crossfit=1 | AP=0.3889
+D00/non_singularity/2/2: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=2 | Crossfit=2 | AP=0.4412
+D00/non_singularity/2/3: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=2 | Crossfit=3 | AP=0.3102
+D00/non_singularity/3/1: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=3 | Crossfit=1 | AP=0.3806
+D00/non_singularity/3/2: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=3 | Crossfit=2 | AP=0.3900
+D00/non_singularity/3/3: valid OOF probabilities              : PASS
+OOF | D00 | non_singularity | Outer=3 | Crossfit=3 | AP=0.4569
+D00/ambiguity_cue_present/1/1: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=1 | Crossfit=1 | AP=0.5731
+D00/ambiguity_cue_present/1/2: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=1 | Crossfit=2 | AP=0.6557
+D00/ambiguity_cue_present/1/3: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=1 | Crossfit=3 | AP=0.6136
+D00/ambiguity_cue_present/2/1: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=2 | Crossfit=1 | AP=0.6528
+D00/ambiguity_cue_present/2/2: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=2 | Crossfit=2 | AP=0.6801
+D00/ambiguity_cue_present/2/3: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=2 | Crossfit=3 | AP=0.7005
+D00/ambiguity_cue_present/3/1: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=3 | Crossfit=1 | AP=0.7611
+D00/ambiguity_cue_present/3/2: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=3 | Crossfit=2 | AP=0.6167
+D00/ambiguity_cue_present/3/3: valid OOF probabilities        : PASS
+OOF | D00 | ambiguity_cue_present | Outer=3 | Crossfit=3 | AP=0.7543
+SELECTED | D01 | non_conformance | Outer=1 | Crossfit=1 | C=0.1 | AP=0.8858
+D01/non_conformance/1/1: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=1 | Crossfit=1 | AP=0.9401
+SELECTED | D01 | non_conformance | Outer=1 | Crossfit=2 | C=1.0 | AP=0.9170
+D01/non_conformance/1/2: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=1 | Crossfit=2 | AP=0.9418
+SELECTED | D01 | non_conformance | Outer=1 | Crossfit=3 | C=0.1 | AP=0.9309
+D01/non_conformance/1/3: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=1 | Crossfit=3 | AP=0.8978
+SELECTED | D01 | non_conformance | Outer=2 | Crossfit=1 | C=0.1 | AP=0.9109
+D01/non_conformance/2/1: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=2 | Crossfit=1 | AP=0.9233
+SELECTED | D01 | non_conformance | Outer=2 | Crossfit=2 | C=0.1 | AP=0.9206
+D01/non_conformance/2/2: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=2 | Crossfit=2 | AP=0.9354
+SELECTED | D01 | non_conformance | Outer=2 | Crossfit=3 | C=0.1 | AP=0.9227
+D01/non_conformance/2/3: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=2 | Crossfit=3 | AP=0.9277
+SELECTED | D01 | non_conformance | Outer=3 | Crossfit=1 | C=10.0 | AP=0.9156
+D01/non_conformance/3/1: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=3 | Crossfit=1 | AP=0.9497
+SELECTED | D01 | non_conformance | Outer=3 | Crossfit=2 | C=10.0 | AP=0.9482
+D01/non_conformance/3/2: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=3 | Crossfit=2 | AP=0.8077
+SELECTED | D01 | non_conformance | Outer=3 | Crossfit=3 | C=0.1 | AP=0.8799
+D01/non_conformance/3/3: valid OOF probabilities              : PASS
+OOF | D01 | non_conformance | Outer=3 | Crossfit=3 | AP=0.9675
+SELECTED | D01 | non_singularity | Outer=1 | Crossfit=1 | C=0.1 | AP=0.7028
+D01/non_singularity/1/1: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=1 | Crossfit=1 | AP=0.8901
+SELECTED | D01 | non_singularity | Outer=1 | Crossfit=2 | C=0.1 | AP=0.8019
+D01/non_singularity/1/2: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=1 | Crossfit=2 | AP=0.6887
+SELECTED | D01 | non_singularity | Outer=1 | Crossfit=3 | C=0.1 | AP=0.7641
+D01/non_singularity/1/3: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=1 | Crossfit=3 | AP=0.7680
+SELECTED | D01 | non_singularity | Outer=2 | Crossfit=1 | C=0.1 | AP=0.7657
+D01/non_singularity/2/1: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=2 | Crossfit=1 | AP=0.8889
+SELECTED | D01 | non_singularity | Outer=2 | Crossfit=2 | C=1.0 | AP=0.7869
+D01/non_singularity/2/2: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=2 | Crossfit=2 | AP=0.8359
+SELECTED | D01 | non_singularity | Outer=2 | Crossfit=3 | C=10.0 | AP=0.8529
+D01/non_singularity/2/3: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=2 | Crossfit=3 | AP=0.7687
+SELECTED | D01 | non_singularity | Outer=3 | Crossfit=1 | C=0.1 | AP=0.7393
+D01/non_singularity/3/1: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=3 | Crossfit=1 | AP=0.6804
+SELECTED | D01 | non_singularity | Outer=3 | Crossfit=2 | C=0.1 | AP=0.6543
+D01/non_singularity/3/2: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=3 | Crossfit=2 | AP=0.7897
+SELECTED | D01 | non_singularity | Outer=3 | Crossfit=3 | C=0.1 | AP=0.7425
+D01/non_singularity/3/3: valid OOF probabilities              : PASS
+OOF | D01 | non_singularity | Outer=3 | Crossfit=3 | AP=0.6308
+SELECTED | D01 | ambiguity_cue_present | Outer=1 | Crossfit=1 | C=10.0 | AP=0.6958
+D01/ambiguity_cue_present/1/1: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=1 | Crossfit=1 | AP=0.7347
+SELECTED | D01 | ambiguity_cue_present | Outer=1 | Crossfit=2 | C=1.0 | AP=0.6937
+D01/ambiguity_cue_present/1/2: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=1 | Crossfit=2 | AP=0.7443
+SELECTED | D01 | ambiguity_cue_present | Outer=1 | Crossfit=3 | C=1.0 | AP=0.6992
+D01/ambiguity_cue_present/1/3: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=1 | Crossfit=3 | AP=0.6753
+SELECTED | D01 | ambiguity_cue_present | Outer=2 | Crossfit=1 | C=0.1 | AP=0.7633
+D01/ambiguity_cue_present/2/1: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=2 | Crossfit=1 | AP=0.6861
+SELECTED | D01 | ambiguity_cue_present | Outer=2 | Crossfit=2 | C=0.1 | AP=0.6983
+D01/ambiguity_cue_present/2/2: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=2 | Crossfit=2 | AP=0.7755
+SELECTED | D01 | ambiguity_cue_present | Outer=2 | Crossfit=3 | C=10.0 | AP=0.6920
+D01/ambiguity_cue_present/2/3: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=2 | Crossfit=3 | AP=0.7825
+SELECTED | D01 | ambiguity_cue_present | Outer=3 | Crossfit=1 | C=0.1 | AP=0.7576
+D01/ambiguity_cue_present/3/1: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=3 | Crossfit=1 | AP=0.8088
+SELECTED | D01 | ambiguity_cue_present | Outer=3 | Crossfit=2 | C=0.1 | AP=0.8308
+D01/ambiguity_cue_present/3/2: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=3 | Crossfit=2 | AP=0.7025
+SELECTED | D01 | ambiguity_cue_present | Outer=3 | Crossfit=3 | C=10.0 | AP=0.7732
+D01/ambiguity_cue_present/3/3: valid OOF probabilities        : PASS
+OOF | D01 | ambiguity_cue_present | Outer=3 | Crossfit=3 | AP=0.8016
+SELECTED | D02 | non_conformance | Outer=1 | Crossfit=1 | C=1.0 | AP=0.9541
+D02/non_conformance/1/1: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=1 | Crossfit=1 | AP=0.9880
+SELECTED | D02 | non_conformance | Outer=1 | Crossfit=2 | C=10.0 | AP=0.9586
+D02/non_conformance/1/2: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=1 | Crossfit=2 | AP=0.9721
+SELECTED | D02 | non_conformance | Outer=1 | Crossfit=3 | C=10.0 | AP=0.9470
+D02/non_conformance/1/3: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=1 | Crossfit=3 | AP=0.9770
+SELECTED | D02 | non_conformance | Outer=2 | Crossfit=1 | C=10.0 | AP=0.9415
+D02/non_conformance/2/1: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=2 | Crossfit=1 | AP=0.9195
+SELECTED | D02 | non_conformance | Outer=2 | Crossfit=2 | C=10.0 | AP=0.9341
+D02/non_conformance/2/2: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=2 | Crossfit=2 | AP=0.9669
+SELECTED | D02 | non_conformance | Outer=2 | Crossfit=3 | C=10.0 | AP=0.9543
+D02/non_conformance/2/3: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=2 | Crossfit=3 | AP=0.9584
+SELECTED | D02 | non_conformance | Outer=3 | Crossfit=1 | C=10.0 | AP=0.9588
+D02/non_conformance/3/1: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=3 | Crossfit=1 | AP=0.9201
+SELECTED | D02 | non_conformance | Outer=3 | Crossfit=2 | C=10.0 | AP=0.9729
+D02/non_conformance/3/2: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=3 | Crossfit=2 | AP=0.8914
+SELECTED | D02 | non_conformance | Outer=3 | Crossfit=3 | C=1.0 | AP=0.9458
+D02/non_conformance/3/3: valid OOF probabilities              : PASS
+OOF | D02 | non_conformance | Outer=3 | Crossfit=3 | AP=0.9748
+SELECTED | D02 | non_singularity | Outer=1 | Crossfit=1 | C=10.0 | AP=0.5972
+D02/non_singularity/1/1: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=1 | Crossfit=1 | AP=0.6199
+SELECTED | D02 | non_singularity | Outer=1 | Crossfit=2 | C=1.0 | AP=0.6810
+D02/non_singularity/1/2: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=1 | Crossfit=2 | AP=0.5084
+SELECTED | D02 | non_singularity | Outer=1 | Crossfit=3 | C=1.0 | AP=0.5631
+D02/non_singularity/1/3: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=1 | Crossfit=3 | AP=0.6066
+SELECTED | D02 | non_singularity | Outer=2 | Crossfit=1 | C=0.1 | AP=0.6122
+D02/non_singularity/2/1: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=2 | Crossfit=1 | AP=0.7029
+SELECTED | D02 | non_singularity | Outer=2 | Crossfit=2 | C=10.0 | AP=0.5480
+D02/non_singularity/2/2: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=2 | Crossfit=2 | AP=0.7228
+SELECTED | D02 | non_singularity | Outer=2 | Crossfit=3 | C=1.0 | AP=0.6807
+D02/non_singularity/2/3: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=2 | Crossfit=3 | AP=0.5473
+SELECTED | D02 | non_singularity | Outer=3 | Crossfit=1 | C=10.0 | AP=0.6695
+D02/non_singularity/3/1: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=3 | Crossfit=1 | AP=0.5462
+SELECTED | D02 | non_singularity | Outer=3 | Crossfit=2 | C=10.0 | AP=0.5973
+D02/non_singularity/3/2: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=3 | Crossfit=2 | AP=0.6324
+SELECTED | D02 | non_singularity | Outer=3 | Crossfit=3 | C=1.0 | AP=0.6121
+D02/non_singularity/3/3: valid OOF probabilities              : PASS
+OOF | D02 | non_singularity | Outer=3 | Crossfit=3 | AP=0.6215
+SELECTED | D02 | ambiguity_cue_present | Outer=1 | Crossfit=1 | C=1.0 | AP=0.7727
+D02/ambiguity_cue_present/1/1: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=1 | Crossfit=1 | AP=0.7460
+SELECTED | D02 | ambiguity_cue_present | Outer=1 | Crossfit=2 | C=1.0 | AP=0.7674
+D02/ambiguity_cue_present/1/2: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=1 | Crossfit=2 | AP=0.8117
+SELECTED | D02 | ambiguity_cue_present | Outer=1 | Crossfit=3 | C=10.0 | AP=0.7408
+D02/ambiguity_cue_present/1/3: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=1 | Crossfit=3 | AP=0.7294
+SELECTED | D02 | ambiguity_cue_present | Outer=2 | Crossfit=1 | C=10.0 | AP=0.7806
+D02/ambiguity_cue_present/2/1: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=2 | Crossfit=1 | AP=0.8338
+SELECTED | D02 | ambiguity_cue_present | Outer=2 | Crossfit=2 | C=0.1 | AP=0.7761
+D02/ambiguity_cue_present/2/2: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=2 | Crossfit=2 | AP=0.8242
+SELECTED | D02 | ambiguity_cue_present | Outer=2 | Crossfit=3 | C=10.0 | AP=0.8229
+D02/ambiguity_cue_present/2/3: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=2 | Crossfit=3 | AP=0.7920
+SELECTED | D02 | ambiguity_cue_present | Outer=3 | Crossfit=1 | C=0.1 | AP=0.8034
+D02/ambiguity_cue_present/3/1: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=3 | Crossfit=1 | AP=0.8293
+SELECTED | D02 | ambiguity_cue_present | Outer=3 | Crossfit=2 | C=1.0 | AP=0.7862
+D02/ambiguity_cue_present/3/2: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=3 | Crossfit=2 | AP=0.8187
+SELECTED | D02 | ambiguity_cue_present | Outer=3 | Crossfit=3 | C=0.1 | AP=0.8040
+D02/ambiguity_cue_present/3/3: valid OOF probabilities        : PASS
+OOF | D02 | ambiguity_cue_present | Outer=3 | Crossfit=3 | AP=0.8224
+
+4. FINAL DEVELOPMENT REFITS
+REFIT | D00 | non_conformance | Outer=1 | C=None
+REFIT | D00 | non_conformance | Outer=2 | C=None
+REFIT | D00 | non_conformance | Outer=3 | C=None
+REFIT | D00 | non_singularity | Outer=1 | C=None
+REFIT | D00 | non_singularity | Outer=2 | C=None
+REFIT | D00 | non_singularity | Outer=3 | C=None
+REFIT | D00 | ambiguity_cue_present | Outer=1 | C=None
+REFIT | D00 | ambiguity_cue_present | Outer=2 | C=None
+REFIT | D00 | ambiguity_cue_present | Outer=3 | C=None
+SELECTED | D01 | non_conformance | Outer=1 | Crossfit=None | C=0.1 | AP=0.9309
+REFIT | D01 | non_conformance | Outer=1 | C=0.1
+SELECTED | D01 | non_conformance | Outer=2 | Crossfit=None | C=0.1 | AP=0.9288
+REFIT | D01 | non_conformance | Outer=2 | C=0.1
+SELECTED | D01 | non_conformance | Outer=3 | Crossfit=None | C=0.1 | AP=0.9088
+REFIT | D01 | non_conformance | Outer=3 | C=0.1
+SELECTED | D01 | non_singularity | Outer=1 | Crossfit=None | C=0.1 | AP=0.7823
+REFIT | D01 | non_singularity | Outer=1 | C=0.1
+SELECTED | D01 | non_singularity | Outer=2 | Crossfit=None | C=10.0 | AP=0.8346
+REFIT | D01 | non_singularity | Outer=2 | C=10.0
+SELECTED | D01 | non_singularity | Outer=3 | Crossfit=None | C=0.1 | AP=0.7003
+REFIT | D01 | non_singularity | Outer=3 | C=0.1
+SELECTED | D01 | ambiguity_cue_present | Outer=1 | Crossfit=None | C=10.0 | AP=0.7195
+REFIT | D01 | ambiguity_cue_present | Outer=1 | C=10.0
+SELECTED | D01 | ambiguity_cue_present | Outer=2 | Crossfit=None | C=10.0 | AP=0.7526
+REFIT | D01 | ambiguity_cue_present | Outer=2 | C=10.0
+SELECTED | D01 | ambiguity_cue_present | Outer=3 | Crossfit=None | C=1.0 | AP=0.7733
+REFIT | D01 | ambiguity_cue_present | Outer=3 | C=1.0
+SELECTED | D02 | non_conformance | Outer=1 | Crossfit=None | C=10.0 | AP=0.9789
+REFIT | D02 | non_conformance | Outer=1 | C=10.0
+SELECTED | D02 | non_conformance | Outer=2 | Crossfit=None | C=10.0 | AP=0.9483
+REFIT | D02 | non_conformance | Outer=2 | C=10.0
+SELECTED | D02 | non_conformance | Outer=3 | Crossfit=None | C=10.0 | AP=0.9297
+REFIT | D02 | non_conformance | Outer=3 | C=10.0
+SELECTED | D02 | non_singularity | Outer=1 | Crossfit=None | C=1.0 | AP=0.5819
+REFIT | D02 | non_singularity | Outer=1 | C=1.0
+SELECTED | D02 | non_singularity | Outer=2 | Crossfit=None | C=10.0 | AP=0.6628
+REFIT | D02 | non_singularity | Outer=2 | C=10.0
+SELECTED | D02 | non_singularity | Outer=3 | Crossfit=None | C=10.0 | AP=0.6086
+REFIT | D02 | non_singularity | Outer=3 | C=10.0
+SELECTED | D02 | ambiguity_cue_present | Outer=1 | Crossfit=None | C=1.0 | AP=0.7661
+REFIT | D02 | ambiguity_cue_present | Outer=1 | C=1.0
+SELECTED | D02 | ambiguity_cue_present | Outer=2 | Crossfit=None | C=1.0 | AP=0.8237
+REFIT | D02 | ambiguity_cue_present | Outer=2 | C=1.0
+SELECTED | D02 | ambiguity_cue_present | Outer=3 | Crossfit=None | C=0.1 | AP=0.8296
+REFIT | D02 | ambiguity_cue_present | Outer=3 | C=0.1
+
+5. PREDICTION RECONCILIATION
+D00/non_conformance: all 2573 OOF slots aligned               : PASS
+D00/non_conformance: unique OOF predictions                   : PASS
+D00/non_singularity: all 2573 OOF slots aligned               : PASS
+D00/non_singularity: unique OOF predictions                   : PASS
+D00/ambiguity_cue_present: all 2573 OOF slots aligned         : PASS
+D00/ambiguity_cue_present: unique OOF predictions             : PASS
+D01/non_conformance: all 2573 OOF slots aligned               : PASS
+D01/non_conformance: unique OOF predictions                   : PASS
+D01/non_singularity: all 2573 OOF slots aligned               : PASS
+D01/non_singularity: unique OOF predictions                   : PASS
+D01/ambiguity_cue_present: all 2573 OOF slots aligned         : PASS
+D01/ambiguity_cue_present: unique OOF predictions             : PASS
+D02/non_conformance: all 2573 OOF slots aligned               : PASS
+D02/non_conformance: unique OOF predictions                   : PASS
+D02/non_singularity: all 2573 OOF slots aligned               : PASS
+D02/non_singularity: unique OOF predictions                   : PASS
+D02/ambiguity_cue_present: all 2573 OOF slots aligned         : PASS
+D02/ambiguity_cue_present: unique OOF predictions             : PASS
+Total defect prediction records                               : PASS
+Gold defect outcome count                                     : PASS
+Gold defect outcomes unique                                   : PASS
+Gold defect values excluded from prediction file              : PASS
+All 648 tuning configurations evaluated                       : PASS
+All 72 logistic configurations selected                       : PASS
+All 756 estimator fits completed                              : PASS
+All 108 final and crossfit estimators saved                   : PASS
+Development metric record count                               : PASS
+No single-class training cases encountered                    : PASS
+
+6. DEVELOPMENT RESULTS
+
+Mean development metrics across outer folds:
+               target model_id  average_precision  auroc     f1    mcc  brier_score
+ambiguity_cue_present      D00             0.6434 0.4517 0.7993 0.0000       0.2238
+ambiguity_cue_present      D01             0.7439 0.5872 0.7772 0.0674       0.2242
+ambiguity_cue_present      D02             0.7579 0.6182 0.7959 0.0927       0.2158
+      non_conformance      D00             0.6320 0.3988 0.8062 0.0000       0.2267
+      non_conformance      D01             0.9073 0.7801 0.7666 0.3181       0.1753
+      non_conformance      D02             0.9434 0.8982 0.8820 0.5827       0.1203
+      non_singularity      D00             0.3691 0.4641 0.0000 0.0000       0.2387
+      non_singularity      D01             0.7366 0.8467 0.6909 0.5163       0.1587
+      non_singularity      D02             0.5802 0.7097 0.5047 0.2619       0.2113
+
+Primary defect: Non-conformance
+model_id  outer_fold  records  positive_prevalence  average_precision  auroc     f1    mcc  brier_score
+     D00           1      860               0.6860             0.6467 0.4160 0.8138 0.0000       0.2221
+     D00           2      934               0.6296             0.5736 0.3731 0.7727 0.0000       0.2461
+     D00           3      779               0.7125             0.6757 0.4073 0.8321 0.0000       0.2118
+     D01           1      860               0.6860             0.8983 0.7614 0.7461 0.2356       0.1779
+     D01           2      934               0.6296             0.9128 0.8246 0.7944 0.4640       0.1590
+     D01           3      779               0.7125             0.9109 0.7544 0.7592 0.2547       0.1890
+     D02           1      860               0.6860             0.9729 0.9462 0.8997 0.6447       0.1051
+     D02           2      934               0.6296             0.9502 0.9200 0.8723 0.6241       0.1136
+     D02           3      779               0.7125             0.9071 0.8285 0.8741 0.4792       0.1421
+
+7. SERIALIZATION AND LEAKAGE VALIDATION
+D00/non_conformance: serialization reproduced                 : PASS
+D00/non_conformance: gold-independent prediction              : PASS
+D00/non_conformance: holdout fitting denied                   : PASS
+D00/non_conformance: refitting denied                         : PASS
+D00/non_singularity: serialization reproduced                 : PASS
+D00/non_singularity: gold-independent prediction              : PASS
+D00/non_singularity: holdout fitting denied                   : PASS
+D00/non_singularity: refitting denied                         : PASS
+D00/ambiguity_cue_present: serialization reproduced           : PASS
+D00/ambiguity_cue_present: gold-independent prediction        : PASS
+D00/ambiguity_cue_present: holdout fitting denied             : PASS
+D00/ambiguity_cue_present: refitting denied                   : PASS
+D01/non_conformance: serialization reproduced                 : PASS
+D01/non_conformance: gold-independent prediction              : PASS
+D01/non_conformance: holdout fitting denied                   : PASS
+D01/non_conformance: refitting denied                         : PASS
+D01/non_singularity: serialization reproduced                 : PASS
+D01/non_singularity: gold-independent prediction              : PASS
+D01/non_singularity: holdout fitting denied                   : PASS
+D01/non_singularity: refitting denied                         : PASS
+D01/ambiguity_cue_present: serialization reproduced           : PASS
+D01/ambiguity_cue_present: gold-independent prediction        : PASS
+D01/ambiguity_cue_present: holdout fitting denied             : PASS
+D01/ambiguity_cue_present: refitting denied                   : PASS
+D02/non_conformance: serialization reproduced                 : PASS
+D02/non_conformance: gold-independent prediction              : PASS
+D02/non_conformance: holdout fitting denied                   : PASS
+D02/non_conformance: refitting denied                         : PASS
+D02/non_singularity: serialization reproduced                 : PASS
+D02/non_singularity: gold-independent prediction              : PASS
+D02/non_singularity: holdout fitting denied                   : PASS
+D02/non_singularity: refitting denied                         : PASS
+D02/ambiguity_cue_present: serialization reproduced           : PASS
+D02/ambiguity_cue_present: gold-independent prediction        : PASS
+D02/ambiguity_cue_present: holdout fitting denied             : PASS
+D02/ambiguity_cue_present: refitting denied                   : PASS
+Outer test access blocked                                     : PASS
+Reserved calibration access blocked                           : PASS
+
+8. COMPUTATIONAL REVIEW
+Expected logistic regression fits                             : PASS
+Total estimator fits: 756
+Logistic regression fits: 720
+Convergence warnings: 0
+
+9. FROZEN ARTIFACT PRESERVATION
+All 422 frozen artifacts preserved                            : PASS
+Frozen release manifest preserved                             : PASS
+
+==============================================================================
+05 | FINAL DEFECT BASELINE SUMMARY
+==============================================================================
+Implemented defect baselines : D00, D01, D02
+Defect targets               : 3
+Tuning configurations        : 648
+Total estimator fits         : 756
+Logistic regression fits      : 720
+Saved estimators              : 108
+OOF prediction records        : 23157
+Gold outcome records          : 7719
+Development metric records    : 108
+Convergence warnings          : 0
+Validation checks             : 156
+Failed checks                 : 0
+Execution seconds             : 55.31
+
+RESEARCH STATUS
+Traditional defect baselines  : COMPLETED
+Nested tuning                 : COMPLETED
+Development OOF predictions   : GENERATED
+Final development estimators  : SAVED
+Primary defect                : NON-CONFORMANCE
+Transformer training          : NO
+Reserved calibration access   : BLOCKED
+Outer test access             : BLOCKED
+Research hypotheses tested    : NO
+Frozen artifacts modified     : NO
+
+SAVED OUTPUTS
+experiments/baselines/scripts/dshc_defect_baselines.py
+experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_01_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_02_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_03_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_01_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_02_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_03_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_01.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_02.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_01_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_02_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_03_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_01_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_02_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_03_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_crossfit_03.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_01.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_02.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_01_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_02_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_03_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_01_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_02_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_03_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_crossfit_03.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_01.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_02.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_crossfit_03.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_01_final.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_02_final.joblib
+experiments/baselines/models/D00/05_D00_non_conformance_outer_03_final.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_01_final.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_02_final.joblib
+experiments/baselines/models/D00/05_D00_non_singularity_outer_03_final.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_01_final.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_02_final.joblib
+experiments/baselines/models/D00/05_D00_ambiguity_cue_present_outer_03_final.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_01_final.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_02_final.joblib
+experiments/baselines/models/D01/05_D01_non_conformance_outer_03_final.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_01_final.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_02_final.joblib
+experiments/baselines/models/D01/05_D01_non_singularity_outer_03_final.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_01_final.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_02_final.joblib
+experiments/baselines/models/D01/05_D01_ambiguity_cue_present_outer_03_final.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib
+experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_01_final.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_02_final.joblib
+experiments/baselines/models/D02/05_D02_non_singularity_outer_03_final.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_01_final.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_02_final.joblib
+experiments/baselines/models/D02/05_D02_ambiguity_cue_present_outer_03_final.joblib
+experiments/baselines/configs/05_defect_baseline_configuration.json
+experiments/baselines/outputs/tables/05_defect_nested_tuning_results.csv
+experiments/baselines/outputs/tables/05_defect_configuration_selection.csv
+experiments/baselines/outputs/tables/05_defect_fit_diagnostics.csv
+experiments/baselines/outputs/tables/05_defect_training_support.csv
+experiments/baselines/outputs/tables/05_defect_model_register.csv
+experiments/baselines/outputs/predictions/05_defect_development_oof_predictions.csv
+experiments/baselines/outputs/metrics/05_defect_development_oof_gold.csv
+experiments/baselines/outputs/metrics/05_defect_development_metrics.csv
+experiments/baselines/outputs/metrics/05_defect_mean_development_metrics.csv
+experiments/baselines/outputs/metrics/05_defect_matched_comparisons.csv
+experiments/baselines/outputs/tables/05_defect_baseline_validation_tests.csv
+experiments/baselines/outputs/validated/05_defect_baselines_manifest.json
+
+==============================================================================
+05 | SPECIFICATION DEFECT BASELINES COMPLETED
+==============================================================================

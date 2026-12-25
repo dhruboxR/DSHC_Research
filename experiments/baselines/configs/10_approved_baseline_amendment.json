@@ -1,0 +1,66 @@
+{
+  "research_name": "DSHC",
+  "amendment_id": "DSHC_v1_Baseline_Amendment_01",
+  "approved_at": "2026-12-12T18:41:55.725680+00:00",
+  "approval_method": "Explicit researcher command-line approval",
+  "researcher_explicit_approval": true,
+  "frozen_release": "DSHC_v1",
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "baseline_proposal_sha256": "373b5464590003eb3cef9c7b2047bfe52b307f76d50e2b19b42cdb770ac2d829",
+  "original_authorization_sha256": "18009984cffd81c177f4aa8a90501d389bfb300bcb59bffefbee196539f00452",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_defect": "non_conformance",
+  "classification_comparators": [
+    "B01"
+  ],
+  "defect_comparators": [
+    "D00",
+    "D01"
+  ],
+  "secondary_defect": "non_singularity",
+  "exploratory_defect": "ambiguity_cue_present",
+  "transformer_status": {
+    "B03": "Preserved feasibility evidence",
+    "B03_W1": "Preserved exploratory evidence",
+    "B03_W2": "Deferred optional extension",
+    "B04": "Deferred",
+    "D03": "Deferred"
+  },
+  "decision_evidence": {
+    "B02_mean_child_micro_f1": 0.22631487123469765,
+    "B02_mean_child_macro_f1": 0.030059006496235764,
+    "B02_mean_exact_set_error": 0.8536694263713347,
+    "B02_mean_empty_prediction_rate": 0.7878721185616738,
+    "D02_non_conformance_average_precision": 0.9434045147944164,
+    "D02_non_conformance_auroc": 0.8982288158079282,
+    "D02_non_conformance_f1": 0.8820280490620579,
+    "D02_non_conformance_brier_score": 0.1202555226880667,
+    "W2_minimum_predicted_categories": 2,
+    "W2_maximum_predicted_categories": 3
+  },
+  "classification_threshold": 0.5,
+  "primary_classification_metric": "child_micro_f1",
+  "primary_error_target": "child_exact_set_error",
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "research_questions_modified": false,
+  "hypotheses_modified": false,
+  "taxonomy_modified": false,
+  "dataset_modified": false,
+  "partitions_modified": false,
+  "original_protocol_preserved": true,
+  "decision_based_on_development_evidence": true,
+  "development_feature_implementation_allowed": true,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "full_transformer_budget_authorized": false,
+  "empirical_hypotheses_tested": false
+}

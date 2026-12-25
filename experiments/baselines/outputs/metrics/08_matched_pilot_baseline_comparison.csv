@@ -1,0 +1,4 @@
+model_id,records,parent_micro_f1,child_micro_f1,child_macro_f1,child_exact_set_error_rate,empty_child_prediction_rate
+B01,260,0.0,0.0,0.0,1.0,1.0
+B02,260,0.4263959390862944,0.31521739130434784,0.034119986345792795,0.7769230769230769,0.6384615384615384
+B03_pilot,260,0.0,0.0,0.0,1.0,1.0

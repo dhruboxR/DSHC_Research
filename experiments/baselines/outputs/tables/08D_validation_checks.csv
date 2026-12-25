@@ -1,0 +1,33 @@
+check,status
+Frozen release manifest unchanged,PASS
+Nine matched B02 tuning results available,PASS
+Nine transformer pilot results available,PASS
+Transformer final epoch fixed at five,PASS
+Transformer predictions unique,PASS
+Fold 1: B02 training size reconciled,PASS
+Fold 1: B02 validation size reconciled,PASS
+B03/Fold 1: prediction identifiers,PASS
+B03/Fold 1: child F1 reproduced,PASS
+B03_W1/Fold 1: prediction identifiers,PASS
+B03_W1/Fold 1: child F1 reproduced,PASS
+B03_W2/Fold 1: prediction identifiers,PASS
+B03_W2/Fold 1: child F1 reproduced,PASS
+Fold 2: B02 training size reconciled,PASS
+Fold 2: B02 validation size reconciled,PASS
+B03/Fold 2: prediction identifiers,PASS
+B03/Fold 2: child F1 reproduced,PASS
+B03_W1/Fold 2: prediction identifiers,PASS
+B03_W1/Fold 2: child F1 reproduced,PASS
+B03_W2/Fold 2: prediction identifiers,PASS
+B03_W2/Fold 2: child F1 reproduced,PASS
+Fold 3: B02 training size reconciled,PASS
+Fold 3: B02 validation size reconciled,PASS
+B03/Fold 3: prediction identifiers,PASS
+B03/Fold 3: child F1 reproduced,PASS
+B03_W1/Fold 3: prediction identifiers,PASS
+B03_W1/Fold 3: child F1 reproduced,PASS
+B03_W2/Fold 3: prediction identifiers,PASS
+B03_W2/Fold 3: child F1 reproduced,PASS
+Inherited artifacts preserved,PASS
+All 422 frozen artifacts preserved,PASS
+Frozen release manifest preserved,PASS

@@ -1,0 +1,11 @@
+decision_id,decision,status
+BD01,B02 as primary classification fallback,APPROVED
+BD02,D02 as primary non-conformance predictor,APPROVED
+BD03,"Retain B01, D00 and D01 comparators",APPROVED
+BD04,Preserve original B03 and exploratory variants,APPROVED
+BD05,Defer full transformer experiments,APPROVED
+BD06,"Retain frozen taxonomy, targets and partitions",APPROVED
+BD07,Retain original research questions and hypotheses,APPROVED
+BD08,Retain original threshold and primary comparisons,APPROVED
+BD09,Restrict subsequent development to approved partitions,APPROVED
+BD10,Keep calibration and outer test execution blocked,APPROVED

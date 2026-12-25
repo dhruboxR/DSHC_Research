@@ -1,0 +1,4 @@
+outer_fold,crossfit_fold,scope,target,records,positive_records,negative_records,positive_prevalence,positive_components,negative_components,mixed_components,both_classes_available
+1,,outer_development_oof,child_exact_set_error,860,687,173,0.7988372093023256,38,22,22,True
+2,,outer_development_oof,child_exact_set_error,934,791,143,0.8468950749464668,39,29,28,True
+3,,outer_development_oof,child_exact_set_error,779,713,66,0.9152759948652118,41,22,22,True

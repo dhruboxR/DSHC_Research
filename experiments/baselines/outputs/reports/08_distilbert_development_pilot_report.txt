@@ -1,0 +1,146 @@
+================================================================================
+DSHC RESEARCH
+PHASE 4 | BASELINE IMPLEMENTATION
+08 | DEVELOPMENT-ONLY DISTILBERT PILOT
+================================================================================
+Execution time: 2026-12-13T00:26:11.701327
+
+1. INHERITED ARTIFACT VERIFICATION
+Script 00 validation                                          : PASS
+Script 01 validation                                          : PASS
+Script 02 validation                                          : PASS
+Script 03 validation                                          : PASS
+Script 04 validation                                          : PASS
+Script 05 validation                                          : PASS
+Script 06 validation                                          : PASS
+Script 07 validation                                          : PASS
+Frozen release manifest unchanged                             : PASS
+Inherited artifacts verified: 194
+Frozen artifacts verified: 422
+
+2. CHECKPOINT AND HARDWARE VALIDATION
+Registered transformer configuration passed                   : PASS
+Checkpoint available                                          : PASS
+CUDA available                                                : PASS
+BF16 supported                                                : PASS
+Full transformer budget remains unauthorized                  : PASS
+Pretrained checkpoint checksums verified                      : PASS
+Checkpoint revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+
+3. DEVELOPMENT DATA LOADING
+Pilot training records                                        : PASS
+Pilot validation records                                      : PASS
+Training/validation separation: requirementID                 : PASS
+Training/validation separation: projectID                     : PASS
+Training/validation separation: leakage_group                 : PASS
+All 49 target dimensions retained                             : PASS
+At least one trainable target                                 : PASS
+Trainable dimensions: 46
+Constant dimensions: 3
+
+4. TOKENIZER AND DATASET CONSTRUCTION
+Training batches per epoch: 75
+Optimizer steps per epoch: 38
+Total optimizer steps: 190
+Warmup steps: 19
+
+5. MODEL INITIALIZATION
+Model parameters: 66,991,153
+Minimum initial RAM available                                 : PASS
+
+7. DEVELOPMENT-ONLY PILOT TRAINING
+Epoch 1/5 | Train loss=0.6073 | Validation loss=0.4744 | Child F1=0.3450 | Empty=0.4038 | Seconds=5.31
+Epoch 2/5 | Train loss=0.4051 | Validation loss=0.3332 | Child F1=0.0000 | Empty=1.0000 | Seconds=4.67
+Epoch 3/5 | Train loss=0.3034 | Validation loss=0.2631 | Child F1=0.0000 | Empty=1.0000 | Seconds=4.68
+Epoch 4/5 | Train loss=0.2545 | Validation loss=0.2320 | Child F1=0.0000 | Empty=1.0000 | Seconds=4.66
+Epoch 5/5 | Train loss=0.2351 | Validation loss=0.2232 | Child F1=0.0000 | Empty=1.0000 | Seconds=4.72
+
+8. FINAL-EPOCH PREDICTION VALIDATION
+All five epochs completed                                     : PASS
+All optimizer steps completed                                 : PASS
+All training losses finite                                    : PASS
+Final probability dimensions                                  : PASS
+Final probabilities finite and valid                          : PASS
+Constant-target fallbacks preserved                           : PASS
+
+9. MATCHED DEVELOPMENT BASELINE COMPARISON
+ model_id  records  parent_micro_f1  child_micro_f1  child_macro_f1  child_exact_set_error_rate  empty_child_prediction_rate
+      B01      260           0.0000          0.0000          0.0000                      1.0000                       1.0000
+      B02      260           0.4264          0.3152          0.0341                      0.7769                       0.6385
+B03_pilot      260           0.0000          0.0000          0.0000                      1.0000                       1.0000
+
+10. SAVE FINAL-EPOCH PILOT CHECKPOINT
+Pilot checkpoint: experiments/baselines/models/B03_pilot
+
+11. GENERATE PILOT FIGURES
+Saved figure: 08_distilbert_pilot_learning_curves.png
+Saved figure: 08_distilbert_pilot_epoch_performance.png
+Saved figure: 08_matched_pilot_baseline_comparison.png
+
+12. COMPUTATIONAL BUDGET ESTIMATION
+pilot_epochs: 5
+pilot_training_records: 600
+pilot_validation_records: 260
+mean_epoch_training_seconds: 4.806556394200015
+mean_epoch_evaluation_seconds: 0.4318026171999918
+pilot_training_seconds: 24.032781971000077
+pilot_evaluation_seconds: 2.159013085999959
+peak_allocated_vram_mib: 1584.94287109375
+peak_reserved_vram_mib: 1686.0
+minimum_available_system_ram_gib: 1.7286758422851562
+rough_120_job_classifier_hours: 0.8730598352333345
+rough_480_job_transformer_hours: 3.492239340933338
+estimate_scope: Unadjusted pilot-equivalent jobs; not final budget
+
+14. FINAL ARTIFACT PRESERVATION
+Inherited artifacts preserved                                 : PASS
+All 422 frozen artifacts preserved                            : PASS
+Frozen release manifest preserved                             : PASS
+
+================================================================================
+08 | FINAL DISTILBERT PILOT SUMMARY
+================================================================================
+Training requirements        : 600
+Validation requirements      : 260
+Epochs completed             : 5
+Optimizer steps              : 190
+Final child micro-F1         : 0.0000
+Final parent micro-F1        : 0.0000
+Peak allocated VRAM MiB      : 1584.94
+Minimum available RAM GiB    : 1.729
+Validation checks            : 32
+Failed validation checks     : 0
+Execution seconds            : 32.67
+
+RESEARCH STATUS
+DistilBERT pilot training    : COMPLETED
+Full-epoch pilot feasibility : ESTABLISHED
+Full transformer OOF         : PENDING
+Full transformer budget      : NOT APPROVED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Research hypotheses tested   : NO
+Frozen artifacts modified    : NO
+
+SAVED OUTPUTS
+experiments/baselines/configs/08_distilbert_pilot_configuration.json
+experiments/baselines/models/B03_pilot/config.json
+experiments/baselines/models/B03_pilot/model.safetensors
+experiments/baselines/models/B03_pilot/tokenizer.json
+experiments/baselines/models/B03_pilot/tokenizer_config.json
+experiments/baselines/outputs/figures/08_distilbert_pilot_epoch_performance.png
+experiments/baselines/outputs/figures/08_distilbert_pilot_learning_curves.png
+experiments/baselines/outputs/figures/08_matched_pilot_baseline_comparison.png
+experiments/baselines/outputs/metrics/08_B03_pilot_gold_outcomes.csv
+experiments/baselines/outputs/metrics/08_matched_pilot_baseline_comparison.csv
+experiments/baselines/outputs/predictions/08_B03_pilot_predictions.csv
+experiments/baselines/outputs/tables/08_B03_pilot_epoch_history.csv
+experiments/baselines/outputs/tables/08_distilbert_pilot_validation_checks.csv
+experiments/baselines/outputs/tables/08_pilot_training_target_support.csv
+experiments/baselines/outputs/validated/08_distilbert_pilot_manifest.json
+experiments/baselines/outputs/validated/08_transformer_pilot_resource_estimate.json
+
+================================================================================
+08 | DISTILBERT DEVELOPMENT PILOT COMPLETED
+================================================================================

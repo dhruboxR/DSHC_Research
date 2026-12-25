@@ -1,0 +1,19 @@
+{
+  "research_name": "DSHC",
+  "script": "08D",
+  "evaluation_scope": "Exploratory matched nested development validation",
+  "outer_fold": 1,
+  "crossfit_fold": 1,
+  "best_observed_B02_configuration": "B02_C10",
+  "B02_mean_child_micro_f1": 0.2239867786056929,
+  "W2_mean_child_micro_f1": 0.3236682615629984,
+  "W2_micro_f1_difference": 0.09968148295730547,
+  "W2_macro_f1_difference": 0.004088670103619862,
+  "W2_exact_set_error_reduction": 0.1469282032953919,
+  "original_B03_preserved": true,
+  "weighted_probability_calibration_validated": false,
+  "W2_primary_configuration_approved": false,
+  "primary_protocol_amendment_approved": false,
+  "full_transformer_budget_authorized": false,
+  "outer_test_execution_authorized": false
+}

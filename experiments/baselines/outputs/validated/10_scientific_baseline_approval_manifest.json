@@ -1,0 +1,51 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "10",
+  "created_at": "2026-12-12T18:41:55.725680+00:00",
+  "verified_inherited_artifacts": 245,
+  "frozen_artifacts_verified": 422,
+  "prerequisite_scripts_verified": 14,
+  "scientific_decisions_approved": 10,
+  "validation_checks": 56,
+  "all_validation_checks_passed": true,
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_defect": "non_conformance",
+  "researcher_explicit_approval": true,
+  "primary_baseline_decision_approved": true,
+  "baseline_protocol_amendment_approved": true,
+  "approved_amendment_path": "experiments/baselines/configs/10_approved_baseline_amendment.json",
+  "approved_amendment_sha256": "73d93a6ab65eadf575f7cd1e5f791e431101b6c67f3f0b6db751f41621c24c4d",
+  "development_feature_implementation_authorized": true,
+  "uncertainty_features_implemented": false,
+  "error_estimators_trained": false,
+  "model_training_performed": false,
+  "full_transformer_budget_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/configs/10_approved_baseline_amendment.json",
+      "sha256": "73d93a6ab65eadf575f7cd1e5f791e431101b6c67f3f0b6db751f41621c24c4d"
+    },
+    {
+      "path": "documentation/experimental_protocol/10_phase4_baseline_protocol_amendment.md",
+      "sha256": "3f3e56807147fa9701124b92cd9902f9e282894f73a0621cd2d00f33ee95f500"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/10_scientific_baseline_decision_register.csv",
+      "sha256": "c0ae9e028203a70d8cd72c2741d655d056d5804ccf445bfc30dbb7181627c023"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/10_approved_prediction_contract.csv",
+      "sha256": "7e1533041f953e09985b52001639c60374b40cbf28fbac00efe55bd8c25517f2"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/10_scientific_approval_validation_checks.csv",
+      "sha256": "4efa7a3b909e09bc874d70061f4e9365a8ed0a67f6a92f0bee69af9bb6322b6d"
+    }
+  ]
+}

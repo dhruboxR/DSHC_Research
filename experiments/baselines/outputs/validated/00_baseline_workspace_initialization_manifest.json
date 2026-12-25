@@ -1,0 +1,75 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "00",
+  "created_at": "2026-12-13T00:03:17.282087",
+  "frozen_release": "DSHC_v1",
+  "frozen_release_path": "dataset/preparation/outputs/frozen/DSHC_v1",
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "source_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "frozen_artifacts_verified": 422,
+  "primary_records": 1726,
+  "primary_projects": 82,
+  "primary_leakage_components": 75,
+  "classification_dimensions": 49,
+  "outer_folds": 3,
+  "nested_partition_designs": 45,
+  "primary_oof_slots": 2573,
+  "validation_checks": 65,
+  "all_validation_checks_passed": true,
+  "workspace_initialized": true,
+  "frozen_dataset_verified": true,
+  "environment_inventory_completed": true,
+  "hardware_inventory_completed": true,
+  "traditional_ml_packages_available": true,
+  "frozen_artifacts_modified": false,
+  "baseline_implementation_authorized": true,
+  "development_only_validation_authorized": true,
+  "dataset_loader_implemented": false,
+  "traditional_baselines_implemented": false,
+  "transformer_feasibility_established": false,
+  "full_transformer_budget_authorized": false,
+  "outer_test_execution_authorized": false,
+  "model_training_performed": false,
+  "actual_oof_predictions_generated": false,
+  "empirical_hypotheses_tested": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/tables/00_frozen_artifact_integrity.csv",
+      "sha256": "e9670a37fb322d1a8305eec4aefe7ffeda901a6af7b991dd7d342ca101fd96cd"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/00_population_profiles.csv",
+      "sha256": "36874659d90e66942e27e8ba09e282a29092f6223a04b472bbdbb2e607290a3f"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/00_partition_profiles.csv",
+      "sha256": "9fb56e74e332c74486815fe74036f1d2ef427569fa662a9a9582a98b0e98c828"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/00_environment_packages.csv",
+      "sha256": "a362943cc4d353038cd4dac47a6dd416b385261d4477a5330a7e428150024dc6"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/00_active_module_inventory.csv",
+      "sha256": "fbc033fd0fd939e04884c49f166cceaf5bfd2f732c8ad640c40ca6dfc74216a8"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/00_workspace_validation_checks.csv",
+      "sha256": "edfc582f5f3731a688ca815204fe35f4779031f9032226fcad396429cef74bf1"
+    },
+    {
+      "path": "experiments/baselines/outputs/validated/00_environment_inventory.json",
+      "sha256": "f7d1cf96f8e6d85ec500233d527828339aaf9d19aee7968f71e052b986eeb46d"
+    },
+    {
+      "path": "experiments/baselines/outputs/validated/00_hardware_inventory.json",
+      "sha256": "af9e5b0798db8abeb6f0de8e5c21003d89b01d19fd71b78a82835d5477c9440d"
+    },
+    {
+      "path": "experiments/baselines/configs/00_experimental_authorization.json",
+      "sha256": "18009984cffd81c177f4aa8a90501d389bfb300bcb59bffefbee196539f00452"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "research_name": "DSHC",
+  "phase": 4,
+  "script": "08C",
+  "verified_inherited_artifacts": 217,
+  "frozen_artifacts_verified": 422,
+  "training_jobs_completed": 9,
+  "epochs_completed": 45,
+  "candidate_configurations": [
+    "B03",
+    "B03_W1",
+    "B03_W2"
+  ],
+  "all_validation_checks_passed": true,
+  "exploratory_training_completed": true,
+  "original_B03_preserved": true,
+  "loss_configuration_selected": false,
+  "primary_protocol_amendment_approved": false,
+  "full_transformer_budget_authorized": false,
+  "outer_test_execution_authorized": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "execution_seconds": 166.104926902,
+  "exported_artifacts": [
+    {
+      "path": "experiments/baselines/outputs/tables/08C_imbalance_pilot_epoch_history.csv",
+      "sha256": "8b8ec45306910aa0e8c2c8175c0770dc9e6004d9178027c1c291adc1ef291fb0"
+    },
+    {
+      "path": "experiments/baselines/outputs/tables/08C_training_weight_reconciliation.csv",
+      "sha256": "28e97e1272f2fc76ddda875d0e7909be55b80be8b877421b649891806a91f1d8"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/08C_final_epoch_pilot_results.csv",
+      "sha256": "604ef6b9357b99988475b2d3a7f6f3cddfd19e18fe8ffb2e378290f266727211"
+    },
+    {
+      "path": "experiments/baselines/outputs/metrics/08C_mean_configuration_comparison.csv",
+      "sha256": "5649c0ad8d9f121b95f758bd00f58897a111f2791bee8897b63f12c808d800e3"
+    },
+    {
+      "path": "experiments/baselines/outputs/predictions/08C_nested_pilot_predictions.csv",
+      "sha256": "273970e38ce1bf3d55888eb1f5b04631691ad02c4ff697700323eae83f33d30e"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/08C_imbalance_child_micro_f1.png",
+      "sha256": "f52fb35767d23a36887840fbae91eced9ba7b1927ffa8c9da69b281976574a0b"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/08C_imbalance_child_macro_ap.png",
+      "sha256": "a4a12751cb195b989b04d1c0dcdbd7699398713806261f6f42e3cb50fc8700d6"
+    },
+    {
+      "path": "experiments/baselines/outputs/figures/08C_imbalance_empty_prediction_rate.png",
+      "sha256": "9502ef487fbb20e1becae7540df95208dcb4bcc53af93d3d1e4600de73a58e15"
+    },
+    {
+      "path": "experiments/baselines/configs/08C_exploratory_experiment_record.json",
+      "sha256": "edaa4e3f2b7aeeec0f44b10c3e024e55a804221af1d11154f528a397c8416467"
+    }
+  ]
+}
