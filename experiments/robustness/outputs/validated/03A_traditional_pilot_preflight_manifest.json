@@ -1,0 +1,85 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "03A",
+  "created_at": "2026-12-13T18:26:06.783617+00:00",
+  "verified_inherited_artifacts": 701,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "pilot_authorization_sha256": "c14d7ee203a4ad42dd02edd47d0b4092370d6e5263b26188f112f7191438ee50",
+  "researcher_explicit_pilot_approval_verified": true,
+  "implementation_sources_recovered": 7,
+  "training_interfaces_recovered": 40,
+  "relevant_functions_recovered": 9,
+  "frozen_partition_schemas_recovered": 4,
+  "partition_data_rows_parsed": 0,
+  "tuning_sources_identified": 10,
+  "B02_tuning_candidate_sources": 1,
+  "preflight_gates_passed": 5,
+  "preflight_gates_pending": 6,
+  "source_recovery_completed": true,
+  "exact_selected_C_reconciled": false,
+  "nested_partition_reconciliation_completed": false,
+  "leakage_component_separation_validated": false,
+  "training_interface_validated": false,
+  "maximum_binary_fit_budget": 400,
+  "maximum_runtime_seconds": 600,
+  "pilot_preflight_completed": false,
+  "immediate_model_fitting_authorized": false,
+  "new_models_trained": 0,
+  "empirical_robustness_training_performed": false,
+  "joint_model_training_performed": false,
+  "primary_classifier_changed": false,
+  "primary_threshold_changed": false,
+  "primary_hypotheses_changed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 2391,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/validated/03A_classifier_source_evidence.json",
+      "sha256": "c8c2e9227c5e6bd4a7e96e38a4b1e4017a8767c95e836bc8e0e0bf8e8e7bba0d"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03A_existing_training_interfaces.csv",
+      "sha256": "2d24d8746f1b9aae933b5f61f6d198fb7c83828fc9fa737899696273bb6719ed"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03A_frozen_partition_schemas.json",
+      "sha256": "f22fd662d56bba22673a319cad5ab1761037cf97ac2e2a78908857deabedb431"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03A_tuning_source_inventory.json",
+      "sha256": "e69735d6fbbd602e23540eed27e1e0224972d9abe0c7ca0011a91ead7ffcbcc1"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03A_B02_tuning_candidate_evidence.json",
+      "sha256": "975de59bfc31310201e27cfc881160663ee9b1bd5732ee5cdb936f6b57cbba24"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03A_relevant_training_function_evidence.json",
+      "sha256": "3842ac50328b628434aae885a70df13ec1035b1ff907ff9ab79bfc9eb98d49cb"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03A_preliminary_binary_fit_budget.csv",
+      "sha256": "f7b9139ba5603e1b57225187a9aaca094c5c9c5a78847a755172da843a952317"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03A_pilot_preflight_gates.csv",
+      "sha256": "cfd6bf18866ecd5e111325132ce8447f534dcf9a73aa1f211a06410281641e1b"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03A_preflight_validation_checks.csv",
+      "sha256": "d68b5d5caf39db9196482a08592dc77acb76201d2f5f3efaae668a4a5ebbbecd"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/03A_traditional_pilot_preflight_report.txt",
+      "sha256": "24f5e074b24e1c842540fc50d704e10360cf2e42ea71ac9217b050d322a471c8"
+    }
+  ]
+}

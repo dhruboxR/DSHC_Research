@@ -1,0 +1,11 @@
+component,status
+Traditional classifier robustness,COMPLETED
+Threshold-aware feature reconstruction,COMPLETED
+Robustness error estimators,COMPLETED
+Robustness action-risk estimators,COMPLETED
+Retrospective policy diagnostics,COMPLETED
+Full transformer extension,DEFERRED
+Independent evaluation integration,PENDING
+Registered sensitivity integration,PENDING
+Primary H1/H2/H3 testing,BLOCKED
+Phase 8 scientific closure,PENDING_REVIEW

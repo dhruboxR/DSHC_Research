@@ -1,0 +1,57 @@
+{
+  "script": "09A_selective_policy_diagnostics",
+  "all_validation_checks_passed": true,
+  "retrospective_diagnostics_completed": true,
+  "registered_evaluations": 240,
+  "feasible_evaluations": 158,
+  "infeasible_evaluations": 82,
+  "paired_comparisons": 120,
+  "feasible_paired_comparisons": 79,
+  "evaluation_role": "RETROSPECTIVE_IN_SAMPLE_DIAGNOSTIC",
+  "operational_policy_selection_performed": false,
+  "independent_evaluation_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "additional_model_training_performed": false,
+  "bootstrap_inference_performed": false,
+  "frozen_artifacts_verified": 422,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 5573,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/09A_fold_policy_diagnostics.csv",
+      "sha256": "2321a7de5e7dfb3788d988a562b2766321fc6702b2e756c744da10ff2cb73f49"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/09A_paired_policy_comparisons.csv",
+      "sha256": "b3af035946a89a9f3034cc05eb73b9791394e2b1c61e0e2f67ca9828ef1dd204"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/09A_aggregate_risk_coverage.csv",
+      "sha256": "737deeccc414b2175d354dedd983cb7ac3d7651f4b66abcc88933cba233f30ac"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/09A_primary_80_coverage_diagnostics.csv",
+      "sha256": "677fbb9343591c30c81fb38b1a4302f95a08cf2b7ea5f1be76a9114b100ab039"
+    },
+    {
+      "path": "experiments/robustness/outputs/metrics/09A_retrospective_policy_decisions.csv",
+      "sha256": "79afcf9d27bef9eb68f985dc3817a79cf298cb58d0f3eb3f0c7d1764d2b10d08"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/09A_robustness_risk_coverage_curves.png",
+      "sha256": "9dfca1a0e48b70578ab2a35e94a3be0d13c8ad02962b530222e1e5ed5480a4a8"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/09A_paired_policy_risk_differences.png",
+      "sha256": "1599319a24ba674e9ec43dbac97f8444abb9e6b668fdaec765b64722f22ccadd"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/09A_primary_coverage_action_distributions.png",
+      "sha256": "c4e784d39d071739b5f72f1d3a87f3c312c5a3b2b6319772aabc25678af0a969"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/09A_policy_diagnostic_validation_checks.csv",
+      "sha256": "fcd54b58a9f8b4e9ed63c90f4a543977ff7604c58f1026c80256a58bfd137a59"
+    }
+  ]
+}

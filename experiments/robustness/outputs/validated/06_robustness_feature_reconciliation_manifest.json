@@ -1,0 +1,66 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "06",
+  "created_at": "2026-12-16T15:08:17.958136+00:00",
+  "all_validation_checks_passed": true,
+  "feature_implementation_audit_completed": true,
+  "error_supervision_reconstructed": true,
+  "original_B02_error_targets_reproduced": true,
+  "canonical_feature_reproduction_completed": false,
+  "robustness_feature_matrices_constructed": false,
+  "downstream_training_authorized": false,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 782,
+  "error_supervision_rows": 10292,
+  "feature_sources_audited": 26,
+  "validation_checks": 2543,
+  "additional_model_training_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "reserved_calibration_accessed": false,
+  "outer_test_accessed": false,
+  "frozen_artifacts_modified": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/metrics/06_robustness_error_supervision.csv",
+      "sha256": "d025502508972f4043b47be7284c95c001cd98ec0d94a38f0a48c0b3fb00fa40"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_robustness_error_profiles.csv",
+      "sha256": "3523ac356a0f64d248d302f4bf1229675e8f83320344732c618a0fd3b6bbbd05"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_feature_implementation_source_audit.csv",
+      "sha256": "2f495333c4292cdf882f20af330764f70bf3f63d0bcbaa7b80d15a6cae45b54a"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_threshold_dependent_source_sites.csv",
+      "sha256": "a7eab3469f0a92f0ce2b3b6254ef3c5a28f7290fe4c9fd7a4c25cbe1b42d6290"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_canonical_feature_schema_candidates.csv",
+      "sha256": "636dc70b8db54aed27741c80767dd8cad7d6b2faf76258475a2501b96463317f"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_canonical_feature_schema_columns.csv",
+      "sha256": "998dfc777c6665d60deccc1221b88438ff3076364d5d36e0bf56f75b1537ae8d"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_feature_reconstruction_requirements.csv",
+      "sha256": "52224406db836db296a1ee261eacb2905af59086370166190220f3570288ca5c"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_feature_reconciliation_validation_checks.csv",
+      "sha256": "148d7b58f0f54e5581b25525fa6bc4367edf1ca1759ecb11cd92af0345180088"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06_robustness_error_summary.csv",
+      "sha256": "49a9aa825b5e319d8f7dfeb3e7216039889dba8ca994fc2f6bba988711fdf4a1"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/06_robustness_feature_reconciliation_report.txt",
+      "sha256": "091be143fa19bb65321c5e6598111a00029115e02e59ad1a5b594f202ed22414"
+    }
+  ]
+}

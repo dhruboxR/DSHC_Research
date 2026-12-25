@@ -1,0 +1,261 @@
+{
+  "script": "08A_robustness_action_risk_training",
+  "all_validation_checks_passed": true,
+  "training_completed": true,
+  "registered_models": 48,
+  "trained_models": 48,
+  "original_B02_models_reproduced": 12,
+  "eligible_diagnostic_scores": 27310,
+  "ineligible_diagnostic_slots": 13858,
+  "matched_comparisons": 24,
+  "score_role": "IN_SAMPLE_TRAINING_DIAGNOSTIC_ONLY",
+  "independent_evaluation_performed": false,
+  "empirical_policy_selection_performed": false,
+  "primary_hypotheses_tested": false,
+  "frozen_artifacts_verified": 422,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 2752,
+  "execution_seconds": 2.8480041289999463,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_01.joblib",
+      "sha256": "8914924c1314d51d8245c0011dcdf27c27eb5ca2ae06fc3a52bc4da6f152e11c"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_01.joblib",
+      "sha256": "e580bdb4e1727d0d767132e664f7e874a0c4b36c294db831b5edb5f7ee8f9825"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_01.joblib",
+      "sha256": "a5f3288f2e0ead67fda293ae77afd2f87733e26f137e3421a38c4df730b02115"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_01.joblib",
+      "sha256": "5f735ea42512274feec53e741fda413b1a8fb40e366210554cc98e3553aae65f"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_02.joblib",
+      "sha256": "be64ae719125839dff27729886e86cc4f63b937a2f4320f6caecce5618dbd1e5"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_02.joblib",
+      "sha256": "9a1e65ff13a041894ea716c30062981d31c353e1b2c3493ec4291ff88d2406c1"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_02.joblib",
+      "sha256": "e9619a6011ffdf96cbf3ef4047720e40d18efe3977cca438d98c66f18e09a726"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_02.joblib",
+      "sha256": "2014b3ed17dd76b70eea32f8daf5578d0ec0ddc62d1747d784c5504acda5063c"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR01/08A_AR01_outer_03.joblib",
+      "sha256": "bdb805d716d7ebc3e84aa7aee21e67cd4c3dc17a653b4eb2e10a89e9b95d9725"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR03/08A_AR03_outer_03.joblib",
+      "sha256": "28a6ef7b2c6904559088173a454e1d2c5f8d134481bd568316c73a3164283598"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR02/08A_AR02_outer_03.joblib",
+      "sha256": "bb8c937fc94fcc0ff7a6819a8d87b0b28c79a9f64609f5efac073a585d9912d4"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/B02/AR04/08A_AR04_outer_03.joblib",
+      "sha256": "fc41ad4b6620d5653661f0ba1198103c7a854ec2a9685ee262cc8c7817b2b038"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_01.joblib",
+      "sha256": "99afc9259a6be50212f441e341e58f66502790377efcce825e7027ea6c5a3318"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_01.joblib",
+      "sha256": "da20b8086d01458b62bef0c0fbef2598f018e53dc3bed407f717a8297213381a"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_01.joblib",
+      "sha256": "611ee880c78b98904ea4c0d9126d67600c4bce29e2e65220e402e0cec4f1df69"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_01.joblib",
+      "sha256": "7bbdbae012399ac78624c44ca85c7aa93e3db9808822006ce93dca4da2ca42fc"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_02.joblib",
+      "sha256": "64fb47de699e407bb64049be9d192d25c3bdf2fef7d6b013953712aa499b2aec"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_02.joblib",
+      "sha256": "6502a9363e757447aa415682967ddf3ddc8f09ee9c30fc066b224c74dd1cb1e5"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_02.joblib",
+      "sha256": "41209942f66d83254c2977a497e43a0c57fac9b16604c788fc21651f198cf968"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_02.joblib",
+      "sha256": "59ae8fd5403537eb25c4b9eb3fcf96ea11838d53bfb22b7c78a83f581622cac2"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR01/08A_AR01_outer_03.joblib",
+      "sha256": "2f6609b75bbd31f87114d4dac0a3c3789ff36bf8b01dde62eaa2e9347db5fca5"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR03/08A_AR03_outer_03.joblib",
+      "sha256": "a13e0b019e0a7d2f3e4b1c5d298470c2855a0218a7d28c1477fbd7a799f7743a"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR02/08A_AR02_outer_03.joblib",
+      "sha256": "e10fb75a4d7f37cf882cbdc6773489bc2cd8f6be9ae03fc48a1673dca75d2764"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B01/AR04/08A_AR04_outer_03.joblib",
+      "sha256": "a85123bba60cecc8687c221298b3cbfb04b3a5078ca1b0960a481eab8b2bdf24"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_01.joblib",
+      "sha256": "5fa19cd4254bb545263346931b14d935dadb8c952abda88c29519ffe0966bcf9"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_01.joblib",
+      "sha256": "fb3415ebebeed981ee9e0f43f95f4c7cebfab37ff83d9a7fd56598baea1742d1"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_01.joblib",
+      "sha256": "49d58b2709a2362ddb63713764239986979921495ed9f1f9470b03411b5a2f2e"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_01.joblib",
+      "sha256": "c3126c2650bbe8e4572de09e742db977b09b26ca34ea6540c261839f8eae5357"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_02.joblib",
+      "sha256": "41e4177889d00eca74d33cafd2c1146627eecffc5ba4654036871052feb6fd82"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_02.joblib",
+      "sha256": "182a5fa493db53060cf6748756f4599eb3fea7db7c881a28fb3a43b618f640ab"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_02.joblib",
+      "sha256": "69493ad3b59002feccbdd734d2151b8ed49df120275a306ee65a933e6fd3be77"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_02.joblib",
+      "sha256": "3c939b59f169ca4eb23a61f621365c9a8b55bc9471e00c2b240241dc52c82d9b"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR01/08A_AR01_outer_03.joblib",
+      "sha256": "e467ae772330cb7a4febfa1761c84a66a7cd4eacb8f62e0405b17aa2a082e551"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR03/08A_AR03_outer_03.joblib",
+      "sha256": "be302bafc611476365c90df8e3ec7f2703e8da677342d184f0c41d90be5f6840"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR02/08A_AR02_outer_03.joblib",
+      "sha256": "1041316f26c6f288b31a20c3728e0fbf44cc5e2438b8436e2a4b623726b15aab"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B02/AR04/08A_AR04_outer_03.joblib",
+      "sha256": "a8b24ee80aa686bae1f0be9726d0bb7f82f0b7e803d7b018da7e1f3202a7acea"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_01.joblib",
+      "sha256": "255b8fd18e2ece77cfb3b63d8c9a7df10aa96b01c885bbfd70f8297c8fad0983"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_01.joblib",
+      "sha256": "0c6191ca85d46602416f32b077a872b57aa33f39ceffc79c502085ad72b31b3d"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_01.joblib",
+      "sha256": "d317948d9eab86d5970efab60f3843256b521efad3c54f97d97624f18fca28a5"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_01.joblib",
+      "sha256": "09ef1f0e12c7406df4bd93bef3fefe7a8fa5ceae97b40ba3678916259459b750"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_02.joblib",
+      "sha256": "11fec459c7d3e0a4fb0d9c877f1e706b6e94a349cad56b0cd2c9311f31ba20c2"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_02.joblib",
+      "sha256": "aa15ff89d6ab4b4709c5aacaa61b1d9dd1f5872eb1ae389940a1ddb3f425a938"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_02.joblib",
+      "sha256": "458ce3557274f5b6f0cf12fa37798811e487c92d2380c48a58b36a679047cd4a"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_02.joblib",
+      "sha256": "de728b90b7c63f3290146416242f8c20589eb568dafc1e727d839197b1b069c0"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR01/08A_AR01_outer_03.joblib",
+      "sha256": "9b35ebd0b4a5971ca9ce17a157868f447e0313ddd857a6220874e2eb33de53fd"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR03/08A_AR03_outer_03.joblib",
+      "sha256": "94ce2c18c444303d8fb6de55cd4c6280234a964460d3faf56fe20bdd2302c9e7"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR02/08A_AR02_outer_03.joblib",
+      "sha256": "ee8f1f72f1c6a5653a3d5f4d9b4127655fba0e99cebf708096813bed47a5f3f1"
+    },
+    {
+      "path": "experiments/robustness/models/action_risk/R-B03/AR04/08A_AR04_outer_03.joblib",
+      "sha256": "9dfe3ba04007d1058baca0d24b93991bcdc710c3d7490228ca14eb58711d8164"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_action_risk_training_profiles.csv",
+      "sha256": "30ed27e68422a1041d22072bfff95270dd9dd07bf7feb0014fff1a0b7e48b522"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_action_risk_coefficients.csv",
+      "sha256": "91a3e788c235c76eca9c7a3ae4a431f3ac70ce28d3f8e6f49fcc618ce4599faf"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_action_risk_scaling_profiles.csv",
+      "sha256": "d6e8ae08c4eeb603c137d6db8fbe24582c13cd8da533ea689e92100dedbe35ea"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_B02_action_risk_reproduction.csv",
+      "sha256": "b97981c9387e5da14f40152ebaea970bcd67de17968d23cbc77e5ce6a8cf086f"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_action_risk_model_registry.csv",
+      "sha256": "cdabf64698841d18a576cf2b05285ea832694a9827ddf5bdffc24c8f1019ffeb"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_matched_action_risk_diagnostics.csv",
+      "sha256": "c8d4f553d46a333ab25606beb450fdba4246a879bfebd8212896d1b33992b83d"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_action_risk_robustness_summary.csv",
+      "sha256": "8d539249594ad34742800a3f367a331e317bb3584227cd2b80c6545d1c342d47"
+    },
+    {
+      "path": "experiments/robustness/outputs/predictions/08A_robustness_action_risk_diagnostic_scores.csv",
+      "sha256": "edf5c81a4fd325c3df37ff2f3d70d91f0939a1f76a4fad035f9d940d95480744"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/08A_action_risk_defect_coefficients.png",
+      "sha256": "b14aa9095e398afa922f8f4fdd129f88953b568c80c4e6bf919daf5a922dd759"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/08A_matched_action_risk_changes.png",
+      "sha256": "1039f66135edc6332930fe67ff37b37560d725f2cb9f74b95e8fc488fbd22d10"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/08A_action_risk_ranking_agreement.png",
+      "sha256": "722985dc77fa5605c2a180e99eb81e50c471ebd9665ce0d44b821f026c0f0c21"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08A_action_risk_validation_checks.csv",
+      "sha256": "c09b94250431a0563637ee5ade4d56408eb4cced4acda4a6e8f9f1843a46bf58"
+    }
+  ]
+}

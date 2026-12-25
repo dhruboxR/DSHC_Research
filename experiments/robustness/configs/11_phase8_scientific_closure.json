@@ -1,0 +1,41 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "closure_timestamp": "2026-12-16T19:32:28.438750+00:00",
+  "technical_readiness_passed": true,
+  "technical_readiness_gates": 12,
+  "researcher_explicit_approval": true,
+  "phase8_scientific_closure_approved": true,
+  "phase8_traditional_robustness_completed": true,
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_classification_threshold": 0.5,
+  "primary_coverage": 0.8,
+  "robustness_variants": {
+    "R-B01": "EXPLORATORY",
+    "R-B02": "EXPLORATORY",
+    "R-B03": "EXPLORATORY"
+  },
+  "primary_classifier_replaced": false,
+  "research_hypotheses_modified": false,
+  "negative_findings_preserved": true,
+  "independent_defect_benefit_established": false,
+  "full_transformer_extension": "DEFERRED",
+  "primary_hypotheses_tested": false,
+  "next_phase_planning_authorized": true,
+  "next_phase_empirical_execution_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_artifacts_modified": false,
+  "outstanding_requirements": 10
+}

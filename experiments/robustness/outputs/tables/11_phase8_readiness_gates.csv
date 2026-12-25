@@ -1,0 +1,13 @@
+gate_id,gate,status
+G01,Frozen dataset integrity,PASS
+G02,Inherited artifact integrity,PASS
+G03,Baseline failure assessment,PASS
+G04,Traditional classifier robustness,PASS
+G05,Nested threshold selection,PASS
+G06,Candidate coverage and loss evaluation,PASS
+G07,Threshold-aware feature reconstruction,PASS
+G08,Matched error estimator implementation,PASS
+G09,Matched action-risk implementation,PASS
+G10,Retrospective selective policy diagnostics,PASS
+G11,Integrated findings and limitations,PASS
+G12,Primary research protocol preservation,PASS

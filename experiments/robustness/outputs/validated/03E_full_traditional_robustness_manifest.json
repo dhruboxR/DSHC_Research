@@ -1,0 +1,128 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "03E",
+  "created_at": "2026-12-16T14:59:59.922881+00:00",
+  "research_role": "EXPLORATORY_ROBUSTNESS",
+  "full_traditional_robustness_completed": true,
+  "all_validation_checks_passed": true,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 743,
+  "crossfit_partitions": 9,
+  "nested_tuning_partitions": 27,
+  "classifier_configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03"
+  ],
+  "prediction_rows": 10292,
+  "planned_binary_fits": 3042,
+  "executed_binary_fits": 3042,
+  "approved_binary_fit_ceiling": 3528,
+  "B02_reference_reproduced": true,
+  "maximum_B02_probability_difference": 0.0,
+  "historical_pilot_reproduced": true,
+  "historical_pilot_probability_difference": 0.0,
+  "threshold_selection_completed": true,
+  "crossfit_holdout_used_for_threshold_selection": false,
+  "convergence_warnings": 0,
+  "runtime_seconds": 24.483248887999935,
+  "approved_runtime_seconds": 600,
+  "figures_generated": 4,
+  "primary_classifier_changed": false,
+  "primary_threshold_changed": false,
+  "primary_coverage_target_changed": false,
+  "primary_prediction_integration_performed": false,
+  "downstream_estimator_training_performed": false,
+  "transformer_training_performed": false,
+  "independent_outer_test_evaluation_performed": false,
+  "reserved_calibration_accessed": false,
+  "outer_test_accessed": false,
+  "empirical_hypotheses_tested": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 8838,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/03E_actual_binary_fit_budget.csv",
+      "sha256": "7f6e9f5e0c62bd7d28ad89a78907aecbfea1cccc8ba876af7915b70ed5882bdb"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_B02_reproduction_profiles.csv",
+      "sha256": "bb17259bfc7cd29781cb98d46993e1572d1cb9711fbf7a77e4f785c0d2ed4c5b"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_nested_threshold_selection.csv",
+      "sha256": "d0b142a23e92c6127ab4f5e44e0797bba1024e1784a9ae129b9d26deffdd5d01"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_selected_thresholds.csv",
+      "sha256": "1314de5ae4efa7d13c62eee9bd0cd2b4007528fd16892999484ab0f49a40fbb3"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_crossfit_classification_profiles.csv",
+      "sha256": "f99142469eb468c3e2c4466426407e366b78fe6d7d31a2bb65c2314c73cf6e01"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_outer_development_profiles.csv",
+      "sha256": "e53347b59a5aec2f21ce910f72f8bcd85a86a49e0b2d20fd2891c24bd409bfcc"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_mean_fold_classification_results.csv",
+      "sha256": "05f69a0fe232486e35fd1d7f4e8a76defc2c81a25b06ea1d417d3c119a403479"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_pooled_development_results.csv",
+      "sha256": "247388726eb9a80bf7b0aa204752042db30abfd3c3fea3c5984689627ab05201"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_matched_robustness_comparisons.csv",
+      "sha256": "9630396340073e5e0634bb9ad4eec33b5a11365fbe698532b4329f6891902e0a"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_prevalence_band_profiles.csv",
+      "sha256": "d5bef620b25ee851ef7dce436802dce8deb7c3629207fc8571cc97e92ab5f7cc"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_pooled_prevalence_band_profiles.csv",
+      "sha256": "d4c70a77299227648eaf04b0ff3b98c57e58e9fb33292a23207e19eed1304994"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_convergence_warnings.csv",
+      "sha256": "42038e125a8f38dc4d79333f4b14aa24230975d188efc81b36171c881d215c0a"
+    },
+    {
+      "path": "experiments/robustness/outputs/predictions/03E_traditional_robustness_oof_predictions.csv",
+      "sha256": "6ba8cfb09490af28bd8fd4943dd2bda4bea5f3ffefa7b34068612f0a825cf962"
+    },
+    {
+      "path": "experiments/robustness/outputs/metrics/03E_traditional_robustness_oof_gold.csv",
+      "sha256": "bef3cc894e91fdd05290bcb1bc915dc64e459f7c2ea192d9f62a6c10b56960cc"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03E_classification_performance.png",
+      "sha256": "eafcf38c3421e27603d6a981f619e17dc3d2f4c7c6698a15b186a1e2b6934db3"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03E_automated_coverage_feasibility.png",
+      "sha256": "a7f816f8a0c5987b9e54ecd26cf05204ca95ee51c1c667f9dce9be76a44faa01"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03E_rare_label_recall.png",
+      "sha256": "64aa6a3ec2a9aa8aba61f1b2944a25e3d575f09a2241e2c2912e27f6d05270af"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03E_nested_selected_thresholds.png",
+      "sha256": "3f91bb5b37e50f84968c3cefb3ecbca601a1d88b976ae4fb7630923b0f47b479"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03E_validation_checks.csv",
+      "sha256": "58a73a91df09fb3126ce8ba88d8e01a1618616376419ae789df784c95e078285"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/03E_full_traditional_robustness_report.txt",
+      "sha256": "5f425a44de1639c9ac950f25a2d1a6c49f9474d2c7332f7c1241ec618e7cee80"
+    }
+  ]
+}

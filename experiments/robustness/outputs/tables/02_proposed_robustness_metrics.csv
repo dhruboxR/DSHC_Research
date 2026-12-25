@@ -1,0 +1,26 @@
+group,metric,status,independent_evaluation_authorized
+CLASSIFICATION,Parent micro-F1,PROPOSED,False
+CLASSIFICATION,Parent macro-F1,PROPOSED,False
+CLASSIFICATION,Child micro-F1,PROPOSED,False
+CLASSIFICATION,Child macro-F1,PROPOSED,False
+CLASSIFICATION,Child precision,PROPOSED,False
+CLASSIFICATION,Child recall,PROPOSED,False
+CLASSIFICATION,Child exact-set error,PROPOSED,False
+LABEL_SCARCITY,Recall by training prevalence,PROPOSED,False
+LABEL_SCARCITY,Training-absent omissions,PROPOSED,False
+LABEL_SCARCITY,Training-supported omissions,PROPOSED,False
+LABEL_SCARCITY,Emitted child categories,PROPOSED,False
+CANDIDATE_AVAILABILITY,Empty child prediction rate,PROPOSED,False
+CANDIDATE_AVAILABILITY,FINE eligibility,PROPOSED,False
+CANDIDATE_AVAILABILITY,PARENT eligibility,PROPOSED,False
+CANDIDATE_AVAILABILITY,Maximum automated coverage,PROPOSED,False
+CANDIDATE_AVAILABILITY,Common feasible coverage,PROPOSED,False
+CANDIDATE_AVAILABILITY,Feasibility at registered coverage budgets,PROPOSED,False
+DEFECT_INFORMATION,Matched E03/E04 error prediction AP,PROPOSED,False
+DEFECT_INFORMATION,Matched E03/E04 error prediction AUROC,PROPOSED,False
+DEFECT_INFORMATION,Matched E03/E04 Brier score,PROPOSED,False
+SELECTIVE_CLASSIFICATION,Matched selective risk,PROPOSED,False
+SELECTIVE_CLASSIFICATION,Common-range AURC,PROPOSED,False
+SELECTIVE_CLASSIFICATION,Prediction specificity,PROPOSED,False
+SELECTIVE_CLASSIFICATION,Correct child recall,PROPOSED,False
+SELECTIVE_CLASSIFICATION,Overall decision cost,PROPOSED,False

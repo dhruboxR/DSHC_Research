@@ -1,0 +1,10 @@
+configuration,outer_fold,records,newly_automatable,lost_automation_eligibility,both_automatable,both_review_only,newly_fine_eligible
+R-B01,1,860,192,2,394,272,170
+R-B01,2,934,180,4,366,384,174
+R-B01,3,779,243,0,210,326,180
+R-B02,1,860,439,0,396,25,467
+R-B02,2,934,559,0,370,5,686
+R-B02,3,779,552,0,210,17,527
+R-B03,1,860,424,0,396,40,436
+R-B03,2,934,561,0,370,3,695
+R-B03,3,779,534,0,210,35,530

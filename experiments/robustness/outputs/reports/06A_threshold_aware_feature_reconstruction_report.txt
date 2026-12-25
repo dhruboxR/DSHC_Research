@@ -1,0 +1,43 @@
+
+========================================================================
+06A | FINAL THRESHOLD-AWARE FEATURE SUMMARY
+========================================================================
+Inherited artifacts verified : 792
+Frozen artifacts verified    : 422
+Classifier configurations    : 4
+Feature matrices constructed : 24
+Original B02 matrices matched: 6/6
+Maximum B02 feature difference: 0.000e+00
+Feature records              : 20584
+D02 alignment profiles       : 36
+Validation checks            : 3644
+Failed validation checks     : 0
+
+ROBUSTNESS FEATURE PROFILES
+configuration estimator  feature_dimensions  records  missing_values
+          B02       E03                 155     2573               0
+          B02       E04                 156     2573               0
+        R-B01       E03                 155     2573               0
+        R-B01       E04                 156     2573               0
+        R-B02       E03                 155     2573               0
+        R-B02       E04                 156     2573               0
+        R-B03       E03                 155     2573               0
+        R-B03       E04                 156     2573               0
+
+RESEARCH STATUS
+Threshold-aware reconstruction: COMPLETED
+Canonical B02 reproduction    : PASS
+E03/E04 shared features        : IDENTICAL
+D02 defect probability         : PRESERVED
+Linguistic feature schema      : PRESERVED
+Gold operational inputs        : NONE
+Missing feature values         : 0
+Error estimator training       : PENDING APPROVAL
+Action-risk training           : BLOCKED
+Independent evaluation         : NOT PERFORMED
+Primary classifier             : B02 PRESERVED
+Primary hypotheses H1/H2/H3     : UNTESTED
+Formal hypothesis testing      : BLOCKED
+Reserved calibration access    : BLOCKED
+Outer test access               : BLOCKED
+Frozen artifacts modified       : NO

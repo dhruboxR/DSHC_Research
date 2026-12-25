@@ -1,0 +1,194 @@
+[
+  {
+    "path": "experiments/baselines/outputs/tables/04_B02_nested_tuning_results.csv",
+    "matched_rows": 108,
+    "columns": [
+      "model_id",
+      "outer_fold",
+      "crossfit_fold",
+      "C"
+    ],
+    "records": [
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "1.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "2.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 1,
+        "crossfit_fold": "3.0",
+        "C": 10.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 2,
+        "crossfit_fold": "1.0",
+        "C": 0.1
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 2,
+        "crossfit_fold": "1.0",
+        "C": 1.0
+      },
+      {
+        "model_id": "B02",
+        "outer_fold": 2,
+        "crossfit_fold": "1.0",
+        "C": 10.0
+      }
+    ]
+  }
+]

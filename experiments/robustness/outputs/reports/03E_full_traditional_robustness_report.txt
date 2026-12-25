@@ -1,0 +1,47 @@
+
+========================================================================
+03E | FINAL FULL TRADITIONAL ROBUSTNESS SUMMARY
+========================================================================
+Inherited artifacts verified : 743
+Frozen artifacts verified    : 422
+Crossfit partitions          : 9
+Nested tuning partitions     : 27
+Classifier configurations    : 4
+Planned binary model fits    : 3042
+Executed binary model fits   : 3042
+Approved fit ceiling         : 3528
+Prediction rows              : 10292
+Original B02 reproductions   : 9/9
+Maximum B02 difference       : 0.000e+00
+Historical pilot difference  : 0.000e+00
+Selected thresholds          : 18
+Matched fold comparisons     : 15
+Convergence warnings         : 0
+Figures generated            : 4
+Runtime seconds              : 24.48
+Validation checks            : 8838
+Failed validation checks     : 0
+
+DEVELOPMENT ROBUSTNESS RESULTS
+configuration  mean_child_micro_f1  mean_child_macro_f1  mean_child_recall  mean_empty_child_rate  pooled_automated_coverage  common_automated_ceiling  feasible_80_folds
+          B02              0.22631              0.03006            0.13617                0.78787                    0.37932                   0.26958                  0
+        R-B01              0.34676              0.10932            0.24199                0.58286                    0.61601                   0.58151                  0
+        R-B02              0.45784              0.10566            0.44049                0.13654                    0.98173                   0.97093                  3
+        R-B03              0.44718              0.14721            0.45898                0.14406                    0.96969                   0.95349                  3
+
+RESEARCH STATUS
+Full traditional robustness   : COMPLETED
+B02 reproduction              : PASS
+Historical pilot reproduction : PASS
+Nested threshold selection    : COMPLETED
+Primary classifier            : B02 PRESERVED
+Primary threshold             : 0.5 PRESERVED
+Primary coverage target       : 80% PRESERVED
+Downstream integration        : PENDING
+Transformer training          : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Independent evaluation        : NOT PERFORMED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

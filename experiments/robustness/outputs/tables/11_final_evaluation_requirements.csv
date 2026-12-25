@@ -1,0 +1,11 @@
+requirement_id,requirement,status
+FR01,Complete leakage-controlled independent inference integration.,OPEN
+FR02,Reconcile registered secondary selective policies.,OPEN
+FR03,Reconcile mandatory annotation sensitivity populations.,OPEN
+FR04,Complete hierarchical backoff-cost sensitivity integration.,OPEN
+FR05,Prepare final defect-error association inference with explicit separation handling.,OPEN
+FR06,Prepare independent E03/E04 error-prediction comparisons.,OPEN
+FR07,Prepare independent S04/S05 policy comparisons with explicit infeasible coverage handling.,OPEN
+FR08,Validate the registered paired cluster bootstrap on synthetic inputs before final execution.,OPEN
+FR09,Reconcile inherited methodological requirements from earlier phases.,OPEN
+FR10,Obtain separate authorization before accessing reserved calibration or outer test partitions.,OPEN

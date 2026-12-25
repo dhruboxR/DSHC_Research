@@ -1,0 +1,41 @@
+filename,class,function,signature
+dshc_canonical_features.py,,canonical_name,name
+dshc_canonical_features.py,,canonicalize,"frame, expected_columns"
+dshc_dataset_loader.py,,sha256,path
+dshc_dataset_loader.py,DatasetBatch,size,self
+dshc_dataset_loader.py,DatasetBatch,fit_allowed,self
+dshc_dataset_loader.py,DatasetBatch,require_fit,self
+dshc_dataset_loader.py,FrozenDatasetLoader,__init__,self
+dshc_dataset_loader.py,FrozenDatasetLoader,_assert_authorized,self
+dshc_dataset_loader.py,FrozenDatasetLoader,_verified_path,"self, relative"
+dshc_dataset_loader.py,FrozenDatasetLoader,_read_json,"self, filename"
+dshc_dataset_loader.py,FrozenDatasetLoader,_read_csv,"self, directory, filename"
+dshc_dataset_loader.py,FrozenDatasetLoader,load,"self, outer_fold, stage, role, population='primary', task='classification', crossfit_fold=None, tuning_fold=None"
+dshc_defect_baselines.py,DefectBaseline,__init__,"self, model_id, target, C=None"
+dshc_defect_baselines.py,DefectBaseline,fit,"self, batch"
+dshc_defect_baselines.py,DefectBaseline,predict_proba,"self, batch"
+dshc_defect_baselines.py,DefectBaseline,predict,"self, batch"
+dshc_logistic_baseline.py,LogisticClassificationBaseline,__init__,"self, C=1.0, threshold=0.5"
+dshc_logistic_baseline.py,LogisticClassificationBaseline,fit,"self, batch"
+dshc_logistic_baseline.py,LogisticClassificationBaseline,predict_proba,"self, batch"
+dshc_logistic_baseline.py,LogisticClassificationBaseline,predict,"self, batch"
+dshc_operational_features.py,,binary_entropy,p
+dshc_operational_features.py,,uncertainty_summary,"p, mask"
+dshc_operational_features.py,,prediction_structure,"p, prevalence"
+dshc_operational_features.py,,build_features,"probabilities, trainable, prevalence, linguistic, defect_probability, target_names, linguistic_names, parent_count=9"
+dshc_prevalence_baseline.py,ClassificationPrevalenceBaseline,__init__,"self, threshold=0.5"
+dshc_prevalence_baseline.py,ClassificationPrevalenceBaseline,fit,"self, batch"
+dshc_prevalence_baseline.py,ClassificationPrevalenceBaseline,predict_proba,"self, batch"
+dshc_prevalence_baseline.py,ClassificationPrevalenceBaseline,predict,"self, batch"
+dshc_training_preprocessing.py,,validate_targets,targets
+dshc_training_preprocessing.py,,training_target_profile,batch
+dshc_training_preprocessing.py,,prevalence_probabilities,"profile, n_records"
+dshc_training_preprocessing.py,,restore_full_probabilities,"trainable_probabilities, profile, n_records"
+dshc_training_preprocessing.py,,threshold_probabilities,"probabilities, threshold=0.5"
+dshc_training_preprocessing.py,,batch_context,batch
+dshc_training_preprocessing.py,TrainingOnlyTransformer,__init__,"self, representation"
+dshc_training_preprocessing.py,TrainingOnlyTransformer,fit,"self, batch"
+dshc_training_preprocessing.py,TrainingOnlyTransformer,_validate_transform_batch,"self, batch"
+dshc_training_preprocessing.py,TrainingOnlyTransformer,transform,"self, batch"
+dshc_training_preprocessing.py,TrainingOnlyTransformer,fit_transform,"self, batch"
+dshc_training_preprocessing.py,TrainingOnlyTransformer,feature_count,self

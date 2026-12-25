@@ -1,0 +1,15 @@
+{
+  "outer_fold": 1,
+  "crossfit_fold": 1,
+  "selected_C": 10.0,
+  "nested_folds": 3,
+  "distinct_weighting_conditions": 2,
+  "outputs": 49,
+  "maximum_planned_binary_fits": 392,
+  "approved_binary_fit_ceiling": 400,
+  "approved_runtime_seconds": 600,
+  "actual_binary_fit_count_pending": true,
+  "runtime_enforcement_pending": true,
+  "maximum_parallel_training_jobs": 1,
+  "gpu_training_allowed": false
+}

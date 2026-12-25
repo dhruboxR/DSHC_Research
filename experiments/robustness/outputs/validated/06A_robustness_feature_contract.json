@@ -1,0 +1,23 @@
+{
+  "feature_generation_scope": "PRIMARY_DEVELOPMENT_ROBUSTNESS_ONLY",
+  "classifier_configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03"
+  ],
+  "E03_dimensions": 155,
+  "E04_dimensions": 156,
+  "additional_E04_feature": "predicted_non_conformance_probability",
+  "threshold_policy": "CURRENT_MATCHED_CROSSFIT_THRESHOLD",
+  "boundary_distance": "ABSOLUTE_PROBABILITY_MINUS_THRESHOLD",
+  "prediction_structure": "CURRENT_THRESHOLD_BINARY_DECISIONS",
+  "confidence_definition": "ORIGINAL_MAX_P_ONE_MINUS_P",
+  "entropy_definition": "ORIGINAL_BINARY_ENTROPY",
+  "weighted_probabilities_calibration": "NOT_ESTABLISHED",
+  "gold_operational_inputs": false,
+  "original_B02_features_reproduced": true,
+  "downstream_training_authorized": false,
+  "primary_integration_authorized": false,
+  "reserved_evaluation_access_authorized": false
+}

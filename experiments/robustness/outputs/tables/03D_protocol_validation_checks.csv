@@ -1,0 +1,1231 @@
+check,status
+Unique artifact: 03C*manifest.json,PASS
+Unique artifact: 03C*classification_profiles.csv,PASS
+Unique artifact: 03B*selected_C.csv,PASS
+Artifact exists: experiments/robustness/outputs/validated/03C_traditional_classifier_pilot_manifest.json,PASS
+Artifact exists: experiments/robustness/outputs/tables/03C_pilot_classification_profiles.csv,PASS
+Artifact exists: experiments/robustness/outputs/tables/03B_verified_B02_selected_C.csv,PASS
+Artifact exists: experiments/baselines/configs/10_approved_baseline_amendment.json,PASS
+Artifact exists: experiments/robustness/scripts/03C_traditional_classifier_pilot.py,PASS
+Pilot manifest is readable,PASS
+Scientific baseline amendment approved,PASS
+Primary classifier remains B02,PASS
+Primary defect predictor remains D02,PASS
+Primary threshold unchanged,PASS
+Outer test authorization absent,PASS
+Calibration authorization absent,PASS
+Artifact exists: dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json,PASS
+Frozen release manifest checksum verified,PASS
+Frozen inventory checksum verified,PASS
+Frozen inventory contains 422 artifacts,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/05_original_coding_examples.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/07B_ambiguity_annotation_versions.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/07B_recomputed_reliability.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/07_corrected_taxonomy_edges.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/08_requirement_provenance_profile.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/09_duplicate_groups.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/09_duplicate_records.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/09_leakage_group_assignments.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/09_near_duplicate_candidates.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/11_requirement_shortcut_profile.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/12_candidate_partition_assignments.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/12_reference_leakage_groups.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/13_reference_group_compatibility.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/14_dataset_suitability_gates.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/14_final_taxonomy_support.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/14_methodological_risk_register.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/tables/14_quality_annotation_suitability.csv,PASS
+Safe frozen artifact path: dataset/exploration/outputs/validated/01C_dataset_provenance_manifest.json,PASS
+Safe frozen artifact path: dataset/exploration/outputs/validated/14_final_dataset_suitability_manifest.json,PASS
+Safe frozen artifact path: dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/figures/03_hierarchical_taxonomy_incidence.png,PASS
+Safe frozen artifact path: dataset/preparation/outputs/figures/03_primary_child_target_support.png,PASS
+Safe frozen artifact path: dataset/preparation/outputs/figures/03_primary_parent_target_support.png,PASS
+Safe frozen artifact path: dataset/preparation/outputs/figures/03_primary_provisional_defect_support.png,PASS
+Safe frozen artifact path: dataset/preparation/outputs/figures/05_child_label_test_support.png,PASS
+Safe frozen artifact path: dataset/preparation/outputs/figures/05_primary_partition_components.png,PASS
+Safe frozen artifact path: dataset/preparation/outputs/figures/05_primary_partition_sizes.png,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/00_workspace_source_validation_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/01_annotation_semantics_version_resolution_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/02_research_population_construction_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/03_hierarchical_taxonomy_target_encoding_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/04_duplicate_conflict_handling_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/05_leakage_controlled_partition_construction_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/06_nested_validation_cross_fitting_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/07_baseline_control_feature_specification_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/08_evaluation_metrics_hierarchical_loss_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/09_statistical_evaluation_protocol_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/reports/10_experimental_hypotheses_decision_gates_report.txt,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/05_outer_group_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/05_outer_partition_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/06_crossfit_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/06_final_refit_tuning_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/06_nested_base_tuning_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/06_primary_oof_prediction_slots.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/alternative_defect/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/alternative_defect/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/alternative_defect/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/full_corpus/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/full_corpus/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/full_corpus/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_01_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_02_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_03_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/primary/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/primary/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_01/primary/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/alternative_defect/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/alternative_defect/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/alternative_defect/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/full_corpus/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/full_corpus/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/full_corpus/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_01_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_02_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_03_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/primary/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/primary/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_02/primary/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/alternative_defect/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/alternative_defect/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/alternative_defect/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/full_corpus/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/full_corpus/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/full_corpus/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_fit_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_holdout_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_01/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_02/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_03/assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_01_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_02_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_03_assignments.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/primary/calibration_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/primary/test_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/splits/fold_03/primary/train_ids.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/00_environment_packages.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/00_inherited_suitability_gates.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/00_pending_requirements.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/00_phase2_report_inventory.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/00_source_artifact_inventory.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/00_workspace_validation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_ambiguity_reference_comparison.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_ambiguity_reference_conflicts.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_annotation_issue_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_annotation_semantic_definitions.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_annotation_semantic_evidence.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_annotation_source_policy.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_annotation_transition_counts.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_annotation_version_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_codebook_source_checksum_inventory.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_consensus_revision_records.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_original_coding_example_evidence.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_revision_rationale_evidence.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_sensitivity_population_membership.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/01_sensitivity_population_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_additional_sensitivity_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_export_validation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_field_availability_policy.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_population_exclusion_accounting.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_population_label_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_population_membership.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_population_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_requirement_audit_metadata.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_hierarchy_validation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_label_index_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_parent_child_incidence_matrix.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_provisional_defect_target_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_target_availability_policy.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_target_encoding_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_target_label_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/03_target_reconstruction_validation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_duplicate_group_profiles.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_duplicate_handling_policy.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_duplicate_sensitivity_label_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_duplicate_sensitivity_membership.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_duplicate_sensitivity_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_leakage_component_profiles.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_leakage_connection_evidence.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_leakage_population_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_near_duplicate_review_candidates.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_population_conflict_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_requirement_duplicate_conflict_flags.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/04_task_specific_conflict_events.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_classification_coverage_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_cross_population_leakage_checks.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_partition_classification_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_partition_defect_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_partition_leakage_checks.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_partition_population_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_training_only_class_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/05_unseen_test_labels.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_cross_fitting_protocol.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_error_estimator_feature_contract.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_nested_classification_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_nested_defect_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_nested_defect_support_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_nested_leakage_checks.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_nested_partition_profiles.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_oof_coverage_checks.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_training_absent_target_events.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/06_training_only_class_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_classification_baseline_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_computational_budget.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_defect_baseline_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_defect_research_roles.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_error_estimator_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_feature_availability_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_prediction_control_specification.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_prioritized_execution_plan.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_text_feature_export_validation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_text_feature_reconciliation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_training_only_target_policy.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_training_support_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/07_uncertainty_feature_specification.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/08_backoff_cost_sensitivity.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/08_classification_error_definitions.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/08_evaluation_metric_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/08_evaluation_metric_sanity_checks.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/08_evaluation_output_contract.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/08_hierarchical_loss_synthetic_tests.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/08_selective_comparator_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_association_model_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_bootstrap_design_profiles.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_defect_exposure_support.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_statistical_estimand_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_statistical_limitation_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_statistical_population_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_statistical_validation_tests.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/09_test_component_profiles.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/10_action_risk_estimator_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/10_experimental_hypotheses.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/10_experimental_policy_validation_tests.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/10_pretraining_approval_requirements.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/10_research_decision_gates.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/10_research_question_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/10_selective_method_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11A_corrective_validation_tests.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11A_synthetic_integration_results.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11A_updated_blocker_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_annotation_approval_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_annotation_evidence_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_annotation_semantic_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_annotation_source_policy.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_annotation_version_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_archive_document_inventory.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_defect_research_policy.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_updated_blocker_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11B_validation_tests.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11C_accepted_annotation_evidence.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11C_annotation_polarity_decisions.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11C_final_blocker_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11C_final_validation_checks.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11C_remaining_implementation_requirements.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11C_scientific_approval_matrix.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11C_target_encoding_reconciliation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_candidate_freeze_inventory.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_final_defect_encoding_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_final_nested_partition_profile.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_final_outer_partition_profile.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_final_population_summary.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_final_validation_checks.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_historical_artifact_integrity.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_implementation_readiness.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_manifest_inventory.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_methodological_risk_register.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_open_blockers.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_phase3_completion_inventory.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_pretraining_approval_matrix.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/tables/11_validation_test_reconciliation.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/00_phase3_initialization_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/01_annotation_semantics_version_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/02_defect_population_candidate.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/02_pilot_inclusive_population_candidate.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/02_primary_candidate_raw_annotations.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/02_primary_candidate_text_inputs.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/02_primary_population_candidate.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/02_research_population_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_alternative_defect_provisional_defect_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_hierarchical_target_encoding_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_pilot_inclusive_child_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_pilot_inclusive_hierarchical_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_pilot_inclusive_parent_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_pilot_inclusive_provisional_defect_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_primary_child_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_primary_hierarchical_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_primary_parent_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/03_primary_provisional_defect_targets.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/04_duplicate_conflict_handling_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/04_primary_population_retained.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/04_project_leakage_groups.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/04_requirement_leakage_groups.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/05_leakage_controlled_partition_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/06_error_estimator_tuning_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/06_nested_validation_cross_fitting_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_alternative_defect_text_control_features.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_base_model_configurations.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_baseline_control_feature_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_error_estimator_configuration.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_error_estimator_feature_sets.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_feature_numerical_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_full_corpus_text_control_features.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_hierarchical_baseline_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_pilot_inclusive_text_control_features.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_primary_text_control_features.csv,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/07_text_feature_definition.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/08_evaluation_metrics_hierarchical_loss_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/08_hierarchical_loss_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/08_metric_aggregation_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/08_model_selection_metric_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/08_selective_comparison_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/08_selective_prediction_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/09_association_analysis_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/09_bootstrap_inference_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/09_calibration_evaluation_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/09_multiple_comparison_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/09_selective_inference_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/09_statistical_evaluation_protocol_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_action_risk_estimator_configuration.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_calibration_threshold_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_computational_execution_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_experimental_hypotheses_decision_gates_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_experimental_outcome_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_matched_comparison_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_practical_effect_criteria.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/10_selective_action_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11A_corrective_integration_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11A_integration_protocol_amendments.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11B_annotation_evidence_policy_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11B_codebook_manifest_evidence.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11B_proposed_annotation_version_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11C_annotation_version_policy.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11C_final_experimental_specification.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11_candidate_dataset_freeze_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/outputs/validated/11_final_protocol_readiness_manifest.json,PASS
+Safe frozen artifact path: dataset/preparation/scripts/00_workspace_source_validation.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/01_annotation_semantics_version_resolution.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/02_research_population_construction.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/03_hierarchical_taxonomy_target_encoding.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/04_duplicate_conflict_handling.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/05_leakage_controlled_partitions.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/06_nested_validation_cross_fitting.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/07_baseline_control_feature_specification.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/08_evaluation_metrics_hierarchical_loss.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/09_statistical_evaluation_protocol.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/10_experimental_hypotheses_decision_gates.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/11C_final_scientific_approval_dataset_freeze.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/11_final_protocol_validation_dataset_freeze.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/dshc_evaluation_metrics.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/dshc_selective_policy.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/dshc_selective_policy_v2.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/dshc_statistical_inference.py,PASS
+Safe frozen artifact path: dataset/preparation/scripts/dshc_statistical_inference_v2.py,PASS
+Safe frozen artifact path: dataset/raw/Promise++_full.csv,PASS
+Safe frozen artifact path: documentation/experimental_protocol/07_baseline_and_control_specification.md,PASS
+Safe frozen artifact path: documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md,PASS
+Safe frozen artifact path: documentation/experimental_protocol/09_statistical_evaluation_protocol.md,PASS
+Safe frozen artifact path: documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md,PASS
+Safe frozen artifact path: documentation/experimental_protocol/11A_corrective_integration_amendment.md,PASS
+Safe frozen artifact path: documentation/experimental_protocol/11B_annotation_evidence_and_version_review.md,PASS
+Safe frozen artifact path: documentation/experimental_protocol/11C_final_scientific_protocol.md,PASS
+Safe frozen artifact path: documentation/experimental_protocol/11_consolidated_experimental_protocol.md,PASS
+Safe frozen artifact path: replication/Archive.zip,PASS
+Safe frozen artifact path: replication/replication_package.zip,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/05_original_coding_examples.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/07B_ambiguity_annotation_versions.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/07B_recomputed_reliability.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/07_corrected_taxonomy_edges.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/08_requirement_provenance_profile.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/09_duplicate_groups.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/09_duplicate_records.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/09_leakage_group_assignments.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/09_near_duplicate_candidates.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/11_requirement_shortcut_profile.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/12_candidate_partition_assignments.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/12_reference_leakage_groups.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/13_reference_group_compatibility.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/14_dataset_suitability_gates.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/14_final_taxonomy_support.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/14_methodological_risk_register.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/tables/14_quality_annotation_suitability.csv,PASS
+Frozen artifact verified: dataset/exploration/outputs/validated/01C_dataset_provenance_manifest.json,PASS
+Frozen artifact verified: dataset/exploration/outputs/validated/14_final_dataset_suitability_manifest.json,PASS
+Frozen artifact verified: dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/figures/03_hierarchical_taxonomy_incidence.png,PASS
+Frozen artifact verified: dataset/preparation/outputs/figures/03_primary_child_target_support.png,PASS
+Frozen artifact verified: dataset/preparation/outputs/figures/03_primary_parent_target_support.png,PASS
+Frozen artifact verified: dataset/preparation/outputs/figures/03_primary_provisional_defect_support.png,PASS
+Frozen artifact verified: dataset/preparation/outputs/figures/05_child_label_test_support.png,PASS
+Frozen artifact verified: dataset/preparation/outputs/figures/05_primary_partition_components.png,PASS
+Frozen artifact verified: dataset/preparation/outputs/figures/05_primary_partition_sizes.png,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/00_workspace_source_validation_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/01_annotation_semantics_version_resolution_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/02_research_population_construction_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/03_hierarchical_taxonomy_target_encoding_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/04_duplicate_conflict_handling_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/05_leakage_controlled_partition_construction_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/06_nested_validation_cross_fitting_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/07_baseline_control_feature_specification_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/08_evaluation_metrics_hierarchical_loss_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/09_statistical_evaluation_protocol_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/reports/10_experimental_hypotheses_decision_gates_report.txt,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/05_outer_group_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/05_outer_partition_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/06_crossfit_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/06_final_refit_tuning_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/06_nested_base_tuning_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/06_primary_oof_prediction_slots.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/alternative_defect/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/alternative_defect/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/alternative_defect/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/full_corpus/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/full_corpus/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/full_corpus/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_01_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_02_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_03_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/primary/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/primary/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_01/primary/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/alternative_defect/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/alternative_defect/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/alternative_defect/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/full_corpus/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/full_corpus/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/full_corpus/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_01_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_02_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_03_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/primary/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/primary/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_02/primary/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/alternative_defect/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/alternative_defect/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/alternative_defect/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/full_corpus/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/full_corpus/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/full_corpus/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_fit_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_holdout_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_01/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_02/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_03/assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_01_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_02_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_03_assignments.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/primary/calibration_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/primary/test_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/splits/fold_03/primary/train_ids.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/00_environment_packages.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/00_inherited_suitability_gates.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/00_pending_requirements.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/00_phase2_report_inventory.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/00_source_artifact_inventory.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/00_workspace_validation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_ambiguity_reference_comparison.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_ambiguity_reference_conflicts.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_annotation_issue_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_annotation_semantic_definitions.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_annotation_semantic_evidence.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_annotation_source_policy.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_annotation_transition_counts.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_annotation_version_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_codebook_source_checksum_inventory.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_consensus_revision_records.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_original_coding_example_evidence.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_revision_rationale_evidence.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_sensitivity_population_membership.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/01_sensitivity_population_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_additional_sensitivity_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_export_validation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_field_availability_policy.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_population_exclusion_accounting.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_population_label_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_population_membership.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_population_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_requirement_audit_metadata.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_hierarchy_validation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_label_index_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_parent_child_incidence_matrix.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_provisional_defect_target_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_target_availability_policy.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_target_encoding_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_target_label_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/03_target_reconstruction_validation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_duplicate_group_profiles.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_duplicate_handling_policy.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_duplicate_sensitivity_label_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_duplicate_sensitivity_membership.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_duplicate_sensitivity_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_leakage_component_profiles.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_leakage_connection_evidence.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_leakage_population_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_near_duplicate_review_candidates.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_population_conflict_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_requirement_duplicate_conflict_flags.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/04_task_specific_conflict_events.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_classification_coverage_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_cross_population_leakage_checks.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_partition_classification_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_partition_defect_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_partition_leakage_checks.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_partition_population_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_training_only_class_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/05_unseen_test_labels.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_cross_fitting_protocol.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_error_estimator_feature_contract.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_nested_classification_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_nested_defect_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_nested_defect_support_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_nested_leakage_checks.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_nested_partition_profiles.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_oof_coverage_checks.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_training_absent_target_events.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/06_training_only_class_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_classification_baseline_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_computational_budget.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_defect_baseline_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_defect_research_roles.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_error_estimator_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_feature_availability_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_prediction_control_specification.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_prioritized_execution_plan.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_text_feature_export_validation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_text_feature_reconciliation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_training_only_target_policy.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_training_support_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/07_uncertainty_feature_specification.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/08_backoff_cost_sensitivity.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/08_classification_error_definitions.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/08_evaluation_metric_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/08_evaluation_metric_sanity_checks.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/08_evaluation_output_contract.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/08_hierarchical_loss_synthetic_tests.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/08_selective_comparator_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_association_model_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_bootstrap_design_profiles.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_defect_exposure_support.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_statistical_estimand_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_statistical_limitation_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_statistical_population_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_statistical_validation_tests.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/09_test_component_profiles.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/10_action_risk_estimator_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/10_experimental_hypotheses.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/10_experimental_policy_validation_tests.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/10_pretraining_approval_requirements.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/10_research_decision_gates.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/10_research_question_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/10_selective_method_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11A_corrective_validation_tests.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11A_synthetic_integration_results.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11A_updated_blocker_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_annotation_approval_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_annotation_evidence_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_annotation_semantic_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_annotation_source_policy.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_annotation_version_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_archive_document_inventory.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_defect_research_policy.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_updated_blocker_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11B_validation_tests.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11C_accepted_annotation_evidence.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11C_annotation_polarity_decisions.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11C_final_blocker_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11C_final_validation_checks.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11C_remaining_implementation_requirements.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11C_scientific_approval_matrix.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11C_target_encoding_reconciliation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_candidate_freeze_inventory.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_final_defect_encoding_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_final_nested_partition_profile.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_final_outer_partition_profile.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_final_population_summary.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_final_validation_checks.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_historical_artifact_integrity.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_implementation_readiness.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_manifest_inventory.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_methodological_risk_register.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_open_blockers.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_phase3_completion_inventory.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_pretraining_approval_matrix.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/tables/11_validation_test_reconciliation.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/00_phase3_initialization_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/01_annotation_semantics_version_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/02_defect_population_candidate.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/02_pilot_inclusive_population_candidate.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/02_primary_candidate_raw_annotations.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/02_primary_candidate_text_inputs.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/02_primary_population_candidate.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/02_research_population_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_alternative_defect_provisional_defect_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_hierarchical_target_encoding_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_pilot_inclusive_child_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_pilot_inclusive_hierarchical_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_pilot_inclusive_parent_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_pilot_inclusive_provisional_defect_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_primary_child_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_primary_hierarchical_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_primary_parent_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/03_primary_provisional_defect_targets.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/04_duplicate_conflict_handling_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/04_primary_population_retained.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/04_project_leakage_groups.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/04_requirement_leakage_groups.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/05_leakage_controlled_partition_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/06_error_estimator_tuning_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/06_nested_validation_cross_fitting_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_alternative_defect_text_control_features.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_base_model_configurations.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_baseline_control_feature_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_error_estimator_configuration.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_error_estimator_feature_sets.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_feature_numerical_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_full_corpus_text_control_features.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_hierarchical_baseline_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_pilot_inclusive_text_control_features.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_primary_text_control_features.csv,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/07_text_feature_definition.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/08_evaluation_metrics_hierarchical_loss_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/08_hierarchical_loss_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/08_metric_aggregation_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/08_model_selection_metric_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/08_selective_comparison_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/08_selective_prediction_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/09_association_analysis_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/09_bootstrap_inference_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/09_calibration_evaluation_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/09_multiple_comparison_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/09_selective_inference_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/09_statistical_evaluation_protocol_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_action_risk_estimator_configuration.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_calibration_threshold_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_computational_execution_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_experimental_hypotheses_decision_gates_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_experimental_outcome_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_matched_comparison_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_practical_effect_criteria.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/10_selective_action_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11A_corrective_integration_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11A_integration_protocol_amendments.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11B_annotation_evidence_policy_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11B_codebook_manifest_evidence.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11B_proposed_annotation_version_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11C_annotation_version_policy.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11C_final_experimental_specification.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11_candidate_dataset_freeze_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/outputs/validated/11_final_protocol_readiness_manifest.json,PASS
+Frozen artifact verified: dataset/preparation/scripts/00_workspace_source_validation.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/01_annotation_semantics_version_resolution.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/02_research_population_construction.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/03_hierarchical_taxonomy_target_encoding.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/04_duplicate_conflict_handling.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/05_leakage_controlled_partitions.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/06_nested_validation_cross_fitting.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/07_baseline_control_feature_specification.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/08_evaluation_metrics_hierarchical_loss.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/09_statistical_evaluation_protocol.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/10_experimental_hypotheses_decision_gates.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/11C_final_scientific_approval_dataset_freeze.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/11_final_protocol_validation_dataset_freeze.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/dshc_evaluation_metrics.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/dshc_selective_policy.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/dshc_selective_policy_v2.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/dshc_statistical_inference.py,PASS
+Frozen artifact verified: dataset/preparation/scripts/dshc_statistical_inference_v2.py,PASS
+Frozen artifact verified: dataset/raw/Promise++_full.csv,PASS
+Frozen artifact verified: documentation/experimental_protocol/07_baseline_and_control_specification.md,PASS
+Frozen artifact verified: documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md,PASS
+Frozen artifact verified: documentation/experimental_protocol/09_statistical_evaluation_protocol.md,PASS
+Frozen artifact verified: documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md,PASS
+Frozen artifact verified: documentation/experimental_protocol/11A_corrective_integration_amendment.md,PASS
+Frozen artifact verified: documentation/experimental_protocol/11B_annotation_evidence_and_version_review.md,PASS
+Frozen artifact verified: documentation/experimental_protocol/11C_final_scientific_protocol.md,PASS
+Frozen artifact verified: documentation/experimental_protocol/11_consolidated_experimental_protocol.md,PASS
+Frozen artifact verified: replication/Archive.zip,PASS
+Frozen artifact verified: replication/replication_package.zip,PASS
+All 422 frozen artifacts verified,PASS
+All four pilot configurations available,PASS
+Unique pilot configurations,PASS
+Valid pilot metric: R-B01/child_micro_f1,PASS
+Valid pilot metric: R-B01/child_macro_f1,PASS
+Valid pilot metric: R-B01/maximum_automated_coverage,PASS
+Valid pilot metric: R-B03/child_micro_f1,PASS
+Valid pilot metric: R-B03/child_macro_f1,PASS
+Valid pilot metric: R-B03/maximum_automated_coverage,PASS
+Valid pilot metric: R-B02/child_micro_f1,PASS
+Valid pilot metric: R-B02/child_macro_f1,PASS
+Valid pilot metric: R-B02/maximum_automated_coverage,PASS
+Valid pilot metric: B02/child_micro_f1,PASS
+Valid pilot metric: B02/child_macro_f1,PASS
+Valid pilot metric: B02/maximum_automated_coverage,PASS
+Original B02 pilot reproduced,PASS
+Weighted threshold-tuned pilot improvement,PASS
+Pilot 80% coverage feasible: R-B02,PASS
+Pilot 80% coverage feasible: R-B03,PASS
+Unique artifact: 06_crossfit_assignments.csv,PASS
+Unique artifact: 06_nested_base_tuning_assignments.csv,PASS
+Unique artifact: 06_primary_oof_prediction_slots.csv,PASS
+Partition source in frozen inventory: 06_crossfit_assignments.csv,PASS
+Partition source in frozen inventory: 06_nested_base_tuning_assignments.csv,PASS
+Partition source in frozen inventory: 06_primary_oof_prediction_slots.csv,PASS
+Expected primary development slots,PASS
+Unique OOF slots within outer folds,PASS
+Outer 1: primary development size,PASS
+Outer 1/Crossfit 1: nonempty partitions,PASS
+Outer 1/Crossfit 1: unique fit identifiers,PASS
+Outer 1/Crossfit 1: unique holdout identifiers,PASS
+Outer 1/Crossfit 1: complete primary partition,PASS
+Outer 1/Crossfit 1: requirementID isolation,PASS
+Outer 1/Crossfit 1: projectID isolation,PASS
+Outer 1/Crossfit 1: leakage_group isolation,PASS
+Outer 1/Crossfit 1: frozen OOF alignment,PASS
+Outer 1/Crossfit 1: crossfit holdouts disjoint,PASS
+Unique selected C: 1/1,PASS
+Registered C: 1/1,PASS
+Outer 1/Crossfit 1/Tuning 1: nonempty partitions,PASS
+Outer 1/Crossfit 1/Tuning 1: unique identifiers,PASS
+Outer 1/Crossfit 1/Tuning 1: nested population,PASS
+Outer 1/Crossfit 1/Tuning 1: requirementID isolation,PASS
+Outer 1/Crossfit 1/Tuning 1: projectID isolation,PASS
+Outer 1/Crossfit 1/Tuning 1: leakage_group isolation,PASS
+Outer 1/Crossfit 1/Tuning 1: crossfit holdout excluded,PASS
+Outer 1/Crossfit 1/Tuning 1: validation uniqueness,PASS
+Outer 1/Crossfit 1/Tuning 2: nonempty partitions,PASS
+Outer 1/Crossfit 1/Tuning 2: unique identifiers,PASS
+Outer 1/Crossfit 1/Tuning 2: nested population,PASS
+Outer 1/Crossfit 1/Tuning 2: requirementID isolation,PASS
+Outer 1/Crossfit 1/Tuning 2: projectID isolation,PASS
+Outer 1/Crossfit 1/Tuning 2: leakage_group isolation,PASS
+Outer 1/Crossfit 1/Tuning 2: crossfit holdout excluded,PASS
+Outer 1/Crossfit 1/Tuning 2: validation uniqueness,PASS
+Outer 1/Crossfit 1/Tuning 3: nonempty partitions,PASS
+Outer 1/Crossfit 1/Tuning 3: unique identifiers,PASS
+Outer 1/Crossfit 1/Tuning 3: nested population,PASS
+Outer 1/Crossfit 1/Tuning 3: requirementID isolation,PASS
+Outer 1/Crossfit 1/Tuning 3: projectID isolation,PASS
+Outer 1/Crossfit 1/Tuning 3: leakage_group isolation,PASS
+Outer 1/Crossfit 1/Tuning 3: crossfit holdout excluded,PASS
+Outer 1/Crossfit 1/Tuning 3: validation uniqueness,PASS
+Outer 1/Crossfit 1: complete nested validation coverage,PASS
+Outer 1/Crossfit 2: nonempty partitions,PASS
+Outer 1/Crossfit 2: unique fit identifiers,PASS
+Outer 1/Crossfit 2: unique holdout identifiers,PASS
+Outer 1/Crossfit 2: complete primary partition,PASS
+Outer 1/Crossfit 2: requirementID isolation,PASS
+Outer 1/Crossfit 2: projectID isolation,PASS
+Outer 1/Crossfit 2: leakage_group isolation,PASS
+Outer 1/Crossfit 2: frozen OOF alignment,PASS
+Outer 1/Crossfit 2: crossfit holdouts disjoint,PASS
+Unique selected C: 1/2,PASS
+Registered C: 1/2,PASS
+Outer 1/Crossfit 2/Tuning 1: nonempty partitions,PASS
+Outer 1/Crossfit 2/Tuning 1: unique identifiers,PASS
+Outer 1/Crossfit 2/Tuning 1: nested population,PASS
+Outer 1/Crossfit 2/Tuning 1: requirementID isolation,PASS
+Outer 1/Crossfit 2/Tuning 1: projectID isolation,PASS
+Outer 1/Crossfit 2/Tuning 1: leakage_group isolation,PASS
+Outer 1/Crossfit 2/Tuning 1: crossfit holdout excluded,PASS
+Outer 1/Crossfit 2/Tuning 1: validation uniqueness,PASS
+Outer 1/Crossfit 2/Tuning 2: nonempty partitions,PASS
+Outer 1/Crossfit 2/Tuning 2: unique identifiers,PASS
+Outer 1/Crossfit 2/Tuning 2: nested population,PASS
+Outer 1/Crossfit 2/Tuning 2: requirementID isolation,PASS
+Outer 1/Crossfit 2/Tuning 2: projectID isolation,PASS
+Outer 1/Crossfit 2/Tuning 2: leakage_group isolation,PASS
+Outer 1/Crossfit 2/Tuning 2: crossfit holdout excluded,PASS
+Outer 1/Crossfit 2/Tuning 2: validation uniqueness,PASS
+Outer 1/Crossfit 2/Tuning 3: nonempty partitions,PASS
+Outer 1/Crossfit 2/Tuning 3: unique identifiers,PASS
+Outer 1/Crossfit 2/Tuning 3: nested population,PASS
+Outer 1/Crossfit 2/Tuning 3: requirementID isolation,PASS
+Outer 1/Crossfit 2/Tuning 3: projectID isolation,PASS
+Outer 1/Crossfit 2/Tuning 3: leakage_group isolation,PASS
+Outer 1/Crossfit 2/Tuning 3: crossfit holdout excluded,PASS
+Outer 1/Crossfit 2/Tuning 3: validation uniqueness,PASS
+Outer 1/Crossfit 2: complete nested validation coverage,PASS
+Outer 1/Crossfit 3: nonempty partitions,PASS
+Outer 1/Crossfit 3: unique fit identifiers,PASS
+Outer 1/Crossfit 3: unique holdout identifiers,PASS
+Outer 1/Crossfit 3: complete primary partition,PASS
+Outer 1/Crossfit 3: requirementID isolation,PASS
+Outer 1/Crossfit 3: projectID isolation,PASS
+Outer 1/Crossfit 3: leakage_group isolation,PASS
+Outer 1/Crossfit 3: frozen OOF alignment,PASS
+Outer 1/Crossfit 3: crossfit holdouts disjoint,PASS
+Unique selected C: 1/3,PASS
+Registered C: 1/3,PASS
+Outer 1/Crossfit 3/Tuning 1: nonempty partitions,PASS
+Outer 1/Crossfit 3/Tuning 1: unique identifiers,PASS
+Outer 1/Crossfit 3/Tuning 1: nested population,PASS
+Outer 1/Crossfit 3/Tuning 1: requirementID isolation,PASS
+Outer 1/Crossfit 3/Tuning 1: projectID isolation,PASS
+Outer 1/Crossfit 3/Tuning 1: leakage_group isolation,PASS
+Outer 1/Crossfit 3/Tuning 1: crossfit holdout excluded,PASS
+Outer 1/Crossfit 3/Tuning 1: validation uniqueness,PASS
+Outer 1/Crossfit 3/Tuning 2: nonempty partitions,PASS
+Outer 1/Crossfit 3/Tuning 2: unique identifiers,PASS
+Outer 1/Crossfit 3/Tuning 2: nested population,PASS
+Outer 1/Crossfit 3/Tuning 2: requirementID isolation,PASS
+Outer 1/Crossfit 3/Tuning 2: projectID isolation,PASS
+Outer 1/Crossfit 3/Tuning 2: leakage_group isolation,PASS
+Outer 1/Crossfit 3/Tuning 2: crossfit holdout excluded,PASS
+Outer 1/Crossfit 3/Tuning 2: validation uniqueness,PASS
+Outer 1/Crossfit 3/Tuning 3: nonempty partitions,PASS
+Outer 1/Crossfit 3/Tuning 3: unique identifiers,PASS
+Outer 1/Crossfit 3/Tuning 3: nested population,PASS
+Outer 1/Crossfit 3/Tuning 3: requirementID isolation,PASS
+Outer 1/Crossfit 3/Tuning 3: projectID isolation,PASS
+Outer 1/Crossfit 3/Tuning 3: leakage_group isolation,PASS
+Outer 1/Crossfit 3/Tuning 3: crossfit holdout excluded,PASS
+Outer 1/Crossfit 3/Tuning 3: validation uniqueness,PASS
+Outer 1/Crossfit 3: complete nested validation coverage,PASS
+Outer 1: complete OOF coverage,PASS
+Outer 2: primary development size,PASS
+Outer 2/Crossfit 1: nonempty partitions,PASS
+Outer 2/Crossfit 1: unique fit identifiers,PASS
+Outer 2/Crossfit 1: unique holdout identifiers,PASS
+Outer 2/Crossfit 1: complete primary partition,PASS
+Outer 2/Crossfit 1: requirementID isolation,PASS
+Outer 2/Crossfit 1: projectID isolation,PASS
+Outer 2/Crossfit 1: leakage_group isolation,PASS
+Outer 2/Crossfit 1: frozen OOF alignment,PASS
+Outer 2/Crossfit 1: crossfit holdouts disjoint,PASS
+Unique selected C: 2/1,PASS
+Registered C: 2/1,PASS
+Outer 2/Crossfit 1/Tuning 1: nonempty partitions,PASS
+Outer 2/Crossfit 1/Tuning 1: unique identifiers,PASS
+Outer 2/Crossfit 1/Tuning 1: nested population,PASS
+Outer 2/Crossfit 1/Tuning 1: requirementID isolation,PASS
+Outer 2/Crossfit 1/Tuning 1: projectID isolation,PASS
+Outer 2/Crossfit 1/Tuning 1: leakage_group isolation,PASS
+Outer 2/Crossfit 1/Tuning 1: crossfit holdout excluded,PASS
+Outer 2/Crossfit 1/Tuning 1: validation uniqueness,PASS
+Outer 2/Crossfit 1/Tuning 2: nonempty partitions,PASS
+Outer 2/Crossfit 1/Tuning 2: unique identifiers,PASS
+Outer 2/Crossfit 1/Tuning 2: nested population,PASS
+Outer 2/Crossfit 1/Tuning 2: requirementID isolation,PASS
+Outer 2/Crossfit 1/Tuning 2: projectID isolation,PASS
+Outer 2/Crossfit 1/Tuning 2: leakage_group isolation,PASS
+Outer 2/Crossfit 1/Tuning 2: crossfit holdout excluded,PASS
+Outer 2/Crossfit 1/Tuning 2: validation uniqueness,PASS
+Outer 2/Crossfit 1/Tuning 3: nonempty partitions,PASS
+Outer 2/Crossfit 1/Tuning 3: unique identifiers,PASS
+Outer 2/Crossfit 1/Tuning 3: nested population,PASS
+Outer 2/Crossfit 1/Tuning 3: requirementID isolation,PASS
+Outer 2/Crossfit 1/Tuning 3: projectID isolation,PASS
+Outer 2/Crossfit 1/Tuning 3: leakage_group isolation,PASS
+Outer 2/Crossfit 1/Tuning 3: crossfit holdout excluded,PASS
+Outer 2/Crossfit 1/Tuning 3: validation uniqueness,PASS
+Outer 2/Crossfit 1: complete nested validation coverage,PASS
+Outer 2/Crossfit 2: nonempty partitions,PASS
+Outer 2/Crossfit 2: unique fit identifiers,PASS
+Outer 2/Crossfit 2: unique holdout identifiers,PASS
+Outer 2/Crossfit 2: complete primary partition,PASS
+Outer 2/Crossfit 2: requirementID isolation,PASS
+Outer 2/Crossfit 2: projectID isolation,PASS
+Outer 2/Crossfit 2: leakage_group isolation,PASS
+Outer 2/Crossfit 2: frozen OOF alignment,PASS
+Outer 2/Crossfit 2: crossfit holdouts disjoint,PASS
+Unique selected C: 2/2,PASS
+Registered C: 2/2,PASS
+Outer 2/Crossfit 2/Tuning 1: nonempty partitions,PASS
+Outer 2/Crossfit 2/Tuning 1: unique identifiers,PASS
+Outer 2/Crossfit 2/Tuning 1: nested population,PASS
+Outer 2/Crossfit 2/Tuning 1: requirementID isolation,PASS
+Outer 2/Crossfit 2/Tuning 1: projectID isolation,PASS
+Outer 2/Crossfit 2/Tuning 1: leakage_group isolation,PASS
+Outer 2/Crossfit 2/Tuning 1: crossfit holdout excluded,PASS
+Outer 2/Crossfit 2/Tuning 1: validation uniqueness,PASS
+Outer 2/Crossfit 2/Tuning 2: nonempty partitions,PASS
+Outer 2/Crossfit 2/Tuning 2: unique identifiers,PASS
+Outer 2/Crossfit 2/Tuning 2: nested population,PASS
+Outer 2/Crossfit 2/Tuning 2: requirementID isolation,PASS
+Outer 2/Crossfit 2/Tuning 2: projectID isolation,PASS
+Outer 2/Crossfit 2/Tuning 2: leakage_group isolation,PASS
+Outer 2/Crossfit 2/Tuning 2: crossfit holdout excluded,PASS
+Outer 2/Crossfit 2/Tuning 2: validation uniqueness,PASS
+Outer 2/Crossfit 2/Tuning 3: nonempty partitions,PASS
+Outer 2/Crossfit 2/Tuning 3: unique identifiers,PASS
+Outer 2/Crossfit 2/Tuning 3: nested population,PASS
+Outer 2/Crossfit 2/Tuning 3: requirementID isolation,PASS
+Outer 2/Crossfit 2/Tuning 3: projectID isolation,PASS
+Outer 2/Crossfit 2/Tuning 3: leakage_group isolation,PASS
+Outer 2/Crossfit 2/Tuning 3: crossfit holdout excluded,PASS
+Outer 2/Crossfit 2/Tuning 3: validation uniqueness,PASS
+Outer 2/Crossfit 2: complete nested validation coverage,PASS
+Outer 2/Crossfit 3: nonempty partitions,PASS
+Outer 2/Crossfit 3: unique fit identifiers,PASS
+Outer 2/Crossfit 3: unique holdout identifiers,PASS
+Outer 2/Crossfit 3: complete primary partition,PASS
+Outer 2/Crossfit 3: requirementID isolation,PASS
+Outer 2/Crossfit 3: projectID isolation,PASS
+Outer 2/Crossfit 3: leakage_group isolation,PASS
+Outer 2/Crossfit 3: frozen OOF alignment,PASS
+Outer 2/Crossfit 3: crossfit holdouts disjoint,PASS
+Unique selected C: 2/3,PASS
+Registered C: 2/3,PASS
+Outer 2/Crossfit 3/Tuning 1: nonempty partitions,PASS
+Outer 2/Crossfit 3/Tuning 1: unique identifiers,PASS
+Outer 2/Crossfit 3/Tuning 1: nested population,PASS
+Outer 2/Crossfit 3/Tuning 1: requirementID isolation,PASS
+Outer 2/Crossfit 3/Tuning 1: projectID isolation,PASS
+Outer 2/Crossfit 3/Tuning 1: leakage_group isolation,PASS
+Outer 2/Crossfit 3/Tuning 1: crossfit holdout excluded,PASS
+Outer 2/Crossfit 3/Tuning 1: validation uniqueness,PASS
+Outer 2/Crossfit 3/Tuning 2: nonempty partitions,PASS
+Outer 2/Crossfit 3/Tuning 2: unique identifiers,PASS
+Outer 2/Crossfit 3/Tuning 2: nested population,PASS
+Outer 2/Crossfit 3/Tuning 2: requirementID isolation,PASS
+Outer 2/Crossfit 3/Tuning 2: projectID isolation,PASS
+Outer 2/Crossfit 3/Tuning 2: leakage_group isolation,PASS
+Outer 2/Crossfit 3/Tuning 2: crossfit holdout excluded,PASS
+Outer 2/Crossfit 3/Tuning 2: validation uniqueness,PASS
+Outer 2/Crossfit 3/Tuning 3: nonempty partitions,PASS
+Outer 2/Crossfit 3/Tuning 3: unique identifiers,PASS
+Outer 2/Crossfit 3/Tuning 3: nested population,PASS
+Outer 2/Crossfit 3/Tuning 3: requirementID isolation,PASS
+Outer 2/Crossfit 3/Tuning 3: projectID isolation,PASS
+Outer 2/Crossfit 3/Tuning 3: leakage_group isolation,PASS
+Outer 2/Crossfit 3/Tuning 3: crossfit holdout excluded,PASS
+Outer 2/Crossfit 3/Tuning 3: validation uniqueness,PASS
+Outer 2/Crossfit 3: complete nested validation coverage,PASS
+Outer 2: complete OOF coverage,PASS
+Outer 3: primary development size,PASS
+Outer 3/Crossfit 1: nonempty partitions,PASS
+Outer 3/Crossfit 1: unique fit identifiers,PASS
+Outer 3/Crossfit 1: unique holdout identifiers,PASS
+Outer 3/Crossfit 1: complete primary partition,PASS
+Outer 3/Crossfit 1: requirementID isolation,PASS
+Outer 3/Crossfit 1: projectID isolation,PASS
+Outer 3/Crossfit 1: leakage_group isolation,PASS
+Outer 3/Crossfit 1: frozen OOF alignment,PASS
+Outer 3/Crossfit 1: crossfit holdouts disjoint,PASS
+Unique selected C: 3/1,PASS
+Registered C: 3/1,PASS
+Outer 3/Crossfit 1/Tuning 1: nonempty partitions,PASS
+Outer 3/Crossfit 1/Tuning 1: unique identifiers,PASS
+Outer 3/Crossfit 1/Tuning 1: nested population,PASS
+Outer 3/Crossfit 1/Tuning 1: requirementID isolation,PASS
+Outer 3/Crossfit 1/Tuning 1: projectID isolation,PASS
+Outer 3/Crossfit 1/Tuning 1: leakage_group isolation,PASS
+Outer 3/Crossfit 1/Tuning 1: crossfit holdout excluded,PASS
+Outer 3/Crossfit 1/Tuning 1: validation uniqueness,PASS
+Outer 3/Crossfit 1/Tuning 2: nonempty partitions,PASS
+Outer 3/Crossfit 1/Tuning 2: unique identifiers,PASS
+Outer 3/Crossfit 1/Tuning 2: nested population,PASS
+Outer 3/Crossfit 1/Tuning 2: requirementID isolation,PASS
+Outer 3/Crossfit 1/Tuning 2: projectID isolation,PASS
+Outer 3/Crossfit 1/Tuning 2: leakage_group isolation,PASS
+Outer 3/Crossfit 1/Tuning 2: crossfit holdout excluded,PASS
+Outer 3/Crossfit 1/Tuning 2: validation uniqueness,PASS
+Outer 3/Crossfit 1/Tuning 3: nonempty partitions,PASS
+Outer 3/Crossfit 1/Tuning 3: unique identifiers,PASS
+Outer 3/Crossfit 1/Tuning 3: nested population,PASS
+Outer 3/Crossfit 1/Tuning 3: requirementID isolation,PASS
+Outer 3/Crossfit 1/Tuning 3: projectID isolation,PASS
+Outer 3/Crossfit 1/Tuning 3: leakage_group isolation,PASS
+Outer 3/Crossfit 1/Tuning 3: crossfit holdout excluded,PASS
+Outer 3/Crossfit 1/Tuning 3: validation uniqueness,PASS
+Outer 3/Crossfit 1: complete nested validation coverage,PASS
+Outer 3/Crossfit 2: nonempty partitions,PASS
+Outer 3/Crossfit 2: unique fit identifiers,PASS
+Outer 3/Crossfit 2: unique holdout identifiers,PASS
+Outer 3/Crossfit 2: complete primary partition,PASS
+Outer 3/Crossfit 2: requirementID isolation,PASS
+Outer 3/Crossfit 2: projectID isolation,PASS
+Outer 3/Crossfit 2: leakage_group isolation,PASS
+Outer 3/Crossfit 2: frozen OOF alignment,PASS
+Outer 3/Crossfit 2: crossfit holdouts disjoint,PASS
+Unique selected C: 3/2,PASS
+Registered C: 3/2,PASS
+Outer 3/Crossfit 2/Tuning 1: nonempty partitions,PASS
+Outer 3/Crossfit 2/Tuning 1: unique identifiers,PASS
+Outer 3/Crossfit 2/Tuning 1: nested population,PASS
+Outer 3/Crossfit 2/Tuning 1: requirementID isolation,PASS
+Outer 3/Crossfit 2/Tuning 1: projectID isolation,PASS
+Outer 3/Crossfit 2/Tuning 1: leakage_group isolation,PASS
+Outer 3/Crossfit 2/Tuning 1: crossfit holdout excluded,PASS
+Outer 3/Crossfit 2/Tuning 1: validation uniqueness,PASS
+Outer 3/Crossfit 2/Tuning 2: nonempty partitions,PASS
+Outer 3/Crossfit 2/Tuning 2: unique identifiers,PASS
+Outer 3/Crossfit 2/Tuning 2: nested population,PASS
+Outer 3/Crossfit 2/Tuning 2: requirementID isolation,PASS
+Outer 3/Crossfit 2/Tuning 2: projectID isolation,PASS
+Outer 3/Crossfit 2/Tuning 2: leakage_group isolation,PASS
+Outer 3/Crossfit 2/Tuning 2: crossfit holdout excluded,PASS
+Outer 3/Crossfit 2/Tuning 2: validation uniqueness,PASS
+Outer 3/Crossfit 2/Tuning 3: nonempty partitions,PASS
+Outer 3/Crossfit 2/Tuning 3: unique identifiers,PASS
+Outer 3/Crossfit 2/Tuning 3: nested population,PASS
+Outer 3/Crossfit 2/Tuning 3: requirementID isolation,PASS
+Outer 3/Crossfit 2/Tuning 3: projectID isolation,PASS
+Outer 3/Crossfit 2/Tuning 3: leakage_group isolation,PASS
+Outer 3/Crossfit 2/Tuning 3: crossfit holdout excluded,PASS
+Outer 3/Crossfit 2/Tuning 3: validation uniqueness,PASS
+Outer 3/Crossfit 2: complete nested validation coverage,PASS
+Outer 3/Crossfit 3: nonempty partitions,PASS
+Outer 3/Crossfit 3: unique fit identifiers,PASS
+Outer 3/Crossfit 3: unique holdout identifiers,PASS
+Outer 3/Crossfit 3: complete primary partition,PASS
+Outer 3/Crossfit 3: requirementID isolation,PASS
+Outer 3/Crossfit 3: projectID isolation,PASS
+Outer 3/Crossfit 3: leakage_group isolation,PASS
+Outer 3/Crossfit 3: frozen OOF alignment,PASS
+Outer 3/Crossfit 3: crossfit holdouts disjoint,PASS
+Unique selected C: 3/3,PASS
+Registered C: 3/3,PASS
+Outer 3/Crossfit 3/Tuning 1: nonempty partitions,PASS
+Outer 3/Crossfit 3/Tuning 1: unique identifiers,PASS
+Outer 3/Crossfit 3/Tuning 1: nested population,PASS
+Outer 3/Crossfit 3/Tuning 1: requirementID isolation,PASS
+Outer 3/Crossfit 3/Tuning 1: projectID isolation,PASS
+Outer 3/Crossfit 3/Tuning 1: leakage_group isolation,PASS
+Outer 3/Crossfit 3/Tuning 1: crossfit holdout excluded,PASS
+Outer 3/Crossfit 3/Tuning 1: validation uniqueness,PASS
+Outer 3/Crossfit 3/Tuning 2: nonempty partitions,PASS
+Outer 3/Crossfit 3/Tuning 2: unique identifiers,PASS
+Outer 3/Crossfit 3/Tuning 2: nested population,PASS
+Outer 3/Crossfit 3/Tuning 2: requirementID isolation,PASS
+Outer 3/Crossfit 3/Tuning 2: projectID isolation,PASS
+Outer 3/Crossfit 3/Tuning 2: leakage_group isolation,PASS
+Outer 3/Crossfit 3/Tuning 2: crossfit holdout excluded,PASS
+Outer 3/Crossfit 3/Tuning 2: validation uniqueness,PASS
+Outer 3/Crossfit 3/Tuning 3: nonempty partitions,PASS
+Outer 3/Crossfit 3/Tuning 3: unique identifiers,PASS
+Outer 3/Crossfit 3/Tuning 3: nested population,PASS
+Outer 3/Crossfit 3/Tuning 3: requirementID isolation,PASS
+Outer 3/Crossfit 3/Tuning 3: projectID isolation,PASS
+Outer 3/Crossfit 3/Tuning 3: leakage_group isolation,PASS
+Outer 3/Crossfit 3/Tuning 3: crossfit holdout excluded,PASS
+Outer 3/Crossfit 3/Tuning 3: validation uniqueness,PASS
+Outer 3/Crossfit 3: complete nested validation coverage,PASS
+Outer 3: complete OOF coverage,PASS
+Nine crossfit partitions validated,PASS
+27 nested tuning partitions validated,PASS
+Complete development OOF quota,PASS
+Full robustness fit ceiling,PASS
+Registered threshold grid,PASS
+Five matched robustness comparisons,PASS
+No completed full robustness execution overwritten,PASS
+Existing approval is not revoked,PASS
+Frozen artifacts remain unchanged,PASS
+Inherited source artifacts remain unchanged,PASS

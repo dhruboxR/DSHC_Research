@@ -1,0 +1,121 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "01",
+  "created_at": "2026-12-13T18:20:47.315405+00:00",
+  "verified_inherited_artifacts": 659,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "development_slots": 2573,
+  "exact_set_error_slots": 2191,
+  "empty_child_prediction_slots": 2021,
+  "training_absent_gold_slots": 48,
+  "empty_prediction_rate": 0.7854644383987563,
+  "total_child_omissions": 2511,
+  "training_absent_omissions": 50,
+  "training_supported_omissions": 2461,
+  "rare_supported_omissions": 284,
+  "structural_omission_fraction": 0.019912385503783353,
+  "supported_omission_fraction": 0.9800876144962166,
+  "rare_supported_omission_fraction": 0.11310234966148945,
+  "total_false_positive_children": 152,
+  "gold_supported_but_never_emitted_label_fold_pairs": 94,
+  "diagnostic_scope": "DEVELOPMENT_OOF_ONLY",
+  "threshold_changed": false,
+  "new_models_trained": false,
+  "child_label_profiles": 120,
+  "crossfit_profiles": 9,
+  "prevalence_band_profiles": 15,
+  "figures_generated": 5,
+  "baseline_failure_audit_completed": true,
+  "structural_errors_reconciled": true,
+  "label_scarcity_diagnostics_completed": true,
+  "primary_classifier_changed": false,
+  "primary_threshold_changed": false,
+  "stronger_classifier_selected": false,
+  "empirical_robustness_training_authorized": false,
+  "empirical_robustness_training_performed": false,
+  "joint_model_training_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1228,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/validated/fold_1/01_requirement_failure_profiles.csv",
+      "sha256": "e14702ba471fead4994d14da0e6c461c8f9ebae9e44dc59d64914afec2ee70d5"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/fold_2/01_requirement_failure_profiles.csv",
+      "sha256": "8d0cf193c55e84a466be13535965de3a1f0d4618063f139d2a03a72f230a2147"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/fold_3/01_requirement_failure_profiles.csv",
+      "sha256": "51c3ecf1778960482361b3201c9858156f5628bea73971ccd98cbac2e3167309"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/01_baseline_fold_performance.csv",
+      "sha256": "059fea2cd47dc71b9fe7b475cf29ee5fd9734aafe2fb495824d6f22a3d7a52b4"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/01_child_label_failure_profiles.csv",
+      "sha256": "dc6395346d4286f099f5007d5465639ef4c3dc59177f7e8180e33b75170d33fb"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/01_error_support_profiles.csv",
+      "sha256": "d07cc991f643550b1e537901297b20c00b39fbc9eba18745a3ebf309344d83e7"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/01_training_prevalence_band_profiles.csv",
+      "sha256": "0a874533dd61a3652d81aa45db9cc8513101e40a5c3d5768cd57350fadee7f7d"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/01_crossfit_failure_profiles.csv",
+      "sha256": "7335485cefe5121c1be8192dee32ce3de23908910ee9eae6ce5ebeb7ecab847b"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/01_failure_pattern_distribution.csv",
+      "sha256": "451d783c98b8df43c8dbcc0c445c70e48aad855351ff8576acf7f6e793325dd6"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/01_baseline_failure_summary.json",
+      "sha256": "7b23528c62e305486fbb800f5ab0c86f0d59861619bd9ce36e14c42f5297d5bb"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/01_child_failure_patterns.png",
+      "sha256": "6442a10ac755d33be615118cffbe95427ae1b399fbab233ce006b125a2343e9b"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/01_child_probability_distribution.png",
+      "sha256": "f0b2146db2e4145214ddb00fa30a45bc6e04d40d784109f87563261344a3a2aa"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/01_child_recall_by_training_prevalence.png",
+      "sha256": "7de9af2d10da47832c301d578c9929a0f7071bbfdb962b886b540698c7ef3c58"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/01_child_omission_decomposition.png",
+      "sha256": "8dae2bc2385b26b1f210f17a9982ea5b7d8b1079313fb01ceb03ad9f949110e9"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/01_label_support_vs_f1.png",
+      "sha256": "d8c091e785f66be9231a4655af4488913b08ce0b2d339f9e376317244aab8802"
+    },
+    {
+      "path": "experiments/robustness/configs/01_baseline_failure_diagnostics_contract.json",
+      "sha256": "1c95e2b7a27c37f485e156637bb3e221d813ecde71824648755431f98ba7b568"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/01_baseline_failure_validation_checks.csv",
+      "sha256": "10f49b368548ddb92fd6ca101d10faa54dfb84bd942cd93d0271bbb06421fcf3"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/01_baseline_failure_diagnostics_report.txt",
+      "sha256": "115521869fb0458b13d499812e2de1c5aedc65488a1995a528a8b6fd361fb745"
+    }
+  ]
+}

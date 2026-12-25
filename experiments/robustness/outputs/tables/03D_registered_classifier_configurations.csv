@@ -1,0 +1,5 @@
+configuration,class_weight,threshold_policy,fixed_threshold
+B02,,FIXED,0.5
+R-B01,balanced,FIXED,0.5
+R-B02,,NESTED_GLOBAL,
+R-B03,balanced,NESTED_GLOBAL,

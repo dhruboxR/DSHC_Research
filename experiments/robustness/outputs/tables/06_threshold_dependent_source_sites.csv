@@ -1,0 +1,89 @@
+source,line_number,source_line
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,324,def threshold_probabilities(
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,326,threshold=0.5
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,337,if not 0 < threshold < 1:
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,338,"raise ValueError(""Invalid threshold."")"
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,349,probabilities >= threshold
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,549,"threshold_probabilities,"
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,791,"[[0, 1, 0.5], [0, 1, 0.5]]"
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,825,"""Thresholded predictions correct"","
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,827,"threshold_probabilities(restored),"
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,833,"""Exact threshold follows greater-or-equal rule"","
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,834,threshold_probabilities(
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,835,[[0.5]]
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,1225,"""classification_threshold"": 0.5,"
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,1226,"""defect_threshold"": 0.5,"
+experiments/baselines/scripts/02_training_only_target_feature_transformations.py,1228,"""threshold_rule"": ""GREATER_THAN_OR_EQUAL"","
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,19,threshold_probabilities
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,49,THRESHOLD = 0.5
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,180,"threshold_probabilities,"
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,188,"def __init__(self, threshold=0.5):"
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,190,if not 0 < threshold < 1:
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,191,"raise ValueError(""Invalid threshold."")"
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,193,self.threshold = threshold
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,270,return threshold_probabilities(
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,272,self.threshold
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,301,predicted = threshold_probabilities(
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,303,THRESHOLD
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,442,threshold=THRESHOLD
+experiments/baselines/scripts/03_classification_prevalence_baseline.py,818,"""threshold"": THRESHOLD,"
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,21,"threshold_probabilities,"
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,48,THRESHOLD = 0.5
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,213,"threshold_probabilities,"
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,220,"def __init__(self, C=1.0, threshold=0.5):"
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,226,self.threshold = threshold
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,334,return threshold_probabilities(
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,336,self.threshold
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,361,predicted = threshold_probabilities(
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,362,"probabilities, THRESHOLD"
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,469,threshold=THRESHOLD
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,663,predicted = threshold_probabilities(
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,665,THRESHOLD
+experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,1202,"""threshold"": THRESHOLD,"
+experiments/baselines/scripts/05_specification_defect_baselines.py,68,THRESHOLD = 0.5
+experiments/baselines/scripts/05_specification_defect_baselines.py,391,self.predict_proba(batch) >= 0.5
+experiments/baselines/scripts/05_specification_defect_baselines.py,427,predicted = (p >= THRESHOLD).astype(int)
+experiments/baselines/scripts/05_specification_defect_baselines.py,764,"""prediction"": int(p[i] >= THRESHOLD),"
+experiments/baselines/scripts/05_specification_defect_baselines.py,1226,"""threshold"": THRESHOLD,"
+experiments/baselines/scripts/06_traditional_baseline_integration.py,344,"f""{model_id}: threshold consistency"","
+experiments/baselines/scripts/06_traditional_baseline_integration.py,347,(p >= 0.5).astype(int)
+experiments/baselines/scripts/06_traditional_baseline_integration.py,431,"f""{model_id}/{target}: threshold consistency"","
+experiments/baselines/scripts/06_traditional_baseline_integration.py,434,(p >= 0.5).astype(int)
+experiments/baselines/scripts/06_traditional_baseline_integration.py,983,"0.5, linestyle=""--"","
+experiments/baselines/scripts/07_transformer_feasibility.py,564,"log(""RAM safety threshold reached."")"
+experiments/baselines/scripts/09_baseline_configuration_budget_review.py,680,"""classification_threshold_changes"": False,"
+experiments/baselines/scripts/10_scientific_baseline_approval.py,222,"""classification_threshold_changes"","
+experiments/baselines/scripts/10_scientific_baseline_approval.py,442,"""Retain original threshold and primary comparisons"""
+experiments/baselines/scripts/10_scientific_baseline_approval.py,547,"""classification_threshold"": 0.5,"
+experiments/baselines/scripts/11_operational_prediction_features.py,232,THRESHOLD = 0.5
+experiments/baselines/scripts/11_operational_prediction_features.py,281,distance = np.abs(active - THRESHOLD)
+experiments/baselines/scripts/11_operational_prediction_features.py,306,predicted = p >= THRESHOLD
+experiments/baselines/scripts/11_operational_prediction_features.py,496,"binary_entropy([0.0, 0.5, 1.0]),"
+experiments/baselines/scripts/11_operational_prediction_features.py,556,"np.array([0.1, 0.5, 0.9]),"
+experiments/baselines/scripts/11_operational_prediction_features.py,561,"""Prediction cardinality at threshold correct"","
+experiments/baselines/scripts/11_operational_prediction_features.py,998,"""threshold"": 0.5,"
+experiments/baselines/scripts/11_operational_prediction_features.py,1005,"""boundary_distance_definition"": ""abs(p-0.5)"","
+experiments/baselines/scripts/12_feature_error_target_validation.py,262,"""Original prediction threshold preserved"","
+experiments/baselines/scripts/12_feature_error_target_validation.py,263,"schema[""threshold""] == 0.5"
+experiments/baselines/scripts/12_feature_error_target_validation.py,585,prediction = (p >= 0.5).astype(int)
+experiments/baselines/scripts/13A_semantic_reconciliation.py,293,"""Threshold preserved"","
+experiments/baselines/scripts/13A_semantic_reconciliation.py,294,"selection[""classification_threshold""]"
+experiments/baselines/scripts/13A_semantic_reconciliation.py,295,"== schema[""threshold""] == 0.5"
+experiments/baselines/scripts/13A_semantic_reconciliation.py,489,"""classification_threshold"": 0.5,"
+experiments/baselines/scripts/13_phase4_readiness_assessment.py,207,"""Classification threshold preserved"","
+experiments/baselines/scripts/13_phase4_readiness_assessment.py,208,"amendment[""classification_threshold""] == 0.5"
+experiments/baselines/scripts/dshc_operational_features.py,5,THRESHOLD = 0.5
+experiments/baselines/scripts/dshc_operational_features.py,54,distance = np.abs(active - THRESHOLD)
+experiments/baselines/scripts/dshc_operational_features.py,79,predicted = p >= THRESHOLD
+experiments/baselines/scripts/dshc_training_preprocessing.py,141,def threshold_probabilities(
+experiments/baselines/scripts/dshc_training_preprocessing.py,143,threshold=0.5
+experiments/baselines/scripts/dshc_training_preprocessing.py,154,if not 0 < threshold < 1:
+experiments/baselines/scripts/dshc_training_preprocessing.py,155,"raise ValueError(""Invalid threshold."")"
+experiments/baselines/scripts/dshc_training_preprocessing.py,166,probabilities >= threshold
+experiments/error_prediction/scripts/02_error_estimator_implementation.py,393,-0.5
+experiments/error_prediction/scripts/02_error_estimator_implementation.py,395,"+ 0.5 * x[""linguistic_control""]"
+experiments/error_prediction/scripts/06_oracle_standalone_estimators.py,728,"positions + (index - 0.5) * 0.36,"
+experiments/error_prediction/scripts/07_score_diagnostics.py,362,"q = np.quantile(p, [0.05, 0.25, 0.5, 0.75, 0.95])"
+experiments/error_prediction/scripts/07_score_diagnostics.py,416,# These are not operational threshold selections.
+experiments/error_prediction/scripts/07_score_diagnostics.py,773,"""operational_threshold_selection_performed"": False,"
+experiments/error_prediction/scripts/07_score_diagnostics.py,884,"""operational_threshold_selection_performed"": False,"

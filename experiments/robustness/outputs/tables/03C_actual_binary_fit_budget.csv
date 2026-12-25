@@ -1,0 +1,5 @@
+stage,tuning_fold,training_records,trainable_outputs,constant_outputs,weighting_conditions,planned_binary_fits
+nested,1,383,43,6,2,86
+nested,2,395,41,8,2,82
+nested,3,422,45,4,2,90
+crossfit_refit,0,600,46,3,2,92

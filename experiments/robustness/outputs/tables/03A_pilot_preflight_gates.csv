@@ -1,0 +1,12 @@
+gate,description,status
+PF01,Researcher conditional pilot approval,PASS
+PF02,Frozen protocol integrity,PASS
+PF03,Inherited artifact integrity,PASS
+PF04,Original implementation source recovery,PASS
+PF05,Frozen partition schema recovery,PASS
+PF06,Exact selected B02 C reconciliation,PENDING
+PF07,Actual nested partition reconciliation,PENDING
+PF08,Leakage-component separation,PENDING
+PF09,Guarded development training interface,PENDING
+PF10,Actual binary-fit count and runtime enforcement,PENDING
+PF11,Original B02 reference reproduction,PENDING

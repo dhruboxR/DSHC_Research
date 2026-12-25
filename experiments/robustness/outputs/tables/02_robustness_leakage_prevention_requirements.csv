@@ -1,0 +1,17 @@
+id,requirement,status
+LP01,Preserve frozen outer development partitions,MANDATORY
+LP02,Preserve frozen leakage-component grouping,MANDATORY
+LP03,Use the same development OOF prediction slots,MANDATORY
+LP04,Fit text preprocessing inside each training partition,MANDATORY
+LP05,Compute class weights using training labels only,MANDATORY
+LP06,Choose thresholds using nested training validation only,MANDATORY
+LP07,Exclude crossfit holdout labels from threshold selection,MANDATORY
+LP08,Preserve absent-label and constant-label fallback rules,MANDATORY
+LP09,Do not force predictions to reach target coverage,MANDATORY
+LP10,Do not change B02 primary predictions,MANDATORY
+LP11,Do not use reserved calibration or outer test outcomes,MANDATORY
+LP12,Do not use gold defects as operational features,MANDATORY
+LP13,Regenerate classifier-dependent operational features,MANDATORY
+LP14,Require matched action availability within comparisons,MANDATORY
+LP15,Separate model fitting diagnostics from independent evaluation,MANDATORY
+LP16,Prevent naive meta-level cross-validation over dependent OOF scores,MANDATORY

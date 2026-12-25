@@ -1,0 +1,41 @@
+
+========================================================================
+05 | FINAL ROBUSTNESS HIERARCHICAL LOSS SUMMARY
+========================================================================
+Inherited artifacts verified : 771
+Frozen artifacts verified    : 422
+Classifier configurations    : 4
+Candidate slots evaluated    : 10292
+Backoff cost configurations  : 3
+Action-loss records          : 30876
+Action loss profiles         : 72
+Matched action profiles      : 36
+Oracle coverage profiles     : 36
+Figures generated            : 3
+Validation checks            : 91054
+Failed validation checks     : 0
+
+PRIMARY HIERARCHICAL LOSS DIAGNOSTICS
+configuration  mean_fine_loss  mean_parent_loss  fine_better_slots  parent_better_slots  equal_loss_slots  feasible_80_folds  mean_oracle_risk_at_80
+          B02         0.29227           0.62742                400                   48               104                  0                     NaN
+        R-B01         0.41485           0.68986                677                   95               304                  0                     NaN
+        R-B02         0.57787           0.75304               1230                  199               803                  3                 0.48743
+        R-B03         0.59784           0.75691               1225                  223               765                  3                 0.51057
+
+RESEARCH STATUS
+Frozen loss utility           : RECONCILED
+Original B02 losses           : REPRODUCED
+Robustness action losses      : EVALUATED
+Backoff cost sensitivity      : COMPLETED
+Hindsight oracle analysis     : COMPLETED
+Operational policy risk       : NOT EVALUATED
+Gold operational inputs       : NONE
+Downstream feature integration: PENDING
+Additional model training     : NO
+Action-risk training          : NOT PERFORMED
+Primary classifier            : B02 PRESERVED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

@@ -1,0 +1,24 @@
+{
+  "model_id": "B02",
+  "name": "TF-IDF One-vs-Rest Logistic Regression",
+  "population": "primary",
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "solver": "lbfgs",
+  "regularization": "L2",
+  "l1_ratio": 0.0,
+  "max_iter": 2000,
+  "class_weight": null,
+  "random_state": 42,
+  "threshold": 0.5,
+  "selection_metric": "Mean nested validation child micro-F1",
+  "tie_break": "First candidate in registered grid",
+  "constant_target_policy": "Training-only fixed probability",
+  "preprocessing_fitted_per_training_partition": true,
+  "crossfit_holdout_used_for_tuning": false,
+  "calibration_access": false,
+  "outer_test_access": false
+}

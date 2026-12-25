@@ -1,0 +1,75 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "04",
+  "created_at": "2026-12-16T15:02:10.028456+00:00",
+  "all_validation_checks_passed": true,
+  "robustness_candidate_coverage_completed": true,
+  "verified_inherited_artifacts": 760,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "candidate_rows": 10292,
+  "classifier_configurations": 4,
+  "coverage_budget_comparisons": 120,
+  "matched_transition_profiles": 9,
+  "original_B02_eligibility_reproduced": true,
+  "frozen_candidate_utility_reconciled": true,
+  "primary_classifier_changed": false,
+  "primary_threshold_changed": false,
+  "primary_coverage_target_changed": false,
+  "gold_operational_inputs": false,
+  "additional_model_training_performed": false,
+  "primary_prediction_integration_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "reserved_calibration_accessed": false,
+  "outer_test_accessed": false,
+  "frozen_artifacts_modified": false,
+  "figures_generated": 3,
+  "validation_checks": 43666,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/predictions/04_robustness_hierarchical_candidates.csv",
+      "sha256": "79d350ac730052d06c964c5b5de9be61c8a0b7282052bb1ba58d3874fc0e419e"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/04_robustness_fold_coverage_profiles.csv",
+      "sha256": "3fd651adcb8855ec6d31bd779fd4780a65bfe8815d2e469b3abcf0a65ad9fabc"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/04_robustness_coverage_summary.csv",
+      "sha256": "35a6dbdb6356e7d7aa6cf74fe53c9290bce134a839f1a502e7c0a0b5acc40c62"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/04_robustness_coverage_budgets.csv",
+      "sha256": "c3ec2eff9ff4003bac04d3dfa7282e7f2e004f5594541217afa9eb82605ed948"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/04_robustness_eligibility_transitions.csv",
+      "sha256": "a23d8f884297241734961ced3660aeea4cca01324938d341bda084bba7c9d8d9"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/04_reconciled_candidate_contract.json",
+      "sha256": "7f768732cde463120f7a23220c471f79cdbc77c1ba0c0c20d1368f4fa58e1691"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/04_robustness_candidate_eligibility.png",
+      "sha256": "b95de791bb8523d33797cba1aca6f8a5116bfa69e5615ab677f99bc7a31f9518"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/04_robustness_coverage_ceilings.png",
+      "sha256": "50fb2610754e482875bc664aadc196df91a0bd2ce1b20ae2aae43ddeb8e94735"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/04_robustness_mandatory_review.png",
+      "sha256": "bf4f200e13bf7328d36b4c3af51f04ec09eed2178558299953d4b4ddce5fd6cf"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/04_robustness_candidate_validation_checks.csv",
+      "sha256": "4e5f0b8696ce37df7eec03e8bffa28d60ee241d9b6bc343e4a1d5988da374762"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/04_robustness_candidate_coverage_report.txt",
+      "sha256": "eb1c87c4396107b3a705184ae23b61633bc99337400dd7b2576d04f98fd742ab"
+    }
+  ]
+}

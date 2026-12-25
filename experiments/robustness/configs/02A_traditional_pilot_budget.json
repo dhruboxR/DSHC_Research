@@ -1,0 +1,46 @@
+{
+  "pilot_id": "TRADITIONAL_ROBUSTNESS_PILOT_01",
+  "outer_fold_selection": "First outer fold in frozen development register",
+  "crossfit_fold_selection": "First crossfit fold in selected outer fold",
+  "outer_folds_authorized": 1,
+  "crossfit_splits_authorized": 1,
+  "model_configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03"
+  ],
+  "distinct_weighting_conditions": 2,
+  "threshold_candidates": 17,
+  "maximum_binary_logistic_fits": 400,
+  "maximum_cpu_runtime_seconds": 600,
+  "maximum_parallel_training_jobs": 1,
+  "gpu_training_allowed": false,
+  "transformer_training_allowed": false,
+  "joint_training_allowed": false,
+  "full_nine_crossfit_execution_allowed": false,
+  "automatic_budget_expansion_allowed": false,
+  "required_before_fitting": [
+    "Recover actual B02 selected C",
+    "Verify original B02 implementation settings",
+    "Verify frozen nested partition schema",
+    "Verify leakage-component separation",
+    "Verify development-only data loader",
+    "Calculate planned binary fit count",
+    "Enforce CPU execution budget"
+  ],
+  "required_after_fitting": [
+    "Reproduce original B02 reference predictions",
+    "Verify threshold selection provenance",
+    "Verify constant-label handling",
+    "Verify matched prediction population",
+    "Report convergence warnings",
+    "Report candidate availability",
+    "Report descriptive classification metrics",
+    "Preserve all negative findings"
+  ],
+  "pilot_training_conditionally_approved": true,
+  "training_interface_validated": false,
+  "immediate_model_fitting_allowed": false,
+  "reserved_partition_access_allowed": false
+}

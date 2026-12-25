@@ -1,0 +1,40 @@
+{
+  "script": "08_action_risk_protocol",
+  "protocol_registered": true,
+  "all_validation_checks_passed": true,
+  "researcher_explicit_approval": true,
+  "development_action_risk_training_authorized": true,
+  "registered_models": 48,
+  "planned_ridge_fits": 48,
+  "constant_fallback_models": 0,
+  "unavailable_models": 0,
+  "frozen_artifacts_verified": 422,
+  "validation_checks": 2039,
+  "model_training_performed": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/08_action_risk_training_plan.csv",
+      "sha256": "0daca213cee16535b3759f19a6468ad780d1a949af4a8b62082e929712261f78"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08_action_training_support.csv",
+      "sha256": "e24c7ca44b118f217cfa52403afee52cf7bd212d57c4767a632898d00acbfe5f"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08_action_risk_feature_profiles.csv",
+      "sha256": "20f3e4cbd7a17bfe7f4633562e261a513e5a9dfb089bd1313949cf087851b8b2"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08_action_risk_source_audit.csv",
+      "sha256": "569bcd4891e0aac4b2331641ef5a7399cfb5339ae5fa51a91f60560b87a163d4"
+    },
+    {
+      "path": "experiments/robustness/configs/08_action_risk_authorization.json",
+      "sha256": "f0e0fb8ec65318c72eed47c0d52ec68b74ef791df8f3aa1c1d06f60c458d2ff3"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/08_action_risk_validation_checks.csv",
+      "sha256": "80ecb25f61b1775e8128a6dede3840cf01f966066d0d555ed6c620210b69d659"
+    }
+  ]
+}

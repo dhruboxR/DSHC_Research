@@ -1,0 +1,10 @@
+outer_fold,crossfit_fold,selection_scope,selected_C,mean_child_micro_f1
+1,1,nested_tuning,10.0,0.2239867786056929
+1,2,nested_tuning,10.0,0.30849811261710575
+1,3,nested_tuning,10.0,0.19643854543316577
+2,1,nested_tuning,10.0,0.13085843901583777
+2,2,nested_tuning,10.0,0.16660454571519281
+2,3,nested_tuning,10.0,0.19003738301983916
+3,1,nested_tuning,10.0,0.23957812505353485
+3,2,nested_tuning,10.0,0.08689255527159033
+3,3,nested_tuning,10.0,0.24260664283784442

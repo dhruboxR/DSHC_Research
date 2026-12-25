@@ -1,0 +1,10 @@
+requirement_id,feature_group,required_operation,status
+RF01,Probability features,Recompute from current classifier probabilities,PENDING
+RF02,Decision-dependent features,Use the current crossfit-specific threshold and actual binary predictions,PENDING
+RF03,Training support features,Use matched training-only prevalence and trainability indicators,PENDING
+RF04,Linguistic features,Reuse verified annotation-free linguistic inputs,PENDING
+RF05,Defect probability,Reuse matched D02 non-conformance predictions,PENDING
+RF06,Error supervision,Reconstruct child exact-set error for each robustness configuration,COMPLETED
+RF07,Matched estimator comparison,E04 adds exactly one predicted defect feature to the matched E03 feature matrix,PENDING
+RF08,Numerical reproduction,Reproduce original B02 E03/E04 matrices before accepting robustness reconstruction,PENDING
+RF09,Evaluation isolation,No fitted-score evaluation presented as independent; no reserved evaluation access,REQUIRED

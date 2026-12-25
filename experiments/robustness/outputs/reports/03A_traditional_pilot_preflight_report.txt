@@ -1,0 +1,36 @@
+
+========================================================================
+03A | FINAL TRADITIONAL PILOT PREFLIGHT SUMMARY
+========================================================================
+Inherited artifacts verified : 701
+Frozen artifacts verified    : 422
+Implementation sources       : 7
+Training interfaces recovered: 40
+Relevant functions recovered : 9
+Frozen partition schemas     : 4
+Tuning sources identified    : 10
+B02 tuning candidate sources : 1
+Preflight gates passed       : 5/11
+Preflight gates pending      : 6/11
+Maximum binary fit budget    : 400
+Maximum runtime seconds      : 600
+New models trained           : 0
+Validation checks            : 2391
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Researcher pilot approval    : VERIFIED
+Frozen protocol              : PRESERVED
+Training source evidence     : RECOVERED
+Partition schemas            : RECOVERED
+Exact selected C             : PENDING REVIEW
+Partition separation         : PENDING VALIDATION
+Training interface           : PENDING IMPLEMENTATION
+Immediate fitting            : BLOCKED
+Full robustness training     : BLOCKED
+Primary classifier           : B02 PRESERVED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

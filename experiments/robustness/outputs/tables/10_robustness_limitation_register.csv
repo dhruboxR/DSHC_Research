@@ -1,0 +1,10 @@
+limitation_id,issue,severity,required_handling
+RL01,Action-risk and error estimators evaluated on their own fitting populations.,HIGH,Separate independent evaluation before inference.
+RL02,Original B02 cannot achieve 80% development coverage.,HIGH,Preserve primary target and report infeasibility.
+RL03,Stronger classifier variants were investigated after observing baseline development weaknesses.,HIGH,Treat variants as exploratory robustness analyses.
+RL04,Defect-informed improvements are small and mixed.,HIGH,Preserve unfavorable findings and avoid claims of consistent superiority.
+RL05,Hierarchical decision loss is a custom metric.,MEDIUM,"Report its definition, standard hierarchical metrics and backoff sensitivity separately."
+RL06,Full transformer experiments remain deferred.,MEDIUM,Limit conclusions to evaluated classifier families.
+RL07,Development OOF slots include repeated requirements across outer folds.,HIGH,Do not treat pooled development slots as independent observations.
+RL08,Alternative annotation populations and secondary selective policies require final reconciliation.,HIGH,Complete registered sensitivity and integration requirements before final execution.
+RL09,Primary adjusted association models encountered structural separation in Phase 5.,HIGH,Preserve the registered primary specification and explicitly report non-estimability if it persists.

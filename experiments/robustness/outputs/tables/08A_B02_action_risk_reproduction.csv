@@ -1,0 +1,13 @@
+model_id,outer_fold,eligible_records,maximum_raw_difference,maximum_clipped_difference,reproduced
+AR01,1,259,0.0,0.0,True
+AR03,1,259,0.0,0.0,True
+AR02,1,396,0.0,0.0,True
+AR04,1,396,0.0,0.0,True
+AR01,2,192,0.0,0.0,True
+AR03,2,192,0.0,0.0,True
+AR02,2,370,0.0,0.0,True
+AR04,2,370,0.0,0.0,True
+AR01,3,101,0.0,0.0,True
+AR03,3,101,0.0,0.0,True
+AR02,3,210,0.0,0.0,True
+AR04,3,210,0.0,0.0,True

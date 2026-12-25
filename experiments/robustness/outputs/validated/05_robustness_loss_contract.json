@@ -1,0 +1,19 @@
+{
+  "primary_coverage": 0.8,
+  "primary_backoff_cost": 0.5,
+  "sensitivity_backoff_costs": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "frozen_loss_utility": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_evaluation_metrics.py",
+  "frozen_loss_utility_sha256": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45",
+  "ineligible_loss_policy": "NaN",
+  "coverage_denominator": "ALL_EVALUATION_REQUIREMENTS",
+  "oracle_definition": "Lowest observed eligible action losses at exact within-fold coverage",
+  "oracle_role": "HINDSIGHT_LOWER_BOUND_ONLY",
+  "infeasible_fold_risk": "UNDEFINED",
+  "gold_operational_inputs": false,
+  "action_risk_training_authorized": false,
+  "formal_inference_performed": false
+}

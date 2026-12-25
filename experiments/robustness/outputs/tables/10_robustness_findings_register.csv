@@ -1,0 +1,9 @@
+finding_id,finding,evidence,status
+RF01,Class weighting improves child classification relative to B02 on development OOF predictions.,Matched R-B01 versus B02 comparison.,DEVELOPMENT_SUPPORTED
+RF02,Nested threshold selection substantially increases classification coverage feasibility.,R-B02 and R-B03 support 80% coverage in all folds.,DEVELOPMENT_SUPPORTED
+RF03,Original B02 cannot satisfy the registered 80% development coverage target.,Zero feasible development folds.,DEVELOPMENT_SUPPORTED
+RF04,Adding predicted defect probability produces small fitted error-score changes.,Matched E03/E04 diagnostic comparisons.,IN_SAMPLE_DIAGNOSTIC
+RF05,Conventional and defect-informed action-risk rankings remain highly correlated.,Matched AR01/AR03 and AR02/AR04 comparisons.,IN_SAMPLE_DIAGNOSTIC
+RF06,Defect-informed policy effects are mixed at common 20% coverage.,Both positive and negative S05-S04 risk differences.,IN_SAMPLE_DIAGNOSTIC
+RF07,S05 has marginally lower observed risk at 80% coverage for both nested-threshold configurations.,Matched retrospective R-B02 and R-B03 comparisons.,IN_SAMPLE_DIAGNOSTIC
+RF08,Independent benefit from defect information has not been established.,Reserved calibration and outer test partitions remain unopened.,UNRESOLVED

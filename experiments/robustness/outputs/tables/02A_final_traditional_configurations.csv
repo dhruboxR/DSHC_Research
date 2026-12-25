@@ -1,0 +1,5 @@
+configuration,class_weight,threshold_mode,threshold,role,C_policy,primary_baseline_replacement,confirmatory_configuration
+B02,,FIXED,0.5,PRIMARY_REFERENCE,Reuse corresponding B02 crossfit selected C,False,False
+R-B01,balanced,FIXED,0.5,WEIGHTING_ROBUSTNESS,Reuse corresponding B02 crossfit selected C,False,False
+R-B02,,NESTED_SELECTED,,THRESHOLD_ROBUSTNESS,Reuse corresponding B02 crossfit selected C,False,False
+R-B03,balanced,NESTED_SELECTED,,COMBINED_ROBUSTNESS,Reuse corresponding B02 crossfit selected C,False,False

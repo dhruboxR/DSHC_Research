@@ -1,0 +1,6 @@
+configuration,historical_status,phase8_decision,new_training_authorized
+B03,Preserved feasibility evidence,PRESERVE_AND_DEFER,False
+B03_W1,Preserved exploratory evidence,PRESERVE_AND_DEFER,False
+B03_W2,Deferred optional extension,PRESERVE_AND_DEFER,False
+B04,Deferred,PRESERVE_AND_DEFER,False
+D03,Deferred,PRESERVE_AND_DEFER,False

@@ -1,0 +1,80 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "05",
+  "created_at": "2026-12-16T15:06:30.472051+00:00",
+  "all_validation_checks_passed": true,
+  "robustness_loss_evaluation_completed": true,
+  "original_B02_losses_reproduced": true,
+  "frozen_loss_utility_reconciled": true,
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 771,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "configurations": 4,
+  "candidate_slots": 10292,
+  "backoff_costs": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "action_loss_records": 30876,
+  "primary_coverage": 0.8,
+  "oracle_role": "HINDSIGHT_LOWER_BOUND_ONLY",
+  "operational_policy_evaluation_performed": false,
+  "additional_model_training_performed": false,
+  "gold_operational_inputs": false,
+  "primary_classifier_changed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_performed": false,
+  "reserved_calibration_accessed": false,
+  "outer_test_accessed": false,
+  "frozen_artifacts_modified": false,
+  "figures_generated": 3,
+  "validation_checks": 91054,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/metrics/05_robustness_action_loss_supervision.csv",
+      "sha256": "ed8b2c91404fc33484ca48a46f6f392b4c69ea075798a8b5300be6888b75e325"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/05_robustness_action_loss_profiles.csv",
+      "sha256": "dfca992c1f21deed8d58dd87535d695866cd3e561e3d18d5d05783b505f0f1d6"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/05_matched_action_loss_profiles.csv",
+      "sha256": "5cabeae5373e0fa9934670dd35e0cf94f4ed980782022803a521d1b6f67dc9d8"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/05_hindsight_oracle_risk_profiles.csv",
+      "sha256": "9fe418f71b73e2f4c7ac53e03f248b1399ec5759d7f0f143c34d7376b633c127"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/05_primary_loss_diagnostics.csv",
+      "sha256": "7ece7dfd1caa2e2fb36f074e5e25421b01cbe4cffa432d5dc2ac486781c69b64"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/05_robustness_loss_contract.json",
+      "sha256": "02d3423e6fc32c6d4d2cd5fdd8ec6f608bd18a36b9e3f292d9e759d1416e3b0a"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/05_robustness_action_loss_comparison.png",
+      "sha256": "a32d088fe5ff000041927b02ca78e92d9cf72561e1649581ea01d10e32aa1c66"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/05_matched_action_preference.png",
+      "sha256": "99b32235ea1e05fa159cecb16c913dd7ac83d7dc6a2939f298b83ce679775e55"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/05_hindsight_oracle_risk_at_80.png",
+      "sha256": "ed2ebe5ee84d5814784b7accd1a35a8bae17f7c9a78f9c82ea68221a6c2e19b4"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/05_robustness_loss_validation_checks.csv",
+      "sha256": "e0aaaeb3a3b6ffdeceb5c74fe1609f7f4815e331fd9989df069d776c4015de7f"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/05_robustness_hierarchical_loss_report.txt",
+      "sha256": "c4114fcce9c2e0b3e3280f25d3491f88fdffb79a933f02139e6a195450fad7da"
+    }
+  ]
+}

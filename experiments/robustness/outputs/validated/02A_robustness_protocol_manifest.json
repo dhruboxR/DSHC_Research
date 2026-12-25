@@ -1,0 +1,291 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "02A",
+  "protocol_status": "TRADITIONAL_PILOT_CONDITIONALLY_APPROVED",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_classification_threshold": 0.5,
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "frozen_tfidf_configuration": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "lowercase": true,
+    "min_df": 2,
+    "max_features": 20000,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "stop_words": null,
+    "fit_scope": "CURRENT_TRAINING_PARTITION_ONLY"
+  },
+  "frozen_logistic_configuration": {
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "class_weight": null,
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "random_state": 42,
+    "classification_strategy": "ONE_VS_REST"
+  },
+  "traditional_configurations": [
+    {
+      "configuration": "B02",
+      "class_weight": null,
+      "threshold_mode": "FIXED",
+      "threshold": 0.5,
+      "role": "PRIMARY_REFERENCE",
+      "C_policy": "Reuse corresponding B02 crossfit selected C",
+      "primary_baseline_replacement": false,
+      "confirmatory_configuration": false
+    },
+    {
+      "configuration": "R-B01",
+      "class_weight": "balanced",
+      "threshold_mode": "FIXED",
+      "threshold": 0.5,
+      "role": "WEIGHTING_ROBUSTNESS",
+      "C_policy": "Reuse corresponding B02 crossfit selected C",
+      "primary_baseline_replacement": false,
+      "confirmatory_configuration": false
+    },
+    {
+      "configuration": "R-B02",
+      "class_weight": null,
+      "threshold_mode": "NESTED_SELECTED",
+      "threshold": null,
+      "role": "THRESHOLD_ROBUSTNESS",
+      "C_policy": "Reuse corresponding B02 crossfit selected C",
+      "primary_baseline_replacement": false,
+      "confirmatory_configuration": false
+    },
+    {
+      "configuration": "R-B03",
+      "class_weight": "balanced",
+      "threshold_mode": "NESTED_SELECTED",
+      "threshold": null,
+      "role": "COMBINED_ROBUSTNESS",
+      "C_policy": "Reuse corresponding B02 crossfit selected C",
+      "primary_baseline_replacement": false,
+      "confirmatory_configuration": false
+    }
+  ],
+  "threshold_selection": {
+    "classification_metric": "Mean inner-validation child micro-F1",
+    "C_policy": "Reuse checksum-verified corresponding B02 selected C",
+    "allowed_C_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "C_reoptimization_allowed": false,
+    "threshold_grid": [
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9
+    ],
+    "threshold_priority": [
+      0.5,
+      0.55,
+      0.45,
+      0.6,
+      0.4,
+      0.65,
+      0.35,
+      0.7,
+      0.3,
+      0.75,
+      0.25,
+      0.8,
+      0.2,
+      0.85,
+      0.15,
+      0.9,
+      0.1
+    ],
+    "threshold_selection_rule": "Maximize mean inner-validation child micro-F1",
+    "threshold_tie_break": "Closest to 0.5, then higher threshold",
+    "metric_tie_tolerance": 1e-12,
+    "threshold_scope": "Single global threshold for 49 outputs",
+    "same_threshold_for_parent_and_child": true,
+    "per_label_thresholds_allowed": false,
+    "inner_validation_only": true,
+    "crossfit_holdout_labels_used_for_selection": false,
+    "refit_after_threshold_selection": true,
+    "tfidf_fit_inside_each_inner_training_partition": true,
+    "class_weights_computed_inside_each_training_partition": true,
+    "constant_label_probability_fallback": true,
+    "training_absent_label_probability": 0.0,
+    "training_universal_label_probability": 1.0,
+    "prediction_rule": "Probability >= selected threshold",
+    "forced_top_k_predictions_allowed": false,
+    "undefined_selection_metric_policy": "Mark configuration infeasible",
+    "independent_confirmatory_evaluation": false
+  },
+  "pilot_budget": {
+    "pilot_id": "TRADITIONAL_ROBUSTNESS_PILOT_01",
+    "outer_fold_selection": "First outer fold in frozen development register",
+    "crossfit_fold_selection": "First crossfit fold in selected outer fold",
+    "outer_folds_authorized": 1,
+    "crossfit_splits_authorized": 1,
+    "model_configurations": [
+      "B02",
+      "R-B01",
+      "R-B02",
+      "R-B03"
+    ],
+    "distinct_weighting_conditions": 2,
+    "threshold_candidates": 17,
+    "maximum_binary_logistic_fits": 400,
+    "maximum_cpu_runtime_seconds": 600,
+    "maximum_parallel_training_jobs": 1,
+    "gpu_training_allowed": false,
+    "transformer_training_allowed": false,
+    "joint_training_allowed": false,
+    "full_nine_crossfit_execution_allowed": false,
+    "automatic_budget_expansion_allowed": false,
+    "required_before_fitting": [
+      "Recover actual B02 selected C",
+      "Verify original B02 implementation settings",
+      "Verify frozen nested partition schema",
+      "Verify leakage-component separation",
+      "Verify development-only data loader",
+      "Calculate planned binary fit count",
+      "Enforce CPU execution budget"
+    ],
+    "required_after_fitting": [
+      "Reproduce original B02 reference predictions",
+      "Verify threshold selection provenance",
+      "Verify constant-label handling",
+      "Verify matched prediction population",
+      "Report convergence warnings",
+      "Report candidate availability",
+      "Report descriptive classification metrics",
+      "Preserve all negative findings"
+    ],
+    "pilot_training_conditionally_approved": true,
+    "training_interface_validated": false,
+    "immediate_model_fitting_allowed": false,
+    "reserved_partition_access_allowed": false
+  },
+  "class_weighting_threshold_factorial": true,
+  "threshold_grid_finalized": true,
+  "traditional_protocol_specified": true,
+  "frozen_classifier_configuration_reconciled": true,
+  "historical_transformer_status_reconciled": true,
+  "actual_B02_selected_C_recovery_pending": true,
+  "actual_partition_schema_verification_pending": true,
+  "guarded_training_interface_pending": true,
+  "researcher_explicit_pilot_approval": true,
+  "pilot_preflight_authorized": true,
+  "traditional_pilot_training_conditionally_authorized": true,
+  "immediate_training_authorized": false,
+  "full_traditional_robustness_training_authorized": false,
+  "transformer_training_authorized": false,
+  "joint_model_training_authorized": false,
+  "full_transformer_budget_authorized": false,
+  "primary_classifier_changed": false,
+  "primary_threshold_changed": false,
+  "primary_population_changed": false,
+  "primary_hypotheses_changed": false,
+  "H1_status": "UNTESTED",
+  "H2_status": "UNTESTED",
+  "H3_status": "UNTESTED",
+  "negative_findings_preserved": true,
+  "gold_operational_features_allowed": false,
+  "in_sample_policy_selection_allowed": false,
+  "naive_meta_cross_validation_allowed": false,
+  "empirical_robustness_training_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false,
+  "created_at": "2026-12-13T18:24:45.277961+00:00",
+  "verified_inherited_artifacts": 690,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "traditional_configurations_registered": 4,
+  "matched_comparisons_registered": 5,
+  "threshold_candidates_registered": 17,
+  "historical_configurations_reconciled": 5,
+  "implementation_sources_recovered": 33,
+  "frozen_partition_sources_registered": 4,
+  "validation_checks": 1273,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/02A_historical_experiment_reconciliation.csv",
+      "sha256": "d3b599667cfc3462b9255e2f6c4c578552f281cd6f2d09625c49a71ee8e13ae0"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02A_final_traditional_configurations.csv",
+      "sha256": "a6a1c96760214e47ecb84cdbcd502188915ace3b6f72631db73d8efe43775157"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02A_final_matched_comparisons.csv",
+      "sha256": "ea01aa5872c2459e2dbd2c829eda03e22f19e8f1abd646c8c43965980cb9f183"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02A_classifier_implementation_sources.csv",
+      "sha256": "70c9f558c52447c2d95edc773c30d7a84e9ab5fe29512510aa9df881d64fd7a8"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02A_frozen_partition_source_register.csv",
+      "sha256": "6f187fa71799d5de840f9a0e5d7deaf1bdb95da6df27219162bd82fc4ebbf090"
+    },
+    {
+      "path": "experiments/robustness/configs/02A_threshold_selection_contract.json",
+      "sha256": "bddf80af09f9a1d2263c58d5cf2aecaa12e2f9a70c500b3c6f5318311d0eb78c"
+    },
+    {
+      "path": "experiments/robustness/configs/02A_traditional_pilot_budget.json",
+      "sha256": "6832c688be9c12430d0707b5c9d3611aa450c536b65b08415b53ca2cb5d20ad0"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02A_protocol_decision_register.csv",
+      "sha256": "b77858e067602d17e741fb934e1d780b76ebb6f5695db57b757d3b4f40a8296b"
+    },
+    {
+      "path": "experiments/robustness/configs/02A_robustness_protocol_authorization.json",
+      "sha256": "c14d7ee203a4ad42dd02edd47d0b4092370d6e5263b26188f112f7191438ee50"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02A_protocol_validation_checks.csv",
+      "sha256": "9bddd7b4d375e424a9fc3e1114473c3e8d52412fd3626c9325c0edc1cdd6642e"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/02A_robustness_protocol_report.txt",
+      "sha256": "2f158566e6b196d663054c9e5108dd11f82611403f35d27542c37e53a025f799"
+    }
+  ]
+}

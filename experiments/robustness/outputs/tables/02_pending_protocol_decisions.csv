@@ -1,0 +1,11 @@
+id,decision,status
+PD01,Reconcile proposed weighted models with existing B03/W1/W2,PENDING
+PD02,Identify previously approved threshold strategies,PENDING
+PD03,Confirm exact B02 reference hyperparameters,PENDING
+PD04,Confirm nested threshold-selection metric,PENDING
+PD05,Specify threshold grid and deterministic tie-breaking,PENDING
+PD06,Confirm existing transformer configurations and prior pilots,PENDING
+PD07,Specify transformer memory and execution limits,PENDING
+PD08,Specify fold-matched defect predictor reuse,PENDING
+PD09,Separate robustness findings from primary hypothesis tests,PENDING
+PD10,Obtain explicit researcher approval before training,PENDING

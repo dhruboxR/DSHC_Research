@@ -1,0 +1,49 @@
+
+========================================================================
+02A | FINAL ROBUSTNESS PROTOCOL SUMMARY
+========================================================================
+Inherited artifacts verified : 690
+Frozen artifacts verified    : 422
+Traditional configurations   : 4
+Matched comparisons          : 5
+Threshold candidates         : 17
+Historical configurations    : 5
+Implementation sources       : 33
+Frozen partition sources     : 4
+Protocol decisions           : 10
+New models trained           : 0
+Validation checks            : 1273
+Failed validation checks     : 0
+
+PILOT CONFIGURATION
+Outer folds                  : 1
+Crossfit splits              : 1
+Weighting conditions         : 2
+Threshold range              : 0.10 - 0.90
+Threshold increment          : 0.05
+Maximum binary model fits    : 400
+Maximum CPU runtime seconds  : 600
+C selection                  : REUSE MATCHED B02 C
+Selection metric             : CHILD MICRO-F1
+Transformer training         : DEFERRED
+
+RESEARCH STATUS
+Frozen classifier settings   : RECONCILED
+Historical pilot status      : RECONCILED
+Traditional protocol         : SPECIFIED
+Threshold selection protocol : SPECIFIED
+B02 selected C recovery      : PENDING
+Partition schema verification: PENDING
+Training interface validation: PENDING
+Researcher pilot approval    : APPROVED
+Traditional pilot permission : CONDITIONAL
+Immediate model fitting      : BLOCKED
+Full robustness training     : BLOCKED
+Primary classifier           : B02 PRESERVED
+Primary threshold            : 0.5 PRESERVED
+Primary coverage target      : 80% PRESERVED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

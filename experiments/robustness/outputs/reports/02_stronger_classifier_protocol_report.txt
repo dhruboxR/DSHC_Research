@@ -1,0 +1,43 @@
+
+========================================================================
+02 | FINAL STRONGER CLASSIFIER PROTOCOL SUMMARY
+========================================================================
+Inherited artifacts verified : 677
+Frozen artifacts verified    : 422
+Frozen protocols reconciled   : 12
+Existing source scripts       : 7
+Proposed classifier configs   : 5
+Proposed matched comparisons  : 5
+Leakage prevention rules      : 16
+Proposed evaluation metrics   : 25
+Pending protocol decisions    : 10
+Protocol extracts recovered   : 32
+New models trained            : 0
+Validation checks             : 1255
+Failed validation checks      : 0
+
+B02 REFERENCE DIAGNOSTICS
+Mean fold child micro-F1      : 0.22631
+Mean fold child macro-F1      : 0.03006
+Pooled child recall           : 0.13771
+Empty child prediction rate   : 78.55%
+Supported omission percentage : 98.01%
+Maximum automated coverage    : 37.93%
+
+RESEARCH STATUS
+Frozen protocol evidence      : RECOVERED AND VERIFIED
+Controlled experiment design   : DRAFTED
+Existing pilot reconciliation  : PENDING
+Threshold configuration       : PENDING
+Transformer configuration     : PENDING
+Primary classifier            : B02 PRESERVED
+Primary threshold             : 0.5 PRESERVED
+Primary coverage target        : 80% PRESERVED
+Researcher approval            : PENDING
+Empirical robustness training  : BLOCKED
+Full transformer budget        : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing      : BLOCKED
+Reserved calibration access    : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

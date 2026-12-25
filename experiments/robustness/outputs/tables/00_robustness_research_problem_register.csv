@@ -1,0 +1,11 @@
+id,problem,evidence,investigation,priority,status,empirical_training_authorized
+RB01,Weak primary hierarchical classifier,Low child-level development F1,Controlled stronger-classifier robustness,HIGH,PLANNING_ONLY,False
+RB02,Insufficient automated candidates,0.3793,Classifier and candidate coverage diagnostics,HIGH,PLANNING_ONLY,False
+RB03,Training-absent gold categories,Previously identified structural errors,Label-support and classifier failure analysis,HIGH,PLANNING_ONLY,False
+RB04,Limited fitted error-score changes,High E03/E04 fitted ranking agreement,Matched operational feature ablation,HIGH,PLANNING_ONLY,False
+RB05,Limited fitted action-risk changes,High AR01/AR03 and AR02/AR04 agreement,Defect-information redundancy diagnostics,HIGH,PLANNING_ONLY,False
+RB06,Inconsistent defect coefficient directions,Fold-dependent fitted coefficients,Controlled coefficient and sensitivity analysis,MEDIUM,PLANNING_ONLY,False
+RB07,Frequent FINE risk clipping,Approximately 19 percent of fitted FINE risks,Independent numerical and calibration assessment,MEDIUM,PLANNING_ONLY,False
+RB08,Incomplete selective policy comparisons,S00-S03 and fine-only ablation pending,Secondary policy implementation,HIGH,PLANNING_ONLY,False
+RB09,Joint learning not yet evaluated,RQ4 remains exploratory,Frozen joint-learning feasibility review,MEDIUM,PLANNING_ONLY,False
+RB10,Adjusted association model separation,Primary A02 development fitting infeasible,Preserve primary analysis and approved sensitivity,HIGH,PLANNING_ONLY,False

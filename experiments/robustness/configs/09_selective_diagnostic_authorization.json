@@ -1,0 +1,74 @@
+{
+  "research_name": "DSHC",
+  "protocol_id": "PHASE8_RETROSPECTIVE_SELECTIVE_DIAGNOSTICS",
+  "created_at": "2026-12-16T15:26:31.314254+00:00",
+  "researcher_explicit_approval": true,
+  "retrospective_policy_diagnostics_authorized": true,
+  "classifier_configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03"
+  ],
+  "policy_models": {
+    "S04": {
+      "FINE": "AR01",
+      "PARENT": "AR02"
+    },
+    "S05": {
+      "FINE": "AR03",
+      "PARENT": "AR04"
+    }
+  },
+  "primary_classifier": "B02",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "exploratory_coverage_grid": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "coverage_grid_confirmatory": false,
+  "primary_backoff_cost": 0.5,
+  "coverage_denominator": "ALL_REQUIREMENTS",
+  "coverage_budget": "CEIL_COVERAGE_TIMES_POPULATION",
+  "action_selection": "MINIMUM_PREDICTED_RISK",
+  "action_tie_break": "FINE",
+  "retention_order": [
+    "ASCENDING_PREDICTED_RISK",
+    "ASCENDING_REQUIREMENT_ID"
+  ],
+  "infeasible_coverage_policy": "UNDEFINED_SELECTIVE_RISK",
+  "gold_losses_used_to_select_actions": false,
+  "score_role": "IN_SAMPLE_TRAINING_DIAGNOSTIC_ONLY",
+  "observed_losses_for_retrospective_scoring_only": true,
+  "paired_comparisons_required": true,
+  "primary_risk_difference_direction": "S05_MINUS_S04",
+  "requirement_weighted_aggregation": true,
+  "aggregate_only_when_all_required_folds_feasible": true,
+  "registered_policy_jobs": 240,
+  "operational_policy_selection_authorized": false,
+  "independent_evaluation_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "bootstrap_inference_authorized": false,
+  "additional_model_training_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "score_source": "experiments/robustness/outputs/predictions/08A_robustness_action_risk_diagnostic_scores.csv",
+  "score_source_sha256": "edf5c81a4fd325c3df37ff2f3d70d91f0939a1f76a4fad035f9d940d95480744",
+  "loss_source": "experiments/robustness/outputs/metrics/05_robustness_action_loss_supervision.csv",
+  "loss_source_sha256": "ed8b2c91404fc33484ca48a46f6f392b4c69ea075798a8b5300be6888b75e325",
+  "original_policy_source": "experiments/selective_classification/scripts/dshc_selective_decision.py",
+  "original_policy_sha256": "84d69c999547031a41c53f5a7ab790e3e7678d7dc561404149e868278afc0b46"
+}

@@ -1,0 +1,41 @@
+
+========================================================================
+07A | FINAL ROBUSTNESS ERROR ESTIMATOR SUMMARY
+========================================================================
+Inherited artifacts verified : 827
+Frozen artifacts verified    : 422
+Classifier configurations    : 4
+Estimators trained           : 24
+Serialized estimators        : 24
+Original B02 reproductions   : 6/6
+Maximum B02 score difference : 0.000e+00
+Fitted diagnostic scores     : 20584
+Coefficient profiles         : 3732
+Matched comparisons          : 12
+Figures generated            : 2
+Execution seconds            : 2.62
+Validation checks            : 3077
+Failed validation checks     : 0
+
+MATCHED ROBUSTNESS ERROR DIAGNOSTICS
+configuration  mean_defect_coefficient  positive_defect_coefficients  negative_defect_coefficients  mean_absolute_score_change  mean_spearman_correlation
+          B02                 0.191706                             1                             2                    0.002851                   0.996475
+        R-B01                 0.095287                             2                             1                    0.005210                   0.999039
+        R-B02                 0.038869                             2                             1                    0.007432                   0.999353
+        R-B03                 0.134626                             2                             1                    0.007955                   0.998695
+
+RESEARCH STATUS
+Robustness error training     : COMPLETED
+Original B02 estimators       : REPRODUCED
+Matched E03/E04 scaling       : VALIDATED
+Model serialization           : VALIDATED
+Diagnostic score role         : IN-SAMPLE ONLY
+Independent improvement       : NOT ESTABLISHED
+Action-risk training          : BLOCKED
+Empirical policy selection    : BLOCKED
+Primary classifier            : B02 PRESERVED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

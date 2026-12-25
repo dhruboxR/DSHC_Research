@@ -1,0 +1,33 @@
+{
+  "script": "03D",
+  "validation_passed": true,
+  "protocol_registered": true,
+  "full_robustness_training_authorized": true,
+  "research_role": "EXPLORATORY_ROBUSTNESS",
+  "frozen_artifacts_verified": 422,
+  "crossfit_partitions": 9,
+  "nested_tuning_partitions": 27,
+  "maximum_binary_fits": 3528,
+  "validation_checks": 1230,
+  "failed_validation_checks": 0,
+  "model_training_performed": false,
+  "outer_test_accessed": false,
+  "calibration_accessed": false,
+  "inherited_artifacts": {
+    "experiments/robustness/outputs/validated/03C_traditional_classifier_pilot_manifest.json": "e15852ce2a68eab0beb6f4a01717ee8a831d61e15212d304b3066b9500486ab9",
+    "experiments/robustness/outputs/tables/03C_pilot_classification_profiles.csv": "7c5fefb326f83bfdcec02605147566614943ca81664ef4169901273f806c88d4",
+    "experiments/robustness/outputs/tables/03B_verified_B02_selected_C.csv": "5e1e60c9be2598ef7d3edc4676a940a4a63fc4f9cfa401056b6fb69369bcd6db",
+    "experiments/baselines/configs/10_approved_baseline_amendment.json": "73d93a6ab65eadf575f7cd1e5f791e431101b6c67f3f0b6db751f41621c24c4d",
+    "experiments/robustness/scripts/03C_traditional_classifier_pilot.py": "bd948329dde191bc57ba2af3d792118145d3ddd9e099341c5348e173abcf1e47",
+    "dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b"
+  },
+  "exported_artifacts": {
+    "experiments/robustness/configs/03D_full_traditional_robustness_authorization.json": "ae193c19df9d37625695cc2972dc48f807f104a695f54dbd819c80eb5ab5bdd7",
+    "experiments/robustness/outputs/tables/03D_full_crossfit_training_budget.csv": "b53015031500f9f6957b5dfbe6fa81aa8e5ba0de9775db48f4d7cac55b9111a7",
+    "experiments/robustness/outputs/tables/03D_nested_partition_profiles.csv": "b204b0b491b2fba9a8b0d37082dc669bedef27a9f9c7aac0dbb4594c9b6a8a3e",
+    "experiments/robustness/outputs/tables/03D_registered_classifier_configurations.csv": "c4cd5ae0cfb31b35a0ee96425f4d54c1f93bc0fc1bf3ec264a457707edb2881b",
+    "experiments/robustness/outputs/tables/03D_matched_robustness_comparisons.csv": "19b47a344ef4ffd9a4ecdca9effddf845d6e64514f8908db2216ec75cacd788d",
+    "experiments/robustness/outputs/tables/03D_protocol_validation_checks.csv": "dfb3b5f0946433c444a849c073213d0b4d753ccdf35ac11c22c749a14c60a384",
+    "experiments/robustness/outputs/reports/03D_full_traditional_robustness_protocol_report.txt": "4a869cbf507d2942b6243f66bfd8dc971baff812db494183dcf36b1ef4cee6c1"
+  }
+}

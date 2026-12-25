@@ -1,0 +1,5 @@
+configuration,coverage_target,feasible_folds,all_folds_feasible,S04_fine_records,S04_parent_records,S04_review_records,S04_risk,S05_fine_records,S05_parent_records,S05_review_records,S05_risk,risk_difference_S05_minus_S04
+B02,0.8,0,False,,,,,,,,,
+R-B01,0.8,0,False,,,,,,,,,
+R-B02,0.8,3,True,1844.0,216.0,513.0,0.5464158576051781,1844.0,216.0,513.0,0.5462540453074434,-0.00016181229773470918
+R-B03,0.8,3,True,1806.0,254.0,513.0,0.5652346278317152,1802.0,258.0,513.0,0.564789644012945,-0.0004449838187702282

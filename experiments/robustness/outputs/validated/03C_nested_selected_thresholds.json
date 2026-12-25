@@ -1,0 +1,11 @@
+{
+  "outer_fold": 1,
+  "crossfit_fold": 1,
+  "selected_C": 10.0,
+  "selected_thresholds": {
+    "UNWEIGHTED": 0.2,
+    "BALANCED": 0.3
+  },
+  "selection_scope": "NESTED_VALIDATION_ONLY",
+  "crossfit_holdout_used_for_selection": false
+}

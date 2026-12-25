@@ -1,0 +1,275 @@
+[
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "logistic_regression.class_weight",
+    "value": null
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "transformer",
+    "value": {
+      "checkpoint_candidate": "distilbert-base-uncased",
+      "checkpoint_revision": "RESOLVE_BEFORE_TRAINING",
+      "maximum_sequence_length": 256,
+      "train_batch_size": 8,
+      "gradient_accumulation_steps": 2,
+      "effective_batch_size": 16,
+      "evaluation_batch_size": 16,
+      "epochs": 5,
+      "learning_rate_candidates": [
+        1e-05,
+        2e-05,
+        5e-05
+      ],
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "optimizer": "AdamW",
+      "scheduler": "linear",
+      "classification_head": "49 sigmoid outputs",
+      "classification_loss": "Masked BCEWithLogitsLoss",
+      "defect_head": "One binary output per independent model",
+      "defect_loss": "BCEWithLogitsLoss",
+      "seed_candidates": [
+        42,
+        123,
+        2026
+      ],
+      "initial_seed": 42,
+      "precision_policy": "VERIFY_HARDWARE_BEFORE_TRAINING",
+      "training_duration_selection": "Fixed five epochs",
+      "early_stopping": false
+    }
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "initial_classification_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "threshold_status",
+    "value": "PROVISIONAL"
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "class_weighting_primary_baseline",
+    "value": "UNWEIGHTED"
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "class_weighting_extension",
+    "value": "Training-only weights in controlled ablation"
+  },
+  {
+    "source": "07_error_estimator_configuration.json",
+    "path": "class_weight",
+    "value": null
+  },
+  {
+    "source": "07_hierarchical_baseline_policy.json",
+    "path": "B03.parent_decision",
+    "value": "Threshold parent probabilities independently"
+  },
+  {
+    "source": "07_hierarchical_baseline_policy.json",
+    "path": "B03.child_decision",
+    "value": "Threshold child probabilities independently"
+  },
+  {
+    "source": "07_hierarchical_baseline_policy.json",
+    "path": "B04.parent_decision",
+    "value": "Union of thresholded parent predictions and ancestors of thresholded child predictions"
+  },
+  {
+    "source": "07_hierarchical_baseline_policy.json",
+    "path": "B04.child_decision",
+    "value": "Reuse B03 thresholded child predictions"
+  },
+  {
+    "source": "08_hierarchical_loss_policy.json",
+    "path": "backoff_cost_sensitivity",
+    "value": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "source": "08_selective_prediction_policy.json",
+    "path": "review_cost_sensitivity",
+    "value": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "source": "08_selective_prediction_policy.json",
+    "path": "backoff_cost_sensitivity",
+    "value": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "source": "08_selective_prediction_policy.json",
+    "path": "calibration_threshold_evaluation",
+    "value": "Select thresholds on reserved calibration predictions, freeze them and report actual achieved coverage and risk on test data."
+  },
+  {
+    "source": "08_metric_aggregation_policy.json",
+    "path": "component_weighted_sensitivity",
+    "value": true
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "classification_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "defect_decision_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "threshold_policy_status",
+    "value": "PROVISIONAL"
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "experimental_design.project_disjoint",
+    "value": true
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "transformer_candidate",
+    "value": "B03"
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "transformer_execution_conditional",
+    "value": true
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "annotation_policy.mandatory_sensitivity_populations",
+    "value": {
+      "non_conformance": {
+        "unchanged_consensus_preserved_records": 1468
+      },
+      "non_singularity": {
+        "unchanged_consensus_preserved_records": 1043
+      },
+      "ambiguity_cue_present": {
+        "unchanged_consensus_preserved_records": 979
+      }
+    }
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "annotation_policy.sensitivity_interpretation",
+    "value": "Consensus-preserved subsets are selected populations and may differ in classification difficulty."
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "base_model_configuration.logistic_regression.class_weight",
+    "value": null
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "base_model_configuration.transformer",
+    "value": {
+      "checkpoint_candidate": "distilbert-base-uncased",
+      "checkpoint_revision": "RESOLVE_BEFORE_TRAINING",
+      "maximum_sequence_length": 256,
+      "train_batch_size": 8,
+      "gradient_accumulation_steps": 2,
+      "effective_batch_size": 16,
+      "evaluation_batch_size": 16,
+      "epochs": 5,
+      "learning_rate_candidates": [
+        1e-05,
+        2e-05,
+        5e-05
+      ],
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "optimizer": "AdamW",
+      "scheduler": "linear",
+      "classification_head": "49 sigmoid outputs",
+      "classification_loss": "Masked BCEWithLogitsLoss",
+      "defect_head": "One binary output per independent model",
+      "defect_loss": "BCEWithLogitsLoss",
+      "seed_candidates": [
+        42,
+        123,
+        2026
+      ],
+      "initial_seed": 42,
+      "precision_policy": "VERIFY_HARDWARE_BEFORE_TRAINING",
+      "training_duration_selection": "Fixed five epochs",
+      "early_stopping": false
+    }
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "base_model_configuration.initial_classification_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "base_model_configuration.threshold_status",
+    "value": "PROVISIONAL"
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "base_model_configuration.class_weighting_primary_baseline",
+    "value": "UNWEIGHTED"
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "base_model_configuration.class_weighting_extension",
+    "value": "Training-only weights in controlled ablation"
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "error_estimator_configuration.class_weight",
+    "value": null
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "hierarchical_loss_policy.backoff_cost_sensitivity",
+    "value": [
+      0.25,
+      0.5,
+      0.75
+    ]
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "practical_effect_criteria.threshold_units",
+    "value": "ABSOLUTE_DIFFERENCE"
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "practical_effect_criteria.threshold_source",
+    "value": "Proposed research planning criteria; not practitioner-validated thresholds"
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "practical_effect_criteria.thresholds_approved",
+    "value": false
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "action_risk_configuration.minimum_support_thresholds_empirically_validated",
+    "value": false
+  },
+  {
+    "source": "11C_final_experimental_specification.json",
+    "path": "external_generalization_established",
+    "value": false
+  }
+]

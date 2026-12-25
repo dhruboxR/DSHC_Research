@@ -1,0 +1,52 @@
+
+========================================================================
+03C | FINAL TRADITIONAL CLASSIFIER PILOT SUMMARY
+========================================================================
+Inherited artifacts verified : 719
+Frozen artifacts verified    : 422
+Pilot outer/crossfit fold     : 1/1
+Training requirements         : 600
+Holdout requirements          : 260
+Nested tuning folds           : 3
+Selected C                    : 10.0
+Planned binary model fits     : 350
+Executed binary model fits    : 350
+Approved fit ceiling          : 400
+Runtime seconds               : 4.44
+Approved runtime seconds      : 600
+Convergence warnings          : 0
+B02 probability difference    : 0.000e+00
+Matched configurations        : 4
+Matched comparisons           : 5
+Figures generated             : 4
+Validation checks             : 1862
+Failed validation checks      : 0
+
+SELECTED THRESHOLDS
+Unweighted                    : 0.2
+Balanced                      : 0.3
+
+PILOT CLASSIFICATION RESULTS
+configuration  threshold  child_micro_f1  child_macro_f1  child_precision  child_recall  maximum_automated_coverage  coverage_80_feasible
+          B02        0.5         0.31522         0.03412          0.61702       0.21168                     0.49615                 False
+        R-B01        0.5         0.43357         0.12216          0.60000       0.33942                     0.69615                 False
+        R-B02        0.2         0.47599         0.07602          0.55610       0.41606                     0.92308                  True
+        R-B03        0.3         0.47925         0.13589          0.49609       0.46350                     0.95000                  True
+
+RESEARCH STATUS
+Guarded training interface    : VALIDATED
+Actual fit budget             : VALIDATED
+Runtime enforcement           : ACTIVE
+Original B02 reproduction     : PASS
+Traditional classifier pilot  : COMPLETED
+Full robustness training      : BLOCKED
+Transformer training          : BLOCKED
+Primary classifier            : B02 PRESERVED
+Primary threshold             : 0.5 PRESERVED
+Primary coverage target        : 80% PRESERVED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Confirmatory evaluation        : NOT PERFORMED
+Formal hypothesis testing      : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

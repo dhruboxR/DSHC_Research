@@ -1,0 +1,112 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "03C",
+  "created_at": "2026-12-13T18:38:43.352413+00:00",
+  "verified_inherited_artifacts": 719,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "outer_fold": 1,
+  "crossfit_fold": 1,
+  "training_records": 600,
+  "holdout_records": 260,
+  "nested_tuning_folds": 3,
+  "selected_C": 10.0,
+  "selected_thresholds": {
+    "UNWEIGHTED": 0.2,
+    "BALANCED": 0.3
+  },
+  "planned_binary_fits": 350,
+  "executed_binary_fits": 350,
+  "approved_binary_fit_ceiling": 400,
+  "runtime_seconds": 4.44223831599993,
+  "approved_runtime_seconds": 600,
+  "convergence_warnings": 0,
+  "maximum_B02_probability_difference": 0.0,
+  "matched_configurations": 4,
+  "matched_comparisons": 5,
+  "prediction_rows": 1040,
+  "figures_generated": 4,
+  "guarded_training_interface_validated": true,
+  "actual_fit_count_validated": true,
+  "runtime_budget_satisfied": true,
+  "B02_reference_reproduced": true,
+  "pilot_preflight_completed": true,
+  "traditional_classifier_pilot_completed": true,
+  "empirical_robustness_training_performed": true,
+  "full_robustness_training_authorized": false,
+  "transformer_training_authorized": false,
+  "joint_model_training_authorized": false,
+  "primary_classifier_changed": false,
+  "primary_threshold_changed": false,
+  "primary_coverage_target_changed": false,
+  "primary_hypotheses_changed": false,
+  "pilot_results_confirmatory": false,
+  "primary_prediction_integration_performed": false,
+  "independent_outer_test_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1862,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/03C_actual_binary_fit_budget.csv",
+      "sha256": "869a7ec22c2a2439f8cfc5037dae287d8dfd94d48c8a0fc73bf7273b7381fac8"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03C_nested_selected_thresholds.json",
+      "sha256": "caef1bc78a3f43950a7f312a5aab1d353b6ad0734123a19c696870c88cbfd3c7"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03C_nested_threshold_selection.csv",
+      "sha256": "a01e284453a144f290a0b6ede187e49904810370436b356b9a95bab5e9062276"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03C_pilot_classification_profiles.csv",
+      "sha256": "7c5fefb326f83bfdcec02605147566614943ca81664ef4169901273f806c88d4"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03C_pilot_prevalence_band_profiles.csv",
+      "sha256": "5777121b4b7f6d5408df8d8e8307b24490f198d6f989b678a8bef69a42fb5873"
+    },
+    {
+      "path": "experiments/robustness/outputs/predictions/03C_traditional_pilot_predictions.csv",
+      "sha256": "7aa4dd6a328862d6dbf80c416ca0a52f3450a67212008f630bde2862eb553bfc"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03C_convergence_warnings.csv",
+      "sha256": "eabe375d26da89b241535997c3b312841efab7bb2f71376ee3f20675dc4c1299"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03C_matched_factorial_comparisons.csv",
+      "sha256": "eedfa9c72a11aa10620c66db20058663942280f7da9171e1bb896d5b0538fd63"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03C_nested_threshold_selection.png",
+      "sha256": "2f8f2187be2e06a962d189e4c8e01ba2f781f770eba58ce0758cf64cce59f7b5"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03C_pilot_classification_performance.png",
+      "sha256": "9615416817e704b7ddb39d1fd602a680a3bcfb49775a182087b169413661590c"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03C_pilot_candidate_availability.png",
+      "sha256": "ddcdfb8296aefaf9954c3b4c20ec225c8993fc53848f64a0f27089741a644c88"
+    },
+    {
+      "path": "experiments/robustness/outputs/figures/03C_pilot_recall_by_prevalence.png",
+      "sha256": "1ae36434056d2035b711d559552747a110ee274356a42923b7dc281d31c98e61"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03C_pilot_validation_checks.csv",
+      "sha256": "853c9a903c47451b5f2f8d03616f9379ff89c0dac3d90b146f417389bbd68b8d"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/03C_traditional_classifier_pilot_report.txt",
+      "sha256": "174edfc0da8aef616e1ffff38b57cb75b47b9f36c73377e28b244f6122ded753"
+    }
+  ]
+}

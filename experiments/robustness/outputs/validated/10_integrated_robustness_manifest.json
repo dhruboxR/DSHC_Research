@@ -1,0 +1,50 @@
+{
+  "script": "10_integrated_robustness_findings",
+  "all_validation_checks_passed": true,
+  "integrated_findings_completed": true,
+  "classifier_configurations": 4,
+  "findings_registered": 8,
+  "limitations_registered": 9,
+  "readiness_components": 10,
+  "phase8_scientific_closure_approved": false,
+  "primary_classifier": "B02",
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "primary_hypotheses_tested": false,
+  "independent_evaluation_performed": false,
+  "additional_model_training_performed": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "frozen_artifacts_verified": 422,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1362,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/10_integrated_robustness_results.csv",
+      "sha256": "e1e7cef3b11356fa46afb1f803d86c6921bc62ad4f3605a7314916dac144a2a9"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/10_robustness_findings_register.csv",
+      "sha256": "b75dbd5463b58a693e594598e2fa0d877c7d5ce5c05f7870b4b92d73ba777f4c"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/10_robustness_limitation_register.csv",
+      "sha256": "a811ae0c477d82601b533143dbfc4971f868fc1d629843df1345ebe59c7874a5"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/10_robustness_readiness_register.csv",
+      "sha256": "1f697fd0795f1ec61eac2f638e2adae04e50d4e8296dd1fc8649372eb20e92e3"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/10_integrated_robustness_findings.md",
+      "sha256": "67265e5eb7ce3751c39a81bb315a420f91ebb76d560eec50edb782800dce0dda"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/10_integrated_robustness_validation_checks.csv",
+      "sha256": "b0498d3796edad5390b9afd2324ab8b166fd1925af345bc822aff02675e85928"
+    }
+  ]
+}

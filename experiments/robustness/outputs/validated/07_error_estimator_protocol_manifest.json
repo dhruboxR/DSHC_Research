@@ -1,0 +1,41 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "07",
+  "all_validation_checks_passed": true,
+  "error_estimator_protocol_registered": true,
+  "error_estimator_training_authorized": true,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "verified_inherited_artifacts": 822,
+  "planned_model_fits": 24,
+  "feature_matrices_validated": 24,
+  "additional_model_training_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "reserved_calibration_accessed": false,
+  "outer_test_accessed": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 2785,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/07_robustness_error_estimator_training_plan.csv",
+      "sha256": "23db2cce422280c4a8f55854fe07ceeb3b41674e3fac6e306bc7cd77b7db04a5"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/07_original_error_estimator_sources.csv",
+      "sha256": "16ed0008e4a1549863a6454181e76ea19209980e67fc3fbb7c77b5b13fd8e571"
+    },
+    {
+      "path": "experiments/robustness/configs/07_robustness_error_estimator_authorization.json",
+      "sha256": "7f6393fa74f3df2a2452120476c066db79e098fdb85bf82095a1a472a328c77b"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/07_error_estimator_protocol_validation_checks.csv",
+      "sha256": "2babe7a97c878bdedab53aa431ce6695ca5045b3769d91f82ed99f7095926e45"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/07_error_estimator_protocol_report.txt",
+      "sha256": "da40f23846d192837387035bfdba71fc5b0a5eb4595565a109697b5e1fbe45bd"
+    }
+  ]
+}

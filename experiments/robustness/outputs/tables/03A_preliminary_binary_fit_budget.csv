@@ -1,0 +1,5 @@
+nested_folds,outputs,weighting_conditions,maximum_binary_fits,within_400_fit_budget,actual_fit_count_verified
+2,49,2,294,True,False
+3,49,2,392,True,False
+4,49,2,490,False,False
+5,49,2,588,False,False

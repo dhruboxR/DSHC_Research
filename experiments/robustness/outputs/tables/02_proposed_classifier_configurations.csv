@@ -1,0 +1,6 @@
+configuration,classifier,class_weight,threshold,comparison_role,new_training_required,protocol_status,execution_authorized,primary_baseline_replacement
+B02,Existing TF-IDF logistic regression,Original B02 setting,0.5,PRIMARY_REFERENCE,False,PROVISIONAL,False,False
+R-B01,Matched TF-IDF logistic regression,Balanced,0.5,WEIGHTING_ROBUSTNESS,True,PROVISIONAL,False,False
+R-B02,Matched TF-IDF logistic regression,Original B02 setting,Nested training-only selection,THRESHOLD_ROBUSTNESS,False,PROVISIONAL,False,False
+R-B03,Matched TF-IDF logistic regression,Balanced,Nested training-only selection,COMBINED_ROBUSTNESS,True,PROVISIONAL,False,False
+R-B04,Contextual transformer classifier,Pending protocol review,Pending protocol review,REPRESENTATION_ROBUSTNESS,True,PROVISIONAL,False,False

@@ -1,0 +1,37 @@
+{
+  "script": "09_selective_policy_protocol",
+  "all_validation_checks_passed": true,
+  "protocol_registered": true,
+  "retrospective_policy_diagnostics_authorized": true,
+  "registered_jobs": 240,
+  "feasible_jobs": 158,
+  "policy_selection_performed": false,
+  "realized_risk_evaluation_performed": false,
+  "additional_training_performed": false,
+  "independent_evaluation_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "frozen_artifacts_verified": 422,
+  "validation_checks": 1703,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/09_policy_population_profiles.csv",
+      "sha256": "4edced559f71415ffa69a42990e6795c45c424c6cec3b568bf029915a72f6c59"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/09_policy_coverage_summary.csv",
+      "sha256": "cc980cac757b69c7f8b144febabfef651cb0939a58029bdffccbef4411b07af3"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/09_selective_diagnostic_plan.csv",
+      "sha256": "a1efbf38999e64aa2887a4a3343ade97cfa9c27419cb732da854d1d6cf69b3e0"
+    },
+    {
+      "path": "experiments/robustness/configs/09_selective_diagnostic_authorization.json",
+      "sha256": "15435e70c6761ddbef9e10e4fed5b8752cc51f6d4af6ff4967ea3e16188cbbf2"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/09_selective_protocol_validation_checks.csv",
+      "sha256": "9030e59d0ffef8c83e272c24e75c6c8eefb82d9ed2905aaa4fd2e1ae9157e273"
+    }
+  ]
+}

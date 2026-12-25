@@ -1,0 +1,88 @@
+{
+  "research_name": "DSHC",
+  "protocol_id": "PHASE8_ACTION_RISK_ROBUSTNESS",
+  "created_at": "2026-12-16T15:20:18.263767+00:00",
+  "researcher_explicit_approval": true,
+  "development_action_risk_training_authorized": true,
+  "classifier_configurations": [
+    "B02",
+    "R-B01",
+    "R-B02",
+    "R-B03"
+  ],
+  "outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "model_configurations": {
+    "AR01": {
+      "action": "FINE",
+      "features": "E03",
+      "dimensions": 155
+    },
+    "AR02": {
+      "action": "PARENT",
+      "features": "E03",
+      "dimensions": 155
+    },
+    "AR03": {
+      "action": "FINE",
+      "features": "E04",
+      "dimensions": 156
+    },
+    "AR04": {
+      "action": "PARENT",
+      "features": "E04",
+      "dimensions": 156
+    }
+  },
+  "action_risk_configuration": {
+    "estimator": "Ridge regression",
+    "regularization_alpha": 1.0,
+    "fit_intercept": true,
+    "feature_scaling": "StandardScaler",
+    "scaling_fit_scope": "Eligible development OOF rows for the corresponding action",
+    "training_target": "Observed hierarchical loss of the candidate action on development OOF predictions",
+    "training_scope": "Outer development OOF only",
+    "unavailable_actions_in_training": "Exclude from corresponding action fitting",
+    "prediction_range": [
+      0.0,
+      1.0
+    ],
+    "prediction_clipping": true,
+    "hyperparameter_tuning": false,
+    "constant_loss_target_policy": "Return training-only mean loss; report lack of target variation",
+    "minimum_eligible_training_records": 50,
+    "minimum_eligible_training_components": 10,
+    "insufficient_support_policy": "Mark action estimator unavailable; use the same available action set for both methods",
+    "minimum_support_thresholds_empirically_validated": false,
+    "primary_action_score_recalibration": false,
+    "gold_defects_operational_inputs": false,
+    "calibration_used_for_action_model_fitting": false,
+    "test_used_for_action_model_fitting": false,
+    "estimator_fitted": false
+  },
+  "maximum_registered_models": 48,
+  "planned_ridge_fits": 48,
+  "planned_constant_fallback_models": 0,
+  "unavailable_models": 0,
+  "primary_backoff_cost": 0.5,
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "robustness_only": true,
+  "fitted_error_scores_used_as_features": false,
+  "gold_operational_inputs": false,
+  "empirical_policy_selection_authorized": false,
+  "independent_evaluation_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "model_training_performed": false
+}

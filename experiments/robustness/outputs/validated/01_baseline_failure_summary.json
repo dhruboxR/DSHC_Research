@@ -1,0 +1,19 @@
+{
+  "development_slots": 2573,
+  "exact_set_error_slots": 2191,
+  "empty_child_prediction_slots": 2021,
+  "training_absent_gold_slots": 48,
+  "empty_prediction_rate": 0.7854644383987563,
+  "total_child_omissions": 2511,
+  "training_absent_omissions": 50,
+  "training_supported_omissions": 2461,
+  "rare_supported_omissions": 284,
+  "structural_omission_fraction": 0.019912385503783353,
+  "supported_omission_fraction": 0.9800876144962166,
+  "rare_supported_omission_fraction": 0.11310234966148945,
+  "total_false_positive_children": 152,
+  "gold_supported_but_never_emitted_label_fold_pairs": 94,
+  "diagnostic_scope": "DEVELOPMENT_OOF_ONLY",
+  "threshold_changed": false,
+  "new_models_trained": false
+}

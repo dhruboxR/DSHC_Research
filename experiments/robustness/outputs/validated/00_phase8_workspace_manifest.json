@@ -1,0 +1,85 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "00",
+  "created_at": "2026-12-13T18:19:00.020501+00:00",
+  "phase4_scripts_verified": 19,
+  "phase5_scripts_verified": 10,
+  "phase6_scripts_verified": 10,
+  "phase7_scripts_verified": 11,
+  "verified_inherited_artifacts": 648,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+  "frozen_protocols_recovered": 12,
+  "protocol_sections_extracted": 37,
+  "development_evidence_sources": 8,
+  "research_problems_registered": 10,
+  "provisional_experiments_registered": 10,
+  "inherited_pending_requirements": 14,
+  "phase7_scientific_closure_verified": true,
+  "phase8_workspace_initialized": true,
+  "development_planning_authorized": true,
+  "baseline_failure_audit_authorized": true,
+  "robustness_protocol_reconciliation_completed": false,
+  "primary_baseline_changed": false,
+  "primary_hypotheses_changed": false,
+  "empirical_robustness_training_authorized": false,
+  "empirical_robustness_training_performed": false,
+  "joint_model_training_authorized": false,
+  "joint_model_training_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "outer_test_execution_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1233,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/validated/00_frozen_robustness_protocol_snapshot.json",
+      "sha256": "f3ad1b444bd57971af03c08a47ffb7feea2fd5d3e86332aa3ad49f2353c20bd4"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/00_frozen_robustness_protocol_register.csv",
+      "sha256": "ec238a44a7f4c1d1efe96925a5b90b0431cecbb151bf085d2685cbd679a08abf"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/00_development_evidence_register.csv",
+      "sha256": "3892d197e11c99c06a20aa46379f4ee1ede7e28f4e39efd728dacb0a1ec30f5c"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/00_robustness_research_problem_register.csv",
+      "sha256": "258265e91b3a9fd91bab69a0937cb188e4525645017ad96d62ea6b7531845110"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/00_provisional_robustness_experiment_register.csv",
+      "sha256": "2307df727966a94555ff41330fd3ac979f2ca22227e01c45af21f4bc7e910108"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/00_environment_profile.csv",
+      "sha256": "7f96b12f18f9547f3e17619d81ae08fbcb4d5c3908fe5c8d7c700de55131c0b2"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/00_computational_environment.json",
+      "sha256": "d7326063da648e2862d6e733a667cae09b479592b0fbe8794995edc498cecc76"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/00_frozen_robustness_protocol_extracts.json",
+      "sha256": "dc36fdef28dccf19c53369aae1490cd92ba2b83a1fa1a661fbcdfeaf709ddefc"
+    },
+    {
+      "path": "experiments/robustness/configs/00_phase8_authorization.json",
+      "sha256": "8ab7f3352d3b0470a01a0ca8e4b94f909d38e212fd3116ed93807152c520b371"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/00_workspace_validation_checks.csv",
+      "sha256": "2183c3e392c5174bcdd9902bd346767a383e41ac8d5a0de2e830a2ba5e16fd6a"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/00_robustness_workspace_report.txt",
+      "sha256": "5251ed3276685f141bc74ac6ea5131f4330d273c258bbdc6acfc8baeb047b394"
+    }
+  ]
+}

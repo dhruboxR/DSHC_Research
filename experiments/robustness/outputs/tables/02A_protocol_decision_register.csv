@@ -1,0 +1,11 @@
+decision_id,decision,status
+PD01,Historical transformer experiments,PRESERVED_AND_DEFERRED
+PD02,Traditional threshold robustness,SPECIFIED
+PD03,Original B02 selected C per split,RECOVERY_REQUIRED_BEFORE_FITTING
+PD04,Nested child micro-F1 selection,SPECIFIED
+PD05,Threshold grid and tie-breaking,SPECIFIED
+PD06,Transformer architecture,DEFERRED
+PD07,Transformer execution budget,DEFERRED
+PD08,Fold-matched D02 reuse,PENDING_DOWNSTREAM_INTEGRATION
+PD09,Robustness versus confirmatory evidence,SEPARATED
+PD10,Researcher pilot approval,APPROVED

@@ -1,0 +1,93 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "03B",
+  "outer_fold": 1,
+  "crossfit_fold": 1,
+  "selected_C": 10.0,
+  "selected_C_source": "experiments/baselines/outputs/tables/04_B02_configuration_selection.csv",
+  "selected_C_source_sha256": "593a78cadbccfb8c336beb5b5985904865f5e112afd45c41917a17b72f70d473",
+  "crossfit_stage_values": [
+    "crossfit"
+  ],
+  "crossfit_fit_role": "crossfit_fit",
+  "crossfit_holdout_role": "crossfit_holdout",
+  "crossfit_fit_records": 600,
+  "crossfit_holdout_records": 260,
+  "crossfit_fit_components": 25,
+  "crossfit_holdout_components": 13,
+  "nested_stage_values": [
+    "nested_base_tuning"
+  ],
+  "nested_fit_role": "tuning_fit",
+  "nested_validation_role": "tuning_validation",
+  "nested_tuning_folds": [
+    1,
+    2,
+    3
+  ],
+  "exact_selected_C_reconciled": true,
+  "original_B02_configuration_reconciled": true,
+  "nested_partition_reconciliation_completed": true,
+  "leakage_component_separation_validated": true,
+  "conservative_fit_budget_validated": true,
+  "maximum_planned_binary_fits": 392,
+  "actual_binary_fit_count_validated": false,
+  "runtime_enforcement_validated": false,
+  "guarded_training_interface_validated": false,
+  "B02_reference_reproduced": false,
+  "pilot_training_conditionally_authorized": true,
+  "immediate_model_fitting_authorized": false,
+  "primary_classifier": "B02",
+  "primary_threshold": 0.5,
+  "primary_coverage_target": 0.8,
+  "new_models_trained": 0,
+  "empirical_robustness_training_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false,
+  "created_at": "2026-12-13T18:31:46.411610+00:00",
+  "verified_inherited_artifacts": 711,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "selected_C_values_recovered": 9,
+  "validation_checks": 1296,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/03B_verified_B02_selected_C.csv",
+      "sha256": "5e1e60c9be2598ef7d3edc4676a940a4a63fc4f9cfa401056b6fb69369bcd6db"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03B_original_B02_configuration.json",
+      "sha256": "d251378d6f575984f3e2015b75ec2309c94d9f54e78bebb44293a22530739da1"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03B_pilot_nested_partition_profiles.csv",
+      "sha256": "ce9ed484225ca7bdee111d1656a4df1c87a2f9b1ca3052805d2eb471856b9314"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03B_pilot_fit_budget.json",
+      "sha256": "a213959abf77e885489a0ca1b28f6c57b4a4b40fae0f7cb032803cf41bb4462a"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/03B_required_training_source_extracts.json",
+      "sha256": "0ae73396ccf983f7d2dda82c09c45d192e71ee0bac88d2e9920b87858522a19a"
+    },
+    {
+      "path": "experiments/robustness/configs/03B_pilot_reconciliation_contract.json",
+      "sha256": "1e33176ffea6670fc4072c429de214368e14cee1997c7a5d21b2cadc9e4c4611"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/03B_reconciliation_validation_checks.csv",
+      "sha256": "4b87ea979b75f118669292a097093ce4d466d61ec05ae4615ef065fdb257f87b"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/03B_training_reconciliation_report.txt",
+      "sha256": "5b0d2edf8bef2ca1d354e33e919d78ae332c24791e1f63e606fe1b7e00de652f"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "02",
+  "protocol_status": "DRAFT_PENDING_SEMANTIC_REVIEW",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_classification_threshold": 0.5,
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_classifier_replacement_allowed": false,
+  "primary_threshold_changed": false,
+  "primary_hypotheses_changed": false,
+  "frozen_protocol_documents_verified": true,
+  "exact_protocol_evidence_recovered": true,
+  "proposed_configurations": [
+    {
+      "configuration": "B02",
+      "classifier": "Existing TF-IDF logistic regression",
+      "class_weight": "Original B02 setting",
+      "threshold": "0.5",
+      "comparison_role": "PRIMARY_REFERENCE",
+      "new_training_required": false,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B01",
+      "classifier": "Matched TF-IDF logistic regression",
+      "class_weight": "Balanced",
+      "threshold": "0.5",
+      "comparison_role": "WEIGHTING_ROBUSTNESS",
+      "new_training_required": true,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B02",
+      "classifier": "Matched TF-IDF logistic regression",
+      "class_weight": "Original B02 setting",
+      "threshold": "Nested training-only selection",
+      "comparison_role": "THRESHOLD_ROBUSTNESS",
+      "new_training_required": false,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B03",
+      "classifier": "Matched TF-IDF logistic regression",
+      "class_weight": "Balanced",
+      "threshold": "Nested training-only selection",
+      "comparison_role": "COMBINED_ROBUSTNESS",
+      "new_training_required": true,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B04",
+      "classifier": "Contextual transformer classifier",
+      "class_weight": "Pending protocol review",
+      "threshold": "Pending protocol review",
+      "comparison_role": "REPRESENTATION_ROBUSTNESS",
+      "new_training_required": true,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    }
+  ],
+  "proposed_design": {
+    "class_weighting_and_threshold_factorial": true,
+    "transformer_pipeline_comparison": true,
+    "same_outer_partitions": true,
+    "same_crossfit_holdout_slots": true,
+    "same_leakage_groups": true,
+    "nested_training_only_threshold_selection": true,
+    "training_only_preprocessing": true,
+    "training_only_class_weights": true,
+    "classifier_dependent_features_regenerated": true,
+    "threshold_grid_finalized": false,
+    "model_selection_metric_finalized": false,
+    "transformer_architecture_finalized": false,
+    "prior_experiment_duplication_review_completed": false
+  },
+  "existing_development_results_are_reference_only": true,
+  "robustness_protocol_finalized": false,
+  "researcher_explicit_training_approval": false,
+  "empirical_robustness_training_authorized": false,
+  "joint_model_training_authorized": false,
+  "full_transformer_budget_authorized": false,
+  "additional_models_trained": 0,
+  "gold_operational_features_allowed": false,
+  "in_sample_policy_selection_allowed": false,
+  "naive_meta_cross_validation_allowed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false
+}

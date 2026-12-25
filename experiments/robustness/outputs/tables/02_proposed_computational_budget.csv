@@ -1,0 +1,5 @@
+stage,proposed_scope,purpose,authorized
+CPU_TRADITIONAL_PILOT,One development crossfit split,Verify weighting and threshold pipeline,False
+CPU_TRADITIONAL_FULL,Nine development crossfit splits,Matched traditional robustness diagnostics,False
+GPU_TRANSFORMER_PILOT,One fixed development training job,"Measure memory, stability and execution cost",False
+GPU_TRANSFORMER_FULL,Pending approved budget,Controlled contextual robustness evaluation,False

@@ -1,0 +1,148 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "06A",
+  "created_at": "2026-12-16T15:12:41.159905+00:00",
+  "all_validation_checks_passed": true,
+  "threshold_aware_feature_reconstruction_completed": true,
+  "original_B02_features_reproduced": true,
+  "maximum_B02_feature_difference": 0.0,
+  "D02_alignment_validated": true,
+  "feature_matrices_constructed": 24,
+  "feature_records": 20584,
+  "E03_dimensions": 155,
+  "E04_dimensions": 156,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_artifacts_verified": 422,
+  "verified_inherited_artifacts": 792,
+  "gold_operational_inputs": false,
+  "downstream_training_authorized": false,
+  "additional_model_training_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "reserved_calibration_accessed": false,
+  "outer_test_accessed": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 3644,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/B02/06A_E03_features.csv",
+      "sha256": "073252e2ab3b663b6b337ebafae7c6fa91e3dddfd38b6dee4f2bb0cc3ab2eedf"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/B02/06A_E04_features.csv",
+      "sha256": "75851bad31e9a9f6b31063cf4ee3fc9423d7778f0d68a968eab69d3ed2a34124"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/R-B01/06A_E03_features.csv",
+      "sha256": "5606dc8c55cfad0f0ec17e5aacfd939a4d547bd92eb87395575c924582bc3666"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/R-B01/06A_E04_features.csv",
+      "sha256": "b15270fd536664547f32c026fd228e11dba1f39e0abe626d0d5e984188b47cb1"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/R-B02/06A_E03_features.csv",
+      "sha256": "2db5be8f0518d0e78e2b95dad1d98ef4fdc21bd362e7ca2a6d91a7c4f38913a2"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/R-B02/06A_E04_features.csv",
+      "sha256": "4ae947dd6d0fab0215a22d20c414de12deac0e9be1c636496a524a4a60b64b40"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/R-B03/06A_E03_features.csv",
+      "sha256": "c14b3bf13d92116b5dacddd272b0de0aaeeae9793e78bf5391a7574cc2b91974"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_1/R-B03/06A_E04_features.csv",
+      "sha256": "a2ffc8f5a505f7133252f0028c13cd415141155672f02a99f5c591ea88e71763"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/B02/06A_E03_features.csv",
+      "sha256": "4128e15900a17f968a7bc67fb900ec7f80f53cc8ce37521aac2ebab823d2c3cb"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/B02/06A_E04_features.csv",
+      "sha256": "bea284e21dc4127f11ffdc8bd8983bed337c0a4993bde5c2e29835747aa0e7b3"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/R-B01/06A_E03_features.csv",
+      "sha256": "661e4f6a8f1d2adbf03ac19984625abd85232f0c2e29bb228396b6d78cbfeec0"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/R-B01/06A_E04_features.csv",
+      "sha256": "c40884a7aa1fd545e6acb31ecbb1a5064d55f19a42f4d59fb2bd70634e7c3104"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/R-B02/06A_E03_features.csv",
+      "sha256": "12b4e660b20feeefa0e3e74362d171f4d47757ce4dddc232b889a1c9eab9518b"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/R-B02/06A_E04_features.csv",
+      "sha256": "cdb747cf4c2b142ad9f17e1447c79831bc57272db4b919c0ae0c3bd0e5327dfe"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/R-B03/06A_E03_features.csv",
+      "sha256": "3d1a7fd64b9e77be656c3c59065d8043db985d2b1b50d187d046475b2cca2312"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_2/R-B03/06A_E04_features.csv",
+      "sha256": "700ae7b4094f760eec7796c90a843fa153661483d26b9494553d59bc49f029e3"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/B02/06A_E03_features.csv",
+      "sha256": "baba294df62b96ad79185ca616773135468786a483cd4113bfdf2816b977406a"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/B02/06A_E04_features.csv",
+      "sha256": "cd605f3ebc5d50ea0d241d72df29e6b20f8b6c1edf284323fefd52b121f3f4d7"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/R-B01/06A_E03_features.csv",
+      "sha256": "a8743ee8534c7dba215c4cfde8d56610dd689e86ca6600a73bffd339437e46fa"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/R-B01/06A_E04_features.csv",
+      "sha256": "790ba0b8886eb3b3e59e523943495db4e74bd5bf76943b0fd25bb2b8702a163b"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/R-B02/06A_E03_features.csv",
+      "sha256": "53fde477bfbe54417d3339edbbbc7e500a73686935a539200ec5dc016532e008"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/R-B02/06A_E04_features.csv",
+      "sha256": "e1db6363cfdfad6ac519a28edec29913c73f2f54171e173f6be3cf37b8068f78"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/R-B03/06A_E03_features.csv",
+      "sha256": "c0615a195d3d9a1ca6768dbf76484d84080f5c14eb896458c2928f7ec905ef9b"
+    },
+    {
+      "path": "experiments/robustness/outputs/features/fold_3/R-B03/06A_E04_features.csv",
+      "sha256": "61ee261a13f221b06c418c4378f0ab6ae8f335c4472ff65e39cd05cd9f7b75eb"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06A_robustness_feature_profiles.csv",
+      "sha256": "98e292522b49627e887fa067d1a826e116160f86015ace3cda95bec36acff305"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06A_B02_feature_reproduction.csv",
+      "sha256": "cc5864e383531f7e05ad9c2ccfa3bf9be209982a4a6db398468d33f7af9bc55a"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06A_D02_alignment_profiles.csv",
+      "sha256": "52c034a0e207d81a381e57c142924009490efc2ec977eae81866758bc471765b"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/06A_robustness_feature_contract.json",
+      "sha256": "3b51086d780769d1ae7a62227a7717bd8958843395b0894f6f5b52cf47c3e0be"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/06A_feature_reconstruction_validation_checks.csv",
+      "sha256": "3c11168df2cf71ad54dc511bb0fdbb9def43f17c0ef4dfe669c3cd2578736618"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/06A_threshold_aware_feature_reconstruction_report.txt",
+      "sha256": "40866040f7eed14bb860c7b5ddf416975bca632646529c515ed77760c3d31e14"
+    }
+  ]
+}

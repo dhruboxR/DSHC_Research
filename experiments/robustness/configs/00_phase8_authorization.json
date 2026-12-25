@@ -1,0 +1,42 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "H1_status": "UNTESTED",
+  "H2_status": "UNTESTED",
+  "H3_status": "UNTESTED",
+  "RQ4_status": "EXPLORATORY_PENDING",
+  "development_planning_allowed": true,
+  "protocol_verification_allowed": true,
+  "development_baseline_failure_audit_allowed": true,
+  "frozen_robustness_protocol_reconciliation_pending": true,
+  "robustness_experiment_register_provisional": true,
+  "stronger_classifier_specification_pending": true,
+  "primary_baseline_replacement_allowed": false,
+  "primary_threshold_modification_allowed": false,
+  "primary_hypothesis_modification_allowed": false,
+  "primary_population_modification_allowed": false,
+  "empirical_robustness_training_allowed": false,
+  "joint_model_training_allowed": false,
+  "full_transformer_budget_allowed": false,
+  "gold_operational_features_allowed": false,
+  "in_sample_performance_claims_allowed": false,
+  "in_sample_policy_selection_allowed": false,
+  "naive_meta_cross_validation_allowed": false,
+  "negative_findings_preserved": true,
+  "independent_evaluation_performed": false,
+  "formal_hypothesis_testing_allowed": false,
+  "reserved_calibration_access_allowed": false,
+  "outer_test_access_allowed": false,
+  "frozen_artifact_modification_allowed": false
+}

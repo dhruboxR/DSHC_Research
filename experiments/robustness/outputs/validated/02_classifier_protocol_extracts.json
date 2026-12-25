@@ -1,0 +1,210 @@
+[
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "logistic_regression.class_weight",
+    "value": null
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "transformer",
+    "value": {
+      "checkpoint_candidate": "distilbert-base-uncased",
+      "checkpoint_revision": "RESOLVE_BEFORE_TRAINING",
+      "maximum_sequence_length": 256,
+      "train_batch_size": 8,
+      "gradient_accumulation_steps": 2,
+      "effective_batch_size": 16,
+      "evaluation_batch_size": 16,
+      "epochs": 5,
+      "learning_rate_candidates": [
+        1e-05,
+        2e-05,
+        5e-05
+      ],
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "optimizer": "AdamW",
+      "scheduler": "linear",
+      "classification_head": "49 sigmoid outputs",
+      "classification_loss": "Masked BCEWithLogitsLoss",
+      "defect_head": "One binary output per independent model",
+      "defect_loss": "BCEWithLogitsLoss",
+      "seed_candidates": [
+        42,
+        123,
+        2026
+      ],
+      "initial_seed": 42,
+      "precision_policy": "VERIFY_HARDWARE_BEFORE_TRAINING",
+      "training_duration_selection": "Fixed five epochs",
+      "early_stopping": false
+    }
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "initial_classification_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "threshold_status",
+    "value": "PROVISIONAL"
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "hyperparameter_selection_scope",
+    "value": "Prespecified nested tuning partitions"
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "calibration_used_for_base_model_selection",
+    "value": false
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "outer_test_used_for_model_selection",
+    "value": false
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "class_weighting_primary_baseline",
+    "value": "UNWEIGHTED"
+  },
+  {
+    "source": "07_base_model_configurations.json",
+    "path": "class_weighting_extension",
+    "value": "Training-only weights in controlled ablation"
+  },
+  {
+    "source": "07_hierarchical_baseline_policy.json",
+    "path": "B03",
+    "value": {
+      "parent_decision": "Threshold parent probabilities independently",
+      "child_decision": "Threshold child probabilities independently",
+      "consistency_enforced": false
+    }
+  },
+  {
+    "source": "07_hierarchical_baseline_policy.json",
+    "path": "B04",
+    "value": {
+      "prediction_source": "B03",
+      "parent_decision": "Union of thresholded parent predictions and ancestors of thresholded child predictions",
+      "child_decision": "Reuse B03 thresholded child predictions",
+      "consistency_enforced": true,
+      "gold_parent_labels_used": false,
+      "retraining_required": false
+    }
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "classification_selection_metric",
+    "value": "Mean inner-validation child micro-F1"
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "classification_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "defect_selection_metric",
+    "value": "Mean inner-validation average precision"
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "defect_decision_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "threshold_policy_status",
+    "value": "PROVISIONAL"
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "undefined_selection_metric_policy",
+    "value": "Report infeasible configuration if required validation metric is undefined."
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "error_estimator_tuning",
+    "value": false
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "primary_classifier_for_rq1_rq2",
+    "value": "B03 candidate, subject to computational feasibility; B02 as prespecified traditional comparator."
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "calibration_for_base_model_selection",
+    "value": false
+  },
+  {
+    "source": "08_model_selection_metric_policy.json",
+    "path": "outer_test_for_model_selection",
+    "value": false
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "primary_classifier",
+    "value": "B02"
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "classification_comparators[0]",
+    "value": "B01"
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "transformer_status",
+    "value": {
+      "B03": "Preserved feasibility evidence",
+      "B03_W1": "Preserved exploratory evidence",
+      "B03_W2": "Deferred optional extension",
+      "B04": "Deferred",
+      "D03": "Deferred"
+    }
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "decision_evidence.B02_mean_child_micro_f1",
+    "value": 0.22631487123469765
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "decision_evidence.B02_mean_child_macro_f1",
+    "value": 0.030059006496235764
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "decision_evidence.B02_mean_exact_set_error",
+    "value": 0.8536694263713347
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "decision_evidence.B02_mean_empty_prediction_rate",
+    "value": 0.7878721185616738
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "decision_evidence.W2_minimum_predicted_categories",
+    "value": 2
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "decision_evidence.W2_maximum_predicted_categories",
+    "value": 3
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "classification_threshold",
+    "value": 0.5
+  },
+  {
+    "source": "phase4_approved_baseline_amendment",
+    "path": "full_transformer_budget_authorized",
+    "value": false
+  }
+]

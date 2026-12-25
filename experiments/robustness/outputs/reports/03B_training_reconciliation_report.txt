@@ -1,0 +1,47 @@
+
+========================================================================
+03B | FINAL TRAINING RECONCILIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 711
+Frozen artifacts verified    : 422
+Selected C values recovered   : 9
+Pilot outer fold             : 1
+Pilot crossfit fold          : 1
+Pilot selected C             : 10.0
+Crossfit training records    : 600
+Crossfit holdout records     : 260
+Crossfit training components : 25
+Crossfit holdout components  : 13
+Nested tuning folds          : 3
+Maximum planned binary fits  : 392
+Approved fit ceiling         : 400
+Approved runtime seconds     : 600
+Requirement leakage          : NONE
+Component leakage            : NONE
+New models trained           : 0
+Validation checks            : 1296
+Failed validation checks     : 0
+
+NESTED PARTITIONS
+ outer_fold  crossfit_fold  tuning_fold  training_records  validation_records  training_components  validation_components  requirement_overlap  component_overlap
+          1              1            1               383                 217                   16                      9                    0                  0
+          1              1            2               395                 205                   16                      9                    0                  0
+          1              1            3               422                 178                   18                      7                    0                  0
+
+RESEARCH STATUS
+Exact B02 selected C         : RECONCILED
+Original B02 configuration   : RECONCILED
+Nested partitions            : VALIDATED
+Leakage-component separation : VALIDATED
+Conservative fit budget      : VALIDATED
+Actual fit count             : PENDING
+Guarded training interface   : PENDING
+Runtime enforcement          : PENDING
+B02 reference reproduction   : PENDING
+Immediate fitting            : BLOCKED
+Full robustness training     : BLOCKED
+Primary classifier           : B02 PRESERVED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

@@ -1,0 +1,33 @@
+
+========================================================================
+03D | FINAL FULL TRADITIONAL ROBUSTNESS PROTOCOL SUMMARY
+========================================================================
+Source artifacts checked     : 6
+Frozen artifacts verified    : 422
+Crossfit partitions          : 9
+Nested tuning partitions     : 27
+Classifier configurations    : 4
+Matched comparisons          : 5
+Threshold candidates         : 17
+Expected OOF slots/config    : 2573
+Expected prediction rows     : 10292
+Maximum binary model fits    : 3528
+Runtime ceiling seconds      : 600
+Validation checks            : 1230
+Failed validation checks     : 0
+
+RESEARCH STATUS
+Traditional protocol          : REGISTERED
+Partition isolation           : VALIDATED
+B02 selected C values         : RECONCILED
+Full robustness training      : AUTHORIZED
+Actual model training         : NO
+Primary classifier            : B02 PRESERVED
+Primary threshold             : 0.5 PRESERVED
+Primary coverage target       : 80% PRESERVED
+Transformer training          : BLOCKED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

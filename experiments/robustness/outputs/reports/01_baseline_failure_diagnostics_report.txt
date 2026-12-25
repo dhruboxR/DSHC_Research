@@ -1,0 +1,51 @@
+
+========================================================================
+01 | FINAL BASELINE FAILURE DIAGNOSTICS SUMMARY
+========================================================================
+Inherited artifacts verified : 659
+Frozen artifacts verified    : 422
+Development slots            : 2573
+Exact-set error slots        : 2191
+Empty child prediction slots : 2021
+Training-absent gold slots   : 48
+Total child omissions        : 2511
+Training-absent omissions    : 50
+Training-supported omissions : 2461
+Rare supported omissions     : 284
+Supported omission percentage: 98.01%
+Gold-positive unpredicted label-fold pairs: 94
+Child-label profiles         : 120
+Crossfit profiles            : 9
+Figures generated            : 5
+Validation checks            : 1228
+Failed validation checks     : 0
+
+CHILD CLASSIFICATION PROFILES
+ outer_fold  micro_f1  macro_f1  exact_set_error_rate  empty_prediction_rate  emitted_labels
+          1   0.28664   0.03145               0.79884                0.69884               6
+          2   0.24155   0.02874               0.84690                0.79443               6
+          3   0.15075   0.02998               0.91528                0.87035               6
+
+TRAINING PREVALENCE DIAGNOSTICS
+                    gold_assignments  omissions   recall
+prevalence_band                                         
+ABSENT                            50         50  0.00000
+GT_0_TO_1_PERCENT                284        284  0.00000
+GT_1_TO_5_PERCENT                958        947  0.01148
+GT_5_TO_10_PERCENT               583        531  0.08919
+GT_10_PERCENT                   1037        699  0.32594
+
+RESEARCH STATUS
+Baseline failure audit       : COMPLETED
+Structural errors            : RECONCILED
+Label scarcity diagnostics   : COMPLETED
+Primary classifier           : B02 PRESERVED
+Classification threshold     : 0.5 PRESERVED
+Stronger classifier selected : NO
+Additional model training    : NONE
+Robustness protocol          : PENDING APPROVAL
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing    : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access            : BLOCKED
+Frozen artifacts modified    : NO

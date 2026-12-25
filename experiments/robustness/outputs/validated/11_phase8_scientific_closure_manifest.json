@@ -1,0 +1,39 @@
+{
+  "script": "11_phase8_scientific_closure",
+  "all_validation_checks_passed": true,
+  "phase8_scientific_closure_approved": true,
+  "technical_readiness_gates": 12,
+  "technical_readiness_gates_passed": 12,
+  "phase8_manifests_verified": 20,
+  "inherited_artifacts_verified": 300,
+  "frozen_artifacts_verified": 422,
+  "outstanding_requirements": 10,
+  "next_phase_planning_authorized": true,
+  "independent_evaluation_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "validation_checks": 1823,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/tables/11_phase8_manifest_register.csv",
+      "sha256": "e883ae0932bb69512f39fd56c78b34e294bb4d895a4cfc638d77e991411729e2"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/11_phase8_readiness_gates.csv",
+      "sha256": "a270f8556268b4350493c748cdda982ffcd6c85797de1595f58917a28515a3b4"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/11_final_evaluation_requirements.csv",
+      "sha256": "df52a518c57afac679868a9e88f532309bdca06d0492ade280a9719f2470c169"
+    },
+    {
+      "path": "experiments/robustness/configs/11_phase8_scientific_closure.json",
+      "sha256": "561575aa8b7bc369777f9a793bb5b87972c84e3e78b6a40e8653cb5494e6ac22"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/11_phase8_closure_validation_checks.csv",
+      "sha256": "4dcad30583328acc44e7a67015a566f3502b4c4e46162cb94ff378591a73a258"
+    }
+  ]
+}

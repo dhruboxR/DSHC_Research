@@ -1,0 +1,52 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "03B",
+  "outer_fold": 1,
+  "crossfit_fold": 1,
+  "selected_C": 10.0,
+  "selected_C_source": "experiments/baselines/outputs/tables/04_B02_configuration_selection.csv",
+  "selected_C_source_sha256": "593a78cadbccfb8c336beb5b5985904865f5e112afd45c41917a17b72f70d473",
+  "crossfit_stage_values": [
+    "crossfit"
+  ],
+  "crossfit_fit_role": "crossfit_fit",
+  "crossfit_holdout_role": "crossfit_holdout",
+  "crossfit_fit_records": 600,
+  "crossfit_holdout_records": 260,
+  "crossfit_fit_components": 25,
+  "crossfit_holdout_components": 13,
+  "nested_stage_values": [
+    "nested_base_tuning"
+  ],
+  "nested_fit_role": "tuning_fit",
+  "nested_validation_role": "tuning_validation",
+  "nested_tuning_folds": [
+    1,
+    2,
+    3
+  ],
+  "exact_selected_C_reconciled": true,
+  "original_B02_configuration_reconciled": true,
+  "nested_partition_reconciliation_completed": true,
+  "leakage_component_separation_validated": true,
+  "conservative_fit_budget_validated": true,
+  "maximum_planned_binary_fits": 392,
+  "actual_binary_fit_count_validated": false,
+  "runtime_enforcement_validated": false,
+  "guarded_training_interface_validated": false,
+  "B02_reference_reproduced": false,
+  "pilot_training_conditionally_authorized": true,
+  "immediate_model_fitting_authorized": false,
+  "primary_classifier": "B02",
+  "primary_threshold": 0.5,
+  "primary_coverage_target": 0.8,
+  "new_models_trained": 0,
+  "empirical_robustness_training_performed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false
+}

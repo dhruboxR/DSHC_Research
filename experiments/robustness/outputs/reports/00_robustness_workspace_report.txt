@@ -1,0 +1,43 @@
+
+========================================================================
+00 | FINAL PHASE 8 WORKSPACE SUMMARY
+========================================================================
+Phase 4 scripts verified      : 19
+Phase 5 scripts verified      : 10
+Phase 6 scripts verified      : 10
+Phase 7 scripts verified      : 11
+Inherited artifacts verified : 648
+Frozen artifacts verified    : 422
+Frozen protocols recovered   : 12
+Protocol sections extracted  : 37
+Development evidence sources : 8
+Research problems registered : 10
+Provisional experiments      : 10
+Inherited pending requirements: 14
+Validation checks            : 1233
+Failed validation checks     : 0
+
+COMPUTATIONAL ENVIRONMENT
+Python version               : 3.14.4
+CUDA available               : True
+GPU                          : NVIDIA GeForce RTX 4050 Laptop GPU
+GPU memory MiB               : 5772.8125
+Free disk GiB                : 324.72
+
+RESEARCH STATUS
+Phase 7 scientific closure   : APPROVED
+Phase 8 workspace             : INITIALIZED
+Primary classifier           : B02 PRESERVED
+Primary defect predictor     : D02 PRESERVED
+Primary comparisons           : PRESERVED
+Primary coverage target      : 80% PRESERVED
+Robustness protocol           : PENDING RECONCILIATION
+Baseline failure audit       : AUTHORIZED
+Stronger classifier training : BLOCKED
+Joint model training          : BLOCKED
+Full transformer budget      : BLOCKED
+Primary hypotheses H1/H2/H3   : UNTESTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access  : BLOCKED
+Outer test access             : BLOCKED
+Frozen artifacts modified    : NO

@@ -1,0 +1,36 @@
+{
+  "research_name": "DSHC",
+  "primary_classifier": "B02",
+  "classification_threshold": 0.5,
+  "analysis_scope": "DEVELOPMENT_OOF_ONLY",
+  "training_prevalence_source": "Corresponding crossfit training population",
+  "descriptive_prevalence_bands": [
+    "ABSENT",
+    "GT_0_TO_1_PERCENT",
+    "GT_1_TO_5_PERCENT",
+    "GT_5_TO_10_PERCENT",
+    "GT_10_PERCENT"
+  ],
+  "failure_pattern_priority": [
+    "EXACT_MATCH",
+    "TRAINING_ABSENT_GOLD",
+    "EMPTY_CHILD_SUPPORTED_GOLD",
+    "MIXED_OMISSION_COMMISSION",
+    "OMISSION_ONLY",
+    "COMMISSION_ONLY"
+  ],
+  "gold_labels_used_for_diagnostics": true,
+  "gold_labels_used_as_operational_inputs": false,
+  "primary_threshold_changed": false,
+  "alternative_threshold_selected": false,
+  "primary_classifier_changed": false,
+  "prevalence_bands_are_descriptive": true,
+  "causal_failure_attribution_performed": false,
+  "repeated_slots_treated_as_independent": false,
+  "stronger_classifier_selected": false,
+  "additional_model_training_performed": false,
+  "independent_evaluation_performed": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false
+}

@@ -1,0 +1,4 @@
+outer_fold,crossfit_fold,tuning_fold,training_records,validation_records,training_components,validation_components,requirement_overlap,component_overlap
+1,1,1,383,217,16,9,0,0
+1,1,2,395,205,16,9,0,0
+1,1,3,422,178,18,7,0,0

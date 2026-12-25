@@ -1,0 +1,181 @@
+{
+  "research_name": "DSHC",
+  "phase": 8,
+  "script": "02",
+  "protocol_status": "DRAFT_PENDING_SEMANTIC_REVIEW",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_classification_threshold": 0.5,
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage_target": 0.8,
+  "primary_classifier_replacement_allowed": false,
+  "primary_threshold_changed": false,
+  "primary_hypotheses_changed": false,
+  "frozen_protocol_documents_verified": true,
+  "exact_protocol_evidence_recovered": true,
+  "proposed_configurations": [
+    {
+      "configuration": "B02",
+      "classifier": "Existing TF-IDF logistic regression",
+      "class_weight": "Original B02 setting",
+      "threshold": "0.5",
+      "comparison_role": "PRIMARY_REFERENCE",
+      "new_training_required": false,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B01",
+      "classifier": "Matched TF-IDF logistic regression",
+      "class_weight": "Balanced",
+      "threshold": "0.5",
+      "comparison_role": "WEIGHTING_ROBUSTNESS",
+      "new_training_required": true,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B02",
+      "classifier": "Matched TF-IDF logistic regression",
+      "class_weight": "Original B02 setting",
+      "threshold": "Nested training-only selection",
+      "comparison_role": "THRESHOLD_ROBUSTNESS",
+      "new_training_required": false,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B03",
+      "classifier": "Matched TF-IDF logistic regression",
+      "class_weight": "Balanced",
+      "threshold": "Nested training-only selection",
+      "comparison_role": "COMBINED_ROBUSTNESS",
+      "new_training_required": true,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    },
+    {
+      "configuration": "R-B04",
+      "classifier": "Contextual transformer classifier",
+      "class_weight": "Pending protocol review",
+      "threshold": "Pending protocol review",
+      "comparison_role": "REPRESENTATION_ROBUSTNESS",
+      "new_training_required": true,
+      "protocol_status": "PROVISIONAL",
+      "execution_authorized": false,
+      "primary_baseline_replacement": false
+    }
+  ],
+  "proposed_design": {
+    "class_weighting_and_threshold_factorial": true,
+    "transformer_pipeline_comparison": true,
+    "same_outer_partitions": true,
+    "same_crossfit_holdout_slots": true,
+    "same_leakage_groups": true,
+    "nested_training_only_threshold_selection": true,
+    "training_only_preprocessing": true,
+    "training_only_class_weights": true,
+    "classifier_dependent_features_regenerated": true,
+    "threshold_grid_finalized": false,
+    "model_selection_metric_finalized": false,
+    "transformer_architecture_finalized": false,
+    "prior_experiment_duplication_review_completed": false
+  },
+  "existing_development_results_are_reference_only": true,
+  "robustness_protocol_finalized": false,
+  "researcher_explicit_training_approval": false,
+  "empirical_robustness_training_authorized": false,
+  "joint_model_training_authorized": false,
+  "full_transformer_budget_authorized": false,
+  "additional_models_trained": 0,
+  "gold_operational_features_allowed": false,
+  "in_sample_policy_selection_allowed": false,
+  "naive_meta_cross_validation_allowed": false,
+  "independent_evaluation_performed": false,
+  "empirical_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_execution_authorized": false,
+  "frozen_artifacts_modified": false,
+  "created_at": "2026-12-13T18:22:28.780965+00:00",
+  "verified_inherited_artifacts": 677,
+  "frozen_artifacts_verified": 422,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "frozen_protocols_reconciled": 12,
+  "existing_source_scripts_recovered": 7,
+  "proposed_classifier_configurations": 5,
+  "proposed_matched_comparisons": 5,
+  "leakage_prevention_requirements": 16,
+  "proposed_evaluation_metrics": 25,
+  "pending_protocol_decisions": 10,
+  "protocol_extracts_recovered": 32,
+  "stronger_classifier_protocol_drafted": true,
+  "stronger_classifier_protocol_approved": false,
+  "validation_checks": 1255,
+  "all_validation_checks_passed": true,
+  "exported_artifacts": [
+    {
+      "path": "experiments/robustness/outputs/validated/02_exact_classifier_protocol_evidence.json",
+      "sha256": "27808733f15cebde73f9b2c20effe52ecac656fc3ffd57f51bfc47394a3b7a11"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_existing_classifier_source_register.csv",
+      "sha256": "e31f099eddc93ca9dd2946f29670bb8bcf2112d27041f582151a01ce37bf81f6"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/02_B02_reference_diagnostics.json",
+      "sha256": "af07fc263fde481de4ee4a7372c52d62fb4769cff217a54903caaadb5eb442da"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_proposed_classifier_configurations.csv",
+      "sha256": "6856d58742fd15659b128ab047d1038f498dd0261d8b158e5a1fcc1761c7eb18"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_proposed_matched_comparisons.csv",
+      "sha256": "7416f424b78b7277919cd3627aa771034a1c2d8229e7519f085bc4f7e0ed3b99"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_robustness_leakage_prevention_requirements.csv",
+      "sha256": "0463b536d3e0c7ee8dc53ecc49da1033f3947a3d62255c2d72d8465480a7a172"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_proposed_robustness_metrics.csv",
+      "sha256": "d828b06d41d4eb6a09a6029ba0f9fba90dc87c76bfe6ee3674c7ab7df46989be"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_proposed_computational_budget.csv",
+      "sha256": "681ea7c771928eb6e3a082b756109409fd695dbb1ceed15585e0134b2a899989"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_pending_protocol_decisions.csv",
+      "sha256": "3fc1a6771fb62f084dae7d20efb5ec984faebfdef6c0695eccabaa6e6ca793b8"
+    },
+    {
+      "path": "experiments/robustness/configs/02_draft_stronger_classifier_protocol.json",
+      "sha256": "64aa1d9cbc44f9f96689f90f18a99662387a596986aa914972c4d060ab068e8a"
+    },
+    {
+      "path": "experiments/robustness/outputs/validated/02_classifier_protocol_extracts.json",
+      "sha256": "dba1d35d611e556d371885bd8f4ee8fc1352f89c1d0d4c334e91916dfafa80c6"
+    },
+    {
+      "path": "experiments/robustness/outputs/tables/02_protocol_validation_checks.csv",
+      "sha256": "e4c726db8742ce9999efdc0fc3f5b4ee7097ca0361926d8369a45e348cb50734"
+    },
+    {
+      "path": "experiments/robustness/outputs/reports/02_stronger_classifier_protocol_report.txt",
+      "sha256": "b73e596df1c8b2a656a05fe332214a758b1ffa0aba30c8a4f35066f2885cf27f"
+    }
+  ]
+}

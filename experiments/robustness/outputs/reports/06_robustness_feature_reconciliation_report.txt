@@ -1,0 +1,39 @@
+
+========================================================================
+06 | FINAL ROBUSTNESS FEATURE RECONCILIATION SUMMARY
+========================================================================
+Inherited artifacts verified : 782
+Frozen artifacts verified    : 422
+Classifier configurations    : 4
+Error supervision rows       : 10292
+Configuration-fold profiles  : 12
+Feature sources audited      : 26
+Threshold-related sites      : 88
+Canonical schema candidates  : 27
+Reconstruction requirements  : 9
+Validation checks            : 2543
+Failed validation checks     : 0
+
+ROBUSTNESS ERROR SUPERVISION
+configuration  records  classification_errors  correct_classifications  mean_fold_error_rate
+          B02     2573                   2191                      382               0.85367
+        R-B01     2573                   1988                      585               0.77516
+        R-B02     2573                   1671                      902               0.65161
+        R-B03     2573                   1826                      747               0.70999
+
+RESEARCH STATUS
+Error supervision             : RECONSTRUCTED
+Original B02 error targets    : REPRODUCED
+Feature implementation audit  : COMPLETED
+Threshold-dependent features  : IDENTIFICATION STARTED
+Canonical feature reproduction: PENDING
+D02 alignment                 : PENDING
+Robustness feature matrices   : NOT CONSTRUCTED
+Error estimator training      : BLOCKED
+Action-risk training          : BLOCKED
+Primary classifier            : B02 PRESERVED
+Primary hypotheses H1/H2/H3    : UNTESTED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

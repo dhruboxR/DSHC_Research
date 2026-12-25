@@ -1,0 +1,39 @@
+
+========================================================================
+04 | FINAL ROBUSTNESS CANDIDATE COVERAGE SUMMARY
+========================================================================
+Inherited artifacts verified : 760
+Frozen artifacts verified    : 422
+Classifier configurations    : 4
+Candidate prediction rows    : 10292
+Configuration-fold profiles  : 12
+Coverage budget comparisons  : 120
+Eligibility transitions      : 9
+Figures generated            : 3
+Validation checks            : 43666
+Failed validation checks     : 0
+
+ROBUSTNESS COVERAGE RESULTS
+configuration  fine_eligible_slots  automated_eligible_slots  review_only_slots  pooled_automated_coverage  common_automated_ceiling  shortfall_80_slots  feasible_80_folds
+          B02                  552                       976               1597                    0.37932                   0.26958                1084                  0
+        R-B01                 1076                      1585                988                    0.61601                   0.58151                 475                  0
+        R-B02                 2232                      2526                 47                    0.98173                   0.97093                   0                  3
+        R-B03                 2213                      2495                 78                    0.96969                   0.95349                   0                  3
+
+RESEARCH STATUS
+Frozen candidate utility      : RECONCILED
+Original B02 eligibility      : REPRODUCED
+Robustness candidate coverage : EVALUATED
+Primary classifier            : B02 PRESERVED
+Primary threshold             : 0.5 PRESERVED
+Primary coverage target       : 80% PRESERVED
+Gold operational inputs       : NONE
+Additional model training     : NO
+Action-risk training          : NOT PERFORMED
+Downstream integration        : PENDING
+Primary hypotheses H1/H2/H3    : UNTESTED
+Independent evaluation        : NOT PERFORMED
+Formal hypothesis testing     : BLOCKED
+Reserved calibration access   : BLOCKED
+Outer test access              : BLOCKED
+Frozen artifacts modified      : NO

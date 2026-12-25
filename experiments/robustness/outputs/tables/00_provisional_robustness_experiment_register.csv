@@ -1,0 +1,11 @@
+experiment,description,proposed_scope,protocol_status,primary_protocol_changed,training_authorized,evaluation_authorized
+R01,Baseline failure and label support audit,DEVELOPMENT_DIAGNOSTIC,PENDING_RECONCILIATION,False,False,False
+R02,Stronger hierarchical classifier comparison,ROBUSTNESS,PENDING_RECONCILIATION,False,False,False
+R03,Candidate coverage comparison,ROBUSTNESS,PENDING_RECONCILIATION,False,False,False
+R04,Operational feature-group ablation,ROBUSTNESS,PENDING_RECONCILIATION,False,False,False
+R05,Predicted defect information analysis,ROBUSTNESS,PENDING_RECONCILIATION,False,False,False
+R06,Secondary selective policy integration,REGISTERED_SECONDARY,PENDING_RECONCILIATION,False,False,False
+R07,Matched fine-only action-risk ablation,REGISTERED_SECONDARY,PENDING_RECONCILIATION,False,False,False
+R08,Hierarchical loss cost sensitivity,REGISTERED_SENSITIVITY,PENDING_RECONCILIATION,False,False,False
+R09,Alternative population sensitivity,PROVISIONAL_SENSITIVITY,PENDING_RECONCILIATION,False,False,False
+R10,Joint versus independent learning,EXPLORATORY_RQ4,PENDING_RECONCILIATION,False,False,False

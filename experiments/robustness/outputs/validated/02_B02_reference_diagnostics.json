@@ -1,0 +1,17 @@
+{
+  "classifier": "B02",
+  "classification_threshold": 0.5,
+  "development_slots": 2573,
+  "mean_fold_child_micro_f1": 0.22631487123469765,
+  "mean_fold_child_macro_f1": 0.030059006496235764,
+  "pooled_slot_child_micro_f1": 0.23145743145743145,
+  "pooled_slot_child_precision": 0.7251356238698011,
+  "pooled_slot_child_recall": 0.13770604395604397,
+  "empty_child_prediction_rate": 0.7854644383987563,
+  "supported_omission_fraction": 0.9800876144962166,
+  "maximum_automated_coverage": 0.3793237465993004,
+  "common_automated_coverage_ceiling": 0.26957637997432604,
+  "primary_coverage_feasible_folds": 0,
+  "diagnostic_scope": "DEVELOPMENT_OOF",
+  "independent_confirmatory_evidence": false
+}
