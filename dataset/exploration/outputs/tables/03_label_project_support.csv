@@ -1,0 +1,1939 @@
+family,label,projectID,support
+_OriginalClass_,F,68,195
+_OriginalClass_,F,63,155
+_OriginalClass_,F,70,148
+_OriginalClass_,F,62,121
+_OriginalClass_,F,57,102
+_OriginalClass_,F,77,95
+_OriginalClass_,F,71,94
+_OriginalClass_,F,73,93
+_OriginalClass_,F,82,85
+_OriginalClass_,F,49,63
+_OriginalClass_,F,58,63
+_OriginalClass_,F,67,62
+_OriginalClass_,F,46,58
+_OriginalClass_,F,72,57
+_OriginalClass_,F,3,46
+_OriginalClass_,F,85,46
+_OriginalClass_,F,61,43
+_OriginalClass_,F,10,38
+_OriginalClass_,F,55,37
+_OriginalClass_,F,84,37
+_OriginalClass_,F,5,36
+_OriginalClass_,F,45,32
+_OriginalClass_,F,6,27
+_OriginalClass_,F,50,27
+_OriginalClass_,F,89,27
+_OriginalClass_,F,4,25
+_OriginalClass_,F,75,22
+_OriginalClass_,F,76,22
+_OriginalClass_,F,38,21
+_OriginalClass_,F,51,21
+_OriginalClass_,F,54,21
+_OriginalClass_,F,1,20
+_OriginalClass_,F,8,19
+_OriginalClass_,F,53,19
+_OriginalClass_,F,65,19
+_OriginalClass_,F,9,16
+_OriginalClass_,F,42,16
+_OriginalClass_,F,60,16
+_OriginalClass_,F,78,16
+_OriginalClass_,F,79,16
+_OriginalClass_,F,7,15
+_OriginalClass_,F,64,14
+_OriginalClass_,F,83,14
+_OriginalClass_,F,32,13
+_OriginalClass_,F,2,11
+_OriginalClass_,F,56,11
+_OriginalClass_,F,66,11
+_OriginalClass_,F,18,10
+_OriginalClass_,F,30,10
+_OriginalClass_,F,33,9
+_OriginalClass_,F,90,9
+_OriginalClass_,F,17,7
+_OriginalClass_,F,16,6
+_OriginalClass_,F,88,6
+_OriginalClass_,F,86,5
+_OriginalClass_,F,20,2
+_OriginalClass_,F,26,2
+_OriginalClass_,F,81,2
+_OriginalClass_,F,21,1
+_OriginalClass_,F,31,1
+_OriginalClass_,F,39,1
+_OriginalClass_,F,47,1
+_OriginalClass_,SE,8,15
+_OriginalClass_,SE,76,13
+_OriginalClass_,SE,3,10
+_OriginalClass_,SE,4,10
+_OriginalClass_,SE,67,10
+_OriginalClass_,SE,71,10
+_OriginalClass_,SE,46,8
+_OriginalClass_,SE,58,8
+_OriginalClass_,SE,59,8
+_OriginalClass_,SE,5,7
+_OriginalClass_,SE,27,7
+_OriginalClass_,SE,61,7
+_OriginalClass_,SE,89,7
+_OriginalClass_,SE,50,6
+_OriginalClass_,SE,63,6
+_OriginalClass_,SE,6,5
+_OriginalClass_,SE,32,5
+_OriginalClass_,SE,34,5
+_OriginalClass_,SE,38,5
+_OriginalClass_,SE,51,5
+_OriginalClass_,SE,66,5
+_OriginalClass_,SE,31,4
+_OriginalClass_,SE,45,4
+_OriginalClass_,SE,86,4
+_OriginalClass_,SE,2,3
+_OriginalClass_,SE,11,3
+_OriginalClass_,SE,12,3
+_OriginalClass_,SE,20,3
+_OriginalClass_,SE,40,3
+_OriginalClass_,SE,57,3
+_OriginalClass_,SE,88,3
+_OriginalClass_,SE,90,3
+_OriginalClass_,SE,7,2
+_OriginalClass_,SE,13,2
+_OriginalClass_,SE,14,2
+_OriginalClass_,SE,15,2
+_OriginalClass_,SE,29,2
+_OriginalClass_,SE,35,2
+_OriginalClass_,SE,36,2
+_OriginalClass_,SE,43,2
+_OriginalClass_,SE,47,2
+_OriginalClass_,SE,64,2
+_OriginalClass_,SE,79,2
+_OriginalClass_,SE,81,2
+_OriginalClass_,SE,87,2
+_OriginalClass_,SE,1,1
+_OriginalClass_,SE,10,1
+_OriginalClass_,SE,21,1
+_OriginalClass_,SE,30,1
+_OriginalClass_,SE,37,1
+_OriginalClass_,SE,48,1
+_OriginalClass_,SE,49,1
+_OriginalClass_,SE,54,1
+_OriginalClass_,SE,56,1
+_OriginalClass_,SE,65,1
+_OriginalClass_,SE,69,1
+_OriginalClass_,SE,82,1
+_OriginalClass_,SE,83,1
+_OriginalClass_,US,49,47
+_OriginalClass_,US,76,27
+_OriginalClass_,US,73,21
+_OriginalClass_,US,6,13
+_OriginalClass_,US,8,10
+_OriginalClass_,US,3,8
+_OriginalClass_,US,2,6
+_OriginalClass_,US,13,6
+_OriginalClass_,US,50,6
+_OriginalClass_,US,5,5
+_OriginalClass_,US,46,5
+_OriginalClass_,US,63,5
+_OriginalClass_,US,67,5
+_OriginalClass_,US,4,4
+_OriginalClass_,US,14,4
+_OriginalClass_,US,19,4
+_OriginalClass_,US,83,4
+_OriginalClass_,US,1,3
+_OriginalClass_,US,12,3
+_OriginalClass_,US,48,3
+_OriginalClass_,US,60,3
+_OriginalClass_,US,10,2
+_OriginalClass_,US,11,2
+_OriginalClass_,US,25,2
+_OriginalClass_,US,51,2
+_OriginalClass_,US,72,2
+_OriginalClass_,US,75,2
+_OriginalClass_,US,85,2
+_OriginalClass_,US,15,1
+_OriginalClass_,US,16,1
+_OriginalClass_,US,23,1
+_OriginalClass_,US,35,1
+_OriginalClass_,US,65,1
+_OriginalClass_,US,79,1
+_OriginalClass_,L,82,153
+_OriginalClass_,L,66,35
+_OriginalClass_,L,4,6
+_OriginalClass_,L,5,3
+_OriginalClass_,L,8,3
+_OriginalClass_,L,19,2
+_OriginalClass_,L,83,2
+_OriginalClass_,L,7,1
+_OriginalClass_,L,63,1
+_OriginalClass_,L,65,1
+_OriginalClass_,L,67,1
+_OriginalClass_,L,79,1
+_OriginalClass_,PE,8,17
+_OriginalClass_,PE,58,12
+_OriginalClass_,PE,50,9
+_OriginalClass_,PE,63,9
+_OriginalClass_,PE,83,9
+_OriginalClass_,PE,55,8
+_OriginalClass_,PE,57,8
+_OriginalClass_,PE,2,6
+_OriginalClass_,PE,12,5
+_OriginalClass_,PE,60,5
+_OriginalClass_,PE,76,5
+_OriginalClass_,PE,5,4
+_OriginalClass_,PE,9,4
+_OriginalClass_,PE,71,4
+_OriginalClass_,PE,10,3
+_OriginalClass_,PE,11,3
+_OriginalClass_,PE,20,3
+_OriginalClass_,PE,48,3
+_OriginalClass_,PE,54,3
+_OriginalClass_,PE,67,3
+_OriginalClass_,PE,73,3
+_OriginalClass_,PE,88,3
+_OriginalClass_,PE,1,2
+_OriginalClass_,PE,3,2
+_OriginalClass_,PE,4,2
+_OriginalClass_,PE,7,2
+_OriginalClass_,PE,46,2
+_OriginalClass_,PE,64,2
+_OriginalClass_,PE,65,2
+_OriginalClass_,PE,66,2
+_OriginalClass_,PE,72,2
+_OriginalClass_,PE,85,2
+_OriginalClass_,PE,90,2
+_OriginalClass_,PE,6,1
+_OriginalClass_,PE,14,1
+_OriginalClass_,PE,15,1
+_OriginalClass_,PE,29,1
+_OriginalClass_,PE,37,1
+_OriginalClass_,PE,40,1
+_OriginalClass_,PE,45,1
+_OriginalClass_,PE,49,1
+_OriginalClass_,PE,69,1
+_OriginalClass_,PE,79,1
+_OriginalClass_,PE,87,1
+_OriginalClass_,O,56,21
+_OriginalClass_,O,84,17
+_OriginalClass_,O,74,16
+_OriginalClass_,O,6,15
+_OriginalClass_,O,5,10
+_OriginalClass_,O,8,9
+_OriginalClass_,O,3,7
+_OriginalClass_,O,4,6
+_OriginalClass_,O,64,6
+_OriginalClass_,O,69,6
+_OriginalClass_,O,63,5
+_OriginalClass_,O,66,4
+_OriginalClass_,O,7,3
+_OriginalClass_,O,14,3
+_OriginalClass_,O,15,3
+_OriginalClass_,O,9,2
+_OriginalClass_,O,12,2
+_OriginalClass_,O,13,2
+_OriginalClass_,O,16,2
+_OriginalClass_,O,32,2
+_OriginalClass_,O,35,2
+_OriginalClass_,O,55,2
+_OriginalClass_,O,18,1
+_OriginalClass_,O,22,1
+_OriginalClass_,O,27,1
+_OriginalClass_,O,31,1
+_OriginalClass_,O,33,1
+_OriginalClass_,O,34,1
+_OriginalClass_,O,37,1
+_OriginalClass_,O,43,1
+_OriginalClass_,O,46,1
+_OriginalClass_,SC,80,54
+_OriginalClass_,SC,60,12
+_OriginalClass_,SC,3,4
+_OriginalClass_,SC,8,4
+_OriginalClass_,SC,58,4
+_OriginalClass_,SC,2,3
+_OriginalClass_,SC,5,3
+_OriginalClass_,SC,6,3
+_OriginalClass_,SC,59,3
+_OriginalClass_,SC,13,2
+_OriginalClass_,SC,12,1
+_OriginalClass_,SC,48,1
+_OriginalClass_,LF,86,36
+_OriginalClass_,LF,10,7
+_OriginalClass_,LF,8,6
+_OriginalClass_,LF,2,4
+_OriginalClass_,LF,13,4
+_OriginalClass_,LF,63,4
+_OriginalClass_,LF,5,3
+_OriginalClass_,LF,14,3
+_OriginalClass_,LF,25,3
+_OriginalClass_,LF,4,2
+_OriginalClass_,LF,6,2
+_OriginalClass_,LF,11,2
+_OriginalClass_,LF,12,2
+_OriginalClass_,LF,15,2
+_OriginalClass_,LF,27,2
+_OriginalClass_,LF,1,1
+_OriginalClass_,LF,16,1
+_OriginalClass_,LF,30,1
+_OriginalClass_,LF,32,1
+_OriginalClass_,LF,35,1
+_OriginalClass_,LF,40,1
+_OriginalClass_,LF,46,1
+_OriginalClass_,PO,59,34
+_OriginalClass_,PO,52,23
+_OriginalClass_,PO,28,2
+_OriginalClass_,PO,35,2
+_OriginalClass_,PO,45,2
+_OriginalClass_,PO,50,2
+_OriginalClass_,PO,51,2
+_OriginalClass_,PO,66,2
+_OriginalClass_,PO,2,1
+_OriginalClass_,PO,16,1
+_OriginalClass_,PO,24,1
+_OriginalClass_,PO,34,1
+_OriginalClass_,PO,36,1
+_OriginalClass_,PO,48,1
+_OriginalClass_,MN,67,27
+_OriginalClass_,MN,58,6
+_OriginalClass_,MN,6,4
+_OriginalClass_,MN,50,4
+_OriginalClass_,MN,85,4
+_OriginalClass_,MN,89,4
+_OriginalClass_,MN,12,3
+_OriginalClass_,MN,8,2
+_OriginalClass_,MN,13,2
+_OriginalClass_,MN,14,2
+_OriginalClass_,MN,15,2
+_OriginalClass_,MN,24,2
+_OriginalClass_,MN,36,2
+_OriginalClass_,MN,59,2
+_OriginalClass_,MN,82,2
+_OriginalClass_,MN,9,1
+_OriginalClass_,MN,11,1
+_OriginalClass_,MN,23,1
+_OriginalClass_,MN,31,1
+_OriginalClass_,MN,48,1
+_OriginalClass_,MN,51,1
+_OriginalClass_,MN,79,1
+_OriginalClass_,A,58,8
+_OriginalClass_,A,49,6
+_OriginalClass_,A,8,5
+_OriginalClass_,A,59,5
+_OriginalClass_,A,67,5
+_OriginalClass_,A,71,5
+_OriginalClass_,A,79,4
+_OriginalClass_,A,2,2
+_OriginalClass_,A,3,2
+_OriginalClass_,A,5,2
+_OriginalClass_,A,11,2
+_OriginalClass_,A,24,2
+_OriginalClass_,A,46,2
+_OriginalClass_,A,52,2
+_OriginalClass_,A,63,2
+_OriginalClass_,A,1,1
+_OriginalClass_,A,6,1
+_OriginalClass_,A,9,1
+_OriginalClass_,A,10,1
+_OriginalClass_,A,12,1
+_OriginalClass_,A,13,1
+_OriginalClass_,A,14,1
+_OriginalClass_,A,15,1
+_OriginalClass_,A,19,1
+_OriginalClass_,A,21,1
+_OriginalClass_,A,33,1
+_OriginalClass_,A,36,1
+_OriginalClass_,A,37,1
+_OriginalClass_,A,48,1
+_OriginalClass_,A,50,1
+_OriginalClass_,A,51,1
+_OriginalClass_,A,66,1
+_OriginalClass_,FT,65,10
+_OriginalClass_,FT,78,7
+_OriginalClass_,FT,2,4
+_OriginalClass_,FT,6,2
+_OriginalClass_,FT,8,2
+_OriginalClass_,FT,12,2
+_OriginalClass_,FT,27,2
+_OriginalClass_,FT,29,2
+_OriginalClass_,FT,34,1
+_OriginalClass_,FT,36,1
+_OriginalClass_,FT,38,1
+_OriginalClass_,FT,40,1
+requirementType,FR,68,162
+requirementType,FR,63,138
+requirementType,FR,70,107
+requirementType,FR,62,92
+requirementType,FR,82,91
+requirementType,FR,57,88
+requirementType,FR,77,76
+requirementType,FR,73,74
+requirementType,FR,67,68
+requirementType,FR,71,60
+requirementType,FR,46,59
+requirementType,FR,58,50
+requirementType,FR,10,41
+requirementType,FR,3,39
+requirementType,FR,72,39
+requirementType,FR,84,37
+requirementType,FR,55,33
+requirementType,FR,45,31
+requirementType,FR,80,31
+requirementType,FR,5,28
+requirementType,FR,6,27
+requirementType,FR,61,27
+requirementType,FR,85,27
+requirementType,FR,4,26
+requirementType,FR,8,26
+requirementType,FR,49,25
+requirementType,FR,86,25
+requirementType,FR,89,23
+requirementType,FR,65,20
+requirementType,FR,53,18
+requirementType,FR,54,18
+requirementType,FR,9,17
+requirementType,FR,1,16
+requirementType,FR,50,16
+requirementType,FR,83,16
+requirementType,FR,38,15
+requirementType,FR,7,14
+requirementType,FR,51,14
+requirementType,FR,60,14
+requirementType,FR,66,14
+requirementType,FR,79,14
+requirementType,FR,32,13
+requirementType,FR,42,13
+requirementType,FR,2,12
+requirementType,FR,56,12
+requirementType,FR,64,12
+requirementType,FR,76,12
+requirementType,FR,78,11
+requirementType,FR,18,10
+requirementType,FR,30,10
+requirementType,FR,33,10
+requirementType,FR,59,10
+requirementType,FR,16,7
+requirementType,FR,17,7
+requirementType,FR,12,5
+requirementType,FR,88,5
+requirementType,FR,13,2
+requirementType,FR,14,2
+requirementType,FR,20,2
+requirementType,FR,26,2
+requirementType,FR,27,2
+requirementType,FR,40,2
+requirementType,FR,90,2
+requirementType,FR,19,1
+requirementType,FR,21,1
+requirementType,FR,25,1
+requirementType,FR,35,1
+requirementType,FR,39,1
+requirementType,FR,47,1
+requirementType,FR,52,1
+requirementType,FR,74,1
+requirementType,NFR,49,67
+requirementType,NFR,8,47
+requirementType,NFR,71,39
+requirementType,NFR,58,33
+requirementType,NFR,50,32
+requirementType,NFR,6,31
+requirementType,NFR,59,26
+requirementType,NFR,2,23
+requirementType,NFR,68,23
+requirementType,NFR,76,23
+requirementType,NFR,3,22
+requirementType,NFR,5,21
+requirementType,NFR,67,21
+requirementType,NFR,4,20
+requirementType,NFR,63,20
+requirementType,NFR,52,18
+requirementType,NFR,12,17
+requirementType,NFR,77,17
+requirementType,NFR,82,15
+requirementType,NFR,46,13
+requirementType,NFR,60,13
+requirementType,NFR,57,12
+requirementType,NFR,66,12
+requirementType,NFR,72,12
+requirementType,NFR,11,11
+requirementType,NFR,48,11
+requirementType,NFR,13,10
+requirementType,NFR,73,10
+requirementType,NFR,51,8
+requirementType,NFR,79,8
+requirementType,NFR,80,8
+requirementType,NFR,1,7
+requirementType,NFR,10,7
+requirementType,NFR,14,7
+requirementType,NFR,34,7
+requirementType,NFR,15,6
+requirementType,NFR,27,6
+requirementType,NFR,32,6
+requirementType,NFR,40,6
+requirementType,NFR,70,6
+requirementType,NFR,83,6
+requirementType,NFR,86,6
+requirementType,NFR,89,6
+requirementType,NFR,7,5
+requirementType,NFR,19,5
+requirementType,NFR,20,5
+requirementType,NFR,38,5
+requirementType,NFR,61,5
+requirementType,NFR,65,5
+requirementType,NFR,85,5
+requirementType,NFR,90,5
+requirementType,NFR,9,4
+requirementType,NFR,29,4
+requirementType,NFR,31,4
+requirementType,NFR,35,4
+requirementType,NFR,36,4
+requirementType,NFR,37,4
+requirementType,NFR,45,4
+requirementType,NFR,56,4
+requirementType,NFR,62,4
+requirementType,NFR,64,4
+requirementType,NFR,88,4
+requirementType,NFR,25,3
+requirementType,NFR,54,3
+requirementType,NFR,84,3
+requirementType,NFR,23,2
+requirementType,NFR,28,2
+requirementType,NFR,30,2
+requirementType,NFR,43,2
+requirementType,NFR,47,2
+requirementType,NFR,74,2
+requirementType,NFR,75,2
+requirementType,NFR,81,2
+requirementType,NFR,16,1
+requirementType,NFR,21,1
+requirementType,NFR,24,1
+requirementType,NFR,33,1
+requirementType,NFR,42,1
+requirementType,NFR,55,1
+requirementType,NFR,69,1
+requirementType,NFR,78,1
+requirementType,CON,82,70
+requirementType,CON,70,34
+requirementType,CON,49,29
+requirementType,CON,76,29
+requirementType,CON,63,26
+requirementType,CON,5,24
+requirementType,CON,66,22
+requirementType,CON,8,21
+requirementType,CON,62,21
+requirementType,CON,61,18
+requirementType,CON,67,18
+requirementType,CON,6,16
+requirementType,CON,59,16
+requirementType,CON,3,14
+requirementType,CON,55,14
+requirementType,CON,57,14
+requirementType,CON,73,13
+requirementType,CON,86,12
+requirementType,CON,4,11
+requirementType,CON,56,11
+requirementType,CON,13,10
+requirementType,CON,84,10
+requirementType,CON,14,8
+requirementType,CON,71,8
+requirementType,CON,74,8
+requirementType,CON,80,8
+requirementType,CON,85,8
+requirementType,CON,10,7
+requirementType,CON,51,7
+requirementType,CON,60,7
+requirementType,CON,64,7
+requirementType,CON,65,7
+requirementType,CON,68,7
+requirementType,CON,78,7
+requirementType,CON,50,6
+requirementType,CON,58,6
+requirementType,CON,1,5
+requirementType,CON,2,5
+requirementType,CON,15,5
+requirementType,CON,46,5
+requirementType,CON,7,4
+requirementType,CON,16,4
+requirementType,CON,27,4
+requirementType,CON,45,4
+requirementType,CON,83,4
+requirementType,CON,89,4
+requirementType,CON,90,4
+requirementType,CON,9,3
+requirementType,CON,11,3
+requirementType,CON,35,3
+requirementType,CON,52,3
+requirementType,CON,72,3
+requirementType,CON,88,3
+requirementType,CON,24,2
+requirementType,CON,25,2
+requirementType,CON,31,2
+requirementType,CON,32,2
+requirementType,CON,36,2
+requirementType,CON,38,2
+requirementType,CON,42,2
+requirementType,CON,54,2
+requirementType,CON,69,2
+requirementType,CON,77,2
+requirementType,CON,79,2
+requirementType,CON,81,2
+requirementType,CON,12,1
+requirementType,CON,18,1
+requirementType,CON,19,1
+requirementType,CON,20,1
+requirementType,CON,21,1
+requirementType,CON,22,1
+requirementType,CON,29,1
+requirementType,CON,34,1
+requirementType,CON,43,1
+requirementType,CON,53,1
+requirementType,CON,75,1
+requirementType,CON,87,1
+requirementType,NRQ,82,38
+requirementType,NRQ,75,19
+requirementType,NRQ,73,14
+requirementType,NRQ,66,11
+requirementType,NRQ,58,10
+requirementType,NRQ,72,10
+requirementType,NRQ,63,8
+requirementType,NRQ,89,6
+requirementType,NRQ,38,5
+requirementType,NRQ,80,4
+requirementType,NRQ,65,3
+requirementType,NRQ,67,3
+requirementType,NRQ,69,3
+requirementType,NRQ,78,3
+requirementType,NRQ,79,3
+requirementType,NRQ,86,3
+requirementType,NRQ,90,3
+requirementType,NRQ,51,2
+requirementType,NRQ,62,2
+requirementType,NRQ,68,2
+requirementType,NRQ,76,2
+requirementType,NRQ,83,2
+requirementType,NRQ,84,2
+requirementType,NRQ,87,2
+requirementType,NRQ,1,1
+requirementType,NRQ,31,1
+requirementType,NRQ,36,1
+requirementType,NRQ,49,1
+requirementType,NRQ,52,1
+requirementType,NRQ,54,1
+requirementType,NRQ,57,1
+requirementType,NRQ,59,1
+requirementType,NRQ,60,1
+requirementType,NRQ,64,1
+requirementType,NRQ,88,1
+requirementType,IR,70,25
+requirementType,IR,71,8
+requirementType,IR,67,6
+requirementType,IR,4,5
+requirementType,IR,3,4
+requirementType,IR,6,3
+requirementType,IR,5,2
+requirementType,IR,8,2
+requirementType,IR,60,2
+requirementType,IR,62,2
+requirementType,IR,80,2
+requirementType,IR,84,2
+requirementType,IR,12,1
+requirementType,IR,13,1
+requirementType,IR,15,1
+requirementType,IR,24,1
+requirementType,IR,31,1
+requirementType,IR,50,1
+requirementType,IR,52,1
+requirementType,IR,54,1
+requirementType,IR,55,1
+requirementType,IR,57,1
+requirementType,IR,58,1
+requirementType,IR,59,1
+requirementType,IR,63,1
+requirementType,IR,68,1
+requirementType,IR,76,1
+requirementType,IR,82,1
+requirementType,IR,88,1
+requirementType,PR,82,21
+requirementType,PR,85,15
+requirementType,PR,74,7
+requirementType,PR,56,6
+requirementType,PR,73,5
+requirementType,PR,80,3
+requirementType,PR,62,2
+requirementType,PR,65,2
+requirementType,PR,75,2
+requirementType,PR,76,2
+requirementType,PR,83,2
+requirementType,PR,15,1
+requirementType,PR,24,1
+requirementType,PR,52,1
+requirementType,PR,58,1
+requirementType,PR,63,1
+requirementType,PR,66,1
+requirementType,PR,67,1
+requirementType,PR,69,1
+requirementType,PR,72,1
+requirementType,PR,78,1
+requirementType,PR,84,1
+requirementType,BR,82,5
+requirementType,BR,51,1
+requirementType,BR,69,1
+requirementType,BR,73,1
+constraintCategory,Technical constraint,70,26
+constraintCategory,Technical constraint,76,19
+constraintCategory,Technical constraint,66,18
+constraintCategory,Technical constraint,59,14
+constraintCategory,Technical constraint,63,12
+constraintCategory,Technical constraint,67,10
+constraintCategory,Technical constraint,6,6
+constraintCategory,Technical constraint,8,6
+constraintCategory,Technical constraint,55,6
+constraintCategory,Technical constraint,64,6
+constraintCategory,Technical constraint,49,5
+constraintCategory,Technical constraint,56,5
+constraintCategory,Technical constraint,80,5
+constraintCategory,Technical constraint,5,3
+constraintCategory,Technical constraint,78,3
+constraintCategory,Technical constraint,85,3
+constraintCategory,Technical constraint,88,3
+constraintCategory,Technical constraint,89,3
+constraintCategory,Technical constraint,3,2
+constraintCategory,Technical constraint,15,2
+constraintCategory,Technical constraint,16,2
+constraintCategory,Technical constraint,24,2
+constraintCategory,Technical constraint,45,2
+constraintCategory,Technical constraint,46,2
+constraintCategory,Technical constraint,50,2
+constraintCategory,Technical constraint,51,2
+constraintCategory,Technical constraint,58,2
+constraintCategory,Technical constraint,60,2
+constraintCategory,Technical constraint,65,2
+constraintCategory,Technical constraint,71,2
+constraintCategory,Technical constraint,72,2
+constraintCategory,Technical constraint,73,2
+constraintCategory,Technical constraint,74,2
+constraintCategory,Technical constraint,81,2
+constraintCategory,Technical constraint,83,2
+constraintCategory,Technical constraint,84,2
+constraintCategory,Technical constraint,2,1
+constraintCategory,Technical constraint,7,1
+constraintCategory,Technical constraint,11,1
+constraintCategory,Technical constraint,13,1
+constraintCategory,Technical constraint,14,1
+constraintCategory,Technical constraint,18,1
+constraintCategory,Technical constraint,34,1
+constraintCategory,Technical constraint,38,1
+constraintCategory,Technical constraint,43,1
+constraintCategory,Technical constraint,54,1
+constraintCategory,Technical constraint,57,1
+constraintCategory,Technical constraint,61,1
+constraintCategory,Technical constraint,62,1
+constraintCategory,Technical constraint,68,1
+constraintCategory,Technical constraint,75,1
+constraintCategory,Technical constraint,82,1
+constraintCategory,Technical constraint,87,1
+constraintCategory,Technical constraint,90,1
+constraintCategory,Design constraint,62,13
+constraintCategory,Design constraint,61,11
+constraintCategory,Design constraint,5,10
+constraintCategory,Design constraint,3,7
+constraintCategory,Design constraint,57,7
+constraintCategory,Design constraint,49,6
+constraintCategory,Design constraint,1,4
+constraintCategory,Design constraint,68,4
+constraintCategory,Design constraint,86,4
+constraintCategory,Design constraint,4,3
+constraintCategory,Design constraint,14,3
+constraintCategory,Design constraint,63,3
+constraintCategory,Design constraint,70,3
+constraintCategory,Design constraint,90,3
+constraintCategory,Design constraint,16,2
+constraintCategory,Design constraint,27,2
+constraintCategory,Design constraint,31,2
+constraintCategory,Design constraint,52,2
+constraintCategory,Design constraint,55,2
+constraintCategory,Design constraint,56,2
+constraintCategory,Design constraint,58,2
+constraintCategory,Design constraint,59,2
+constraintCategory,Design constraint,60,2
+constraintCategory,Design constraint,71,2
+constraintCategory,Design constraint,84,2
+constraintCategory,Design constraint,6,1
+constraintCategory,Design constraint,9,1
+constraintCategory,Design constraint,13,1
+constraintCategory,Design constraint,29,1
+constraintCategory,Design constraint,32,1
+constraintCategory,Design constraint,35,1
+constraintCategory,Design constraint,46,1
+constraintCategory,Design constraint,51,1
+constraintCategory,Design constraint,53,1
+constraintCategory,Design constraint,54,1
+constraintCategory,Design constraint,65,1
+constraintCategory,Design constraint,67,1
+constraintCategory,Design constraint,78,1
+constraintCategory,Design constraint,82,1
+constraintCategory,Design constraint,85,1
+constraintCategory,External/Organizational constraint,82,33
+constraintCategory,External/Organizational constraint,8,7
+constraintCategory,External/Organizational constraint,62,6
+constraintCategory,External/Organizational constraint,5,5
+constraintCategory,External/Organizational constraint,61,5
+constraintCategory,External/Organizational constraint,86,5
+constraintCategory,External/Organizational constraint,3,4
+constraintCategory,External/Organizational constraint,51,4
+constraintCategory,External/Organizational constraint,71,4
+constraintCategory,External/Organizational constraint,76,4
+constraintCategory,External/Organizational constraint,6,3
+constraintCategory,External/Organizational constraint,56,3
+constraintCategory,External/Organizational constraint,67,3
+constraintCategory,External/Organizational constraint,74,3
+constraintCategory,External/Organizational constraint,13,2
+constraintCategory,External/Organizational constraint,14,2
+constraintCategory,External/Organizational constraint,45,2
+constraintCategory,External/Organizational constraint,50,2
+constraintCategory,External/Organizational constraint,66,2
+constraintCategory,External/Organizational constraint,68,2
+constraintCategory,External/Organizational constraint,7,1
+constraintCategory,External/Organizational constraint,9,1
+constraintCategory,External/Organizational constraint,15,1
+constraintCategory,External/Organizational constraint,19,1
+constraintCategory,External/Organizational constraint,20,1
+constraintCategory,External/Organizational constraint,21,1
+constraintCategory,External/Organizational constraint,32,1
+constraintCategory,External/Organizational constraint,38,1
+constraintCategory,External/Organizational constraint,46,1
+constraintCategory,External/Organizational constraint,55,1
+constraintCategory,External/Organizational constraint,57,1
+constraintCategory,External/Organizational constraint,60,1
+constraintCategory,External/Organizational constraint,65,1
+constraintCategory,External/Organizational constraint,73,1
+constraintCategory,External/Organizational constraint,78,1
+constraintCategory,External/Organizational constraint,89,1
+constraintCategory,Regulatory/Standards constraint,82,34
+constraintCategory,Regulatory/Standards constraint,73,6
+constraintCategory,Regulatory/Standards constraint,49,5
+constraintCategory,Regulatory/Standards constraint,4,4
+constraintCategory,Regulatory/Standards constraint,5,3
+constraintCategory,Regulatory/Standards constraint,8,3
+constraintCategory,Regulatory/Standards constraint,74,3
+constraintCategory,Regulatory/Standards constraint,76,3
+constraintCategory,Regulatory/Standards constraint,80,3
+constraintCategory,Regulatory/Standards constraint,63,2
+constraintCategory,Regulatory/Standards constraint,65,2
+constraintCategory,Regulatory/Standards constraint,66,2
+constraintCategory,Regulatory/Standards constraint,67,2
+constraintCategory,Regulatory/Standards constraint,70,2
+constraintCategory,Regulatory/Standards constraint,71,2
+constraintCategory,Regulatory/Standards constraint,77,2
+constraintCategory,Regulatory/Standards constraint,85,2
+constraintCategory,Regulatory/Standards constraint,6,1
+constraintCategory,Regulatory/Standards constraint,7,1
+constraintCategory,Regulatory/Standards constraint,12,1
+constraintCategory,Regulatory/Standards constraint,13,1
+constraintCategory,Regulatory/Standards constraint,15,1
+constraintCategory,Regulatory/Standards constraint,35,1
+constraintCategory,Regulatory/Standards constraint,55,1
+constraintCategory,Regulatory/Standards constraint,56,1
+constraintCategory,Regulatory/Standards constraint,58,1
+constraintCategory,Regulatory/Standards constraint,60,1
+constraintCategory,Regulatory/Standards constraint,64,1
+constraintCategory,Regulatory/Standards constraint,69,1
+constraintCategory,Regulatory/Standards constraint,83,1
+constraintCategory,Look and feel constraint,49,15
+constraintCategory,Look and feel constraint,10,7
+constraintCategory,Look and feel constraint,13,5
+constraintCategory,Look and feel constraint,2,4
+constraintCategory,Look and feel constraint,4,4
+constraintCategory,Look and feel constraint,8,4
+constraintCategory,Look and feel constraint,63,4
+constraintCategory,Look and feel constraint,5,3
+constraintCategory,Look and feel constraint,6,3
+constraintCategory,Look and feel constraint,1,2
+constraintCategory,Look and feel constraint,11,2
+constraintCategory,Look and feel constraint,14,2
+constraintCategory,Look and feel constraint,15,2
+constraintCategory,Look and feel constraint,25,2
+constraintCategory,Look and feel constraint,42,2
+constraintCategory,Look and feel constraint,85,2
+constraintCategory,Look and feel constraint,3,1
+constraintCategory,Look and feel constraint,7,1
+constraintCategory,Look and feel constraint,12,1
+constraintCategory,Look and feel constraint,16,1
+constraintCategory,Look and feel constraint,22,1
+constraintCategory,Look and feel constraint,27,1
+constraintCategory,Look and feel constraint,35,1
+constraintCategory,Look and feel constraint,46,1
+constraintCategory,Look and feel constraint,50,1
+constraintCategory,Look and feel constraint,55,1
+constraintCategory,Look and feel constraint,57,1
+constraintCategory,Look and feel constraint,61,1
+constraintCategory,Look and feel constraint,65,1
+constraintCategory,Look and feel constraint,67,1
+constraintCategory,Look and feel constraint,69,1
+constraintCategory,Look and feel constraint,72,1
+constraintCategory,Look and feel constraint,73,1
+constraintCategory,Look and feel constraint,76,1
+constraintCategory,Look and feel constraint,79,1
+constraintCategory,Look and feel constraint,83,1
+constraintCategory,Look and feel constraint,86,1
+constraintCategory,Implementation constraint,63,7
+constraintCategory,Implementation constraint,84,6
+constraintCategory,Implementation constraint,55,4
+constraintCategory,Implementation constraint,57,4
+constraintCategory,Implementation constraint,58,3
+constraintCategory,Implementation constraint,70,3
+constraintCategory,Implementation constraint,73,3
+constraintCategory,Implementation constraint,76,3
+constraintCategory,Implementation constraint,86,3
+constraintCategory,Implementation constraint,6,2
+constraintCategory,Implementation constraint,8,2
+constraintCategory,Implementation constraint,36,2
+constraintCategory,Implementation constraint,67,2
+constraintCategory,Implementation constraint,78,2
+constraintCategory,Implementation constraint,9,1
+constraintCategory,Implementation constraint,13,1
+constraintCategory,Implementation constraint,27,1
+constraintCategory,Implementation constraint,49,1
+constraintCategory,Implementation constraint,50,1
+constraintCategory,Implementation constraint,52,1
+constraintCategory,Implementation constraint,56,1
+constraintCategory,Implementation constraint,60,1
+constraintCategory,Implementation constraint,62,1
+constraintCategory,Implementation constraint,66,1
+constraintCategory,Implementation constraint,71,1
+constraintCategory,Implementation constraint,75,1
+constraintCategory,Implementation constraint,79,1
+constraintCategory,Implementation constraint,82,1
+characteristic,FS,68,94
+characteristic,FS,70,82
+characteristic,FS,73,54
+characteristic,FS,63,50
+characteristic,FS,57,39
+characteristic,FS,82,38
+characteristic,FS,10,35
+characteristic,FS,62,35
+characteristic,FS,71,32
+characteristic,FS,58,31
+characteristic,FS,80,27
+characteristic,FS,3,26
+characteristic,FS,46,23
+characteristic,FS,6,22
+characteristic,FS,8,21
+characteristic,FS,86,19
+characteristic,FS,53,17
+characteristic,FS,67,17
+characteristic,FS,5,16
+characteristic,FS,85,15
+characteristic,FS,72,14
+characteristic,FS,9,13
+characteristic,FS,65,13
+characteristic,FS,4,12
+characteristic,FS,7,11
+characteristic,FS,49,11
+characteristic,FS,2,10
+characteristic,FS,84,9
+characteristic,FS,56,8
+characteristic,FS,1,7
+characteristic,FS,18,7
+characteristic,FS,61,7
+characteristic,FS,54,6
+characteristic,FS,59,6
+characteristic,FS,60,6
+characteristic,FS,77,6
+characteristic,FS,79,6
+characteristic,FS,50,5
+characteristic,FS,51,5
+characteristic,FS,55,5
+characteristic,FS,89,5
+characteristic,FS,32,4
+characteristic,FS,38,4
+characteristic,FS,42,4
+characteristic,FS,45,4
+characteristic,FS,83,4
+characteristic,FS,12,3
+characteristic,FS,17,3
+characteristic,FS,64,3
+characteristic,FS,66,3
+characteristic,FS,76,3
+characteristic,FS,78,3
+characteristic,FS,16,2
+characteristic,FS,26,2
+characteristic,FS,30,2
+characteristic,FS,14,1
+characteristic,FS,19,1
+characteristic,FS,25,1
+characteristic,FS,27,1
+characteristic,FS,47,1
+characteristic,SE,76,16
+characteristic,SE,4,13
+characteristic,SE,82,13
+characteristic,SE,49,12
+characteristic,SE,63,12
+characteristic,SE,8,11
+characteristic,SE,3,10
+characteristic,SE,67,9
+characteristic,SE,46,8
+characteristic,SE,59,8
+characteristic,SE,71,8
+characteristic,SE,77,7
+characteristic,SE,5,6
+characteristic,SE,50,6
+characteristic,SE,89,6
+characteristic,SE,6,5
+characteristic,SE,27,5
+characteristic,SE,32,5
+characteristic,SE,34,5
+characteristic,SE,70,5
+characteristic,SE,31,4
+characteristic,SE,51,4
+characteristic,SE,58,4
+characteristic,SE,61,4
+characteristic,SE,80,4
+characteristic,SE,86,4
+characteristic,SE,2,3
+characteristic,SE,11,3
+characteristic,SE,12,3
+characteristic,SE,20,3
+characteristic,SE,38,3
+characteristic,SE,40,3
+characteristic,SE,45,3
+characteristic,SE,7,2
+characteristic,SE,10,2
+characteristic,SE,13,2
+characteristic,SE,14,2
+characteristic,SE,15,2
+characteristic,SE,35,2
+characteristic,SE,36,2
+characteristic,SE,43,2
+characteristic,SE,47,2
+characteristic,SE,56,2
+characteristic,SE,66,2
+characteristic,SE,75,2
+characteristic,SE,79,2
+characteristic,SE,88,2
+characteristic,SE,1,1
+characteristic,SE,21,1
+characteristic,SE,29,1
+characteristic,SE,30,1
+characteristic,SE,37,1
+characteristic,SE,42,1
+characteristic,SE,48,1
+characteristic,SE,60,1
+characteristic,SE,62,1
+characteristic,SE,65,1
+characteristic,SE,68,1
+characteristic,SE,72,1
+characteristic,SE,81,1
+characteristic,SE,90,1
+characteristic,PE,8,22
+characteristic,PE,52,13
+characteristic,PE,58,12
+characteristic,PE,71,11
+characteristic,PE,2,9
+characteristic,PE,50,9
+characteristic,PE,5,8
+characteristic,PE,49,8
+characteristic,PE,57,6
+characteristic,PE,3,5
+characteristic,PE,6,5
+characteristic,PE,12,5
+characteristic,PE,48,5
+characteristic,PE,63,5
+characteristic,PE,59,4
+characteristic,PE,83,4
+characteristic,PE,9,3
+characteristic,PE,11,3
+characteristic,PE,20,3
+characteristic,PE,54,3
+characteristic,PE,66,3
+characteristic,PE,67,3
+characteristic,PE,73,3
+characteristic,PE,76,3
+characteristic,PE,1,2
+characteristic,PE,4,2
+characteristic,PE,7,2
+characteristic,PE,10,2
+characteristic,PE,15,2
+characteristic,PE,37,2
+characteristic,PE,60,2
+characteristic,PE,68,2
+characteristic,PE,88,2
+characteristic,PE,14,1
+characteristic,PE,19,1
+characteristic,PE,29,1
+characteristic,PE,38,1
+characteristic,PE,40,1
+characteristic,PE,45,1
+characteristic,PE,46,1
+characteristic,PE,51,1
+characteristic,PE,61,1
+characteristic,PE,64,1
+characteristic,PE,65,1
+characteristic,PE,69,1
+characteristic,PE,72,1
+characteristic,PE,74,1
+characteristic,PE,78,1
+characteristic,PE,79,1
+characteristic,PE,80,1
+characteristic,PE,84,1
+characteristic,PE,90,1
+characteristic,IC,49,38
+characteristic,IC,6,10
+characteristic,IC,8,9
+characteristic,IC,2,6
+characteristic,IC,3,6
+characteristic,IC,13,6
+characteristic,IC,50,6
+characteristic,IC,57,5
+characteristic,IC,67,5
+characteristic,IC,72,5
+characteristic,IC,60,4
+characteristic,IC,66,4
+characteristic,IC,1,3
+characteristic,IC,4,3
+characteristic,IC,5,3
+characteristic,IC,11,3
+characteristic,IC,14,3
+characteristic,IC,19,3
+characteristic,IC,25,3
+characteristic,IC,46,3
+characteristic,IC,63,3
+characteristic,IC,73,3
+characteristic,IC,76,3
+characteristic,IC,80,3
+characteristic,IC,85,3
+characteristic,IC,10,2
+characteristic,IC,51,2
+characteristic,IC,64,2
+characteristic,IC,65,2
+characteristic,IC,68,2
+characteristic,IC,83,2
+characteristic,IC,86,2
+characteristic,IC,90,2
+characteristic,IC,12,1
+characteristic,IC,15,1
+characteristic,IC,16,1
+characteristic,IC,23,1
+characteristic,IC,30,1
+characteristic,IC,35,1
+characteristic,IC,40,1
+characteristic,IC,48,1
+characteristic,IC,59,1
+characteristic,IC,70,1
+characteristic,IC,79,1
+characteristic,IC,81,1
+characteristic,IC,82,1
+characteristic,IC,84,1
+characteristic,RE,71,17
+characteristic,RE,58,12
+characteristic,RE,49,10
+characteristic,RE,59,10
+characteristic,RE,77,10
+characteristic,RE,2,5
+characteristic,RE,6,5
+characteristic,RE,8,5
+characteristic,RE,67,5
+characteristic,RE,12,4
+characteristic,RE,60,4
+characteristic,RE,72,4
+characteristic,RE,79,4
+characteristic,RE,3,3
+characteristic,RE,66,3
+characteristic,RE,73,3
+characteristic,RE,76,3
+characteristic,RE,4,2
+characteristic,RE,5,2
+characteristic,RE,11,2
+characteristic,RE,29,2
+characteristic,RE,34,2
+characteristic,RE,36,2
+characteristic,RE,37,2
+characteristic,RE,46,2
+characteristic,RE,48,2
+characteristic,RE,50,2
+characteristic,RE,51,2
+characteristic,RE,52,2
+characteristic,RE,56,2
+characteristic,RE,1,1
+characteristic,RE,7,1
+characteristic,RE,9,1
+characteristic,RE,10,1
+characteristic,RE,13,1
+characteristic,RE,14,1
+characteristic,RE,15,1
+characteristic,RE,19,1
+characteristic,RE,27,1
+characteristic,RE,32,1
+characteristic,RE,33,1
+characteristic,RE,38,1
+characteristic,RE,62,1
+characteristic,RE,63,1
+characteristic,RE,64,1
+characteristic,RE,65,1
+characteristic,RE,68,1
+characteristic,RE,74,1
+characteristic,RE,80,1
+characteristic,RE,81,1
+characteristic,RE,82,1
+characteristic,RE,89,1
+characteristic,RE,90,1
+characteristic,C,70,25
+characteristic,C,71,8
+characteristic,C,67,6
+characteristic,C,3,5
+characteristic,C,4,5
+characteristic,C,62,5
+characteristic,C,6,4
+characteristic,C,5,2
+characteristic,C,8,2
+characteristic,C,13,2
+characteristic,C,58,2
+characteristic,C,59,2
+characteristic,C,60,2
+characteristic,C,63,2
+characteristic,C,68,2
+characteristic,C,76,2
+characteristic,C,80,2
+characteristic,C,82,2
+characteristic,C,84,2
+characteristic,C,9,1
+characteristic,C,12,1
+characteristic,C,15,1
+characteristic,C,24,1
+characteristic,C,31,1
+characteristic,C,35,1
+characteristic,C,49,1
+characteristic,C,50,1
+characteristic,C,52,1
+characteristic,C,54,1
+characteristic,C,55,1
+characteristic,C,57,1
+characteristic,C,88,1
+characteristic,FL,6,5
+characteristic,FL,49,4
+characteristic,FL,50,4
+characteristic,FL,58,4
+characteristic,FL,12,3
+characteristic,FL,60,3
+characteristic,FL,76,3
+characteristic,FL,2,2
+characteristic,FL,8,2
+characteristic,FL,28,2
+characteristic,FL,35,2
+characteristic,FL,48,2
+characteristic,FL,51,2
+characteristic,FL,59,2
+characteristic,FL,66,2
+characteristic,FL,78,2
+characteristic,FL,13,1
+characteristic,FL,16,1
+characteristic,FL,24,1
+characteristic,FL,32,1
+characteristic,FL,34,1
+characteristic,FL,45,1
+characteristic,FL,57,1
+characteristic,FL,61,1
+characteristic,FL,62,1
+characteristic,FL,64,1
+characteristic,FL,67,1
+characteristic,FL,71,1
+characteristic,FL,73,1
+characteristic,FL,80,1
+characteristic,FL,84,1
+characteristic,FL,89,1
+characteristic,MN,50,6
+characteristic,MN,58,6
+characteristic,MN,59,6
+characteristic,MN,6,5
+characteristic,MN,52,3
+characteristic,MN,12,2
+characteristic,MN,71,2
+characteristic,MN,72,2
+characteristic,MN,85,2
+characteristic,MN,23,1
+characteristic,MN,24,1
+characteristic,MN,48,1
+characteristic,MN,55,1
+characteristic,MN,60,1
+characteristic,MN,62,1
+characteristic,MN,76,1
+characteristic,MN,82,1
+characteristic,MN,90,1
+characteristic,SF,68,17
+characteristic,SF,38,1
+characteristic,SF,40,1
+characteristic,Quality-in-use,5,2
+characteristic,Quality-in-use,6,2
+characteristic,Quality-in-use,8,2
+characteristic,Quality-in-use,3,1
+subCharacteristic,FS.APP,70,75
+subCharacteristic,FS.APP,68,60
+subCharacteristic,FS.APP,73,54
+subCharacteristic,FS.APP,63,47
+subCharacteristic,FS.APP,10,35
+subCharacteristic,FS.APP,62,35
+subCharacteristic,FS.APP,71,31
+subCharacteristic,FS.APP,82,31
+subCharacteristic,FS.APP,57,27
+subCharacteristic,FS.APP,80,27
+subCharacteristic,FS.APP,3,26
+subCharacteristic,FS.APP,58,26
+subCharacteristic,FS.APP,46,23
+subCharacteristic,FS.APP,6,22
+subCharacteristic,FS.APP,8,17
+subCharacteristic,FS.APP,67,17
+subCharacteristic,FS.APP,5,14
+subCharacteristic,FS.APP,9,13
+subCharacteristic,FS.APP,72,13
+subCharacteristic,FS.APP,86,13
+subCharacteristic,FS.APP,7,11
+subCharacteristic,FS.APP,53,11
+subCharacteristic,FS.APP,65,11
+subCharacteristic,FS.APP,85,11
+subCharacteristic,FS.APP,2,10
+subCharacteristic,FS.APP,49,10
+subCharacteristic,FS.APP,4,8
+subCharacteristic,FS.APP,56,8
+subCharacteristic,FS.APP,1,7
+subCharacteristic,FS.APP,18,7
+subCharacteristic,FS.APP,54,6
+subCharacteristic,FS.APP,60,6
+subCharacteristic,FS.APP,55,5
+subCharacteristic,FS.APP,77,5
+subCharacteristic,FS.APP,79,5
+subCharacteristic,FS.APP,84,5
+subCharacteristic,FS.APP,32,4
+subCharacteristic,FS.APP,42,4
+subCharacteristic,FS.APP,45,4
+subCharacteristic,FS.APP,51,4
+subCharacteristic,FS.APP,59,4
+subCharacteristic,FS.APP,61,4
+subCharacteristic,FS.APP,12,3
+subCharacteristic,FS.APP,38,3
+subCharacteristic,FS.APP,50,3
+subCharacteristic,FS.APP,64,3
+subCharacteristic,FS.APP,66,3
+subCharacteristic,FS.APP,16,2
+subCharacteristic,FS.APP,26,2
+subCharacteristic,FS.APP,30,2
+subCharacteristic,FS.APP,76,2
+subCharacteristic,FS.APP,78,2
+subCharacteristic,FS.APP,89,2
+subCharacteristic,FS.APP,14,1
+subCharacteristic,FS.APP,17,1
+subCharacteristic,FS.APP,25,1
+subCharacteristic,FS.APP,47,1
+subCharacteristic,FS.APP,83,1
+subCharacteristic,SE.CON,4,9
+subCharacteristic,SE.CON,8,8
+subCharacteristic,SE.CON,76,8
+subCharacteristic,SE.CON,3,7
+subCharacteristic,SE.CON,49,7
+subCharacteristic,SE.CON,63,7
+subCharacteristic,SE.CON,46,6
+subCharacteristic,SE.CON,59,6
+subCharacteristic,SE.CON,67,6
+subCharacteristic,SE.CON,77,5
+subCharacteristic,SE.CON,5,4
+subCharacteristic,SE.CON,71,4
+subCharacteristic,SE.CON,11,3
+subCharacteristic,SE.CON,27,3
+subCharacteristic,SE.CON,32,3
+subCharacteristic,SE.CON,34,3
+subCharacteristic,SE.CON,51,3
+subCharacteristic,SE.CON,58,3
+subCharacteristic,SE.CON,80,3
+subCharacteristic,SE.CON,82,3
+subCharacteristic,SE.CON,2,2
+subCharacteristic,SE.CON,6,2
+subCharacteristic,SE.CON,10,2
+subCharacteristic,SE.CON,12,2
+subCharacteristic,SE.CON,13,2
+subCharacteristic,SE.CON,15,2
+subCharacteristic,SE.CON,20,2
+subCharacteristic,SE.CON,38,2
+subCharacteristic,SE.CON,56,2
+subCharacteristic,SE.CON,61,2
+subCharacteristic,SE.CON,66,2
+subCharacteristic,SE.CON,70,2
+subCharacteristic,SE.CON,89,2
+subCharacteristic,SE.CON,1,1
+subCharacteristic,SE.CON,7,1
+subCharacteristic,SE.CON,14,1
+subCharacteristic,SE.CON,21,1
+subCharacteristic,SE.CON,29,1
+subCharacteristic,SE.CON,31,1
+subCharacteristic,SE.CON,35,1
+subCharacteristic,SE.CON,36,1
+subCharacteristic,SE.CON,37,1
+subCharacteristic,SE.CON,43,1
+subCharacteristic,SE.CON,45,1
+subCharacteristic,SE.CON,48,1
+subCharacteristic,SE.CON,60,1
+subCharacteristic,SE.CON,62,1
+subCharacteristic,SE.CON,68,1
+subCharacteristic,SE.CON,72,1
+subCharacteristic,SE.CON,79,1
+subCharacteristic,SE.CON,81,1
+subCharacteristic,SE.CON,88,1
+subCharacteristic,PE.TBE,8,17
+subCharacteristic,PE.TBE,52,12
+subCharacteristic,PE.TBE,49,7
+subCharacteristic,PE.TBE,50,7
+subCharacteristic,PE.TBE,2,6
+subCharacteristic,PE.TBE,57,6
+subCharacteristic,PE.TBE,58,6
+subCharacteristic,PE.TBE,71,6
+subCharacteristic,PE.TBE,5,5
+subCharacteristic,PE.TBE,48,4
+subCharacteristic,PE.TBE,83,4
+subCharacteristic,PE.TBE,6,3
+subCharacteristic,PE.TBE,9,3
+subCharacteristic,PE.TBE,11,3
+subCharacteristic,PE.TBE,20,3
+subCharacteristic,PE.TBE,59,3
+subCharacteristic,PE.TBE,73,3
+subCharacteristic,PE.TBE,1,2
+subCharacteristic,PE.TBE,3,2
+subCharacteristic,PE.TBE,12,2
+subCharacteristic,PE.TBE,15,2
+subCharacteristic,PE.TBE,54,2
+subCharacteristic,PE.TBE,66,2
+subCharacteristic,PE.TBE,67,2
+subCharacteristic,PE.TBE,68,2
+subCharacteristic,PE.TBE,88,2
+subCharacteristic,PE.TBE,4,1
+subCharacteristic,PE.TBE,7,1
+subCharacteristic,PE.TBE,10,1
+subCharacteristic,PE.TBE,14,1
+subCharacteristic,PE.TBE,19,1
+subCharacteristic,PE.TBE,29,1
+subCharacteristic,PE.TBE,37,1
+subCharacteristic,PE.TBE,40,1
+subCharacteristic,PE.TBE,45,1
+subCharacteristic,PE.TBE,46,1
+subCharacteristic,PE.TBE,51,1
+subCharacteristic,PE.TBE,60,1
+subCharacteristic,PE.TBE,61,1
+subCharacteristic,PE.TBE,63,1
+subCharacteristic,PE.TBE,64,1
+subCharacteristic,PE.TBE,69,1
+subCharacteristic,PE.TBE,74,1
+subCharacteristic,PE.TBE,76,1
+subCharacteristic,PE.TBE,79,1
+subCharacteristic,PE.TBE,90,1
+subCharacteristic,FS.COR,68,34
+subCharacteristic,FS.COR,57,11
+subCharacteristic,FS.COR,82,7
+subCharacteristic,FS.COR,53,6
+subCharacteristic,FS.COR,86,6
+subCharacteristic,FS.COR,58,5
+subCharacteristic,FS.COR,4,4
+subCharacteristic,FS.COR,84,4
+subCharacteristic,FS.COR,85,4
+subCharacteristic,FS.COR,63,3
+subCharacteristic,FS.COR,83,3
+subCharacteristic,FS.COR,5,2
+subCharacteristic,FS.COR,8,2
+subCharacteristic,FS.COR,17,2
+subCharacteristic,FS.COR,50,2
+subCharacteristic,FS.COR,59,2
+subCharacteristic,FS.COR,61,2
+subCharacteristic,FS.COR,70,2
+subCharacteristic,FS.COR,89,2
+subCharacteristic,FS.COR,19,1
+subCharacteristic,FS.COR,27,1
+subCharacteristic,FS.COR,38,1
+subCharacteristic,FS.COR,51,1
+subCharacteristic,FS.COR,71,1
+subCharacteristic,FS.COR,72,1
+subCharacteristic,FS.COR,76,1
+subCharacteristic,FS.COR,78,1
+subCharacteristic,C.IOP,70,25
+subCharacteristic,C.IOP,71,8
+subCharacteristic,C.IOP,67,6
+subCharacteristic,C.IOP,3,5
+subCharacteristic,C.IOP,4,5
+subCharacteristic,C.IOP,62,4
+subCharacteristic,C.IOP,6,3
+subCharacteristic,C.IOP,5,2
+subCharacteristic,C.IOP,8,2
+subCharacteristic,C.IOP,60,2
+subCharacteristic,C.IOP,76,2
+subCharacteristic,C.IOP,80,2
+subCharacteristic,C.IOP,82,2
+subCharacteristic,C.IOP,84,2
+subCharacteristic,C.IOP,12,1
+subCharacteristic,C.IOP,13,1
+subCharacteristic,C.IOP,15,1
+subCharacteristic,C.IOP,24,1
+subCharacteristic,C.IOP,31,1
+subCharacteristic,C.IOP,50,1
+subCharacteristic,C.IOP,52,1
+subCharacteristic,C.IOP,54,1
+subCharacteristic,C.IOP,55,1
+subCharacteristic,C.IOP,57,1
+subCharacteristic,C.IOP,58,1
+subCharacteristic,C.IOP,59,1
+subCharacteristic,C.IOP,63,1
+subCharacteristic,C.IOP,68,1
+subCharacteristic,C.IOP,88,1
+subCharacteristic,IC.OPE,49,15
+subCharacteristic,IC.OPE,6,5
+subCharacteristic,IC.OPE,13,5
+subCharacteristic,IC.OPE,57,4
+subCharacteristic,IC.OPE,72,4
+subCharacteristic,IC.OPE,8,3
+subCharacteristic,IC.OPE,14,3
+subCharacteristic,IC.OPE,19,3
+subCharacteristic,IC.OPE,25,3
+subCharacteristic,IC.OPE,76,3
+subCharacteristic,IC.OPE,1,2
+subCharacteristic,IC.OPE,3,2
+subCharacteristic,IC.OPE,50,2
+subCharacteristic,IC.OPE,60,2
+subCharacteristic,IC.OPE,64,2
+subCharacteristic,IC.OPE,65,2
+subCharacteristic,IC.OPE,83,2
+subCharacteristic,IC.OPE,85,2
+subCharacteristic,IC.OPE,2,1
+subCharacteristic,IC.OPE,5,1
+subCharacteristic,IC.OPE,10,1
+subCharacteristic,IC.OPE,11,1
+subCharacteristic,IC.OPE,15,1
+subCharacteristic,IC.OPE,23,1
+subCharacteristic,IC.OPE,30,1
+subCharacteristic,IC.OPE,40,1
+subCharacteristic,IC.OPE,46,1
+subCharacteristic,IC.OPE,48,1
+subCharacteristic,IC.OPE,51,1
+subCharacteristic,IC.OPE,59,1
+subCharacteristic,IC.OPE,63,1
+subCharacteristic,IC.OPE,66,1
+subCharacteristic,IC.OPE,67,1
+subCharacteristic,IC.OPE,73,1
+subCharacteristic,IC.OPE,79,1
+subCharacteristic,IC.OPE,80,1
+subCharacteristic,IC.OPE,84,1
+subCharacteristic,SE.INT,49,6
+subCharacteristic,SE.INT,46,5
+subCharacteristic,SE.INT,71,5
+subCharacteristic,SE.INT,50,4
+subCharacteristic,SE.INT,63,4
+subCharacteristic,SE.INT,5,3
+subCharacteristic,SE.INT,67,3
+subCharacteristic,SE.INT,76,3
+subCharacteristic,SE.INT,77,3
+subCharacteristic,SE.INT,89,3
+subCharacteristic,SE.INT,6,2
+subCharacteristic,SE.INT,31,2
+subCharacteristic,SE.INT,34,2
+subCharacteristic,SE.INT,40,2
+subCharacteristic,SE.INT,58,2
+subCharacteristic,SE.INT,59,2
+subCharacteristic,SE.INT,86,2
+subCharacteristic,SE.INT,2,1
+subCharacteristic,SE.INT,3,1
+subCharacteristic,SE.INT,4,1
+subCharacteristic,SE.INT,7,1
+subCharacteristic,SE.INT,8,1
+subCharacteristic,SE.INT,12,1
+subCharacteristic,SE.INT,15,1
+subCharacteristic,SE.INT,20,1
+subCharacteristic,SE.INT,29,1
+subCharacteristic,SE.INT,30,1
+subCharacteristic,SE.INT,32,1
+subCharacteristic,SE.INT,35,1
+subCharacteristic,SE.INT,37,1
+subCharacteristic,SE.INT,38,1
+subCharacteristic,SE.INT,43,1
+subCharacteristic,SE.INT,47,1
+subCharacteristic,SE.INT,60,1
+subCharacteristic,SE.INT,61,1
+subCharacteristic,SE.INT,62,1
+subCharacteristic,SE.INT,65,1
+subCharacteristic,SE.INT,66,1
+subCharacteristic,SE.INT,81,1
+subCharacteristic,SE.INT,82,1
+subCharacteristic,SE.INT,90,1
+subCharacteristic,RE.AVA,49,7
+subCharacteristic,RE.AVA,71,7
+subCharacteristic,RE.AVA,67,4
+subCharacteristic,RE.AVA,79,4
+subCharacteristic,RE.AVA,3,3
+subCharacteristic,RE.AVA,8,3
+subCharacteristic,RE.AVA,58,3
+subCharacteristic,RE.AVA,2,2
+subCharacteristic,RE.AVA,4,2
+subCharacteristic,RE.AVA,5,2
+subCharacteristic,RE.AVA,11,2
+subCharacteristic,RE.AVA,46,2
+subCharacteristic,RE.AVA,73,2
+subCharacteristic,RE.AVA,76,2
+subCharacteristic,RE.AVA,77,2
+subCharacteristic,RE.AVA,1,1
+subCharacteristic,RE.AVA,6,1
+subCharacteristic,RE.AVA,9,1
+subCharacteristic,RE.AVA,10,1
+subCharacteristic,RE.AVA,12,1
+subCharacteristic,RE.AVA,13,1
+subCharacteristic,RE.AVA,14,1
+subCharacteristic,RE.AVA,15,1
+subCharacteristic,RE.AVA,19,1
+subCharacteristic,RE.AVA,33,1
+subCharacteristic,RE.AVA,36,1
+subCharacteristic,RE.AVA,37,1
+subCharacteristic,RE.AVA,48,1
+subCharacteristic,RE.AVA,50,1
+subCharacteristic,RE.AVA,51,1
+subCharacteristic,RE.AVA,59,1
+subCharacteristic,RE.AVA,60,1
+subCharacteristic,RE.AVA,63,1
+subCharacteristic,RE.AVA,66,1
+subCharacteristic,RE.AVA,72,1
+subCharacteristic,RE.AVA,80,1
+subCharacteristic,SE.AUT,82,9
+subCharacteristic,SE.AUT,27,4
+subCharacteristic,SE.AUT,49,4
+subCharacteristic,SE.AUT,70,3
+subCharacteristic,SE.AUT,3,2
+subCharacteristic,SE.AUT,32,2
+subCharacteristic,SE.AUT,43,2
+subCharacteristic,SE.AUT,45,2
+subCharacteristic,SE.AUT,61,2
+subCharacteristic,SE.AUT,63,2
+subCharacteristic,SE.AUT,76,2
+subCharacteristic,SE.AUT,88,2
+subCharacteristic,SE.AUT,89,2
+subCharacteristic,SE.AUT,2,1
+subCharacteristic,SE.AUT,4,1
+subCharacteristic,SE.AUT,6,1
+subCharacteristic,SE.AUT,12,1
+subCharacteristic,SE.AUT,13,1
+subCharacteristic,SE.AUT,14,1
+subCharacteristic,SE.AUT,15,1
+subCharacteristic,SE.AUT,20,1
+subCharacteristic,SE.AUT,31,1
+subCharacteristic,SE.AUT,35,1
+subCharacteristic,SE.AUT,36,1
+subCharacteristic,SE.AUT,38,1
+subCharacteristic,SE.AUT,42,1
+subCharacteristic,SE.AUT,47,1
+subCharacteristic,SE.AUT,51,1
+subCharacteristic,SE.AUT,58,1
+subCharacteristic,SE.AUT,59,1
+subCharacteristic,SE.AUT,80,1
+subCharacteristic,SE.AUT,81,1
+subCharacteristic,PE.CAP,58,7
+subCharacteristic,PE.CAP,49,5
+subCharacteristic,PE.CAP,71,5
+subCharacteristic,PE.CAP,8,4
+subCharacteristic,PE.CAP,2,3
+subCharacteristic,PE.CAP,3,3
+subCharacteristic,PE.CAP,5,3
+subCharacteristic,PE.CAP,6,2
+subCharacteristic,PE.CAP,48,2
+subCharacteristic,PE.CAP,50,2
+subCharacteristic,PE.CAP,52,2
+subCharacteristic,PE.CAP,57,2
+subCharacteristic,PE.CAP,63,2
+subCharacteristic,PE.CAP,4,1
+subCharacteristic,PE.CAP,7,1
+subCharacteristic,PE.CAP,10,1
+subCharacteristic,PE.CAP,12,1
+subCharacteristic,PE.CAP,38,1
+subCharacteristic,PE.CAP,54,1
+subCharacteristic,PE.CAP,60,1
+subCharacteristic,PE.CAP,66,1
+subCharacteristic,PE.CAP,72,1
+subCharacteristic,PE.CAP,76,1
+subCharacteristic,PE.CAP,80,1
+subCharacteristic,PE.CAP,84,1
+subCharacteristic,RE.FTO,58,9
+subCharacteristic,RE.FTO,59,9
+subCharacteristic,RE.FTO,12,3
+subCharacteristic,RE.FTO,71,3
+subCharacteristic,RE.FTO,6,2
+subCharacteristic,RE.FTO,8,2
+subCharacteristic,RE.FTO,49,2
+subCharacteristic,RE.FTO,52,2
+subCharacteristic,RE.FTO,2,1
+subCharacteristic,RE.FTO,29,1
+subCharacteristic,RE.FTO,34,1
+subCharacteristic,RE.FTO,56,1
+subCharacteristic,RE.FTO,60,1
+subCharacteristic,RE.FTO,66,1
+subCharacteristic,RE.FTO,67,1
+subCharacteristic,RE.FTO,77,1
+subCharacteristic,RE.FTO,81,1
+subCharacteristic,RE.FTO,82,1
+subCharacteristic,RE.FTO,90,1
+subCharacteristic,RE.REC,77,7
+subCharacteristic,RE.REC,71,6
+subCharacteristic,RE.REC,58,4
+subCharacteristic,RE.REC,49,3
+subCharacteristic,RE.REC,72,3
+subCharacteristic,RE.REC,2,2
+subCharacteristic,RE.REC,52,2
+subCharacteristic,RE.REC,66,2
+subCharacteristic,RE.REC,7,1
+subCharacteristic,RE.REC,27,1
+subCharacteristic,RE.REC,29,1
+subCharacteristic,RE.REC,32,1
+subCharacteristic,RE.REC,34,1
+subCharacteristic,RE.REC,50,1
+subCharacteristic,RE.REC,51,1
+subCharacteristic,RE.REC,59,1
+subCharacteristic,RE.REC,60,1
+subCharacteristic,RE.REC,62,1
+subCharacteristic,RE.REC,74,1
+subCharacteristic,RE.REC,76,1
+subCharacteristic,RE.REC,89,1
+subCharacteristic,FL.ADA,6,3
+subCharacteristic,FL.ADA,50,3
+subCharacteristic,FL.ADA,12,2
+subCharacteristic,FL.ADA,28,2
+subCharacteristic,FL.ADA,35,2
+subCharacteristic,FL.ADA,49,2
+subCharacteristic,FL.ADA,51,2
+subCharacteristic,FL.ADA,60,2
+subCharacteristic,FL.ADA,66,2
+subCharacteristic,FL.ADA,76,2
+subCharacteristic,FL.ADA,78,2
+subCharacteristic,FL.ADA,2,1
+subCharacteristic,FL.ADA,13,1
+subCharacteristic,FL.ADA,16,1
+subCharacteristic,FL.ADA,24,1
+subCharacteristic,FL.ADA,32,1
+subCharacteristic,FL.ADA,34,1
+subCharacteristic,FL.ADA,45,1
+subCharacteristic,FL.ADA,48,1
+subCharacteristic,FL.ADA,57,1
+subCharacteristic,FL.ADA,58,1
+subCharacteristic,FL.ADA,59,1
+subCharacteristic,FL.ADA,61,1
+subCharacteristic,FL.ADA,62,1
+subCharacteristic,FL.ADA,64,1
+subCharacteristic,FL.ADA,67,1
+subCharacteristic,FL.ADA,73,1
+subCharacteristic,FL.ADA,80,1
+subCharacteristic,IC.SDE,49,13
+subCharacteristic,IC.SDE,66,4
+subCharacteristic,IC.SDE,50,2
+subCharacteristic,IC.SDE,57,2
+subCharacteristic,IC.SDE,67,2
+subCharacteristic,IC.SDE,1,1
+subCharacteristic,IC.SDE,2,1
+subCharacteristic,IC.SDE,8,1
+subCharacteristic,IC.SDE,10,1
+subCharacteristic,IC.SDE,16,1
+subCharacteristic,IC.SDE,19,1
+subCharacteristic,IC.SDE,35,1
+subCharacteristic,IC.SDE,60,1
+subCharacteristic,IC.SDE,63,1
+subCharacteristic,IC.SDE,72,1
+subCharacteristic,IC.SDE,76,1
+subCharacteristic,IC.SDE,80,1
+subCharacteristic,IC.LEA,2,4
+subCharacteristic,IC.LEA,4,3
+subCharacteristic,IC.LEA,3,2
+subCharacteristic,IC.LEA,6,2
+subCharacteristic,IC.LEA,8,2
+subCharacteristic,IC.LEA,11,2
+subCharacteristic,IC.LEA,13,2
+subCharacteristic,IC.LEA,51,2
+subCharacteristic,IC.LEA,1,1
+subCharacteristic,IC.LEA,5,1
+subCharacteristic,IC.LEA,10,1
+subCharacteristic,IC.LEA,12,1
+subCharacteristic,IC.LEA,15,1
+subCharacteristic,IC.LEA,19,1
+subCharacteristic,IC.LEA,49,1
+subCharacteristic,IC.LEA,50,1
+subCharacteristic,IC.LEA,60,1
+subCharacteristic,IC.LEA,63,1
+subCharacteristic,IC.LEA,66,1
+subCharacteristic,IC.LEA,73,1
+subCharacteristic,PE.RUT,58,6
+subCharacteristic,PE.RUT,12,2
+subCharacteristic,PE.RUT,49,2
+subCharacteristic,PE.RUT,63,2
+subCharacteristic,PE.RUT,67,2
+subCharacteristic,PE.RUT,8,1
+subCharacteristic,PE.RUT,20,1
+subCharacteristic,PE.RUT,37,1
+subCharacteristic,PE.RUT,52,1
+subCharacteristic,PE.RUT,59,1
+subCharacteristic,PE.RUT,65,1
+subCharacteristic,PE.RUT,76,1
+subCharacteristic,PE.RUT,78,1
+subCharacteristic,PE.RUT,90,1
+subCharacteristic,FS.COM,70,5
+subCharacteristic,FS.COM,63,3
+subCharacteristic,FS.COM,8,2
+subCharacteristic,FS.COM,65,2
+subCharacteristic,FS.COM,80,2
+subCharacteristic,FS.COM,49,1
+subCharacteristic,FS.COM,53,1
+subCharacteristic,FS.COM,57,1
+subCharacteristic,FS.COM,58,1
+subCharacteristic,FS.COM,61,1
+subCharacteristic,FS.COM,77,1
+subCharacteristic,FS.COM,79,1
+subCharacteristic,FS.COM,86,1
+subCharacteristic,FS.COM,89,1
+subCharacteristic,SE.ACC,4,3
+subCharacteristic,SE.ACC,49,3
+subCharacteristic,SE.ACC,76,3
+subCharacteristic,SE.ACC,27,2
+subCharacteristic,SE.ACC,86,2
+subCharacteristic,SE.ACC,12,1
+subCharacteristic,SE.ACC,31,1
+subCharacteristic,SE.ACC,50,1
+subCharacteristic,SE.ACC,63,1
+subCharacteristic,SE.ACC,79,1
+subCharacteristic,SE.ACC,82,1
+subCharacteristic,SE.ACC,89,1
+subCharacteristic,IC.ARE,49,4
+subCharacteristic,IC.ARE,68,2
+subCharacteristic,IC.ARE,86,2
+subCharacteristic,IC.ARE,1,1
+subCharacteristic,IC.ARE,2,1
+subCharacteristic,IC.ARE,3,1
+subCharacteristic,IC.ARE,6,1
+subCharacteristic,IC.ARE,10,1
+subCharacteristic,IC.ARE,13,1
+subCharacteristic,IC.ARE,46,1
+subCharacteristic,IC.ARE,63,1
+subCharacteristic,IC.ARE,70,1
+subCharacteristic,IC.ARE,82,1
+subCharacteristic,IC.ARE,90,1
+subCharacteristic,SE.RES,3,2
+subCharacteristic,SE.RES,5,2
+subCharacteristic,SE.RES,6,2
+subCharacteristic,SE.RES,8,2
+subCharacteristic,SE.RES,50,2
+subCharacteristic,SE.RES,75,2
+subCharacteristic,SE.RES,76,2
+subCharacteristic,SE.RES,27,1
+subCharacteristic,SE.RES,40,1
+subCharacteristic,SE.RES,65,1
+subCharacteristic,SE.RES,77,1
+subCharacteristic,SE.RES,89,1
+subCharacteristic,IC.INC,49,7
+subCharacteristic,IC.INC,8,3
+subCharacteristic,IC.INC,46,2
+subCharacteristic,IC.INC,67,2
+subCharacteristic,IC.INC,6,1
+subCharacteristic,IC.INC,10,1
+subCharacteristic,IC.INC,63,1
+subCharacteristic,IC.INC,80,1
+subCharacteristic,IC.INC,82,1
+subCharacteristic,MN.MDF,6,4
+subCharacteristic,MN.MDF,50,3
+subCharacteristic,MN.MDF,12,2
+subCharacteristic,MN.MDF,23,1
+subCharacteristic,MN.MDF,24,1
+subCharacteristic,MN.MDF,48,1
+subCharacteristic,MN.MDF,58,1
+subCharacteristic,MN.MDF,59,1
+subCharacteristic,MN.MDF,60,1
+subCharacteristic,MN.MDF,62,1
+subCharacteristic,MN.MDF,72,1
+subCharacteristic,MN.MDF,76,1
+subCharacteristic,MN.MDF,90,1
+subCharacteristic,MN.ANA,58,6
+subCharacteristic,MN.ANA,59,5
+subCharacteristic,MN.ANA,50,2
+subCharacteristic,MN.ANA,85,2
+subCharacteristic,MN.ANA,6,1
+subCharacteristic,MN.ANA,55,1
+subCharacteristic,MN.ANA,72,1
+subCharacteristic,FL.SCA,58,4
+subCharacteristic,FL.SCA,6,2
+subCharacteristic,FL.SCA,49,2
+subCharacteristic,FL.SCA,2,1
+subCharacteristic,FL.SCA,8,1
+subCharacteristic,FL.SCA,12,1
+subCharacteristic,FL.SCA,48,1
+subCharacteristic,FL.SCA,59,1
+subCharacteristic,FL.SCA,60,1
+subCharacteristic,FL.SCA,71,1
+subCharacteristic,FL.SCA,84,1
+subCharacteristic,FL.SCA,89,1
+subCharacteristic,RE.FAU,6,2
+subCharacteristic,RE.FAU,60,2
+subCharacteristic,RE.FAU,71,2
+subCharacteristic,RE.FAU,29,1
+subCharacteristic,RE.FAU,36,1
+subCharacteristic,RE.FAU,37,1
+subCharacteristic,RE.FAU,38,1
+subCharacteristic,RE.FAU,48,1
+subCharacteristic,RE.FAU,56,1
+subCharacteristic,RE.FAU,58,1
+subCharacteristic,RE.FAU,64,1
+subCharacteristic,RE.FAU,65,1
+subCharacteristic,RE.FAU,68,1
+subCharacteristic,RE.FAU,73,1
+subCharacteristic,IC.UEN,6,2
+subCharacteristic,IC.UEN,1,1
+subCharacteristic,IC.UEN,2,1
+subCharacteristic,IC.UEN,3,1
+subCharacteristic,IC.UEN,10,1
+subCharacteristic,IC.UEN,11,1
+subCharacteristic,IC.UEN,19,1
+subCharacteristic,IC.UEN,30,1
+subCharacteristic,IC.UEN,48,1
+subCharacteristic,IC.UEN,49,1
+subCharacteristic,IC.UEN,63,1
+subCharacteristic,IC.UEN,66,1
+subCharacteristic,IC.UEN,79,1
+subCharacteristic,IC.UAS,49,7
+subCharacteristic,IC.UAS,73,2
+subCharacteristic,IC.UAS,5,1
+subCharacteristic,IC.UAS,6,1
+subCharacteristic,IC.UAS,50,1
+subCharacteristic,IC.UAS,80,1
+subCharacteristic,IC.UEP,49,3
+subCharacteristic,IC.UEP,3,1
+subCharacteristic,IC.UEP,6,1
+subCharacteristic,IC.UEP,8,1
+subCharacteristic,IC.UEP,57,1
+subCharacteristic,IC.UEP,79,1
+subCharacteristic,IC.UEP,81,1
+subCharacteristic,IC.UEP,85,1
+subCharacteristic,IC.UEP,90,1
+subCharacteristic,C.CEX,6,1
+subCharacteristic,C.CEX,9,1
+subCharacteristic,C.CEX,13,1
+subCharacteristic,C.CEX,35,1
+subCharacteristic,C.CEX,49,1
+subCharacteristic,C.CEX,58,1
+subCharacteristic,C.CEX,59,1
+subCharacteristic,C.CEX,62,1
+subCharacteristic,C.CEX,63,1
+subCharacteristic,C.CEX,68,1
+subCharacteristic,MN.TST,52,3
+subCharacteristic,MN.TST,59,2
+subCharacteristic,MN.TST,50,1
+subCharacteristic,MN.TST,55,1
+subCharacteristic,MN.TST,58,1
+subCharacteristic,MN.TST,71,1
+subCharacteristic,MN.TST,82,1
+subCharacteristic,SF.OPC,68,8
+subCharacteristic,SF.OPC,38,1
+subCharacteristic,SF.FSA,68,7
+subCharacteristic,FL.INS,6,1
+subCharacteristic,FL.INS,8,1
+subCharacteristic,FL.INS,51,1
+subCharacteristic,FL.INS,59,1
+subCharacteristic,FL.INS,76,1
+subCharacteristic,SE.NRE,12,1
+subCharacteristic,SE.NRE,31,1
+subCharacteristic,SE.NRE,49,1
+subCharacteristic,SE.NRE,82,1
+subCharacteristic,SE.NRE,86,1
+subCharacteristic,SF.HAW,68,2
+subCharacteristic,SF.HAW,40,1
+subCharacteristic,FL.REP,50,1
+subCharacteristic,FL.REP,58,1
+subCharacteristic,FL.REP,59,1
+subCharacteristic,MN.REU,6,1
+subCharacteristic,MN.REU,71,1
+subCharacteristic,MN.MOD,23,1
+subCharacteristic,MN.MOD,24,1
+subCharacteristic,SF.RID,68,2

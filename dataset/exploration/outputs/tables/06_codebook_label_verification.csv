@@ -1,0 +1,60 @@
+family,label,documented,observed,support,projects,status,decision_rule
+characteristic,C,False,True,95,32,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,Compatibility (C),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,Co-existence in a shared environment or exchange and use of information across system boundaries.
+characteristic,FL,False,True,60,32,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,FS,False,True,914,60,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,Flexibility (FL),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Adaptation, scalability, installation, or replacement across contexts, workloads, or environments."
+characteristic,Functional Suitability (FS),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Completeness, correctness, or appropriateness of functions required to accomplish a stated task."
+characteristic,IC,False,True,173,47,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,Interaction Capability (IC),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Recognition, learning, operation, engagement, user-error protection, inclusivity, assistance, or self-description in human--system interaction."
+characteristic,MN,False,True,43,18,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,Maintainability (MN),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Modularity, reuse, analysis, modification, or testing of the product or its components."
+characteristic,PE,False,True,192,52,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,Performance Efficiency (PE),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Time behaviour, resource utilization, throughput, workload, or capacity."
+characteristic,Quality-in-use,False,True,7,4,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,RE,False,True,156,53,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,Reliability (RE),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Fault-free operation, availability, continuity under faults, or recovery of service/data."
+characteristic,SE,False,True,257,61,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,SF,False,True,19,3,OBSERVED_NOT_IN_CODEBOOK,
+characteristic,Safety (SF),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Identification, warning, control, fail-safe handling, or safe integration of hazards that may harm people, property, or the environment."
+characteristic,Security (SE),True,False,0,0,DOCUMENTED_ZERO_SUPPORT,"Confidentiality, integrity, non-repudiation, accountability, authenticity, or resistance to attack."
+subCharacteristic,C.CEX,True,True,10,10,DOCUMENTED_AND_OBSERVED,Covers co-existence with other products while sharing an environment or resources.
+subCharacteristic,C.IOP,True,True,85,29,DOCUMENTED_AND_OBSERVED,Covers exchange and use of information with external systems or interfaces.
+subCharacteristic,FL.ADA,True,True,41,28,DOCUMENTED_AND_OBSERVED,"Covers adaptation to different contexts, environments, or configurations."
+subCharacteristic,FL.INS,True,True,5,5,DOCUMENTED_AND_OBSERVED,Covers installation or uninstallation.
+subCharacteristic,FL.REP,True,True,3,3,DOCUMENTED_AND_OBSERVED,Covers replacement of one component or product by another.
+subCharacteristic,FL.SCA,True,True,17,12,DOCUMENTED_AND_OBSERVED,Covers scaling up or down to changed workload or deployment size.
+subCharacteristic,FS.APP,True,True,788,58,DOCUMENTED_AND_OBSERVED,"Covers suitability of functions for the task, including removal of unnecessary user effort."
+subCharacteristic,FS.COM,True,True,23,14,DOCUMENTED_AND_OBSERVED,Covers completeness of functions needed to achieve the stated user or business task.
+subCharacteristic,FS.COR,True,True,111,27,DOCUMENTED_AND_OBSERVED,"Covers correctness of calculations, transformations, decisions, or outputs."
+subCharacteristic,IC.ARE,True,True,19,14,DOCUMENTED_AND_OBSERVED,Covers whether users can recognize whether the system is appropriate for their needs.
+subCharacteristic,IC.INC,True,True,19,9,DOCUMENTED_AND_OBSERVED,Covers accessibility and use by people with diverse abilities or backgrounds.
+subCharacteristic,IC.LEA,True,True,31,20,DOCUMENTED_AND_OBSERVED,Covers ease of learning or support for becoming proficient.
+subCharacteristic,IC.OPE,True,True,83,37,DOCUMENTED_AND_OBSERVED,Covers ease of operation and control during normal use.
+subCharacteristic,IC.SDE,True,True,35,17,DOCUMENTED_AND_OBSERVED,"Covers self-explanatory content, labels, status messages, or affordances."
+subCharacteristic,IC.UAS,True,True,13,6,DOCUMENTED_AND_OBSERVED,"Covers help, guidance, or assistance during task execution."
+subCharacteristic,IC.UEN,True,True,14,13,DOCUMENTED_AND_OBSERVED,"Covers user engagement, motivation, or sustained interaction."
+subCharacteristic,IC.UEP,True,True,11,9,DOCUMENTED_AND_OBSERVED,Covers prevention or correction of user errors.
+subCharacteristic,MN.ANA,True,True,18,7,DOCUMENTED_AND_OBSERVED,"Covers diagnosis, inspection, monitoring, or root-cause analysis."
+subCharacteristic,MN.MDF,True,True,19,13,DOCUMENTED_AND_OBSERVED,Covers ease of modification without introducing defects.
+subCharacteristic,MN.MOD,True,True,2,2,DOCUMENTED_AND_OBSERVED,Covers decomposition into parts that can be changed independently.
+subCharacteristic,MN.REU,True,True,2,2,DOCUMENTED_AND_OBSERVED,"Covers reuse of assets, modules, or services in other contexts."
+subCharacteristic,MN.TST,True,True,10,7,DOCUMENTED_AND_OBSERVED,"Covers support for testing, verification, or test automation."
+subCharacteristic,PE.CAP,True,True,54,25,DOCUMENTED_AND_OBSERVED,"Covers maximum users, requests, transactions, volume, or workload capacity."
+subCharacteristic,PE.RUT,True,True,23,14,DOCUMENTED_AND_OBSERVED,"Covers CPU, memory, bandwidth, storage, power, or other resource consumption."
+subCharacteristic,PE.TBE,True,True,136,46,DOCUMENTED_AND_OBSERVED,"Covers response time, latency, throughput time, or deadline constraints."
+subCharacteristic,RE.AVA,True,True,68,36,DOCUMENTED_AND_OBSERVED,"Covers uptime, availability, or continuous access."
+subCharacteristic,RE.FAU,True,True,17,14,DOCUMENTED_AND_OBSERVED,Covers faultlessness or absence of operational failures under specified conditions.
+subCharacteristic,RE.FTO,True,True,43,19,DOCUMENTED_AND_OBSERVED,Covers continued operation when faults occur.
+subCharacteristic,RE.REC,True,True,42,21,DOCUMENTED_AND_OBSERVED,"Covers restoration after interruption, backup, or recovery of data and service."
+subCharacteristic,SE.ACC,True,True,20,12,DOCUMENTED_AND_OBSERVED,Covers traceability of actions to accountable actors.
+subCharacteristic,SE.AUT,True,True,57,32,DOCUMENTED_AND_OBSERVED,Covers verification of identity or origin.
+subCharacteristic,SE.CON,True,True,146,52,DOCUMENTED_AND_OBSERVED,Covers protection against unauthorized disclosure of information.
+subCharacteristic,SE.INT,True,True,77,41,DOCUMENTED_AND_OBSERVED,Covers protection against unauthorized modification or corruption.
+subCharacteristic,SE.NRE,True,True,5,5,DOCUMENTED_AND_OBSERVED,Covers proof that an actor cannot deny an action or transaction.
+subCharacteristic,SE.RES,True,True,19,12,DOCUMENTED_AND_OBSERVED,"Covers resistance to attack, misuse, or hostile conditions."
+subCharacteristic,SF.FSA,True,True,7,1,DOCUMENTED_AND_OBSERVED,Covers fail-safe behavior after a hazardous condition or failure.
+subCharacteristic,SF.HAW,True,True,3,2,DOCUMENTED_AND_OBSERVED,"Covers warnings about hazards to people, property, or the environment."
+subCharacteristic,SF.OPC,True,True,9,2,DOCUMENTED_AND_OBSERVED,Covers operational constraints intended to avoid hazardous use.
+subCharacteristic,SF.RID,True,True,2,1,DOCUMENTED_AND_OBSERVED,Covers identification of risks or hazardous states.
+subCharacteristic,SF.SIN,True,False,0,0,DOCUMENTED_ZERO_SUPPORT,Covers safe integration among components so that combined behavior remains safe.

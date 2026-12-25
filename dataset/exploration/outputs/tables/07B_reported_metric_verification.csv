@@ -1,0 +1,13 @@
+comparison,metric,reported,recomputed,difference,status
+Rater1_original_vs_delayed,agreement,0.8485714285714285,0.8485714285714285,0.0,MATCH
+Rater1_original_vs_delayed,cohen_kappa,0.6797196035774715,0.6797196035774715,0.0,MATCH
+Rater1_original_vs_delayed,pabak,0.6971428571428571,0.6971428571428571,0.0,MATCH
+Rater2_original_vs_delayed,agreement,0.8571428571428571,0.8571428571428571,0.0,MATCH
+Rater2_original_vs_delayed,cohen_kappa,0.7147235263432447,0.7147235263432447,0.0,MATCH
+Rater2_original_vs_delayed,pabak,0.7142857142857142,0.7142857142857142,0.0,MATCH
+delayed_inter_rater,agreement,0.7685714285714286,0.7685714285714286,0.0,MATCH
+delayed_inter_rater,cohen_kappa,0.5116615564818962,0.5116615564818963,1.1102230246251565e-16,MATCH
+delayed_inter_rater,pabak,0.5371428571428571,0.5371428571428571,0.0,MATCH
+expert_vs_released_labels,agreement,0.911428571,0.9114285714285715,4.2857151161257434e-10,MATCH
+expert_vs_released_labels,cohen_kappa,0.809079711,0.8090797114200247,4.200246817021025e-10,MATCH
+expert_vs_released_labels,pabak,0.822857143,0.822857142857143,-1.4285705951522232e-10,MATCH

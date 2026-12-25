@@ -1,0 +1,7 @@
+population,records,projects,active_parents,active_children,pilot_records,mean_words,multilabel_child_records
+all_entries,3650,88,10,39,199,22.713150684931506,195
+quality_assessed,3479,88,10,39,198,22.438919229663696,195
+quality_assessed_nonpilot,3281,85,10,39,0,22.523316062176164,185
+quality_bearing,1868,85,10,39,136,23.964132762312634,195
+product_quality,1861,85,9,39,135,23.972595378828586,195
+product_quality_nonpilot,1726,82,9,39,0,24.239860950173814,185

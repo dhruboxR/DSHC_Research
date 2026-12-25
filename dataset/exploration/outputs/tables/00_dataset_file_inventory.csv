@@ -1,0 +1,4 @@
+file_name,relative_path,extension,size_bytes,size_readable,sha256
+Promise++_full.csv,dataset/raw/Promise++_full.csv,.csv,659346,643.89 KB,095233af859b620fee83b24bfcfbee466e21eea3d3e6057d3c4f018993d6b156
+Archive.zip,replication/Archive.zip,.zip,9434246,9.00 MB,88ff8e551a471efe167aae8c6edbe1483adec5c530347675b32b775482881c25
+replication_package.zip,replication/replication_package.zip,.zip,38981498,37.18 MB,5c3181c97fb4829b215d9d2607330ee3a4a786ee8869ce483027e57d643162ed

@@ -1,0 +1,3 @@
+requirementID,projectID,contains_copyright,contains_a_circumflex,requirementText
+3108,79,True,False,The following copyright notice must be displayed in all user interfaces: © 2009 - Construction Junction
+3234,82,False,True,WP2 SHOULD provide easy solutions for transforming the contents of context specific evidence into simple context specific representations (e.g. a Balance sheet can have several values but an easy representation could be the fulfilment of certain ranges for example below 1 Million / from 1 Million to 10 / â...).

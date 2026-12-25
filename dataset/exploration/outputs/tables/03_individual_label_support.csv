@@ -1,0 +1,75 @@
+family,family_name,label,support,pct_all_records,pct_labeled_records,pct_label_assignments,supporting_projects,dominant_project,dominant_project_count,dominant_project_share_pct,pilot_support,nonpilot_support,support_below_30,projects_below_5
+_OriginalClass_,Original classification,F,2237,61.2877,61.2877,61.2877,62,68,195,8.717,102,2135,False,False
+_OriginalClass_,Original classification,SE,237,6.4932,6.4932,6.4932,58,8,15,6.3291,21,216,False,False
+_OriginalClass_,Original classification,US,212,5.8082,5.8082,5.8082,34,49,47,22.1698,21,191,False,False
+_OriginalClass_,Original classification,L,209,5.726,5.726,5.726,12,82,153,73.2057,6,203,False,False
+_OriginalClass_,Original classification,PE,162,4.4384,4.4384,4.4384,44,8,17,10.4938,12,150,False,False
+_OriginalClass_,Original classification,O,154,4.2192,4.2192,4.2192,31,56,21,13.6364,13,141,False,False
+_OriginalClass_,Original classification,SC,94,2.5753,2.5753,2.5753,12,80,54,57.4468,7,87,False,False
+_OriginalClass_,Original classification,LF,89,2.4384,2.4384,2.4384,22,86,36,40.4494,7,82,False,False
+_OriginalClass_,Original classification,PO,75,2.0548,2.0548,2.0548,14,59,34,45.3333,1,74,False,False
+_OriginalClass_,Original classification,MN,75,2.0548,2.0548,2.0548,22,67,27,36.0,0,75,False,False
+_OriginalClass_,Original classification,A,71,1.9452,1.9452,1.9452,32,58,8,11.2676,5,66,False,False
+_OriginalClass_,Original classification,FT,35,0.9589,0.9589,0.9589,12,65,10,28.5714,4,31,False,False
+requirementType,Requirement type,FR,1927,52.7945,52.7945,51.3046,71,68,162,8.4069,93,1834,False,False
+requirementType,Requirement type,NFR,836,22.9041,22.9041,22.2577,81,49,67,8.0144,69,767,False,False
+requirementType,Requirement type,CON,656,17.9726,17.9726,17.4654,77,82,70,10.6707,35,621,False,False
+requirementType,Requirement type,NRQ,171,4.6849,4.6849,4.5527,35,82,38,22.2222,1,170,False,False
+requirementType,Requirement type,IR,80,2.1918,2.1918,2.1299,29,70,25,31.25,9,71,False,False
+requirementType,Requirement type,PR,78,2.137,2.137,2.0767,22,82,21,26.9231,0,78,False,False
+requirementType,Requirement type,BR,8,0.2192,0.2192,0.213,4,82,5,62.5,0,8,True,True
+constraintCategory,Constraint category,Technical constraint,207,5.6712,31.5549,30.486,54,70,26,12.5604,3,204,False,False
+constraintCategory,Constraint category,Design constraint,118,3.2329,17.9878,17.3785,40,62,13,11.0169,14,104,False,False
+constraintCategory,Constraint category,External/Organizational constraint,117,3.2055,17.8354,17.2312,36,82,33,28.2051,4,113,False,False
+constraintCategory,Constraint category,Regulatory/Standards constraint,93,2.5479,14.1768,13.6966,30,82,34,36.5591,4,89,False,False
+constraintCategory,Constraint category,Look and feel constraint,84,2.3014,12.8049,12.3711,37,49,15,17.8571,11,73,False,False
+constraintCategory,Constraint category,Implementation constraint,60,1.6438,9.1463,8.8365,28,63,7,11.6667,0,60,False,False
+characteristic,Quality characteristic,FS,914,25.0411,48.9293,47.7035,60,68,94,10.2845,55,859,False,False
+characteristic,Quality characteristic,SE,257,7.0411,13.758,13.4134,61,76,16,6.2257,24,233,False,False
+characteristic,Quality characteristic,PE,192,5.2603,10.2784,10.0209,52,8,22,11.4583,18,174,False,False
+characteristic,Quality characteristic,IC,173,4.7397,9.2612,9.0292,47,49,38,21.9653,18,155,False,False
+characteristic,Quality characteristic,RE,156,4.274,8.3512,8.142,53,71,17,10.8974,11,145,False,False
+characteristic,Quality characteristic,C,95,2.6027,5.0857,4.9582,32,70,25,26.3158,10,85,False,False
+characteristic,Quality characteristic,FL,60,1.6438,3.212,3.1315,32,6,5,8.3333,2,58,False,False
+characteristic,Quality characteristic,MN,43,1.1781,2.3019,2.2443,18,50,6,13.9535,0,43,False,False
+characteristic,Quality characteristic,SF,19,0.5205,1.0171,0.9916,3,68,17,89.4737,0,19,True,True
+characteristic,Quality characteristic,Quality-in-use,7,0.1918,0.3747,0.3653,4,5,2,28.5714,1,6,True,True
+subCharacteristic,Quality sub-characteristic,FS.APP,788,21.589,42.3428,37.7575,58,70,75,9.5178,51,737,False,False
+subCharacteristic,Quality sub-characteristic,SE.CON,146,4.0,7.8452,6.9957,52,4,9,6.1644,17,129,False,False
+subCharacteristic,Quality sub-characteristic,PE.TBE,136,3.726,7.3079,6.5165,46,8,17,12.5,11,125,False,False
+subCharacteristic,Quality sub-characteristic,FS.COR,111,3.0411,5.9645,5.3186,27,68,34,30.6306,4,107,False,False
+subCharacteristic,Quality sub-characteristic,C.IOP,85,2.3288,4.5674,4.0728,29,70,25,29.4118,10,75,False,False
+subCharacteristic,Quality sub-characteristic,IC.OPE,83,2.274,4.46,3.977,37,49,15,18.0723,5,78,False,False
+subCharacteristic,Quality sub-characteristic,SE.INT,77,2.1096,4.1376,3.6895,41,49,6,7.7922,3,74,False,False
+subCharacteristic,Quality sub-characteristic,RE.AVA,68,1.863,3.6539,3.2583,36,49,7,10.2941,8,60,False,False
+subCharacteristic,Quality sub-characteristic,SE.AUT,57,1.5616,3.0629,2.7312,32,82,9,15.7895,4,53,False,False
+subCharacteristic,Quality sub-characteristic,PE.CAP,54,1.4795,2.9017,2.5874,25,58,7,12.963,7,47,False,False
+subCharacteristic,Quality sub-characteristic,RE.FTO,43,1.1781,2.3106,2.0604,19,58,9,20.9302,1,42,False,False
+subCharacteristic,Quality sub-characteristic,RE.REC,42,1.1507,2.2569,2.0125,21,77,7,16.6667,2,40,False,False
+subCharacteristic,Quality sub-characteristic,FL.ADA,41,1.1233,2.2031,1.9645,28,6,3,7.3171,1,40,False,False
+subCharacteristic,Quality sub-characteristic,IC.SDE,35,0.9589,1.8807,1.677,17,49,13,37.1429,2,33,False,False
+subCharacteristic,Quality sub-characteristic,IC.LEA,31,0.8493,1.6658,1.4854,20,2,4,12.9032,10,21,False,False
+subCharacteristic,Quality sub-characteristic,PE.RUT,23,0.6301,1.2359,1.1021,14,58,6,26.087,0,23,True,False
+subCharacteristic,Quality sub-characteristic,FS.COM,23,0.6301,1.2359,1.1021,14,70,5,21.7391,0,23,True,False
+subCharacteristic,Quality sub-characteristic,SE.ACC,20,0.5479,1.0747,0.9583,12,4,3,15.0,2,18,True,False
+subCharacteristic,Quality sub-characteristic,IC.ARE,19,0.5205,1.021,0.9104,14,49,4,21.0526,3,16,True,False
+subCharacteristic,Quality sub-characteristic,SE.RES,19,0.5205,1.021,0.9104,12,3,2,10.5263,2,17,True,False
+subCharacteristic,Quality sub-characteristic,IC.INC,19,0.5205,1.021,0.9104,9,49,7,36.8421,0,19,True,False
+subCharacteristic,Quality sub-characteristic,MN.MDF,19,0.5205,1.021,0.9104,13,6,4,21.0526,0,19,True,False
+subCharacteristic,Quality sub-characteristic,MN.ANA,18,0.4932,0.9672,0.8625,7,58,6,33.3333,0,18,True,False
+subCharacteristic,Quality sub-characteristic,FL.SCA,17,0.4658,0.9135,0.8146,12,58,4,23.5294,1,16,True,False
+subCharacteristic,Quality sub-characteristic,RE.FAU,17,0.4658,0.9135,0.8146,14,6,2,11.7647,0,17,True,False
+subCharacteristic,Quality sub-characteristic,IC.UEN,14,0.3836,0.7523,0.6708,13,6,2,14.2857,3,11,True,False
+subCharacteristic,Quality sub-characteristic,IC.UAS,13,0.3562,0.6985,0.6229,6,49,7,53.8462,0,13,True,False
+subCharacteristic,Quality sub-characteristic,IC.UEP,11,0.3014,0.5911,0.5271,9,49,3,27.2727,1,10,True,False
+subCharacteristic,Quality sub-characteristic,C.CEX,10,0.274,0.5373,0.4792,10,6,1,10.0,0,10,True,False
+subCharacteristic,Quality sub-characteristic,MN.TST,10,0.274,0.5373,0.4792,7,52,3,30.0,0,10,True,False
+subCharacteristic,Quality sub-characteristic,SF.OPC,9,0.2466,0.4836,0.4312,2,68,8,88.8889,0,9,True,True
+subCharacteristic,Quality sub-characteristic,SF.FSA,7,0.1918,0.3761,0.3354,1,68,7,100.0,0,7,True,True
+subCharacteristic,Quality sub-characteristic,FL.INS,5,0.137,0.2687,0.2396,5,6,1,20.0,0,5,True,False
+subCharacteristic,Quality sub-characteristic,SE.NRE,5,0.137,0.2687,0.2396,5,12,1,20.0,0,5,True,False
+subCharacteristic,Quality sub-characteristic,SF.HAW,3,0.0822,0.1612,0.1437,2,68,2,66.6667,0,3,True,True
+subCharacteristic,Quality sub-characteristic,FL.REP,3,0.0822,0.1612,0.1437,3,50,1,33.3333,0,3,True,True
+subCharacteristic,Quality sub-characteristic,MN.REU,2,0.0548,0.1075,0.0958,2,6,1,50.0,0,2,True,True
+subCharacteristic,Quality sub-characteristic,MN.MOD,2,0.0548,0.1075,0.0958,2,23,1,50.0,0,2,True,True
+subCharacteristic,Quality sub-characteristic,SF.RID,2,0.0548,0.1075,0.0958,1,68,2,100.0,0,2,True,True

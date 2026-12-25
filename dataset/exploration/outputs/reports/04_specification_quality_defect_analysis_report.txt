@@ -1,0 +1,326 @@
+================================================================================
+04 | SPECIFICATION QUALITY DEFECT ANALYSIS
+================================================================================
+Execution time: 2026-12-12T02:00:48.377877
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Dataset : Promise++_utf8_candidate.csv
+Records : 3650
+Provenance checksum: PASS
+
+2. QUALITY ANNOTATION APPLICABILITY
+--------------------------------------------------------------------------------
+Total entries           : 3650
+Non-requirement entries : 171
+Complete quality labels : 3479
+Applicability anomalies : 0
+Analysis population: 3479
+Projects represented: 88
+
+3. INDIVIDUAL DEFECT DISTRIBUTION
+--------------------------------------------------------------------------------
+
+Defect: Non-conformance
+Positive records : 2245 (64.5300%)
+Negative records : 1234 (35.4700%)
+Positive projects: 88
+Negative projects: 70
+Mixed projects   : 70
+Imbalance ratio  : 1.8193
+
+Defect: Non-singularity
+Positive records : 1236 (35.5275%)
+Negative records : 2243 (64.4725%)
+Positive projects: 80
+Negative projects: 86
+Mixed projects   : 78
+Imbalance ratio  : 1.8147
+
+Defect: Ambiguity
+Positive records : 2265 (65.1049%)
+Negative records : 1214 (34.8951%)
+Positive projects: 86
+Negative projects: 79
+Mixed projects   : 77
+Imbalance ratio  : 1.8657
+
+4. DEFECT CARDINALITY DISTRIBUTION
+--------------------------------------------------------------------------------
+0 defects:   359 (10.3191%)
+1 defects:  1164 (33.4579%)
+2 defects:  1286 (36.9646%)
+3 defects:   670 (19.2584%)
+
+Mean defects per requirement: 1.6516
+Defect-free requirements     : 359
+Requirements with defects    : 3120
+Requirements with all defects: 670
+
+5. DEFECT COMBINATIONS
+--------------------------------------------------------------------------------
+000 | No defects                                       |   359 |  10.319%
+001 | Ambiguity                                        |   546 |  15.694%
+010 | Non-singularity                                  |   120 |   3.449%
+011 | Non-singularity + Ambiguity                      |   209 |   6.008%
+100 | Non-conformance                                  |   498 |  14.315%
+101 | Non-conformance + Ambiguity                      |   840 |  24.145%
+110 | Non-conformance + Non-singularity                |   237 |   6.812%
+111 | Non-conformance + Non-singularity + Ambiguity    |   670 |  19.258%
+
+6. PAIRWISE DEFECT ASSOCIATIONS
+--------------------------------------------------------------------------------
+
+Non-conformance vs Non-singularity
+Both positive: 907
+Both negative: 905
+Jaccard      : 0.3524
+Phi          : 0.1373
+P(B | A)     : 0.4040
+P(A | B)     : 0.7338
+
+Non-conformance vs Ambiguity
+Both positive: 1510
+Both negative: 479
+Jaccard      : 0.5033
+Phi          : 0.0610
+P(B | A)     : 0.6726
+P(A | B)     : 0.6667
+
+Non-singularity vs Ambiguity
+Both positive: 879
+Both negative: 857
+Jaccard      : 0.3352
+Phi          : 0.0936
+P(B | A)     : 0.7112
+P(A | B)     : 0.3881
+
+Associations are descriptive and do not establish causation.
+
+7. DEFECT PREVALENCE BY SUBGROUP
+--------------------------------------------------------------------------------
+
+Grouping variable: pilotFlag
+
+  Group='0' | N=3281
+    non_conformance     : 65.44%
+    non_singularity     : 35.63%
+    ambiguity           : 65.62%
+    Mean defect count    : 1.6669
+
+  Group='1' | N=198
+    non_conformance     : 49.49%
+    non_singularity     : 33.84%
+    ambiguity           : 56.57%
+    Mean defect count    : 1.3990
+
+Grouping variable: hasQualityProperty
+
+  Group='0' | N=1611
+    non_conformance     : 63.94%
+    non_singularity     : 30.73%
+    ambiguity           : 62.82%
+    Mean defect count    : 1.5748
+
+  Group='1' | N=1868
+    non_conformance     : 65.04%
+    non_singularity     : 39.67%
+    ambiguity           : 67.08%
+    Mean defect count    : 1.7179
+
+Grouping variable: requirementType
+
+  Group='BR' | N=8
+    non_conformance     : 62.50%
+    non_singularity     : 62.50%
+    ambiguity           : 62.50%
+    Mean defect count    : 1.8750
+
+  Group='CON' | N=591
+    non_conformance     : 64.47%
+    non_singularity     : 37.39%
+    ambiguity           : 59.90%
+    Mean defect count    : 1.6176
+
+  Group='FR' | N=1851
+    non_conformance     : 62.45%
+    non_singularity     : 33.87%
+    ambiguity           : 65.86%
+    Mean defect count    : 1.6218
+
+  Group='FR; CON' | N=40
+    non_conformance     : 62.50%
+    non_singularity     : 100.00%
+    ambiguity           : 42.50%
+    Mean defect count    : 2.0500
+
+  Group='FR; NFR' | N=27
+    non_conformance     : 81.48%
+    non_singularity     : 100.00%
+    ambiguity           : 62.96%
+    Mean defect count    : 2.4444
+
+  Group='IR' | N=59
+    non_conformance     : 74.58%
+    non_singularity     : 15.25%
+    ambiguity           : 25.42%
+    Mean defect count    : 1.1525
+
+  Group='IR; CON' | N=7
+    non_conformance     : 85.71%
+    non_singularity     : 100.00%
+    ambiguity           : 85.71%
+    Mean defect count    : 2.7143
+
+  Group='IR; FR' | N=9
+    non_conformance     : 44.44%
+    non_singularity     : 100.00%
+    ambiguity           : 77.78%
+    Mean defect count    : 2.2222
+
+  Group='IR; NFR' | N=5
+    non_conformance     : 60.00%
+    non_singularity     : 100.00%
+    ambiguity           : 80.00%
+    Mean defect count    : 2.4000
+
+  Group='NFR' | N=787
+    non_conformance     : 68.23%
+    non_singularity     : 31.00%
+    ambiguity           : 69.89%
+    Mean defect count    : 1.6912
+
+  Group='NFR; CON' | N=17
+    non_conformance     : 58.82%
+    non_singularity     : 100.00%
+    ambiguity           : 64.71%
+    Mean defect count    : 2.2353
+
+  Group='PR' | N=77
+    non_conformance     : 66.23%
+    non_singularity     : 31.17%
+    ambiguity           : 76.62%
+    Mean defect count    : 1.7403
+
+  Group='PR; CON' | N=1
+    non_conformance     : 100.00%
+    non_singularity     : 100.00%
+    ambiguity           : 100.00%
+    Mean defect count    : 3.0000
+
+8. PROJECT-LEVEL DEFECT SUPPORT
+--------------------------------------------------------------------------------
+Analyzed projects: 88
+
+Defect: Non-conformance
+Projects without positive examples: 0
+Projects without negative examples: 18
+Projects with both classes        : 70
+Projects with >=5 per class        : 41
+Median project defect rate        : 74.8057%
+Unweighted mean project rate      : 67.4773%
+Minimum project rate              : 7.6923%
+Maximum project rate              : 100.0000%
+
+Defect: Non-singularity
+Projects without positive examples: 8
+Projects without negative examples: 2
+Projects with both classes        : 78
+Projects with >=5 per class        : 52
+Median project defect rate        : 33.9744%
+Unweighted mean project rate      : 37.1076%
+Minimum project rate              : 0.0000%
+Maximum project rate              : 100.0000%
+
+Defect: Ambiguity
+Projects without positive examples: 2
+Projects without negative examples: 9
+Projects with both classes        : 77
+Projects with >=5 per class        : 48
+Median project defect rate        : 66.6667%
+Unweighted mean project rate      : 66.2399%
+Minimum project rate              : 0.0000%
+Maximum project rate              : 100.0000%
+
+9. TEXT LENGTH AND SPECIFICATION DEFECTS
+--------------------------------------------------------------------------------
+
+Defect: Non-conformance
+  Defect=0 | N=1234 | Mean words=18.92 | Median words=16.00
+  Defect=1 | N=2245 | Mean words=24.37 | Median words=19.00
+
+Defect: Non-singularity
+  Defect=0 | N=2243 | Mean words=17.31 | Median words=15.00
+  Defect=1 | N=1236 | Mean words=31.75 | Median words=26.00
+
+Defect: Ambiguity
+  Defect=0 | N=1214 | Mean words=20.14 | Median words=16.00
+  Defect=1 | N=2265 | Mean words=23.67 | Median words=19.00
+
+Text length by defect count:
+ defect_count  records  mean_words  median_words  mean_characters
+            0      359     15.2228          13.0          93.8022
+            1     1164     17.9321          16.0         112.1074
+            2     1286     22.1454          18.0         139.4813
+            3      670     34.6985          28.0         217.8537
+
+Text length is a potential explanatory variable and confounder for later analyses.
+
+10. GENERATE FIGURES
+--------------------------------------------------------------------------------
+Saved: 04_specification_defect_prevalence.png
+Saved: 04_defect_cardinality_distribution.png
+Saved: 04_defect_combination_distribution.png
+Saved: 04_defect_correlation_matrix.png
+Saved: 04_project_defect_prevalence.png
+Saved: 04_text_length_by_defect_count.png
+
+================================================================================
+FINAL SPECIFICATION QUALITY SUMMARY
+================================================================================
+Total dataset entries     : 3650
+Applicable requirements   : 3479
+Applicable projects       : 88
+Specification defect types: 3
+Defect-free requirements  : 359
+Defect-free percentage    : 10.3191%
+Defective requirements    : 3120
+Defective percentage      : 89.6809%
+All three defects         : 670
+Mean defect cardinality   : 1.6516
+
+INDIVIDUAL DEFECT SUPPORT
+         defect  positive_records  negative_records  positive_pct  negative_pct  positive_projects  negative_projects  projects_with_both_classes  imbalance_ratio
+non_conformance              2245              1234       64.5300       35.4700                 88                 70                          70           1.8193
+non_singularity              1236              2243       35.5275       64.4725                 80                 86                          78           1.8147
+      ambiguity              2265              1214       65.1049       34.8951                 86                 79                          77           1.8657
+
+Annotation reliability : PENDING
+Codebook verification  : PENDING
+Defect-error analysis  : NOT STARTED
+Dataset modified       : NO
+Model training         : NO
+Modeling approval      : PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/04_individual_defect_summary.csv
+dataset/exploration/outputs/tables/04_defect_cardinality_distribution.csv
+dataset/exploration/outputs/tables/04_defect_combination_distribution.csv
+dataset/exploration/outputs/tables/04_pairwise_defect_associations.csv
+dataset/exploration/outputs/tables/04_defect_subgroup_analysis.csv
+dataset/exploration/outputs/tables/04_project_defect_support.csv
+dataset/exploration/outputs/tables/04_defect_text_length_analysis.csv
+dataset/exploration/outputs/tables/04_text_length_by_defect_count.csv
+dataset/exploration/outputs/tables/04_requirement_level_defect_profile.csv
+dataset/exploration/outputs/figures/04_specification_defect_prevalence.png
+dataset/exploration/outputs/figures/04_defect_cardinality_distribution.png
+dataset/exploration/outputs/figures/04_defect_combination_distribution.png
+dataset/exploration/outputs/figures/04_defect_correlation_matrix.png
+dataset/exploration/outputs/figures/04_project_defect_prevalence.png
+dataset/exploration/outputs/figures/04_text_length_by_defect_count.png
+dataset/exploration/outputs/reports/04_specification_quality_defect_analysis_report.txt
+
+================================================================================
+04 | SPECIFICATION QUALITY DEFECT ANALYSIS COMPLETED
+================================================================================

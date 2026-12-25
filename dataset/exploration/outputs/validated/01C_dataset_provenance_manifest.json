@@ -1,0 +1,37 @@
+{
+  "script": "01C_dataset_reconciliation.py",
+  "execution_time": "2026-12-12T01:54:36.771383",
+  "source": "dataset/raw/Promise++_full.csv",
+  "source_sha256": "095233af859b620fee83b24bfcfbee466e21eea3d3e6057d3c4f018993d6b156",
+  "candidate": "dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv",
+  "candidate_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "rows": 3650,
+  "columns": [
+    "requirementID",
+    "projectID",
+    "requirementText",
+    "_OriginalClass_",
+    "pilotFlag",
+    "requirementType",
+    "constraintCategory",
+    "isConforming",
+    "isAtomic",
+    "isAmbiguous",
+    "hasQualityProperty",
+    "characteristic",
+    "subCharacteristic"
+  ],
+  "records_discarded": 0,
+  "annotations_modified": 0,
+  "original_files_modified": false,
+  "utf8_validation": "PASS",
+  "structural_validation": "PASS",
+  "semantic_validation": "PENDING",
+  "version_approval": "PENDING",
+  "dataset_approval": "PENDING",
+  "character_conversion_policy": {
+    "valid_utf8": "Preserved",
+    "0xA9": "U+00A9, context-supported",
+    "0xE2": "U+00E2, provisional representation"
+  }
+}

@@ -1,0 +1,242 @@
+================================================================================
+08 | PROJECT-LEVEL DISTRIBUTION AND PROVENANCE ANALYSIS
+================================================================================
+Execution time: 2026-12-12T02:12:54.630306
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+2. PROJECT SIZE AND CONCENTRATION
+--------------------------------------------------------------------------------
+
+Population: all_entries
+Records              : 3650
+Projects             : 88
+Minimum project size : 1
+Median project size  : 24.00
+Maximum project size : 241
+Largest project share: 6.60%
+Top 5 project share  : 24.44%
+Projects below 10    : 23
+Gini coefficient     : 0.5499
+Effective projects    : 38.78
+
+Population: quality_assessed
+Records              : 3479
+Projects             : 88
+Minimum project size : 1
+Median project size  : 23.00
+Maximum project size : 203
+Largest project share: 5.84%
+Top 5 project share  : 24.20%
+Projects below 10    : 24
+Gini coefficient     : 0.5540
+Effective projects    : 38.99
+
+Population: quality_assessed_nonpilot
+Records              : 3281
+Projects             : 85
+Minimum project size : 1
+Median project size  : 22.00
+Maximum project size : 203
+Largest project share: 6.19%
+Top 5 project share  : 25.66%
+Projects below 10    : 25
+Gini coefficient     : 0.5700
+Effective projects    : 36.02
+
+Population: quality_bearing
+Records              : 1868
+Projects             : 85
+Minimum project size : 1
+Median project size  : 12.00
+Maximum project size : 117
+Largest project share: 6.26%
+Top 5 project share  : 24.68%
+Projects below 10    : 37
+Gini coefficient     : 0.5531
+Effective projects    : 37.31
+
+Population: product_quality
+Records              : 1861
+Projects             : 85
+Minimum project size : 1
+Median project size  : 12.00
+Maximum project size : 117
+Largest project share: 6.29%
+Top 5 project share  : 24.77%
+Projects below 10    : 37
+Gini coefficient     : 0.5525
+Effective projects    : 37.33
+
+Population: product_quality_nonpilot
+Records              : 1726
+Projects             : 82
+Minimum project size : 1
+Median project size  : 11.00
+Maximum project size : 117
+Largest project share: 6.78%
+Top 5 project share  : 26.71%
+Projects below 10    : 38
+Gini coefficient     : 0.5669
+Effective projects    : 34.14
+
+3. INDIVIDUAL PROJECT PROFILES
+--------------------------------------------------------------------------------
+
+Ten largest projects:
+projectID  records  pilot_records  quality_assessed_records  product_quality_records  characteristic_active_labels  subCharacteristic_active_labels
+       82      241              0                       203                       56                             6                               12
+       68      195              0                       193                      117                             7                               12
+       63      187              0                       179                       73                             6                               19
+       70      148              0                       148                      113                             4                                7
+       62      121              0                       119                       42                             6                                8
+       49      118              0                       117                       80                             7                               24
+       73      117              0                       103                       64                             5                                8
+       57      113              0                       112                       52                             5                               10
+       67      113              0                       110                       46                             7                               12
+       71      113              0                       113                       78                             7                               14
+
+Projects with no product-quality records: 3
+Projects containing pilot records: 4
+Projects containing only pilot records: 3
+
+4. PROJECT-LEVEL LABEL COVERAGE
+--------------------------------------------------------------------------------
+           family                population  active_labels  zero_support_labels  labels_in_one_project  labels_below_5_projects  labels_with_support_ge_30_and_projects_ge_5
+   characteristic               all_entries             10                    0                      0                        2                                            8
+   characteristic quality_assessed_nonpilot             10                    0                      0                        2                                            8
+   characteristic           product_quality              9                    1                      0                        1                                            8
+   characteristic  product_quality_nonpilot              9                    1                      0                        1                                            8
+subCharacteristic               all_entries             39                    0                      2                        7                                           15
+subCharacteristic quality_assessed_nonpilot             39                    0                      2                        7                                           14
+subCharacteristic           product_quality             39                    0                      2                        7                                           15
+subCharacteristic  product_quality_nonpilot             39                    0                      2                        7                                           14
+
+5. PROJECT-LEVEL DEFECT SUPPORT
+--------------------------------------------------------------------------------
+              population          defect  records  positive_records  negative_records  positive_projects  negative_projects  mixed_projects  projects_with_5_per_class
+        quality_assessed non_conformance     3479              2245              1234                 88                 70              70                         41
+        quality_assessed non_singularity     3479              1236              2243                 80                 86              78                         52
+        quality_assessed       ambiguity     3479              2265              1214                 86                 79              77                         48
+         product_quality non_conformance     1861              1211               650                 83                 65              63                         23
+         product_quality non_singularity     1861               735              1126                 75                 81              71                         37
+         product_quality       ambiguity     1861              1247               614                 81                 72              68                         31
+product_quality_nonpilot non_conformance     1726              1138               588                 80                 62              60                         20
+product_quality_nonpilot non_singularity     1726               687              1039                 72                 78              68                         33
+product_quality_nonpilot       ambiguity     1726              1171               555                 78                 69              65                         28
+
+6. ORIGINAL ANNOTATION PROVENANCE
+--------------------------------------------------------------------------------
+Matched records: 3650
+Original annotation source SHA-256: 027663b21852d8e57a7080db5080c97e98021d755242be39296c2ad2e1e7bae7
+
+7. PROJECT-LEVEL ANNOTATION REVISIONS
+--------------------------------------------------------------------------------
+
+Variable: isConforming
+  all_applicable          | N=3479 | consensus=3447 | revised=  57 | rate=1.65%
+  nonpilot                | N=3281 | consensus=3251 | revised=  51 | rate=1.57%
+  exact_text_unchanged    | N=3121 | consensus=3097 | revised=  47 | rate=1.52%
+  text_changed            | N= 358 | consensus= 350 | revised=  10 | rate=2.86%
+  product_quality         | N=1861 | consensus=1847 | revised=  33 | rate=1.79%
+
+Variable: isAtomic
+  all_applicable          | N=3479 | consensus=3440 | revised= 916 | rate=26.63%
+  nonpilot                | N=3281 | consensus=3250 | revised= 878 | rate=27.02%
+  exact_text_unchanged    | N=3121 | consensus=3090 | revised= 790 | rate=25.57%
+  text_changed            | N= 358 | consensus= 350 | revised= 126 | rate=36.00%
+  product_quality         | N=1861 | consensus=1835 | revised= 554 | rate=30.19%
+
+Variable: isAmbiguous
+  all_applicable          | N=3479 | consensus=2374 | revised=  50 | rate=2.11%
+  nonpilot                | N=3281 | consensus=2267 | revised=  49 | rate=2.16%
+  exact_text_unchanged    | N=3121 | consensus=2130 | revised=  47 | rate=2.21%
+  text_changed            | N= 358 | consensus= 244 | revised=   3 | rate=1.23%
+  product_quality         | N=1861 | consensus=1231 | revised=  26 | rate=2.11%
+
+Variable: hasQualityProperty
+  all_applicable          | N=3479 | consensus=3025 | revised= 669 | rate=22.12%
+  nonpilot                | N=3281 | consensus=2859 | revised= 644 | rate=22.53%
+  exact_text_unchanged    | N=3121 | consensus=2714 | revised= 622 | rate=22.92%
+  text_changed            | N= 358 | consensus= 311 | revised=  47 | rate=15.11%
+  product_quality         | N=1861 | consensus=1630 | revised= 230 | rate=14.11%
+
+Highest singularity revision counts by project:
+variable projectID  applicable_records  original_consensus_records  consensus_revised_records  consensus_revision_pct  text_changed_records
+isAtomic        73                 103                         103                         57               55.339806                     5
+isAtomic        57                 112                         110                         51               46.363636                     3
+isAtomic        68                 193                         187                         45               24.064171                     4
+isAtomic        63                 179                         179                         41               22.905028                    12
+isAtomic        62                 119                         119                         40               33.613445                     9
+isAtomic        49                 117                         116                         32               27.586207                     8
+isAtomic         8                  92                          92                         32               34.782609                     8
+isAtomic        71                 113                         113                         29               25.663717                     0
+isAtomic        58                  91                          83                         25               30.120482                    81
+isAtomic        66                  49                          49                         24               48.979592                    11
+
+Projects with text-version changes: 57
+Total text-version changes: 385
+
+8. SOURCE PROVENANCE LIMITATIONS
+--------------------------------------------------------------------------------
+Explicit source/domain columns: []
+Project IDs are available, but project domain and organization identities are not inferred.
+Original annotation matching confirms ID-level provenance, not complete text or label equivalence.
+
+9. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+08 | FINAL PROJECT DISTRIBUTION SUMMARY
+================================================================================
+               population  records  projects  median_project_size  maximum_project_size  largest_project_share_pct  gini_coefficient  effective_project_count
+              all_entries     3650        88                 24.0                   241                     6.6027            0.5499                  38.7792
+         quality_assessed     3479        88                 23.0                   203                     5.8350            0.5540                  38.9907
+quality_assessed_nonpilot     3281        85                 22.0                   203                     6.1871            0.5700                  36.0233
+          quality_bearing     1868        85                 12.0                   117                     6.2634            0.5531                  37.3065
+          product_quality     1861        85                 12.0                   117                     6.2869            0.5525                  37.3255
+ product_quality_nonpilot     1726        82                 11.0                   117                     6.7787            0.5669                  34.1379
+
+ANNOTATION CONSENSUS REVISION SUMMARY
+          variable  original_consensus_records  consensus_revised_records  consensus_revision_pct  affected_projects
+      isConforming                        3447                         57                  1.6536                 24
+          isAtomic                        3440                        916                 26.6279                 78
+       isAmbiguous                        2374                         50                  2.1061                 25
+hasQualityProperty                        3025                        669                 22.1157                 66
+
+Project-disjoint partition approval: PENDING
+Annotation revision rationale      : UNVERIFIED
+Codebook version identity          : UNVERIFIED
+Cross-dataset provenance           : NOT VERIFIED
+Dataset modeling approval          : PENDING
+Original dataset modified          : NO
+Records removed                    : 0
+Model training                     : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/figures/08_project_size_distribution.png
+dataset/exploration/outputs/figures/08_product_quality_project_support.png
+dataset/exploration/outputs/figures/08_project_concentration_lorenz_curves.png
+dataset/exploration/outputs/figures/08_original_consensus_revision_rates.png
+dataset/exploration/outputs/figures/08_product_quality_defect_project_support.png
+dataset/exploration/outputs/tables/08_population_project_summary.csv
+dataset/exploration/outputs/tables/08_population_project_support.csv
+dataset/exploration/outputs/tables/08_individual_project_profiles.csv
+dataset/exploration/outputs/tables/08_label_project_concentration.csv
+dataset/exploration/outputs/tables/08_label_project_coverage_summary.csv
+dataset/exploration/outputs/tables/08_defect_project_support.csv
+dataset/exploration/outputs/tables/08_defect_population_summary.csv
+dataset/exploration/outputs/tables/08_annotation_revision_summary.csv
+dataset/exploration/outputs/tables/08_project_annotation_revisions.csv
+dataset/exploration/outputs/tables/08_project_text_version_summary.csv
+dataset/exploration/outputs/tables/08_requirement_provenance_profile.csv
+dataset/exploration/outputs/reports/08_project_distribution_provenance_report.txt
+
+================================================================================
+08 | PROJECT DISTRIBUTION AND PROVENANCE ANALYSIS COMPLETED
+================================================================================

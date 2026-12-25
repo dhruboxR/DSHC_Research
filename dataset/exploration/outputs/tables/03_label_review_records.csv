@@ -1,0 +1,15 @@
+family,requirementID,projectID,observed_value,review_reason
+characteristic,123,3,Quality-in-use,QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic,123,3,Quality-in-use,QUALITY_PRESENT_CHILD_UNSPECIFIED
+characteristic,246,5,Quality-in-use,QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic,246,5,Quality-in-use,QUALITY_PRESENT_CHILD_UNSPECIFIED
+characteristic,247,5,Quality-in-use,QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic,247,5,Quality-in-use,QUALITY_PRESENT_CHILD_UNSPECIFIED
+characteristic,318,6,Quality-in-use,QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic,318,6,Quality-in-use,QUALITY_PRESENT_CHILD_UNSPECIFIED
+characteristic,320,6,Quality-in-use,QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic,320,6,Quality-in-use,QUALITY_PRESENT_CHILD_UNSPECIFIED
+characteristic,421,8,Quality-in-use,QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic,421,8,Quality-in-use,QUALITY_PRESENT_CHILD_UNSPECIFIED
+characteristic,422,8,Quality-in-use,QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic,422,8,Quality-in-use,QUALITY_PRESENT_CHILD_UNSPECIFIED

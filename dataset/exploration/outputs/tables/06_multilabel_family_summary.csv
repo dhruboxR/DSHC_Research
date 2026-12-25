@@ -1,0 +1,5 @@
+family,labeled_records,active_labels,multi_label_records,multi_label_pct,possible_pairs,observed_pairs,pairs_with_support_ge_5,unique_combinations,rare_combinations_below_5,single_project_combinations
+requirementType,3650,7,106,2.904109589041096,21,7,6,14,1,1
+constraintCategory,656,6,23,3.5060975609756095,15,9,2,15,7,5
+characteristic,1868,10,48,2.569593147751606,45,19,2,29,17,10
+subCharacteristic,1861,39,195,10.47823750671682,741,79,12,109,69,46

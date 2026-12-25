@@ -1,0 +1,206 @@
+column,value,count,pct_all_records,pct_nonblank_records
+_OriginalClass_,F,2237,61.2877,61.2877
+_OriginalClass_,SE,237,6.4932,6.4932
+_OriginalClass_,US,212,5.8082,5.8082
+_OriginalClass_,L,209,5.726,5.726
+_OriginalClass_,PE,162,4.4384,4.4384
+_OriginalClass_,O,154,4.2192,4.2192
+_OriginalClass_,SC,94,2.5753,2.5753
+_OriginalClass_,LF,89,2.4384,2.4384
+_OriginalClass_,PO,75,2.0548,2.0548
+_OriginalClass_,MN,75,2.0548,2.0548
+_OriginalClass_,A,71,1.9452,1.9452
+_OriginalClass_,FT,35,0.9589,0.9589
+pilotFlag,0,3451,94.5479,94.5479
+pilotFlag,1,199,5.4521,5.4521
+requirementType,FR,1851,50.7123,50.7123
+requirementType,NFR,787,21.5616,21.5616
+requirementType,CON,591,16.1918,16.1918
+requirementType,NRQ,171,4.6849,4.6849
+requirementType,PR,77,2.1096,2.1096
+requirementType,IR,59,1.6164,1.6164
+requirementType,FR; CON,40,1.0959,1.0959
+requirementType,FR; NFR,27,0.7397,0.7397
+requirementType,NFR; CON,17,0.4658,0.4658
+requirementType,IR; FR,9,0.2466,0.2466
+requirementType,BR,8,0.2192,0.2192
+requirementType,IR; CON,7,0.1918,0.1918
+requirementType,IR; NFR,5,0.137,0.137
+requirementType,PR; CON,1,0.0274,0.0274
+constraintCategory,<BLANK>,2994,82.0274,
+constraintCategory,Technical constraint,199,5.4521,30.3354
+constraintCategory,External/Organizational constraint,113,3.0959,17.2256
+constraintCategory,Design constraint,111,3.0411,16.9207
+constraintCategory,Regulatory/Standards constraint,85,2.3288,12.9573
+constraintCategory,Look and feel constraint,74,2.0274,11.2805
+constraintCategory,Implementation constraint,51,1.3973,7.7744
+constraintCategory,Look and feel constraint; Regulatory/Standards constraint,6,0.1644,0.9146
+constraintCategory,Technical constraint; Implementation constraint,5,0.137,0.7622
+constraintCategory,Design constraint; Look and feel constraint,4,0.1096,0.6098
+constraintCategory,Implementation constraint; Regulatory/Standards constraint,2,0.0548,0.3049
+constraintCategory,Technical constraint; External/Organizational constraint,2,0.0548,0.3049
+constraintCategory,Design constraint; External/Organizational constraint,1,0.0274,0.1524
+constraintCategory,Design constraint; Technical constraint,1,0.0274,0.1524
+constraintCategory,Implementation constraint; External/Organizational constraint,1,0.0274,0.1524
+constraintCategory,Design constraint; Implementation constraint,1,0.0274,0.1524
+isConforming,0,2245,61.5068,64.53
+isConforming,1,1234,33.8082,35.47
+isConforming,<BLANK>,171,4.6849,
+isAtomic,1,2243,61.4521,64.4725
+isAtomic,0,1236,33.863,35.5275
+isAtomic,<BLANK>,171,4.6849,
+isAmbiguous,1,2265,62.0548,65.1049
+isAmbiguous,0,1214,33.2603,34.8951
+isAmbiguous,<BLANK>,171,4.6849,
+hasQualityProperty,1,1868,51.1781,53.6936
+hasQualityProperty,0,1611,44.137,46.3064
+hasQualityProperty,<BLANK>,171,4.6849,
+characteristic,<BLANK>,1782,48.8219,
+characteristic,FS,904,24.7671,48.394
+characteristic,SE,248,6.7945,13.2762
+characteristic,PE,168,4.6027,8.9936
+characteristic,IC,165,4.5205,8.833
+characteristic,RE,137,3.7534,7.334
+characteristic,C,88,2.411,4.7109
+characteristic,FL,49,1.3425,2.6231
+characteristic,MN,37,1.0137,1.9807
+characteristic,SF,17,0.4658,0.9101
+characteristic,PE; FL,7,0.1918,0.3747
+characteristic,Quality-in-use,7,0.1918,0.3747
+characteristic,PE; RE,5,0.137,0.2677
+characteristic,C; PE,3,0.0822,0.1606
+characteristic,SE; RE,3,0.0822,0.1606
+characteristic,PE; FS,3,0.0822,0.1606
+characteristic,IC; RE,2,0.0548,0.1071
+characteristic,C; RE,2,0.0548,0.1071
+characteristic,MN; FL,2,0.0548,0.1071
+characteristic,RE; PE,2,0.0548,0.1071
+characteristic,RE; FS,2,0.0548,0.1071
+characteristic,FS; SE,2,0.0548,0.1071
+characteristic,RE; IC,2,0.0548,0.1071
+characteristic,SE; C,1,0.0274,0.0535
+characteristic,FL; MN,1,0.0274,0.0535
+characteristic,IC; PE,1,0.0274,0.0535
+characteristic,IC; FS,1,0.0274,0.0535
+characteristic,SE; IC,1,0.0274,0.0535
+characteristic,FL; PE,1,0.0274,0.0535
+characteristic,SE; MN,1,0.0274,0.0535
+characteristic,C; MN,1,0.0274,0.0535
+characteristic,SF; PE,1,0.0274,0.0535
+characteristic,SF; FS,1,0.0274,0.0535
+characteristic,MN; IC,1,0.0274,0.0535
+characteristic,FS; PE,1,0.0274,0.0535
+characteristic,RE; SE,1,0.0274,0.0535
+subCharacteristic,<BLANK>,1789,49.0137,
+subCharacteristic,FS.APP,776,21.2603,41.698
+subCharacteristic,PE.TBE,109,2.9863,5.8571
+subCharacteristic,FS.COR,107,2.9315,5.7496
+subCharacteristic,SE.CON,94,2.5753,5.051
+subCharacteristic,C.IOP,78,2.137,4.1913
+subCharacteristic,RE.AVA,58,1.589,3.1166
+subCharacteristic,IC.OPE,53,1.4521,2.8479
+subCharacteristic,SE.INT,40,1.0959,2.1494
+subCharacteristic,FL.ADA,36,0.9863,1.9344
+subCharacteristic,SE.AUT,32,0.8767,1.7195
+subCharacteristic,PE.CAP,31,0.8493,1.6658
+subCharacteristic,RE.REC,29,0.7945,1.5583
+subCharacteristic,SE.CON; SE.INT,25,0.6849,1.3434
+subCharacteristic,RE.FTO,23,0.6301,1.2359
+subCharacteristic,IC.SDE,19,0.5205,1.021
+subCharacteristic,IC.LEA,17,0.4658,0.9135
+subCharacteristic,SE.CON; SE.AUT,16,0.4384,0.8598
+subCharacteristic,PE.RUT,14,0.3836,0.7523
+subCharacteristic,SE.RES,13,0.3562,0.6985
+subCharacteristic,RE.FAU,13,0.3562,0.6985
+subCharacteristic,FS.COM,13,0.3562,0.6985
+subCharacteristic,MN.ANA,12,0.3288,0.6448
+subCharacteristic,IC.ARE,11,0.3014,0.5911
+subCharacteristic,IC.INC,11,0.3014,0.5911
+subCharacteristic,SE.ACC,10,0.274,0.5373
+subCharacteristic,IC.UAS,10,0.274,0.5373
+subCharacteristic,MN.MDF,10,0.274,0.5373
+subCharacteristic,C.CEX,10,0.274,0.5373
+subCharacteristic,RE.FTO; RE.REC,10,0.274,0.5373
+subCharacteristic,IC.OPE; IC.LEA,8,0.2192,0.4299
+subCharacteristic,FS.APP; FS.COM,8,0.2192,0.4299
+subCharacteristic,SF.OPC,7,0.1918,0.3761
+subCharacteristic,IC.OPE; IC.UEN,6,0.1644,0.3224
+subCharacteristic,PE.CAP; PE.TBE,6,0.1644,0.3224
+subCharacteristic,MN.TST,6,0.1644,0.3224
+subCharacteristic,SF.FSA,6,0.1644,0.3224
+subCharacteristic,IC.OPE; IC.SDE,5,0.137,0.2687
+subCharacteristic,PE.RUT; PE.TBE,5,0.137,0.2687
+subCharacteristic,FL.SCA,5,0.137,0.2687
+subCharacteristic,PE.CAP; FL.SCA,4,0.1096,0.2149
+subCharacteristic,IC.ARE; IC.INC,4,0.1096,0.2149
+subCharacteristic,SE.ACC; SE.NRE,4,0.1096,0.2149
+subCharacteristic,SE.CON; SE.AUT; SE.INT,4,0.1096,0.2149
+subCharacteristic,RE.AVA; RE.FTO,4,0.1096,0.2149
+subCharacteristic,IC.OPE; IC.UEN; IC.SDE; IC.LEA,3,0.0822,0.1612
+subCharacteristic,IC.UEP,3,0.0822,0.1612
+subCharacteristic,C.IOP; PE.TBE,3,0.0822,0.1612
+subCharacteristic,FL.INS,3,0.0822,0.1612
+subCharacteristic,IC.ARE; IC.SDE,3,0.0822,0.1612
+subCharacteristic,MN.ANA; MN.TST,3,0.0822,0.1612
+subCharacteristic,SE.RES; SE.INT,3,0.0822,0.1612
+subCharacteristic,IC.OPE; IC.UEN; IC.SDE,2,0.0548,0.1075
+subCharacteristic,PE.CAP; RE.AVA,2,0.0548,0.1075
+subCharacteristic,FL.ADA; FL.INS,2,0.0548,0.1075
+subCharacteristic,C.IOP; RE.FAU,2,0.0548,0.1075
+subCharacteristic,PE.TBE; FS.COM,2,0.0548,0.1075
+subCharacteristic,MN.MDF; FL.SCA,2,0.0548,0.1075
+subCharacteristic,MN.MOD; MN.MDF,2,0.0548,0.1075
+subCharacteristic,SE.AUT; SE.ACC,2,0.0548,0.1075
+subCharacteristic,SF.HAW,2,0.0548,0.1075
+subCharacteristic,IC.UEP; IC.SDE,2,0.0548,0.1075
+subCharacteristic,IC.INC; IC.UAS,2,0.0548,0.1075
+subCharacteristic,PE.CAP; PE.RUT,2,0.0548,0.1075
+subCharacteristic,RE.FTO; FS.APP,2,0.0548,0.1075
+subCharacteristic,PE.CAP; PE.TBE; FL.SCA,2,0.0548,0.1075
+subCharacteristic,FL.SCA; FL.REP; FL.ADA,2,0.0548,0.1075
+subCharacteristic,MN.ANA; MN.MDF,2,0.0548,0.1075
+subCharacteristic,RE.FTO; IC.UEP,2,0.0548,0.1075
+subCharacteristic,SE.CON; C.IOP,1,0.0274,0.0537
+subCharacteristic,SE.RES; SE.INT; RE.FTO,1,0.0274,0.0537
+subCharacteristic,IC.UEP; RE.FTO,1,0.0274,0.0537
+subCharacteristic,FL.ADA; MN.MDF,1,0.0274,0.0537
+subCharacteristic,MN.MDF; MN.REU,1,0.0274,0.0537
+subCharacteristic,IC.LEA; PE.TBE,1,0.0274,0.0537
+subCharacteristic,PE.TBE; FS.COR,1,0.0274,0.0537
+subCharacteristic,IC.UEN,1,0.0274,0.0537
+subCharacteristic,IC.LEA; FS.APP,1,0.0274,0.0537
+subCharacteristic,SE.RES; SE.CON,1,0.0274,0.0537
+subCharacteristic,RE.FAU; PE.TBE,1,0.0274,0.0537
+subCharacteristic,PE.CAP; RE.FAU,1,0.0274,0.0537
+subCharacteristic,PE.CAP; PE.TBE; RE.AVA,1,0.0274,0.0537
+subCharacteristic,PE.CAP; PE.TBE; PE.RUT; FL.SCA,1,0.0274,0.0537
+subCharacteristic,SE.CON; SE.INT; SE.AUT; SE.ACC,1,0.0274,0.0537
+subCharacteristic,SE.AUT; RE.AVA,1,0.0274,0.0537
+subCharacteristic,IC.UEP; RE.REC,1,0.0274,0.0537
+subCharacteristic,IC.OPE; IC.UEP,1,0.0274,0.0537
+subCharacteristic,IC.OPE; IC.INC; IC.UAS,1,0.0274,0.0537
+subCharacteristic,IC.INC; IC.OPE; IC.UEN,1,0.0274,0.0537
+subCharacteristic,SE.ACC; SE.CON; IC.LEA,1,0.0274,0.0537
+subCharacteristic,IC.OPE; IC.ARE; IC.SDE,1,0.0274,0.0537
+subCharacteristic,SE.INT; SE.ACC,1,0.0274,0.0537
+subCharacteristic,FL.REP,1,0.0274,0.0537
+subCharacteristic,PE.CAP; PE.TBE; RE.REC,1,0.0274,0.0537
+subCharacteristic,PE.CAP; PE.TBE; PE.RUT,1,0.0274,0.0537
+subCharacteristic,FL.SCA; PE.CAP,1,0.0274,0.0537
+subCharacteristic,SE.CON; MN.TST,1,0.0274,0.0537
+subCharacteristic,RE.AVA; PE.TBE,1,0.0274,0.0537
+subCharacteristic,C.IOP; MN.MDF,1,0.0274,0.0537
+subCharacteristic,SE.CON; SE.INT; RE.REC,1,0.0274,0.0537
+subCharacteristic,SF.OPC; SF.RID,1,0.0274,0.0537
+subCharacteristic,SF.RID,1,0.0274,0.0537
+subCharacteristic,SF.HAW; PE.TBE,1,0.0274,0.0537
+subCharacteristic,SF.FSA; SF.OPC; FS.COR,1,0.0274,0.0537
+subCharacteristic,MN.REU,1,0.0274,0.0537
+subCharacteristic,FS.COR; SE.CON,1,0.0274,0.0537
+subCharacteristic,MN.ANA; IC.OPE,1,0.0274,0.0537
+subCharacteristic,FS.COR; PE.CAP,1,0.0274,0.0537
+subCharacteristic,RE.AVA; SE.AUT,1,0.0274,0.0537
+subCharacteristic,IC.OPE; IC.UEP; IC.UEN,1,0.0274,0.0537
+subCharacteristic,SE.NRE,1,0.0274,0.0537
+subCharacteristic,FS.APP; SE.INT,1,0.0274,0.0537
+subCharacteristic,SE.RES; SE.ACC,1,0.0274,0.0537

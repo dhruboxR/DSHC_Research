@@ -1,0 +1,81 @@
+scenario,outer_folds,population,family,minimum_train_positive,minimum_calibration_positive,minimum_test_positive,active_labels,eligible_labels_in_every_fold,eligible_label_names
+normalized_duplicates,3,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_duplicates,3,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_duplicates,3,product_quality_nonpilot,characteristic,20,5,5,9,6,FL; FS; IC; PE; RE; SE
+normalized_duplicates,3,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_duplicates,3,product_quality_nonpilot,subCharacteristic,1,1,1,39,21,C.CEX; C.IOP; FL.ADA; FS.APP; FS.COM; FS.COR; IC.LEA; IC.OPE; IC.SDE; IC.UEP; MN.TST; PE.CAP; PE.TBE; RE.AVA; RE.FAU; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT; SE.RES
+normalized_duplicates,3,product_quality_nonpilot,subCharacteristic,10,2,2,39,12,C.IOP; FL.ADA; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.REC; SE.AUT; SE.CON; SE.INT
+normalized_duplicates,3,product_quality_nonpilot,subCharacteristic,20,5,5,39,5,FS.APP; FS.COR; IC.OPE; PE.TBE; SE.CON
+normalized_duplicates,3,product_quality_nonpilot,subCharacteristic,30,5,10,39,4,FS.APP; IC.OPE; PE.TBE; SE.CON
+normalized_duplicates,5,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_duplicates,5,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_duplicates,5,product_quality_nonpilot,characteristic,20,5,5,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_duplicates,5,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_duplicates,5,product_quality_nonpilot,subCharacteristic,1,1,1,39,21,C.IOP; FL.ADA; FL.SCA; FS.APP; FS.COR; IC.ARE; IC.LEA; IC.OPE; IC.SDE; MN.MDF; PE.CAP; PE.RUT; PE.TBE; RE.AVA; RE.FAU; RE.FTO; RE.REC; SE.ACC; SE.AUT; SE.CON; SE.INT
+normalized_duplicates,5,product_quality_nonpilot,subCharacteristic,10,2,2,39,12,C.IOP; FL.ADA; FS.APP; FS.COR; IC.LEA; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.FTO; SE.CON; SE.INT
+normalized_duplicates,5,product_quality_nonpilot,subCharacteristic,20,5,5,39,8,C.IOP; FS.APP; IC.OPE; PE.CAP; PE.TBE; RE.AVA; SE.CON; SE.INT
+normalized_duplicates,5,product_quality_nonpilot,subCharacteristic,30,5,10,39,2,FS.APP; SE.CON
+normalized_plus_near_085,3,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_plus_near_085,3,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_plus_near_085,3,product_quality_nonpilot,characteristic,20,5,5,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_085,3,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_085,3,product_quality_nonpilot,subCharacteristic,1,1,1,39,21,C.IOP; FL.ADA; FS.APP; FS.COM; FS.COR; IC.INC; IC.LEA; IC.OPE; IC.SDE; IC.UAS; IC.UEP; PE.CAP; PE.RUT; PE.TBE; RE.AVA; RE.FAU; RE.REC; SE.AUT; SE.CON; SE.INT; SE.RES
+normalized_plus_near_085,3,product_quality_nonpilot,subCharacteristic,10,2,2,39,11,C.IOP; FL.ADA; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_085,3,product_quality_nonpilot,subCharacteristic,20,5,5,39,7,FS.APP; FS.COR; IC.OPE; PE.TBE; RE.AVA; SE.CON; SE.INT
+normalized_plus_near_085,3,product_quality_nonpilot,subCharacteristic,30,5,10,39,6,FS.APP; FS.COR; IC.OPE; PE.TBE; SE.CON; SE.INT
+normalized_plus_near_085,5,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_plus_near_085,5,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_plus_near_085,5,product_quality_nonpilot,characteristic,20,5,5,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_plus_near_085,5,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_085,5,product_quality_nonpilot,subCharacteristic,1,1,1,39,19,C.CEX; C.IOP; FL.ADA; FL.SCA; FS.APP; FS.COR; IC.LEA; IC.OPE; IC.SDE; MN.MDF; PE.CAP; PE.TBE; RE.AVA; RE.FAU; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_085,5,product_quality_nonpilot,subCharacteristic,10,2,2,39,13,C.IOP; FL.ADA; FS.APP; FS.COR; IC.LEA; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.FTO; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_085,5,product_quality_nonpilot,subCharacteristic,20,5,5,39,9,FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_085,5,product_quality_nonpilot,subCharacteristic,30,5,10,39,4,FS.APP; PE.TBE; SE.CON; SE.INT
+normalized_plus_near_090,3,product_quality_nonpilot,characteristic,1,1,1,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_plus_near_090,3,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_plus_near_090,3,product_quality_nonpilot,characteristic,20,5,5,9,6,C; FS; IC; PE; RE; SE
+normalized_plus_near_090,3,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_090,3,product_quality_nonpilot,subCharacteristic,1,1,1,39,23,C.CEX; C.IOP; FL.ADA; FS.APP; FS.COM; FS.COR; IC.ARE; IC.INC; IC.LEA; IC.OPE; IC.SDE; IC.UEN; IC.UEP; PE.CAP; PE.RUT; PE.TBE; RE.AVA; RE.FAU; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_090,3,product_quality_nonpilot,subCharacteristic,10,2,2,39,13,C.IOP; FL.ADA; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_090,3,product_quality_nonpilot,subCharacteristic,20,5,5,39,4,FS.APP; FS.COR; PE.TBE; SE.CON
+normalized_plus_near_090,3,product_quality_nonpilot,subCharacteristic,30,5,10,39,4,FS.APP; FS.COR; PE.TBE; SE.CON
+normalized_plus_near_090,5,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_plus_near_090,5,product_quality_nonpilot,characteristic,10,2,2,9,6,C; FS; IC; PE; RE; SE
+normalized_plus_near_090,5,product_quality_nonpilot,characteristic,20,5,5,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_090,5,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_090,5,product_quality_nonpilot,subCharacteristic,1,1,1,39,17,C.IOP; FL.ADA; FS.APP; FS.COM; FS.COR; IC.ARE; IC.LEA; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.FTO; RE.REC; SE.ACC; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_090,5,product_quality_nonpilot,subCharacteristic,10,2,2,39,12,C.IOP; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_090,5,product_quality_nonpilot,subCharacteristic,20,5,5,39,5,FS.APP; FS.COR; PE.TBE; SE.CON; SE.INT
+normalized_plus_near_090,5,product_quality_nonpilot,subCharacteristic,30,5,10,39,4,FS.APP; FS.COR; PE.TBE; SE.CON
+normalized_plus_near_095,3,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_plus_near_095,3,product_quality_nonpilot,characteristic,10,2,2,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_plus_near_095,3,product_quality_nonpilot,characteristic,20,5,5,9,6,FL; FS; IC; PE; RE; SE
+normalized_plus_near_095,3,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_095,3,product_quality_nonpilot,subCharacteristic,1,1,1,39,21,C.IOP; FL.ADA; FS.APP; FS.COM; FS.COR; IC.ARE; IC.INC; IC.LEA; IC.OPE; IC.SDE; MN.TST; PE.CAP; PE.TBE; RE.AVA; RE.FTO; RE.REC; SE.ACC; SE.AUT; SE.CON; SE.INT; SE.NRE
+normalized_plus_near_095,3,product_quality_nonpilot,subCharacteristic,10,2,2,39,13,C.IOP; FL.ADA; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_095,3,product_quality_nonpilot,subCharacteristic,20,5,5,39,6,FS.APP; IC.OPE; PE.TBE; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_095,3,product_quality_nonpilot,subCharacteristic,30,5,10,39,5,FS.APP; IC.OPE; PE.TBE; SE.CON; SE.INT
+normalized_plus_near_095,5,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+normalized_plus_near_095,5,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+normalized_plus_near_095,5,product_quality_nonpilot,characteristic,20,5,5,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_095,5,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+normalized_plus_near_095,5,product_quality_nonpilot,subCharacteristic,1,1,1,39,19,C.IOP; FL.ADA; FS.APP; FS.COR; IC.LEA; IC.OPE; IC.SDE; IC.UEN; PE.CAP; PE.RUT; PE.TBE; RE.AVA; RE.FAU; RE.FTO; RE.REC; SE.ACC; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_095,5,product_quality_nonpilot,subCharacteristic,10,2,2,39,11,C.IOP; FL.ADA; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; SE.AUT; SE.CON; SE.INT
+normalized_plus_near_095,5,product_quality_nonpilot,subCharacteristic,20,5,5,39,6,FS.APP; FS.COR; IC.OPE; PE.TBE; SE.CON; SE.INT
+normalized_plus_near_095,5,product_quality_nonpilot,subCharacteristic,30,5,10,39,4,FS.APP; PE.TBE; SE.CON; SE.INT
+project_only,3,product_quality_nonpilot,characteristic,1,1,1,9,8,C; FL; FS; IC; MN; PE; RE; SE
+project_only,3,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+project_only,3,product_quality_nonpilot,characteristic,20,5,5,9,6,C; FS; IC; PE; RE; SE
+project_only,3,product_quality_nonpilot,characteristic,30,5,10,9,6,C; FS; IC; PE; RE; SE
+project_only,3,product_quality_nonpilot,subCharacteristic,1,1,1,39,24,C.CEX; C.IOP; FL.ADA; FL.SCA; FS.APP; FS.COM; FS.COR; IC.ARE; IC.INC; IC.LEA; IC.OPE; IC.SDE; IC.UEN; IC.UEP; MN.MDF; PE.CAP; PE.RUT; PE.TBE; RE.AVA; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT
+project_only,3,product_quality_nonpilot,subCharacteristic,10,2,2,39,12,C.IOP; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.FTO; RE.REC; SE.AUT; SE.CON; SE.INT
+project_only,3,product_quality_nonpilot,subCharacteristic,20,5,5,39,7,C.IOP; FS.APP; IC.OPE; PE.TBE; RE.AVA; SE.CON; SE.INT
+project_only,3,product_quality_nonpilot,subCharacteristic,30,5,10,39,5,FS.APP; IC.OPE; PE.TBE; SE.CON; SE.INT
+project_only,5,product_quality_nonpilot,characteristic,1,1,1,9,7,C; FL; FS; IC; PE; RE; SE
+project_only,5,product_quality_nonpilot,characteristic,10,2,2,9,7,C; FL; FS; IC; PE; RE; SE
+project_only,5,product_quality_nonpilot,characteristic,20,5,5,9,7,C; FL; FS; IC; PE; RE; SE
+project_only,5,product_quality_nonpilot,characteristic,30,5,10,9,5,FS; IC; PE; RE; SE
+project_only,5,product_quality_nonpilot,subCharacteristic,1,1,1,39,19,C.CEX; C.IOP; FL.ADA; FS.APP; FS.COR; IC.LEA; IC.OPE; IC.SDE; PE.CAP; PE.TBE; RE.AVA; RE.FAU; RE.FTO; RE.REC; SE.ACC; SE.AUT; SE.CON; SE.INT; SE.RES
+project_only,5,product_quality_nonpilot,subCharacteristic,10,2,2,39,12,C.IOP; FL.ADA; FS.APP; FS.COR; IC.OPE; PE.CAP; PE.TBE; RE.AVA; RE.REC; SE.AUT; SE.CON; SE.INT
+project_only,5,product_quality_nonpilot,subCharacteristic,20,5,5,39,6,FS.APP; IC.OPE; PE.TBE; SE.AUT; SE.CON; SE.INT
+project_only,5,product_quality_nonpilot,subCharacteristic,30,5,10,39,3,FS.APP; PE.TBE; SE.CON

@@ -1,0 +1,372 @@
+================================================================================
+14 | FINAL DATASET SUITABILITY ASSESSMENT
+================================================================================
+Execution time: 2026-12-12T02:27:46.924401
+
+1. DATASET INTEGRITY
+--------------------------------------------------------------------------------
+Dataset: Promise++_utf8_candidate.csv
+Records: 3650
+Projects: 88
+SHA-256: 898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70
+Dataset integrity: PASS
+
+2. PHASE 2 AUDIT COMPLETION
+--------------------------------------------------------------------------------
+00   | AVAILABLE
+       00_dataset_inventory_report.txt
+01A  | AVAILABLE
+       01A_encoding_version_report.txt
+01B  | AVAILABLE
+       01B_forensic_csv_diagnostics_report.txt
+01C  | AVAILABLE
+       01C_dataset_reconciliation_report.txt
+02   | AVAILABLE
+       02_schema_data_quality_report.txt
+03   | AVAILABLE
+       03_classification_label_distribution_report.txt
+04   | AVAILABLE
+       04_specification_quality_defect_analysis_report.txt
+05   | AVAILABLE
+       05_taxonomy_codebook_audit_report.txt
+06   | AVAILABLE
+       06_multilabel_dependency_analysis_report.txt
+07   | AVAILABLE
+       07_annotation_reliability_assessment_report.txt
+07B  | AVAILABLE
+       07B_independent_reliability_verification_report.txt
+08   | AVAILABLE
+       08_project_distribution_provenance_report.txt
+09   | AVAILABLE
+       09_duplicate_conflict_leakage_analysis_report.txt
+10   | AVAILABLE
+       10_defect_classification_associations_report.txt
+11   | AVAILABLE
+       11_annotation_circularity_shortcuts_report.txt
+12   | AVAILABLE
+       12_partition_feasibility_report.txt
+13   | AVAILABLE
+       13_statistical_evaluation_feasibility_report.txt
+
+Previous reports available: 17/17
+
+3. FINAL DATASET PROFILE
+--------------------------------------------------------------------------------
+               population  records  projects  active_parents  active_children  pilot_records  mean_words  multilabel_child_records
+              all_entries     3650        88              10               39            199     22.7132                       195
+         quality_assessed     3479        88              10               39            198     22.4389                       195
+quality_assessed_nonpilot     3281        85              10               39              0     22.5233                       185
+          quality_bearing     1868        85              10               39            136     23.9641                       195
+          product_quality     1861        85               9               39            135     23.9726                       195
+ product_quality_nonpilot     1726        82               9               39              0     24.2399                       185
+
+Provisional research population:
+Requirements: 1726
+Projects    : 82
+Population selection is provisional and defines a conditional classification task on known product-quality requirements.
+
+4. TAXONOMY SUITABILITY
+--------------------------------------------------------------------------------
+Documented product parents: 9
+Documented children       : 40
+Observed children         : 39
+Hierarchy violations      : 0
+Zero-support children     : ['SF.SIN']
+
+Level: characteristic
+Active labels: 9
+Labels below 30 examples: 1
+Single-project labels: 0
+Labels with >=30 records and >=5 projects: 8
+
+Level: subCharacteristic
+Active labels: 39
+Labels below 30 examples: 25
+Single-project labels: 2
+Labels with >=30 records and >=5 projects: 14
+
+5. QUALITY ANNOTATION SUITABILITY
+--------------------------------------------------------------------------------
+    variable candidate_defect  raw_zero_count  raw_one_count provisional_defect_value  provisional_defect_count  positive_projects  negative_projects  original_nonpilot_product_kappa  full_applicable_consensus_revision_pct        candidate_role        semantic_verification
+isConforming  non_conformance            1138            588                        0                      1138                 80                 62                           0.9831                                  1.6536     PRIMARY_CANDIDATE MANUAL_CONFIRMATION_REQUIRED
+    isAtomic  non_singularity             687           1039                        0                       687                 72                 78                           0.9436                                 26.6279 CONDITIONAL_CANDIDATE MANUAL_CONFIRMATION_REQUIRED
+ isAmbiguous        ambiguity             555           1171                        1                      1171                 78                 69                           0.3456                                  2.1061 EXPLORATORY_CANDIDATE MANUAL_CONFIRMATION_REQUIRED
+
+QUALITY LABEL SEMANTIC EVIDENCE
+
+Variable: isConforming
+  Rule: isConforming
+  Definition: The statement has an explicit subject, mandatory modal and action verb, active construction, and none of the protocol's excluded weak or malformed forms.
+  Example: Any required syntactic condition fails; no partial credit is assigned.
+
+Variable: isAtomic
+  Rule: isAtomic
+  Definition: The statement expresses one capability, constraint, or quality factor; multiple conditions on that one obligation are allowed.
+  Example: It combines independently implementable or independently verifiable obligations.
+
+Variable: isAmbiguous
+  Rule: Vague or subjective wording
+  Definition: Assign label 1 when a vague or subjective expression such as "easy" is identified. Identifying the indicator is sufficient; a second test of competing interpretations is not required.
+  Example: 56 / 2; label 1. "The product shall be easy for a realtor to learn." The indicator is "easy".
+  Rule: Ambiguous logical wording
+  Definition: Assign label 1 when ambiguous logical wording or coordination is identified, including "and/or" with an unresolved combination.
+  Example: 1009 / 49; label 1. "It should be made evident to the user when individualization and/or adaptation are used." The wording includes "and/or".
+  Rule: Open-ended or non-verifiable wording
+  Definition: Assign label 1 when the statement contains open-ended or non-verifiable wording, such as an enumeration ending in "etc.".
+  Example: 1190 / 52; label 1. "All IOC subsystems must respond to additional common commands for such activities as start, stop, initialize, reset parameters, etc." The enumeration is open-ended.
+  Rule: Relative or comparative wording
+  Definition: Assign label 1 when relative or comparative wording is identified without a specified comparison criterion.
+  Example: 2100 / 66; label 1. "Loading speed: The data system shall load as quickly as comparable productivity tools on whatever environment it is running in." The comparison tools and criterion are unspecified.
+  Rule: Loophole wording
+  Definition: Assign label 1 when an unspecified qualification such as "as appropriate" leaves discretion over the required behaviour.
+  Example: 2273 / 68; label 1. "Transitions which occur while the train is stationary, shall be initiated automatically or manually as appropriate." The indicator is "as appropriate".
+  Rule: Universal quantification implying totality
+  Definition: Assign label 1 when a universal quantifier is identified as a totality claim under the protocol. This is a study-specific coding choice, not a claim that ISO prohibits every use of "all" or "every".
+  Example: 34 / 2; label 1. "Every user of the system shall be authenticated and authorized." "Every user" expresses totality.
+  Rule: Indicator alongside a quantified criterion
+  Definition: Retain label 1 when an identified indicator is present elsewhere in a statement, even if another clause supplies a numerical target.
+  Example: 319 / 6; label 1. "The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use." "Easy" remains present alongside the target.
+  Rule: No identified indicator
+  Definition: Assign label 0 when no cue is identified and the statement admits only one interpretation. A specified recurrence interval is not an unrestricted totality claim.
+  Example: 1 / 1; label 0. "The system shall refresh the display every 60 seconds." The display action and interval are explicit.
+
+Binary polarity remains provisional until the displayed evidence is manually confirmed.
+
+6. LEAKAGE CONTROL SUITABILITY
+--------------------------------------------------------------------------------
+Normalized duplicate groups: 87
+Conflicting normalized groups: 47
+Cross-project normalized groups: 87
+
+Strictest tested candidate designs:
+                scenario outer_folds min_train_records min_calibration_records min_test_records min_calibration_components min_test_components normalized_duplicate_violations near_085_violations unseen_child_label_fold_events
+normalized_plus_near_085           3               779                     285              507                         10                  24                               0                   0                              5
+normalized_plus_near_085           5               911                     318              324                         12                  14                               0                   0                              6
+
+Reference group compatibility:
+                scenario outer_folds  reference_group_violations
+   normalized_duplicates           3                           3
+   normalized_duplicates           5                           6
+normalized_plus_near_085           3                           0
+normalized_plus_near_085           5                           0
+normalized_plus_near_090           3                           0
+normalized_plus_near_090           5                           0
+normalized_plus_near_095           3                           0
+normalized_plus_near_095           5                           0
+            project_only           3                          11
+            project_only           5                          11
+
+Candidate detected-leakage control: PASS
+Candidate reference-group compatibility: PASS
+
+7. STATISTICAL EVALUATION SUITABILITY
+--------------------------------------------------------------------------------
+
+Effective sample size sensitivity:
+                scenario outer_folds  assumed_icc min_test_records    min_effective_n   mean_effective_n  max_design_effect
+normalized_plus_near_085           3         0.00              507              507.0  575.3333333333334                1.0
+normalized_plus_near_085           3         0.01              507 335.61692126909514 370.07626760432186 1.6750989345509892
+normalized_plus_near_085           3         0.05              507 142.68609492089922 153.56065807990726  4.375494672754947
+normalized_plus_near_085           3         0.10              507  83.02616279069765  88.81381989935089  7.750989345509893
+normalized_plus_near_085           3         0.20              507 45.215303430079146  48.19707735381073 14.501978691019787
+
+Hypothetical paired detectable differences:
+ assumed_icc     min     max
+        0.00  4.8881  5.5644
+        0.01  6.3264  6.8391
+        0.05  9.6710 10.4889
+        0.10 12.6144 13.7503
+        0.20 17.0386 18.6327
+
+Illustrative 10% component risk support:
+fold calibration_records calibration_components component_zero_event_upper_bound minimum_independent_zero_event_units component_count_meets_illustrative_bound
+   1                 304                     11               0.2384041903808527                                   29                                    False
+   2                 285                     10               0.2588655508930523                                   29                                    False
+   3                 290                     10               0.2588655508930523                                   29                                    False
+
+Classification support:
+                scenario outer_folds            family active_labels labels_with_pooled_support_ge_30 labels_with_5_test_positives_every_fold labels_with_10_test_positives_every_fold labels_with_3_positive_components_every_fold unseen_label_fold_events
+normalized_plus_near_085           3    characteristic             9                                8                                       8                                        7                                            8                        1
+normalized_plus_near_085           3 subCharacteristic            39                               14                                      14                                        9                                           20                        5
+
+Defect evaluation support:
+                scenario outer_folds          defect minimum_train_positive minimum_train_negative minimum_calibration_positive minimum_calibration_negative minimum_test_positive minimum_test_negative minimum_positive_test_projects minimum_negative_test_projects all_folds_30_test_examples_per_class all_folds_5_test_projects_per_class
+normalized_plus_near_085           3       ambiguity                    530                    231                          200                           69                   320                   121                             25                             20                                 True                                True
+normalized_plus_near_085           3 non_conformance                    555                    224                          153                           98                   350                   110                             25                             18                                 True                                True
+normalized_plus_near_085           3 non_singularity                    317                    462                          113                          143                   216                   291                             21                             24                                 True                                True
+
+Descriptive defect support: PASS
+Illustrative 10% component risk bound: NOT SUPPORTED
+Formal statistical power: NOT ESTABLISHED
+
+8. RESEARCH QUESTION FEASIBILITY
+--------------------------------------------------------------------------------
+
+RQ1
+How are specification quality defects associated with hierarchical requirements classification errors across unseen projects?
+Status: CONDITIONALLY_FEASIBLE
+Required next evidence: Obtain leakage-controlled classification errors and estimate defect-error associations
+
+RQ2
+Do predicted specification defect signals improve classification error detection beyond conventional uncertainty measures?
+Status: CONDITIONALLY_FEASIBLE
+Required next evidence: Generate out-of-fold defect and classifier predictions; test incremental predictive value
+
+RQ3
+Can defect-informed selective hierarchical prediction reduce classification risk while preserving coverage and specificity?
+Status: FEASIBLE_WITH_RESTRICTED_CLAIMS
+Required next evidence: Demonstrate empirical risk-coverage improvements; do not claim unsupported formal risk guarantees
+
+RQ4
+Does joint learning of requirement classification and quality assessment improve performance compared with independent learning?
+Status: EXPLORATORY
+Required next evidence: Proceed only after independent-learning feasibility is established
+
+9. RESEARCH RISK REGISTER
+--------------------------------------------------------------------------------
+risk_id                                         risk severity                       status
+ RISK01                        Mixed source encoding   MEDIUM           PARTIALLY_RESOLVED
+ RISK02           Codebook dataset checksum mismatch     HIGH                   UNRESOLVED
+ RISK03       Binary quality-label semantic polarity     HIGH MANUAL_CONFIRMATION_REQUIRED
+ RISK04                 Fine-grained label imbalance     HIGH                   IDENTIFIED
+ RISK05       Zero-support and single-project labels     HIGH                   IDENTIFIED
+ RISK06             Singularity annotation revisions     HIGH                   UNRESOLVED
+ RISK07            Weak original ambiguity agreement     HIGH                   IDENTIFIED
+ RISK08     Ambiguity reference-version disagreement     HIGH                   UNRESOLVED
+ RISK09  Duplicate text with conflicting annotations     HIGH                   IDENTIFIED
+ RISK10                       Near-duplicate leakage     HIGH         PARTIALLY_CONTROLLED
+ RISK11                       Annotation circularity     HIGH                   NOT_PROVEN
+ RISK12                         Linguistic shortcuts     HIGH                   IDENTIFIED
+ RISK13                           Project dependence     HIGH                   IDENTIFIED
+ RISK14               Limited calibration components     HIGH                   IDENTIFIED
+ RISK15 Unknown organizational and domain provenance   MEDIUM                   UNRESOLVED
+ RISK16              External dataset generalization     HIGH                   NOT_TESTED
+ RISK17                 Pilot annotation sensitivity   MEDIUM                   IDENTIFIED
+ RISK18         Quality-bearing population selection     HIGH                   IDENTIFIED
+ RISK19    Small detectable performance improvements     HIGH                   IDENTIFIED
+ RISK20                  Post-hoc protocol selection     HIGH           PREVENTIVE_CONTROL
+
+Registered methodological risks: 20
+
+10. PROVISIONAL EXPERIMENTAL RECOMMENDATIONS
+--------------------------------------------------------------------------------
+recommendation_id                  component                                           recommendation           status
+              P01                    Dataset                                                PROMISE++      CONDITIONAL
+              P02         Primary population                   Non-pilot product-quality requirements      PROVISIONAL
+              P03           Outer evaluation                            Three-fold grouped evaluation      PROVISIONAL
+              P04           Leakage grouping     Normalized duplicates plus lexical similarity >=0.85      PROVISIONAL
+              P05   Primary defect candidate                                          Non-conformance      PROVISIONAL
+              P06 Secondary defect candidate                Non-singularity with revision sensitivity      CONDITIONAL
+              P07         Exploratory defect                                                Ambiguity      EXPLORATORY
+              P08             Classification Product characteristic and supported sub-characteristics      PROVISIONAL
+              P09                Rare labels              Retain taxonomy; report support limitations      RECOMMENDED
+              P10       Selective prediction           Empirical risk-coverage-specificity evaluation      PROVISIONAL
+              P11               Gold defects                      Oracle and diagnostic analysis only REQUIRED_CONTROL
+              P12          Model development    Independent classification and defect baselines first      PROVISIONAL
+              P13     Statistical evaluation        Paired cluster-aware comparisons with uncertainty REQUIRED_CONTROL
+              P14             Joint learning          Optional after independent-learning feasibility      EXPLORATORY
+
+11. DATASET SUITABILITY GATES
+--------------------------------------------------------------------------------
+gate                                criterion           status  blocking_for_modeling
+G01A             Dataset structural integrity             PASS                   True
+G01B          Documented taxonomy consistency             PASS                   True
+G01C                 Detected leakage control CONDITIONAL_PASS                   True
+G01D        Descriptive defect sample support             PASS                  False
+G01E Quality annotation semantic verification          PENDING                   True
+G01F           Annotation-version suitability      CONDITIONAL                   True
+G01G          Full fine-grained label support          LIMITED                  False
+G01H            Formal risk-control guarantee  NOT_ESTABLISHED                  False
+G01I                  External generalization       NOT_TESTED                  False
+G01J              Final experimental protocol          PENDING                   True
+
+12. GENERATE SUMMARY FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+14 | FINAL DATASET SUITABILITY DECISION
+================================================================================
+Dataset                      : PROMISE++
+Total records                : 3650
+Total projects               : 88
+Quality-assessed records     : 3479
+Candidate research records   : 1726
+Candidate research projects  : 82
+Product-quality parents      : 9
+Observed sub-characteristics : 39
+Hierarchy violations         : 0
+Registered research risks    : 20
+
+RESEARCH QUESTION STATUS
+research_question                          status       research_role
+              RQ1          CONDITIONALLY_FEASIBLE             PRIMARY
+              RQ2          CONDITIONALLY_FEASIBLE             PRIMARY
+              RQ3 FEASIBLE_WITH_RESTRICTED_CLAIMS PRIMARY_CONDITIONAL
+              RQ4                     EXPLORATORY           SECONDARY
+
+FINAL GATE STATUS
+gate                                criterion           status  blocking_for_modeling
+G01A             Dataset structural integrity             PASS                   True
+G01B          Documented taxonomy consistency             PASS                   True
+G01C                 Detected leakage control CONDITIONAL_PASS                   True
+G01D        Descriptive defect sample support             PASS                  False
+G01E Quality annotation semantic verification          PENDING                   True
+G01F           Annotation-version suitability      CONDITIONAL                   True
+G01G          Full fine-grained label support          LIMITED                  False
+G01H            Formal risk-control guarantee  NOT_ESTABLISHED                  False
+G01I                  External generalization       NOT_TESTED                  False
+G01J              Final experimental protocol          PENDING                   True
+
+FINAL ASSESSMENT
+Dataset suitability : CONDITIONALLY_SUITABLE
+Phase 2 audit reports: 18/18 including this report
+Provisional primary evaluation : Three-fold grouped
+Provisional leakage threshold  : 0.85
+Primary defect candidate       : Non-conformance
+Defect-error relationship      : NOT TESTED
+Method effectiveness           : NOT ESTABLISHED
+Architecture finalized          : NO
+Experimental protocol finalized : NO
+Model training                  : NO
+Modeling approval               : PENDING
+Records removed                 : 0
+Dataset modified                : NO
+
+REQUIRED BEFORE MODEL TRAINING
+1. Confirm binary annotation semantics.
+2. Resolve or document source-version differences.
+3. Finalize target population and hierarchy policy.
+4. Freeze leakage-controlled evaluation partitions.
+5. Define baseline models and control features.
+6. Define evaluation metrics and hierarchical loss.
+7. Define grouped statistical inference.
+8. Separate training, tuning and risk calibration.
+9. Document experimental success and failure criteria.
+10. Obtain final protocol approval.
+
+NEXT PHASE
+Phase 3 | Dataset Preparation and Experimental Protocol Design
+
+The suitability decision is conditional. Dataset exploration does not establish novelty, predictive effectiveness or statistical significance.
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/figures/14_final_population_profile.png
+dataset/exploration/outputs/figures/14_quality_annotation_reliability.png
+dataset/exploration/outputs/figures/14_methodological_risk_profile.png
+dataset/exploration/outputs/tables/14_audit_completion_inventory.csv
+dataset/exploration/outputs/tables/14_final_population_profile.csv
+dataset/exploration/outputs/tables/14_final_taxonomy_support.csv
+dataset/exploration/outputs/tables/14_quality_annotation_suitability.csv
+dataset/exploration/outputs/tables/14_quality_label_semantic_evidence.csv
+dataset/exploration/outputs/tables/14_candidate_partition_designs.csv
+dataset/exploration/outputs/tables/14_research_question_feasibility.csv
+dataset/exploration/outputs/tables/14_methodological_risk_register.csv
+dataset/exploration/outputs/tables/14_experimental_recommendations.csv
+dataset/exploration/outputs/tables/14_dataset_suitability_gates.csv
+dataset/exploration/outputs/validated/14_final_dataset_suitability_manifest.json
+dataset/exploration/outputs/reports/14_final_dataset_suitability_report.txt
+
+================================================================================
+14 | FINAL DATASET SUITABILITY ASSESSMENT COMPLETED
+================================================================================

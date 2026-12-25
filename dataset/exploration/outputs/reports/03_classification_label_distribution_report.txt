@@ -1,0 +1,451 @@
+================================================================================
+03 | CLASSIFICATION LABEL DISTRIBUTION AND SUPPORT ANALYSIS
+================================================================================
+Execution time: 2026-12-12T01:57:56.966629
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Dataset : Promise++_utf8_candidate.csv
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+================================================================================
+CLASSIFICATION FAMILY: ORIGINAL CLASSIFICATION
+================================================================================
+
+Column                : _OriginalClass_
+Labeled records       : 3650
+Blank records         : 0
+Active labels         : 12
+Raw combinations      : 12
+Canonical combinations: 12
+Single-label records  : 3650
+Multi-label records   : 0
+Multi-label percentage: 0.0000%
+Total label assignments: 3650
+Mean label cardinality : 1.0000
+Label density          : 0.083333
+Maximum cardinality    : 1
+Minimum label support  : 35
+Maximum label support  : 2237
+Imbalance ratio        : 63.9143
+
+INDIVIDUAL LABEL DISTRIBUTION
+--------------------------------------------------------------------------------
+label  support  pct_labeled_records  supporting_projects  dominant_project_share_pct
+    F     2237              61.2877                   62                      8.7170
+   SE      237               6.4932                   58                      6.3291
+   US      212               5.8082                   34                     22.1698
+    L      209               5.7260                   12                     73.2057
+   PE      162               4.4384                   44                     10.4938
+    O      154               4.2192                   31                     13.6364
+   SC       94               2.5753                   12                     57.4468
+   LF       89               2.4384                   22                     40.4494
+   PO       75               2.0548                   14                     45.3333
+   MN       75               2.0548                   22                     36.0000
+    A       71               1.9452                   32                     11.2676
+   FT       35               0.9589                   12                     28.5714
+
+RARE LABEL ANALYSIS
+--------------------------------------------------------------------------------
+Labels with support <  10: 0
+Labels with support <  20: 0
+Labels with support <  30: 0
+Labels with support <  50: 1
+Labels with support < 100: 6
+Labels supported by fewer than 5 projects: 0
+Labels supported by only one project    : 0
+Labels concentrated >=80% in one project: 0
+
+LABEL CARDINALITY DISTRIBUTION
+--------------------------------------------------------------------------------
+Labels per record=1: 3650 records
+
+Most frequent label combinations:
+  F                                            : 2237
+  SE                                           : 237
+  US                                           : 212
+  L                                            : 209
+  PE                                           : 162
+  O                                            : 154
+  SC                                           : 94
+  LF                                           : 89
+  PO                                           : 75
+  MN                                           : 75
+
+Duplicate label-token records: 0
+Empty label-token records    : 0
+
+Figure saved: 03__OriginalClass__label_distribution.png
+
+================================================================================
+CLASSIFICATION FAMILY: REQUIREMENT TYPE
+================================================================================
+
+Column                : requirementType
+Labeled records       : 3650
+Blank records         : 0
+Active labels         : 7
+Raw combinations      : 14
+Canonical combinations: 14
+Single-label records  : 3544
+Multi-label records   : 106
+Multi-label percentage: 2.9041%
+Total label assignments: 3756
+Mean label cardinality : 1.0290
+Label density          : 0.147006
+Maximum cardinality    : 2
+Minimum label support  : 8
+Maximum label support  : 1927
+Imbalance ratio        : 240.8750
+
+INDIVIDUAL LABEL DISTRIBUTION
+--------------------------------------------------------------------------------
+label  support  pct_labeled_records  supporting_projects  dominant_project_share_pct
+   FR     1927              52.7945                   71                      8.4069
+  NFR      836              22.9041                   81                      8.0144
+  CON      656              17.9726                   77                     10.6707
+  NRQ      171               4.6849                   35                     22.2222
+   IR       80               2.1918                   29                     31.2500
+   PR       78               2.1370                   22                     26.9231
+   BR        8               0.2192                    4                     62.5000
+
+RARE LABEL ANALYSIS
+--------------------------------------------------------------------------------
+Labels with support <  10: 1
+Labels with support <  20: 1
+Labels with support <  30: 1
+Labels with support <  50: 1
+Labels with support < 100: 3
+Labels supported by fewer than 5 projects: 1
+Labels supported by only one project    : 0
+Labels concentrated >=80% in one project: 0
+
+PROJECT-LIMITED LABELS:
+  BR                                  support=   8 projects=4
+
+LABEL CARDINALITY DISTRIBUTION
+--------------------------------------------------------------------------------
+Labels per record=1: 3544 records
+Labels per record=2: 106 records
+
+Most frequent label combinations:
+  FR                                           : 1851
+  NFR                                          : 787
+  CON                                          : 591
+  NRQ                                          : 171
+  PR                                           : 77
+  IR                                           : 59
+  CON; FR                                      : 40
+  FR; NFR                                      : 27
+  CON; NFR                                     : 17
+  FR; IR                                       : 9
+
+Duplicate label-token records: 0
+Empty label-token records    : 0
+
+Figure saved: 03_requirementType_label_distribution.png
+
+================================================================================
+CLASSIFICATION FAMILY: CONSTRAINT CATEGORY
+================================================================================
+
+Column                : constraintCategory
+Labeled records       : 656
+Blank records         : 2994
+Active labels         : 6
+Raw combinations      : 15
+Canonical combinations: 15
+Single-label records  : 633
+Multi-label records   : 23
+Multi-label percentage: 3.5061%
+Total label assignments: 679
+Mean label cardinality : 1.0351
+Label density          : 0.172510
+Maximum cardinality    : 2
+Minimum label support  : 60
+Maximum label support  : 207
+Imbalance ratio        : 3.4500
+
+INDIVIDUAL LABEL DISTRIBUTION
+--------------------------------------------------------------------------------
+                             label  support  pct_labeled_records  supporting_projects  dominant_project_share_pct
+              Technical constraint      207              31.5549                   54                     12.5604
+                 Design constraint      118              17.9878                   40                     11.0169
+External/Organizational constraint      117              17.8354                   36                     28.2051
+   Regulatory/Standards constraint       93              14.1768                   30                     36.5591
+          Look and feel constraint       84              12.8049                   37                     17.8571
+         Implementation constraint       60               9.1463                   28                     11.6667
+
+RARE LABEL ANALYSIS
+--------------------------------------------------------------------------------
+Labels with support <  10: 0
+Labels with support <  20: 0
+Labels with support <  30: 0
+Labels with support <  50: 0
+Labels with support < 100: 3
+Labels supported by fewer than 5 projects: 0
+Labels supported by only one project    : 0
+Labels concentrated >=80% in one project: 0
+
+LABEL CARDINALITY DISTRIBUTION
+--------------------------------------------------------------------------------
+Labels per record=0: 2994 records
+Labels per record=1: 633 records
+Labels per record=2: 23 records
+
+Most frequent label combinations:
+  Technical constraint                         : 199
+  External/Organizational constraint           : 113
+  Design constraint                            : 111
+  Regulatory/Standards constraint              : 85
+  Look and feel constraint                     : 74
+  Implementation constraint                    : 51
+  Look and feel constraint; Regulatory/Standards constraint: 6
+  Implementation constraint; Technical constraint: 5
+  Design constraint; Look and feel constraint  : 4
+  Implementation constraint; Regulatory/Standards constraint: 2
+
+Duplicate label-token records: 0
+Empty label-token records    : 0
+
+Figure saved: 03_constraintCategory_label_distribution.png
+
+================================================================================
+CLASSIFICATION FAMILY: QUALITY CHARACTERISTIC
+================================================================================
+
+Column                : characteristic
+Labeled records       : 1868
+Blank records         : 1782
+Active labels         : 10
+Raw combinations      : 35
+Canonical combinations: 29
+Single-label records  : 1820
+Multi-label records   : 48
+Multi-label percentage: 2.5696%
+Total label assignments: 1916
+Mean label cardinality : 1.0257
+Label density          : 0.102570
+Maximum cardinality    : 2
+Minimum label support  : 7
+Maximum label support  : 914
+Imbalance ratio        : 130.5714
+
+INDIVIDUAL LABEL DISTRIBUTION
+--------------------------------------------------------------------------------
+         label  support  pct_labeled_records  supporting_projects  dominant_project_share_pct
+            FS      914              48.9293                   60                     10.2845
+            SE      257              13.7580                   61                      6.2257
+            PE      192              10.2784                   52                     11.4583
+            IC      173               9.2612                   47                     21.9653
+            RE      156               8.3512                   53                     10.8974
+             C       95               5.0857                   32                     26.3158
+            FL       60               3.2120                   32                      8.3333
+            MN       43               2.3019                   18                     13.9535
+            SF       19               1.0171                    3                     89.4737
+Quality-in-use        7               0.3747                    4                     28.5714
+
+RARE LABEL ANALYSIS
+--------------------------------------------------------------------------------
+Labels with support <  10: 1
+Labels with support <  20: 2
+Labels with support <  30: 2
+Labels with support <  50: 3
+Labels with support < 100: 5
+Labels supported by fewer than 5 projects: 2
+Labels supported by only one project    : 0
+Labels concentrated >=80% in one project: 1
+
+PROJECT-LIMITED LABELS:
+  SF                                  support=  19 projects=3
+  Quality-in-use                      support=   7 projects=4
+
+LABEL CARDINALITY DISTRIBUTION
+--------------------------------------------------------------------------------
+Labels per record=0: 1782 records
+Labels per record=1: 1820 records
+Labels per record=2: 48 records
+
+Most frequent label combinations:
+  FS                                           : 904
+  SE                                           : 248
+  PE                                           : 168
+  IC                                           : 165
+  RE                                           : 137
+  C                                            : 88
+  FL                                           : 49
+  MN                                           : 37
+  SF                                           : 17
+  FL; PE                                       : 8
+
+Duplicate label-token records: 0
+Empty label-token records    : 0
+
+Figure saved: 03_characteristic_label_distribution.png
+
+================================================================================
+CLASSIFICATION FAMILY: QUALITY SUB-CHARACTERISTIC
+================================================================================
+
+Column                : subCharacteristic
+Labeled records       : 1861
+Blank records         : 1789
+Active labels         : 39
+Raw combinations      : 112
+Canonical combinations: 109
+Single-label records  : 1666
+Multi-label records   : 195
+Multi-label percentage: 10.4782%
+Total label assignments: 2087
+Mean label cardinality : 1.1214
+Label density          : 0.028755
+Maximum cardinality    : 4
+Minimum label support  : 2
+Maximum label support  : 788
+Imbalance ratio        : 394.0000
+
+INDIVIDUAL LABEL DISTRIBUTION
+--------------------------------------------------------------------------------
+ label  support  pct_labeled_records  supporting_projects  dominant_project_share_pct
+FS.APP      788              42.3428                   58                      9.5178
+SE.CON      146               7.8452                   52                      6.1644
+PE.TBE      136               7.3079                   46                     12.5000
+FS.COR      111               5.9645                   27                     30.6306
+ C.IOP       85               4.5674                   29                     29.4118
+IC.OPE       83               4.4600                   37                     18.0723
+SE.INT       77               4.1376                   41                      7.7922
+RE.AVA       68               3.6539                   36                     10.2941
+SE.AUT       57               3.0629                   32                     15.7895
+PE.CAP       54               2.9017                   25                     12.9630
+RE.FTO       43               2.3106                   19                     20.9302
+RE.REC       42               2.2569                   21                     16.6667
+FL.ADA       41               2.2031                   28                      7.3171
+IC.SDE       35               1.8807                   17                     37.1429
+IC.LEA       31               1.6658                   20                     12.9032
+PE.RUT       23               1.2359                   14                     26.0870
+FS.COM       23               1.2359                   14                     21.7391
+SE.ACC       20               1.0747                   12                     15.0000
+IC.ARE       19               1.0210                   14                     21.0526
+SE.RES       19               1.0210                   12                     10.5263
+IC.INC       19               1.0210                    9                     36.8421
+MN.MDF       19               1.0210                   13                     21.0526
+MN.ANA       18               0.9672                    7                     33.3333
+FL.SCA       17               0.9135                   12                     23.5294
+RE.FAU       17               0.9135                   14                     11.7647
+IC.UEN       14               0.7523                   13                     14.2857
+IC.UAS       13               0.6985                    6                     53.8462
+IC.UEP       11               0.5911                    9                     27.2727
+ C.CEX       10               0.5373                   10                     10.0000
+MN.TST       10               0.5373                    7                     30.0000
+SF.OPC        9               0.4836                    2                     88.8889
+SF.FSA        7               0.3761                    1                    100.0000
+FL.INS        5               0.2687                    5                     20.0000
+SE.NRE        5               0.2687                    5                     20.0000
+SF.HAW        3               0.1612                    2                     66.6667
+FL.REP        3               0.1612                    3                     33.3333
+MN.REU        2               0.1075                    2                     50.0000
+MN.MOD        2               0.1075                    2                     50.0000
+SF.RID        2               0.1075                    1                    100.0000
+
+RARE LABEL ANALYSIS
+--------------------------------------------------------------------------------
+Labels with support <  10: 9
+Labels with support <  20: 21
+Labels with support <  30: 24
+Labels with support <  50: 29
+Labels with support < 100: 35
+Labels supported by fewer than 5 projects: 7
+Labels supported by only one project    : 2
+Labels concentrated >=80% in one project: 3
+
+PROJECT-LIMITED LABELS:
+  SF.OPC                              support=   9 projects=2
+  SF.FSA                              support=   7 projects=1
+  SF.HAW                              support=   3 projects=2
+  FL.REP                              support=   3 projects=3
+  MN.REU                              support=   2 projects=2
+  MN.MOD                              support=   2 projects=2
+  SF.RID                              support=   2 projects=1
+
+LABEL CARDINALITY DISTRIBUTION
+--------------------------------------------------------------------------------
+Labels per record=0: 1789 records
+Labels per record=1: 1666 records
+Labels per record=2: 169 records
+Labels per record=3: 21 records
+Labels per record=4: 5 records
+
+Most frequent label combinations:
+  FS.APP                                       : 776
+  PE.TBE                                       : 109
+  FS.COR                                       : 107
+  SE.CON                                       : 94
+  C.IOP                                        : 78
+  RE.AVA                                       : 58
+  IC.OPE                                       : 53
+  SE.INT                                       : 40
+  FL.ADA                                       : 36
+  SE.AUT                                       : 32
+
+Duplicate label-token records: 0
+Empty label-token records    : 0
+
+Figure saved: 03_subCharacteristic_label_distribution.png
+
+================================================================================
+SPECIAL QUALITY LABEL REVIEW
+================================================================================
+           family requirementID projectID observed_value                     review_reason
+   characteristic           123         3 Quality-in-use    QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic           123         3 Quality-in-use QUALITY_PRESENT_CHILD_UNSPECIFIED
+   characteristic           246         5 Quality-in-use    QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic           246         5 Quality-in-use QUALITY_PRESENT_CHILD_UNSPECIFIED
+   characteristic           247         5 Quality-in-use    QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic           247         5 Quality-in-use QUALITY_PRESENT_CHILD_UNSPECIFIED
+   characteristic           318         6 Quality-in-use    QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic           318         6 Quality-in-use QUALITY_PRESENT_CHILD_UNSPECIFIED
+   characteristic           320         6 Quality-in-use    QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic           320         6 Quality-in-use QUALITY_PRESENT_CHILD_UNSPECIFIED
+   characteristic           421         8 Quality-in-use    QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic           421         8 Quality-in-use QUALITY_PRESENT_CHILD_UNSPECIFIED
+   characteristic           422         8 Quality-in-use    QUALITY_IN_USE_TAXONOMY_REVIEW
+subCharacteristic           422         8 Quality-in-use QUALITY_PRESENT_CHILD_UNSPECIFIED
+
+These records require codebook verification. They are not automatically annotation errors.
+
+================================================================================
+FINAL CLASSIFICATION FAMILY COMPARISON
+================================================================================
+            family  labeled_records  active_labels  multi_label_records  multi_label_pct  mean_label_cardinality  minimum_support  maximum_support  imbalance_ratio  labels_below_30  labels_below_5_projects  single_project_labels
+   _OriginalClass_             3650             12                    0           0.0000                  1.0000               35             2237          63.9143                0                        0                      0
+   requirementType             3650              7                  106           2.9041                  1.0290                8             1927         240.8750                1                        1                      0
+constraintCategory              656              6                   23           3.5061                  1.0351               60              207           3.4500                0                        0                      0
+    characteristic             1868             10                   48           2.5696                  1.0257                7              914         130.5714                2                        2                      0
+ subCharacteristic             1861             39                  195          10.4782                  1.1214                2              788         394.0000               24                        7                      2
+
+Support thresholds are descriptive indicators, not final class exclusion rules.
+
+Classification families: 5
+Review events          : 14
+Labels removed         : 0
+Records removed        : 0
+Dataset modified       : NO
+Model training         : NO
+Taxonomy approval      : PENDING
+Modeling approval      : PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/03_individual_label_support.csv
+dataset/exploration/outputs/tables/03_classification_family_summary.csv
+dataset/exploration/outputs/tables/03_label_combination_distribution.csv
+dataset/exploration/outputs/tables/03_label_cardinality_distribution.csv
+dataset/exploration/outputs/tables/03_label_project_support.csv
+dataset/exploration/outputs/tables/03_label_review_records.csv
+dataset/exploration/outputs/reports/03_classification_label_distribution_report.txt
+
+================================================================================
+03 | CLASSIFICATION LABEL DISTRIBUTION COMPLETED
+================================================================================

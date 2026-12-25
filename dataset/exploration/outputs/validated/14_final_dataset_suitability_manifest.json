@@ -1,0 +1,83 @@
+{
+  "assessment_date": "2026-12-12T02:27:47.802481",
+  "phase": 2,
+  "dataset": "Promise++_utf8_candidate.csv",
+  "dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "dataset_records": 3650,
+  "dataset_projects": 88,
+  "quality_assessed_records": 3479,
+  "candidate_population": {
+    "name": "product_quality_nonpilot",
+    "records": 1726,
+    "projects": 82
+  },
+  "taxonomy": {
+    "documented_parents": 9,
+    "documented_children": 40,
+    "observed_children": 39,
+    "zero_support_children": [
+      "SF.SIN"
+    ],
+    "hierarchy_violations": 0
+  },
+  "audit_completion": {
+    "previous_reports_available": 17,
+    "previous_reports_expected": 17
+  },
+  "provisional_partition": {
+    "scenario": "normalized_plus_near_085",
+    "outer_folds": 3,
+    "detected_leakage_check": true,
+    "reference_group_check": true,
+    "finalized": false
+  },
+  "suitability": "CONDITIONALLY_SUITABLE",
+  "research_questions": [
+    {
+      "research_question": "RQ1",
+      "question": "How are specification quality defects associated with hierarchical requirements classification errors across unseen projects?",
+      "status": "CONDITIONALLY_FEASIBLE",
+      "research_role": "PRIMARY",
+      "supporting_evidence": "Specification quality labels, hierarchical classification labels and project identifiers",
+      "required_controls": "Text length; label rarity; project clustering; label multiplicity; annotation-version sensitivity",
+      "remaining_requirement": "Obtain leakage-controlled classification errors and estimate defect-error associations"
+    },
+    {
+      "research_question": "RQ2",
+      "question": "Do predicted specification defect signals improve classification error detection beyond conventional uncertainty measures?",
+      "status": "CONDITIONALLY_FEASIBLE",
+      "research_role": "PRIMARY",
+      "supporting_evidence": "Binary quality labels have descriptive support in every candidate partition",
+      "required_controls": "Uncertainty; linguistic features; predicted multiplicity; training-only label frequencies",
+      "remaining_requirement": "Generate out-of-fold defect and classifier predictions; test incremental predictive value"
+    },
+    {
+      "research_question": "RQ3",
+      "question": "Can defect-informed selective hierarchical prediction reduce classification risk while preserving coverage and specificity?",
+      "status": "FEASIBLE_WITH_RESTRICTED_CLAIMS",
+      "research_role": "PRIMARY_CONDITIONAL",
+      "supporting_evidence": "Verified product taxonomy and leakage-controlled candidate partitions",
+      "required_controls": "Matched review budgets; matched coverage; hierarchical specificity; omission-aware loss",
+      "remaining_requirement": "Demonstrate empirical risk-coverage improvements; do not claim unsupported formal risk guarantees"
+    },
+    {
+      "research_question": "RQ4",
+      "question": "Does joint learning of requirement classification and quality assessment improve performance compared with independent learning?",
+      "status": "EXPLORATORY",
+      "research_role": "SECONDARY",
+      "supporting_evidence": "Multiple related annotation families exist",
+      "required_controls": "Independent-learning baselines; matched capacity; annotation dependency and revision sensitivity",
+      "remaining_requirement": "Proceed only after independent-learning feasibility is established"
+    }
+  ],
+  "formal_power_established": false,
+  "formal_risk_guarantee_established": false,
+  "binary_semantic_verification_complete": false,
+  "annotation_version_approval": false,
+  "experimental_protocol_finalized": false,
+  "modeling_approved": false,
+  "model_training_performed": false,
+  "records_removed": 0,
+  "labels_modified": 0,
+  "next_phase": "Dataset preparation and experimental protocol"
+}

@@ -1,0 +1,149 @@
+================================================================================
+01C | DATASET RECONCILIATION AND UTF-8 CONVERSION
+================================================================================
+Execution time: 2026-12-12T01:54:36.298308
+
+1. DATASET PARSING AND SCHEMA VERIFICATION
+--------------------------------------------------------------------------------
+
+Source: ZENODO_RAW
+Rows                 : 3650
+Columns              : 13
+Unique requirement IDs: 3650
+Unique project values : 88
+Character conversions : 2
+Structural status     : PASS
+
+Source: ARCHIVE_DATASET
+Rows                 : 3650
+Columns              : 13
+Unique requirement IDs: 3650
+Unique project values : 88
+Character conversions : 2
+Structural status     : PASS
+
+Source: REPLICATION_DATASET
+Rows                 : 3650
+Columns              : 13
+Unique requirement IDs: 3650
+Unique project values : 88
+Character conversions : 2
+Structural status     : PASS
+
+2. REQUIREMENT-ID-BASED VERSION COMPARISON
+--------------------------------------------------------------------------------
+
+ZENODO_RAW vs ARCHIVE_DATASET
+Common IDs : 3650
+Only in A  : 0
+Only in B  : 0
+Same record order       : False
+Changed records         : 1
+Content-changed records : 0
+Whitespace differences  : 1
+Content differences     : 0
+
+Differences by column:
+  requirementType          : 1
+
+ZENODO_RAW vs REPLICATION_DATASET
+Common IDs : 3650
+Only in A  : 0
+Only in B  : 0
+Same record order       : True
+Changed records         : 2
+Content-changed records : 1
+Whitespace differences  : 1
+Content differences     : 1
+
+Differences by column:
+  requirementType          : 1
+  pilotFlag                : 1
+
+ARCHIVE_DATASET vs REPLICATION_DATASET
+Common IDs : 3650
+Only in A  : 0
+Only in B  : 0
+Same record order       : False
+Changed records         : 1
+Content-changed records : 1
+Whitespace differences  : 0
+Content differences     : 1
+
+Differences by column:
+  pilotFlag                : 1
+
+3. CONTENT DIFFERENCE DETAILS
+--------------------------------------------------------------------------------
+
+ZENODO_RAW vs REPLICATION_DATASET
+Requirement ID: 194
+Column        : pilotFlag
+Value A       : '1'
+Value B       : '0'
+
+ARCHIVE_DATASET vs REPLICATION_DATASET
+Requirement ID: 194
+Column        : pilotFlag
+Value A       : '1'
+Value B       : '0'
+
+Total pairwise content difference events: 2
+
+4. CHARACTER CONVERSION REVIEW
+--------------------------------------------------------------------------------
+
+Requirement ID: 3108
+Project ID    : 79
+Text          : The following copyright notice must be displayed in all user interfaces: © 2009 - Construction Junction
+
+Requirement ID: 3234
+Project ID    : 82
+Text          : WP2 SHOULD provide easy solutions for transforming the contents of context specific evidence into simple context specific representations (e.g. a Balance sheet can have several values but an easy representation could be the fulfilment of certain ranges for example below 1 Million / from 1 Million to 10 / â...).
+
+Records containing review characters: 2
+Note: character presence alone does not establish that a record was modified.
+
+5. UTF-8 DATASET CANDIDATE
+--------------------------------------------------------------------------------
+Source version       : ZENODO_RAW
+Rows                 : 3650
+Columns              : 13
+UTF-8 decoding       : PASS
+CSV structure        : PASS
+Round-trip comparison: PASS
+Records discarded    : 0
+Annotation changes   : 0
+Whitespace cleaned   : NO
+Record order changed : NO
+Candidate SHA-256    : 898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70
+
+6. FINAL RECONCILIATION SUMMARY
+--------------------------------------------------------------------------------
+Dataset copies inspected : 3
+Pairwise comparisons     : 3
+Character conversions    : 6
+Candidate records        : 3650
+Candidate columns        : 13
+
+Structural validation : PASS
+UTF-8 validation      : PASS
+Semantic validation   : PENDING
+Version approval      : PENDING
+Dataset approval      : PENDING
+Original files changed: NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/01C_dataset_source_summary.csv
+dataset/exploration/outputs/tables/01C_character_conversion_log.csv
+dataset/exploration/outputs/tables/01C_dataset_version_comparison.csv
+dataset/exploration/outputs/tables/01C_record_level_differences.csv
+dataset/exploration/outputs/tables/01C_character_review_records.csv
+dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv
+dataset/exploration/outputs/validated/01C_dataset_provenance_manifest.json
+dataset/exploration/outputs/reports/01C_dataset_reconciliation_report.txt
+
+================================================================================
+01C | DATASET RECONCILIATION COMPLETED
+================================================================================

@@ -1,0 +1,6 @@
+encoding,decode_status,parse_status,delimiter,rows,columns,malformed_rows,replacement_characters,control_characters,error
+utf-8-sig,FAIL,NOT_TESTED,,,,,,,'utf-8' codec can't decode byte 0xa9 in position 547440: invalid start byte
+utf-8,FAIL,NOT_TESTED,,,,,,,'utf-8' codec can't decode byte 0xa9 in position 547440: invalid start byte
+cp1252,FAIL,NOT_TESTED,,,,,,,'charmap' codec can't decode byte 0x9d in position 620079: character maps to <undefined>
+iso-8859-1,PASS,MALFORMED,"','",3650,13,24,0,26,
+mac_roman,PASS,MALFORMED,"','",3650,13,24,0,0,

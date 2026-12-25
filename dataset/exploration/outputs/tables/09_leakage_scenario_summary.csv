@@ -1,0 +1,7 @@
+scenario,cross_project_edges,independent_components,multi_project_components,largest_component_projects,largest_component_records,largest_component_share_pct,effective_components_by_size
+project_only,0,88,0,1,241,6.602739726027397,38.77915167603945
+normalized_duplicates,4,84,3,3,241,6.602739726027397,35.24340368346146
+normalized_plus_near_098,5,83,4,3,241,6.602739726027397,35.241352675406574
+normalized_plus_near_095,7,82,5,3,241,6.602739726027397,35.21620064180848
+normalized_plus_near_090,9,80,7,3,241,6.602739726027397,34.534110291411125
+normalized_plus_near_085,11,78,8,3,241,6.602739726027397,32.7261784863298

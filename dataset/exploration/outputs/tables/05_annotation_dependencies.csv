@@ -1,0 +1,6 @@
+annotation_variable,variable_positive_nonatomic,variable_positive_atomic,variable_negative_nonatomic,variable_negative_atomic,nonatomic_given_positive_pct,nonatomic_given_negative_pct,positive_given_nonatomic_pct,comparison,agreement_records,agreement_pct
+compound_type,106.0,0.0,1130.0,2243.0,100.0,33.5013,8.5761,,,
+multiple_parents,41.0,7.0,1195.0,2236.0,85.4167,34.8295,3.3172,,,
+multiple_children,113.0,82.0,1123.0,2161.0,57.9487,34.1961,9.1424,,,
+parent_presence,,,,,,,,hasQualityProperty_positive,3650.0,100.0
+child_presence,,,,,,,,hasQualityProperty_positive,3643.0,99.8082

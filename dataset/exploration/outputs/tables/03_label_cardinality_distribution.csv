@@ -1,0 +1,15 @@
+family,cardinality,records,pct_all_records
+_OriginalClass_,1,3650,100.0
+requirementType,1,3544,97.0959
+requirementType,2,106,2.9041
+constraintCategory,0,2994,82.0274
+constraintCategory,1,633,17.3425
+constraintCategory,2,23,0.6301
+characteristic,0,1782,48.8219
+characteristic,1,1820,49.863
+characteristic,2,48,1.3151
+subCharacteristic,0,1789,49.0137
+subCharacteristic,1,1666,45.6438
+subCharacteristic,2,169,4.6301
+subCharacteristic,3,21,0.5753
+subCharacteristic,4,5,0.137

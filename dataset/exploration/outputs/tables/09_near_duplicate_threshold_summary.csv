@@ -1,0 +1,5 @@
+similarity_threshold,candidate_pairs,affected_records,cross_project_pairs,within_project_pairs,pairs_with_annotation_differences
+0.85,90,138,20,70,13
+0.9,52,94,17,35,8
+0.95,19,37,9,10,3
+0.98,4,8,4,0,0

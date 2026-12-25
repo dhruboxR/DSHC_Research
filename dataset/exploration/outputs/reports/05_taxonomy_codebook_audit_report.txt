@@ -1,0 +1,431 @@
+================================================================================
+05 | HIERARCHICAL TAXONOMY AND ANNOTATION CODEBOOK AUDIT
+================================================================================
+Execution time: 2026-12-12T02:03:40.791784
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Dataset : Promise++_utf8_candidate.csv
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+2. ANNOTATION CODEBOOK INSPECTION
+--------------------------------------------------------------------------------
+
+CODEBOOK README
+# Current source-derived codebook
+
+The CSVs are transcribed from documents/current/source/supplement26.tex:
+89 rules including all 40 subcharacteristics, with SF.SIN support zero.
+The cases CSV includes the 18 currently displayed rows, matching the current
+supplement's stated count. 
+
+Regenerate with scripts/prepare_release_exports.py.
+
+CODEBOOK MANIFEST
+{
+  "source_supplement": "documents/current/source/supplement26.tex",
+  "source_supplement_sha256": "a7fc85eeede7315c4bcc9385a26af52be9a63f8793fcb744ce5d007789b96df5",
+  "dataset": "data/Promise_Plus_Plus_Final.csv",
+  "dataset_sha256": "2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c",
+  "rules": 89,
+  "rule_counts": {
+    "gatekeeping": 6,
+    "requirementType_and_binary": 11,
+    "constraintCategory": 6,
+    "characteristic": 9,
+    "boundary": 9,
+    "ambiguity_cue": 8,
+    "subCharacteristic": 40
+  },
+  "corpus_examples": 18,
+  "document_announced_case_count": 18,
+  "case_count_matches_narrative": true,
+  "labels_modified": false,
+  "full_released_labels_retained_in_csv": true,
+  "supersedes": "annotation_codebook_R1_4/ for current document exports only"
+}
+
+
+Codebook rows   : 89
+Codebook columns: 8
+
+Codebook schema:
+  family
+  label_or_rule
+  decision_rule
+  exclusion_or_example
+  example
+  full_corpus_support
+  source_table_label
+  status
+
+Example rows   : 18
+Example columns: 8
+
+Example schema:
+  RequirementID
+  ProjectID
+  RequirementText
+  released_subcharacteristics
+  released_characteristics
+  focus_label
+  focus_support
+  explanatory_note
+
+3. CODEBOOK EVIDENCE EXTRACTION
+--------------------------------------------------------------------------------
+
+Source: DECISION_CODEBOOK
+
+Topic: CONFORMANCE
+Matching records: 2
+
+  Record 3:
+  family: gatekeeping | label_or_rule: Text-assessable ISO 29148 quality dimensions | decision_rule: isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement. | exclusion_or_example: Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 15:
+  family: requirementType_and_binary | label_or_rule: isConforming | decision_rule: The statement has an explicit subject, mandatory modal and action verb, active construction, and none of the protocol's excluded weak or malformed forms. | exclusion_or_example: Any required syntactic condition fails; no partial credit is assigned. | example: =1, "The system shall encrypt stored credentials." =0, "The top 1/4 of the table will hold events that are to occur sequentially." | full_corpus_support:  | source_table_label: tab:remaining_annotation_rules | status: Transcription of current source; not independent validation or original item rationale
+
+Topic: SINGULARITY
+Matching records: 3
+
+  Record 3:
+  family: gatekeeping | label_or_rule: Text-assessable ISO 29148 quality dimensions | decision_rule: isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement. | exclusion_or_example: Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 14:
+  family: requirementType_and_binary | label_or_rule: Compound requirement type | decision_rule: Two or more distinct roles are explicitly expressed in the same statement; each supported atomic label is retained. | exclusion_or_example: A secondary role would have to be inferred, or the wording merely elaborates one role. | example: "The system shall export reports in PDF format." is coded FR;CON: export is the capability and PDF is the imposed format. | full_corpus_support:  | source_table_label: tab:remaining_annotation_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 16:
+  family: requirementType_and_binary | label_or_rule: isAtomic | decision_rule: The statement expresses one capability, constraint, or quality factor; multiple conditions on that one obligation are allowed. | exclusion_or_example: It combines independently implementable or independently verifiable obligations. | example: =1, "The system shall display the account balance after successful authentication." \newline =0, "The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds." | full_corpus_support:  | source_table_label: tab:remaining_annotation_rules | status: Transcription of current source; not independent validation or original item rationale
+
+Topic: AMBIGUITY
+Matching records: 9
+
+  Record 3:
+  family: gatekeeping | label_or_rule: Text-assessable ISO 29148 quality dimensions | decision_rule: isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement. | exclusion_or_example: Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 42:
+  family: ambiguity_cue | label_or_rule: Vague or subjective wording | decision_rule: Assign label 1 when a vague or subjective expression such as "easy" is identified. Identifying the indicator is sufficient; a second test of competing interpretations is not required. | exclusion_or_example: 56 / 2; label 1. "The product shall be easy for a realtor to learn." The indicator is "easy". | example:  | full_corpus_support:  | source_table_label: tab:ambiguity_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 43:
+  family: ambiguity_cue | label_or_rule: Ambiguous logical wording | decision_rule: Assign label 1 when ambiguous logical wording or coordination is identified, including "and/or" with an unresolved combination. | exclusion_or_example: 1009 / 49; label 1. "It should be made evident to the user when individualization and/or adaptation are used." The wording includes "and/or". | example:  | full_corpus_support:  | source_table_label: tab:ambiguity_rules | status: Transcription of current source; not independent validation or original item rationale
+
+Topic: COMPOUND_REQUIREMENT
+Matching records: 3
+
+  Record 1:
+  family: gatekeeping | label_or_rule: Requirement type | decision_rule: All entries are first classified as requirement types or NRQ; compound labels are allowed when a statement legitimately plays more than one role. | exclusion_or_example: Separates requirements from background text and prevents later quality labels from being interpreted without knowing the statement role. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 6:
+  family: gatekeeping | label_or_rule: Multi-label assignment | decision_rule: Multiple labels are assigned only when distinct roles or quality properties are explicitly present in the same statement. | exclusion_or_example: Bases labels on the requirement text rather than unstated domain knowledge, while preserving compound requirements when the text supports them. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 14:
+  family: requirementType_and_binary | label_or_rule: Compound requirement type | decision_rule: Two or more distinct roles are explicitly expressed in the same statement; each supported atomic label is retained. | exclusion_or_example: A secondary role would have to be inferred, or the wording merely elaborates one role. | example: "The system shall export reports in PDF format." is coded FR;CON: export is the capability and PDF is the imposed format. | full_corpus_support:  | source_table_label: tab:remaining_annotation_rules | status: Transcription of current source; not independent validation or original item rationale
+
+Topic: QUALITY_PROPERTY
+Matching records: 5
+
+  Record 4:
+  family: gatekeeping | label_or_rule: Quality-property gate | decision_rule: ISO 25010 labels are assigned only when hasQualityProperty=1. | exclusion_or_example: Prevents purely functional statements with no explicit product-quality property from being forced into ISO 25010 SQuaRE categories. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 6:
+  family: gatekeeping | label_or_rule: Multi-label assignment | decision_rule: Multiple labels are assigned only when distinct roles or quality properties are explicitly present in the same statement. | exclusion_or_example: Bases labels on the requirement text rather than unstated domain knowledge, while preserving compound requirements when the text supports them. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 9:
+  family: requirementType_and_binary | label_or_rule: NFR | decision_rule: The statement explicitly constrains how well a function or the product must perform through a quality property. | exclusion_or_example: It states an unqualified capability without an explicit quality condition. | example: "Search results shall be returned within two seconds." | full_corpus_support:  | source_table_label: tab:remaining_annotation_rules | status: Transcription of current source; not independent validation or original item rationale
+
+Topic: QUALITY_IN_USE
+Matching records: 0
+
+Topic: APPLICABILITY
+Matching records: 6
+
+  Record 1:
+  family: gatekeeping | label_or_rule: Requirement type | decision_rule: All entries are first classified as requirement types or NRQ; compound labels are allowed when a statement legitimately plays more than one role. | exclusion_or_example: Separates requirements from background text and prevents later quality labels from being interpreted without knowing the statement role. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 2:
+  family: gatekeeping | label_or_rule: Constraint category | decision_rule: Applied only when requirementType contains CON. | exclusion_or_example: Keeps disagreement about whether an entry is a constraint separate from disagreement about which constraint category applies. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 3:
+  family: gatekeeping | label_or_rule: Text-assessable ISO 29148 quality dimensions | decision_rule: isConforming, isAtomic, and isAmbiguous are judged directly from the wording of the statement. | exclusion_or_example: Limits the analysis to ISO 29148 dimensions assessable without project-external context; Table tab:ambiguity_rules gives the indicators used for the Unambiguous dimension. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+Topic: HIERARCHICAL_MAPPING
+Matching records: 41
+
+  Record 5:
+  family: gatekeeping | label_or_rule: ISO 25010 hierarchy | decision_rule: characteristic is selected before subCharacteristic; subcharacteristics must remain consistent with their parent characteristic. | exclusion_or_example: Preserves the ISO 25010 hierarchy : no subcharacteristic is assigned unless the text also supports its parent characteristic. | example:  | full_corpus_support:  | source_table_label: tab:gatekeeping_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 50:
+  family: subCharacteristic | label_or_rule: FS.COM | decision_rule: Covers completeness of functions needed to achieve the stated user or business task. | exclusion_or_example: "The registration module shall capture all mandatory applicant fields before submission." | example:  | full_corpus_support: 23 | source_table_label: tab:subchar_rules | status: Transcription of current source; not independent validation or original item rationale
+
+  Record 51:
+  family: subCharacteristic | label_or_rule: FS.COR | decision_rule: Covers correctness of calculations, transformations, decisions, or outputs. | exclusion_or_example: "The system shall calculate late fees according to the approved fee schedule." | example:  | full_corpus_support: 111 | source_table_label: tab:subchar_rules | status: Transcription of current source; not independent validation or original item rationale
+
+Source: CODING_EXAMPLES
+
+Topic: CONFORMANCE
+Matching records: 0
+
+Topic: SINGULARITY
+Matching records: 0
+
+Topic: AMBIGUITY
+Matching records: 1
+
+  Record 11:
+  RequirementID: 1103 | ProjectID: 50 | RequirementText: The system shall be easily updatable for fixes and patches. | released_subcharacteristics: MN.MDF | released_characteristics: MN | focus_label: MN.MDF | focus_support: 19 | explanatory_note: Updating fixes and patches concerns modification of the product. The vague ease qualifier is a separate ambiguity issue.
+
+Topic: COMPOUND_REQUIREMENT
+Matching records: 0
+
+Topic: QUALITY_PROPERTY
+Matching records: 0
+
+Topic: QUALITY_IN_USE
+Matching records: 0
+
+Topic: APPLICABILITY
+Matching records: 0
+
+Topic: HIERARCHICAL_MAPPING
+Matching records: 18
+
+  Record 1:
+  RequirementID: 2556 | ProjectID: 70 | RequirementText: The DUAP System shall allow the system administrator to add, modify, and delete Input Services. | released_subcharacteristics: FS.COM | released_characteristics: FS | focus_label: FS.COM | focus_support: 23 | explanatory_note: Coverage of input-service management: the statement enumerates adding, modifying, and deleting. This illustrates the released completeness coding; the enumeration alone does not establish that the entire product is complete.
+
+  Record 2:
+  RequirementID: 638 | ProjectID: 17 | RequirementText: The system shall validate the amount is a multiple of $20. | released_subcharacteristics: FS.COR | released_characteristics: FS | focus_label: FS.COR | focus_support: 111 | explanatory_note: Validation against a specified multiple-of-20 rule concerns the correctness of the permitted amount.
+
+  Record 3:
+  RequirementID: 1165 | ProjectID: 51 | RequirementText: A bulk entry can be used to add many assets. | released_subcharacteristics: FS.APP | released_characteristics: FS | focus_label: FS.APP | focus_support: 788 | explanatory_note: Bulk entry facilitates the asset-entry task by handling many assets together.
+
+4. OBSERVED TAXONOMY NODES
+--------------------------------------------------------------------------------
+Observed parent labels: 10
+Observed child labels : 39
+Observed parent labels: C, FL, FS, IC, MN, PE, Quality-in-use, RE, SE, SF
+Standard parents without observations: []
+Unexpected parent codes: []
+
+Parent-child mappings below are inferred from observed label-code prefixes.
+Formal taxonomy approval requires comparison against the authors' codebook.
+
+5. PROVISIONAL HIERARCHY CONSTRUCTION
+--------------------------------------------------------------------------------
+
+C | Compatibility
+  Observed children: 2
+    C.CEX        | support=  10 | projects=10
+    C.IOP        | support=  85 | projects=29
+
+FL | Flexibility
+  Observed children: 4
+    FL.ADA       | support=  41 | projects=28
+    FL.INS       | support=   5 | projects= 5
+    FL.REP       | support=   3 | projects= 3
+    FL.SCA       | support=  17 | projects=12
+
+FS | Functional suitability
+  Observed children: 3
+    FS.APP       | support= 788 | projects=58
+    FS.COM       | support=  23 | projects=14
+    FS.COR       | support= 111 | projects=27
+
+IC | Interaction capability
+  Observed children: 8
+    IC.ARE       | support=  19 | projects=14
+    IC.INC       | support=  19 | projects= 9
+    IC.LEA       | support=  31 | projects=20
+    IC.OPE       | support=  83 | projects=37
+    IC.SDE       | support=  35 | projects=17
+    IC.UAS       | support=  13 | projects= 6
+    IC.UEN       | support=  14 | projects=13
+    IC.UEP       | support=  11 | projects= 9
+
+MN | Maintainability
+  Observed children: 5
+    MN.ANA       | support=  18 | projects= 7
+    MN.MDF       | support=  19 | projects=13
+    MN.MOD       | support=   2 | projects= 2
+    MN.REU       | support=   2 | projects= 2
+    MN.TST       | support=  10 | projects= 7
+
+PE | Performance efficiency
+  Observed children: 3
+    PE.CAP       | support=  54 | projects=25
+    PE.RUT       | support=  23 | projects=14
+    PE.TBE       | support= 136 | projects=46
+
+RE | Reliability
+  Observed children: 4
+    RE.AVA       | support=  68 | projects=36
+    RE.FAU       | support=  17 | projects=14
+    RE.FTO       | support=  43 | projects=19
+    RE.REC       | support=  42 | projects=21
+
+SE | Security
+  Observed children: 6
+    SE.ACC       | support=  20 | projects=12
+    SE.AUT       | support=  57 | projects=32
+    SE.CON       | support= 146 | projects=52
+    SE.INT       | support=  77 | projects=41
+    SE.NRE       | support=   5 | projects= 5
+    SE.RES       | support=  19 | projects=12
+
+SF | Safety
+  Observed children: 4
+    SF.FSA       | support=   7 | projects= 1
+    SF.HAW       | support=   3 | projects= 2
+    SF.OPC       | support=   9 | projects= 2
+    SF.RID       | support=   2 | projects= 1
+
+6. RECORD-LEVEL HIERARCHICAL CONSISTENCY
+--------------------------------------------------------------------------------
+Quality-bearing requirements: 1868
+Exact parent matches        : 1861
+Product-only parent matches : 1868
+Product-only consistency    : 100.0000%
+Hierarchy review events     : 0
+
+7. PARENT AND CHILD SUPPORT SUMMARY
+--------------------------------------------------------------------------------
+        parent            parent_name  parent_support  supporting_projects  observed_children  child_labels_below_30  child_labels_at_least_30  child_labels_at_least_50  minimum_child_support  maximum_child_support
+             C          Compatibility              95                   32                  2                      1                         1                         1                   10.0                   85.0
+            FL            Flexibility              60                   32                  4                      3                         1                         0                    3.0                   41.0
+            FS Functional suitability             914                   60                  3                      1                         2                         2                   23.0                  788.0
+            IC Interaction capability             173                   47                  8                      5                         3                         1                   11.0                   83.0
+            MN        Maintainability              43                   18                  5                      5                         0                         0                    2.0                   19.0
+            PE Performance efficiency             192                   52                  3                      1                         2                         2                   23.0                  136.0
+Quality-in-use         Quality-in-use               7                    4                  0                      0                         0                         0                    NaN                    NaN
+            RE            Reliability             156                   53                  4                      1                         3                         1                   17.0                   68.0
+            SE               Security             257                   61                  6                      3                         3                         3                    5.0                  146.0
+            SF                 Safety              19                    3                  4                      4                         0                         0                    2.0                    9.0
+
+8. QUALITY-IN-USE EXCEPTION REVIEW
+--------------------------------------------------------------------------------
+
+Requirement ID: 123
+Parent: Quality-in-use
+Child : <BLANK>
+Text  : The number of mistakes noted by the students shall be decreased by 50% in the first year.
+
+Requirement ID: 246
+Parent: Quality-in-use
+Child : <BLANK>
+Text  : Users shall feel satisfied using the product.  85% of all users will be satisfied with the product.
+
+Requirement ID: 247
+Parent: Quality-in-use
+Child : <BLANK>
+Text  : The product shall increase productivity of Collision Estimators. 80% of the Collision Estimators shall agree their productivity has increase within 1 month of using the product.
+
+Requirement ID: 318
+Parent: Quality-in-use
+Child : <BLANK>
+Text  : The product shall give users feedback when necessary. 80% of the users surveyed report that the product accurately confirms their actions.
+
+Requirement ID: 320
+Parent: Quality-in-use
+Child : <BLANK>
+Text  : The product shall make the users want to use it. 80% of the users surveyed report they are regularly using the product after the first 2 weeks post-launch.
+
+Requirement ID: 421
+Parent: Quality-in-use
+Child : <BLANK>
+Text  : An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.
+
+Requirement ID: 422
+Parent: Quality-in-use
+Child : <BLANK>
+Text  : An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.
+
+Quality-in-use records: 7
+These records are preserved. Their eligibility for product-quality classification is pending codebook verification.
+
+9. ANNOTATION DEPENDENCY AUDIT
+--------------------------------------------------------------------------------
+
+Variable: compound_type
+Positive and non-atomic: 106
+Positive and atomic    : 0
+Negative and non-atomic: 1130
+Negative and atomic    : 2243
+P(non-atomic | positive): 100.0000%
+P(non-atomic | negative): 33.5013%
+P(positive | non-atomic): 8.5761%
+REVIEW: Perfect implication observed in one direction.
+
+Variable: multiple_parents
+Positive and non-atomic: 41
+Positive and atomic    : 7
+Negative and non-atomic: 1195
+Negative and atomic    : 2236
+P(non-atomic | positive): 85.4167%
+P(non-atomic | negative): 34.8295%
+P(positive | non-atomic): 3.3172%
+
+Variable: multiple_children
+Positive and non-atomic: 113
+Positive and atomic    : 82
+Negative and non-atomic: 1123
+Negative and atomic    : 2161
+P(non-atomic | positive): 57.9487%
+P(non-atomic | negative): 34.1961%
+P(positive | non-atomic): 9.1424%
+
+Observed dependencies do not establish causation or prove annotation circularity.
+
+10. QUALITY GATE DEPENDENCY
+--------------------------------------------------------------------------------
+Gate and parent presence agreement: 3650/3650
+Gate and child presence agreement : 3643/3650
+
+Note: this comparison measures annotation presence. It does not treat non-applicable NRQ annotations as negative quality labels.
+
+11. TAXONOMY FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+FINAL TAXONOMY AND CODEBOOK AUDIT SUMMARY
+================================================================================
+Codebook records          : 89
+Coding examples           : 18
+Codebook evidence events  : 88
+Product-quality parents   : 9
+Special parent labels     : 1
+Observed sub-characteristics: 39
+Provisional hierarchy edges : 39
+Hierarchy review events     : 0
+Quality-in-use records      : 7
+Product-only consistency    : 100.0000%
+
+Formal taxonomy approval : PENDING
+Codebook interpretation  : PENDING REVIEW
+Annotation circularity   : UNDER INVESTIGATION
+Labels removed           : 0
+Records removed          : 0
+Original dataset modified: NO
+Model training           : NO
+Modeling approval        : PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/05_original_annotation_codebook.csv
+dataset/exploration/outputs/tables/05_original_coding_examples.csv
+dataset/exploration/outputs/tables/05_codebook_evidence.csv
+dataset/exploration/outputs/tables/05_hierarchy_edges.csv
+dataset/exploration/outputs/tables/05_record_hierarchy_consistency.csv
+dataset/exploration/outputs/tables/05_parent_child_support.csv
+dataset/exploration/outputs/tables/05_quality_in_use_review.csv
+dataset/exploration/outputs/tables/05_annotation_dependencies.csv
+dataset/exploration/outputs/tables/05_hierarchy_review_issues.csv
+dataset/exploration/outputs/figures/05_product_characteristic_support.png
+dataset/exploration/outputs/figures/05_child_support_by_parent.png
+dataset/exploration/outputs/tables/05_provisional_taxonomy.json
+dataset/exploration/outputs/reports/05_taxonomy_codebook_audit_report.txt
+
+================================================================================
+05 | TAXONOMY AND CODEBOOK AUDIT COMPLETED
+================================================================================

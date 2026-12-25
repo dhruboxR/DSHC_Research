@@ -1,0 +1,9 @@
+pattern,description,records,percentage,supporting_projects
+000,No defects,359,10.3191,59
+001,Ambiguity,546,15.6942,58
+010,Non-singularity,120,3.4493,43
+011,Non-singularity + Ambiguity,209,6.0075,53
+100,Non-conformance,498,14.3145,64
+101,Non-conformance + Ambiguity,840,24.1449,78
+110,Non-conformance + Non-singularity,237,6.8123,51
+111,Non-conformance + Non-singularity + Ambiguity,670,19.2584,70

@@ -1,0 +1,384 @@
+================================================================================
+13 | STATISTICAL SUPPORT AND EVALUATION FEASIBILITY
+================================================================================
+Execution time: 2026-12-12T02:24:59.310261
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Dataset records: 3650
+Projects       : 88
+Assignments    : 146000
+Checksum verification: PASS
+
+2. TARGET POPULATION
+--------------------------------------------------------------------------------
+Population: product_quality_nonpilot
+Requirements: 1726
+Projects    : 82
+
+3. REFERENCE LEAKAGE GROUP COMPATIBILITY
+--------------------------------------------------------------------------------
+Reference records: 3650
+Matched IDs      : 3650
+Authors' reference leakage groups: 82
+                scenario  outer_folds  reference_group_violations
+   normalized_duplicates            3                           3
+   normalized_duplicates            5                           6
+normalized_plus_near_085            3                           0
+normalized_plus_near_085            5                           0
+normalized_plus_near_090            3                           0
+normalized_plus_near_090            5                           0
+normalized_plus_near_095            3                           0
+normalized_plus_near_095            5                           0
+            project_only            3                          11
+            project_only            5                          11
+
+Reference compatibility checks group separation, not complete partition equivalence.
+
+4. EFFECTIVE SAMPLE SIZE SENSITIVITY
+--------------------------------------------------------------------------------
+                scenario  outer_folds  assumed_icc  min_test_records  min_effective_n  mean_effective_n  max_design_effect
+   normalized_duplicates            3         0.00               510          510.000           575.333              1.000
+   normalized_duplicates            3         0.05               510          132.208           151.952              3.986
+   normalized_duplicates            3         0.10               510           75.585            87.562              6.972
+   normalized_duplicates            5         0.00               267          267.000           345.200              1.000
+   normalized_duplicates            5         0.05               267           86.696            93.351              4.418
+   normalized_duplicates            5         0.10               267           48.880            54.230              7.836
+normalized_plus_near_085            3         0.00               507          507.000           575.333              1.000
+normalized_plus_near_085            3         0.05               507          142.686           153.561              4.375
+normalized_plus_near_085            3         0.10               507           83.026            88.814              7.751
+normalized_plus_near_085            5         0.00               324          324.000           345.200              1.000
+normalized_plus_near_085            5         0.05               324           84.515            93.160              4.851
+normalized_plus_near_085            5         0.10               324           47.113            54.065              8.702
+normalized_plus_near_090            3         0.00               534          534.000           575.333              1.000
+normalized_plus_near_090            3         0.05               534          141.890           151.625              3.877
+normalized_plus_near_090            3         0.10               534           81.814            87.322              6.754
+normalized_plus_near_090            5         0.00               251          251.000           345.200              1.000
+normalized_plus_near_090            5         0.05               251           78.590            92.812              4.519
+normalized_plus_near_090            5         0.10               251           44.978            53.818              8.037
+normalized_plus_near_095            3         0.00               505          505.000           575.333              1.000
+normalized_plus_near_095            3         0.05               505          137.146           151.787              3.937
+normalized_plus_near_095            3         0.10               505           78.548            87.444              6.875
+normalized_plus_near_095            5         0.00               274          274.000           345.200              1.000
+normalized_plus_near_095            5         0.05               274           86.017            93.501              4.373
+normalized_plus_near_095            5         0.10               274           49.966            54.368              7.745
+            project_only            3         0.00               512          512.000           575.333              1.000
+            project_only            3         0.05               512          154.350           168.406              3.881
+            project_only            3         0.10               512           88.588            99.036              6.762
+            project_only            5         0.00               276          276.000           345.200              1.000
+            project_only            5         0.05               276           75.798           100.407              3.971
+            project_only            5         0.10               276           43.358            58.882              6.942
+
+ICC values are hypothetical. Actual dependence must be estimated from experimental outcomes.
+
+5. ERROR-RATE PRECISION SENSITIVITY
+--------------------------------------------------------------------------------
+                scenario  outer_folds  assumed_icc  approx_ci_width_pp
+   normalized_duplicates            3         0.00               6.932
+   normalized_duplicates            3         0.05              13.549
+   normalized_duplicates            3         0.10              17.831
+   normalized_duplicates            5         0.00               9.565
+   normalized_duplicates            5         0.05              16.674
+   normalized_duplicates            5         0.10              22.033
+normalized_plus_near_085            3         0.00               6.952
+normalized_plus_near_085            3         0.05              13.048
+normalized_plus_near_085            3         0.10              17.031
+normalized_plus_near_085            5         0.00               8.688
+normalized_plus_near_085            5         0.05              16.884
+normalized_plus_near_085            5         0.10              22.427
+normalized_plus_near_090            3         0.00               6.775
+normalized_plus_near_090            3         0.05              13.085
+normalized_plus_near_090            3         0.10              17.154
+normalized_plus_near_090            5         0.00               9.864
+normalized_plus_near_090            5         0.05              17.495
+normalized_plus_near_090            5         0.10              22.932
+normalized_plus_near_095            3         0.00               6.966
+normalized_plus_near_095            3         0.05              13.306
+normalized_plus_near_095            3         0.10              17.499
+normalized_plus_near_095            5         0.00               9.443
+normalized_plus_near_095            5         0.05              16.739
+normalized_plus_near_095            5         0.10              21.800
+            project_only            3         0.00               6.918
+            project_only            3         0.05              12.551
+            project_only            3         0.10              16.499
+            project_only            5         0.00               9.409
+            project_only            5         0.05              17.807
+            project_only            5         0.10              23.339
+
+Effective-N Wilson intervals are illustrative precision approximations, not validated confidence intervals under project clustering.
+
+6. APPROXIMATE PAIRED DETECTABLE DIFFERENCES
+--------------------------------------------------------------------------------
+                scenario  outer_folds  assumed_icc  min_detectable_difference_pp  max_detectable_difference_pp
+   normalized_duplicates            3         0.00                         4.773                         5.548
+   normalized_duplicates            3         0.05                         9.303                        10.897
+   normalized_duplicates            3         0.10                        12.260                        14.411
+   normalized_duplicates            5         0.00                         6.092                         7.668
+   normalized_duplicates            5         0.05                        12.281                        13.456
+   normalized_duplicates            5         0.10                        16.111                        17.921
+normalized_plus_near_085            3         0.00                         4.888                         5.564
+normalized_plus_near_085            3         0.05                         9.671                        10.489
+normalized_plus_near_085            3         0.10                        12.614                        13.750
+normalized_plus_near_085            5         0.00                         6.188                         6.961
+normalized_plus_near_085            5         0.05                        12.165                        13.629
+normalized_plus_near_085            5         0.10                        15.742                        18.254
+normalized_plus_near_090            3         0.00                         5.094                         5.422
+normalized_plus_near_090            3         0.05                         9.857                        10.518
+normalized_plus_near_090            3         0.10                        12.975                        13.852
+normalized_plus_near_090            5         0.00                         5.874                         7.908
+normalized_plus_near_090            5         0.05                        12.470                        14.133
+normalized_plus_near_090            5         0.10                        16.399                        18.682
+normalized_plus_near_095            3         0.00                         4.801                         5.575
+normalized_plus_near_095            3         0.05                         9.381                        10.699
+normalized_plus_near_095            3         0.10                        12.368                        14.137
+normalized_plus_near_095            5         0.00                         6.099                         7.569
+normalized_plus_near_095            5         0.05                        12.387                        13.509
+normalized_plus_near_095            5         0.10                        15.915                        17.725
+            project_only            3         0.00                         5.052                         5.537
+            project_only            3         0.05                         9.295                        10.085
+            project_only            3         0.10                        11.923                        13.312
+            project_only            5         0.00                         6.143                         7.542
+            project_only            5         0.05                        10.879                        14.391
+            project_only            5         0.10                        14.105                        19.028
+
+These approximations concern paired binary outcomes, not macro-F1, hierarchical F1 or AUPRC.
+
+7. EXPECTED CLASSIFICATION ERROR EVENTS
+--------------------------------------------------------------------------------
+                scenario  outer_folds   partition  minimum_expected_errors  maximum_expected_errors
+   normalized_duplicates            3 calibration                     49.4                     56.4
+   normalized_duplicates            3        test                    102.0                    137.8
+   normalized_duplicates            3       train                    151.0                    193.8
+   normalized_duplicates            5 calibration                     46.4                     70.6
+   normalized_duplicates            5        test                     53.4                     84.6
+   normalized_duplicates            5       train                    200.0                    229.4
+normalized_plus_near_085            3 calibration                     57.0                     60.8
+normalized_plus_near_085            3        test                    101.4                    131.4
+normalized_plus_near_085            3       train                    155.8                    186.8
+normalized_plus_near_085            5 calibration                     63.6                     92.2
+normalized_plus_near_085            5        test                     64.8                     82.0
+normalized_plus_near_085            5       train                    182.2                    216.2
+normalized_plus_near_090            3 calibration                     48.4                     68.6
+normalized_plus_near_090            3        test                    106.8                    121.0
+normalized_plus_near_090            3       train                    159.2                    190.0
+normalized_plus_near_090            5 calibration                     31.0                     80.4
+normalized_plus_near_090            5        test                     50.2                     91.0
+normalized_plus_near_090            5       train                    205.0                    247.0
+normalized_plus_near_095            3 calibration                     32.2                     80.8
+normalized_plus_near_095            3        test                    101.0                    136.2
+normalized_plus_near_095            3       train                    128.2                    205.0
+normalized_plus_near_095            5 calibration                     28.2                     91.4
+normalized_plus_near_095            5        test                     54.8                     84.4
+normalized_plus_near_095            5       train                    195.2                    262.2
+            project_only            3 calibration                     42.8                     67.6
+            project_only            3        test                    102.4                    123.0
+            project_only            3       train                    154.6                    184.8
+            project_only            5 calibration                     38.4                     74.2
+            project_only            5        test                     55.2                     83.2
+            project_only            5       train                    199.2                    244.0
+
+Expected event counts are hypothetical. They do not establish observed error support.
+
+8. CALIBRATION AND RISK-CONTROL FEASIBILITY
+--------------------------------------------------------------------------------
+                scenario  outer_folds  minimum_calibration_records  minimum_calibration_components  worst_component_rank_resolution  worst_component_zero_event_bound  all_folds_meet_illustrative_bound
+   normalized_duplicates            3                          247                              11                           0.0833                            0.2384                              False
+   normalized_duplicates            5                          232                              12                           0.0769                            0.2209                              False
+normalized_plus_near_085            3                          285                              10                           0.0909                            0.2589                              False
+normalized_plus_near_085            5                          318                              12                           0.0769                            0.2209                              False
+normalized_plus_near_090            3                          242                              10                           0.0909                            0.2589                              False
+normalized_plus_near_090            5                          155                              10                           0.0909                            0.2589                              False
+normalized_plus_near_095            3                          161                              11                           0.0833                            0.2384                              False
+normalized_plus_near_095            5                          141                              12                           0.0769                            0.2209                              False
+            project_only            3                          214                              11                           0.0833                            0.2384                              False
+            project_only            5                          192                              14                           0.0667                            0.1926                              False
+
+Independent zero-event units needed:
+Risk upper bound 5%: 59 units
+Risk upper bound 10%: 29 units
+Risk upper bound 15%: 19 units
+Risk upper bound 20%: 14 units
+
+Zero-event bounds assume independent Bernoulli units and no observed events.
+Component-level risk and requirement-level risk are different estimands. These bounds do not establish selective prediction or conformal risk guarantees.
+
+9. CLASSIFICATION LABEL EVALUATION SUPPORT
+--------------------------------------------------------------------------------
+                scenario  outer_folds            family  active_labels  labels_with_pooled_support_ge_30  labels_with_5_test_positives_every_fold  labels_with_10_test_positives_every_fold  labels_with_3_positive_components_every_fold  unseen_label_fold_events
+   normalized_duplicates            3    characteristic              9                                 8                                        7                                         7                                             8                         1
+   normalized_duplicates            3 subCharacteristic             39                                14                                       15                                        10                                            19                         5
+   normalized_duplicates            5    characteristic              9                                 8                                        7                                         5                                             7                         0
+   normalized_duplicates            5 subCharacteristic             39                                14                                       11                                         2                                            11                         6
+normalized_plus_near_085            3    characteristic              9                                 8                                        8                                         7                                             8                         1
+normalized_plus_near_085            3 subCharacteristic             39                                14                                       14                                         9                                            20                         5
+normalized_plus_near_085            5    characteristic              9                                 8                                        7                                         5                                             7                         0
+normalized_plus_near_085            5 subCharacteristic             39                                14                                       11                                         4                                            10                         6
+normalized_plus_near_090            3    characteristic              9                                 8                                        8                                         7                                             8                         0
+normalized_plus_near_090            3 subCharacteristic             39                                14                                       17                                        10                                            19                         5
+normalized_plus_near_090            5    characteristic              9                                 8                                        7                                         5                                             7                         0
+normalized_plus_near_090            5 subCharacteristic             39                                14                                        7                                         4                                            12                         3
+normalized_plus_near_095            3    characteristic              9                                 8                                        7                                         7                                             8                         1
+normalized_plus_near_095            3 subCharacteristic             39                                14                                       17                                        11                                            19                         6
+normalized_plus_near_095            5    characteristic              9                                 8                                        6                                         5                                             7                         0
+normalized_plus_near_095            5 subCharacteristic             39                                14                                        9                                         4                                             8                         4
+            project_only            3    characteristic              9                                 8                                        8                                         7                                             8                         0
+            project_only            3 subCharacteristic             39                                14                                       14                                        10                                            19                         5
+            project_only            5    characteristic              9                                 8                                        7                                         5                                             7                         0
+            project_only            5 subCharacteristic             39                                14                                       10                                         3                                            12                         4
+
+10. DEFECT PREDICTION EVALUATION SUPPORT
+--------------------------------------------------------------------------------
+                scenario  outer_folds          defect  minimum_calibration_positive  minimum_calibration_negative  minimum_test_positive  minimum_test_negative  all_folds_30_test_examples_per_class  all_folds_5_test_projects_per_class
+   normalized_duplicates            3       ambiguity                           138                            74                    334                    148                                  True                                 True
+   normalized_duplicates            3 non_conformance                           161                            83                    323                    114                                  True                                 True
+   normalized_duplicates            3 non_singularity                           100                           146                    186                    292                                  True                                 True
+   normalized_duplicates            5       ambiguity                           164                            68                    172                     94                                  True                                 True
+   normalized_duplicates            5 non_conformance                           151                            42                    161                     38                                  True                                 True
+   normalized_duplicates            5 non_singularity                           109                           122                     85                    136                                  True                                 True
+normalized_plus_near_085            3       ambiguity                           200                            69                    320                    121                                  True                                 True
+normalized_plus_near_085            3 non_conformance                           153                            98                    350                    110                                  True                                 True
+normalized_plus_near_085            3 non_singularity                           113                           143                    216                    291                                  True                                 True
+normalized_plus_near_085            5       ambiguity                           188                            88                    199                     71                                  True                                 True
+normalized_plus_near_085            5 non_conformance                           183                            78                    198                     81                                  True                                 True
+normalized_plus_near_085            5 non_singularity                           125                           152                    100                    172                                  True                                 True
+normalized_plus_near_090            3       ambiguity                           142                           100                    349                    173                                  True                                 True
+normalized_plus_near_090            3 non_conformance                           160                            38                    304                    129                                  True                                 True
+normalized_plus_near_090            3 non_singularity                            88                           137                    179                    333                                  True                                 True
+normalized_plus_near_090            5       ambiguity                            99                            56                    181                     70                                  True                                 True
+normalized_plus_near_090            5 non_conformance                            97                            58                    160                     89                                  True                                 True
+normalized_plus_near_090            5 non_singularity                            77                            78                    108                    140                                  True                                 True
+normalized_plus_near_095            3       ambiguity                           101                            60                    342                    142                                  True                                 True
+normalized_plus_near_095            3 non_conformance                            78                            42                    331                    148                                  True                                 True
+normalized_plus_near_095            3 non_singularity                            44                           117                    175                    287                                  True                                 True
+normalized_plus_near_095            5       ambiguity                           107                            34                    184                     85                                  True                                 True
+normalized_plus_near_095            5 non_conformance                            78                            57                    148                     49                                  True                                 True
+normalized_plus_near_095            5 non_singularity                            78                            63                     84                    159                                  True                                 True
+            project_only            3       ambiguity                           140                            74                    378                    134                                  True                                 True
+            project_only            3 non_conformance                           131                            59                    311                    169                                  True                                 True
+            project_only            3 non_singularity                            74                           140                    172                    340                                  True                                 True
+            project_only            5       ambiguity                           150                            42                    188                     55                                  True                                 True
+            project_only            5 non_conformance                           109                            39                    160                    106                                  True                                 True
+            project_only            5 non_singularity                            90                           102                    101                    158                                  True                                 True
+
+11. SELECTIVE PREDICTION REVIEW BUDGETS
+--------------------------------------------------------------------------------
+                scenario  outer_folds  minimum_retained_records  maximum_deferred_records  minimum_coverage
+   normalized_duplicates            3                       408                       137            0.8000
+   normalized_duplicates            5                       214                        84            0.8000
+normalized_plus_near_085            3                       406                       131            0.8006
+normalized_plus_near_085            5                       260                        82            0.8000
+normalized_plus_near_090            3                       428                       121            0.8000
+normalized_plus_near_090            5                       201                        91            0.8000
+normalized_plus_near_095            3                       404                       136            0.8000
+normalized_plus_near_095            5                       220                        84            0.8000
+            project_only            3                       410                       123            0.8000
+            project_only            5                       221                        83            0.8000
+
+Review budgets are hypothetical. Actual risk-coverage curves and hierarchical specificity require predictions.
+
+12. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+13 | FINAL STATISTICAL FEASIBILITY SUMMARY
+================================================================================
+Target requirements       : 1726
+Target projects           : 82
+Effective size scenarios  : 600
+Precision scenarios       : 800
+Paired comparison scenarios: 800
+Calibration scenarios     : 160
+Label evaluation profiles : 480
+Defect evaluation profiles: 30
+
+STRICTEST TESTED LEAKAGE GROUPING: 0.85
+
+Effective test sample size:
+                scenario  outer_folds  assumed_icc  min_test_records  min_effective_n  mean_effective_n  max_design_effect
+normalized_plus_near_085            3         0.00               507         507.0000          575.3333             1.0000
+normalized_plus_near_085            3         0.01               507         335.6169          370.0763             1.6751
+normalized_plus_near_085            3         0.05               507         142.6861          153.5607             4.3755
+normalized_plus_near_085            3         0.10               507          83.0262           88.8138             7.7510
+normalized_plus_near_085            3         0.20               507          45.2153           48.1971            14.5020
+normalized_plus_near_085            5         0.00               324         324.0000          345.2000             1.0000
+normalized_plus_near_085            5         0.01               324         215.6882          222.6669             1.7702
+normalized_plus_near_085            5         0.05               324          84.5148           93.1604             4.8512
+normalized_plus_near_085            5         0.10               324          47.1132           54.0655             8.7024
+normalized_plus_near_085            5         0.20               324          24.9926           29.4096            16.4049
+
+Calibration support:
+                scenario  outer_folds  minimum_calibration_records  minimum_calibration_components  worst_component_rank_resolution  worst_component_zero_event_bound  all_folds_meet_illustrative_bound
+normalized_plus_near_085            3                          285                              10                           0.0909                            0.2589                              False
+normalized_plus_near_085            5                          318                              12                           0.0769                            0.2209                              False
+
+Classification support:
+                scenario  outer_folds            family  active_labels  labels_with_pooled_support_ge_30  labels_with_5_test_positives_every_fold  labels_with_10_test_positives_every_fold  labels_with_3_positive_components_every_fold  unseen_label_fold_events
+normalized_plus_near_085            3    characteristic              9                                 8                                        8                                         7                                             8                         1
+normalized_plus_near_085            3 subCharacteristic             39                                14                                       14                                         9                                            20                         5
+normalized_plus_near_085            5    characteristic              9                                 8                                        7                                         5                                             7                         0
+normalized_plus_near_085            5 subCharacteristic             39                                14                                       11                                         4                                            10                         6
+
+Defect prediction support:
+                scenario  outer_folds          defect  minimum_train_positive  minimum_train_negative  minimum_calibration_positive  minimum_calibration_negative  minimum_test_positive  minimum_test_negative  minimum_positive_test_projects  minimum_negative_test_projects  all_folds_30_test_examples_per_class  all_folds_5_test_projects_per_class
+normalized_plus_near_085            3       ambiguity                     530                     231                           200                            69                    320                    121                              25                              20                                  True                                 True
+normalized_plus_near_085            3 non_conformance                     555                     224                           153                            98                    350                    110                              25                              18                                  True                                 True
+normalized_plus_near_085            3 non_singularity                     317                     462                           113                           143                    216                    291                              21                              24                                  True                                 True
+normalized_plus_near_085            5       ambiguity                     639                     265                           188                            88                    199                     71                              15                              12                                  True                                 True
+normalized_plus_near_085            5 non_conformance                     636                     267                           183                            78                    198                     81                              15                              10                                  True                                 True
+normalized_plus_near_085            5 non_singularity                     393                     498                           125                           152                    100                    172                              12                              13                                  True                                 True
+
+REFERENCE GROUP COMPATIBILITY
+                scenario  outer_folds  reference_group_violations
+   normalized_duplicates            3                           3
+   normalized_duplicates            5                           6
+normalized_plus_near_085            3                           0
+normalized_plus_near_085            5                           0
+normalized_plus_near_090            3                           0
+normalized_plus_near_090            5                           0
+normalized_plus_near_095            3                           0
+normalized_plus_near_095            5                           0
+            project_only            3                          11
+            project_only            5                          11
+
+INTERPRETATION LIMITATIONS
+No observed model errors or paired model predictions are available.
+ICC, error rates and discordance rates are hypothetical.
+Effective sample size calculations are sensitivity approximations, not validated clustered inference.
+Pooled cross-validation predictions must not be treated as independent observations.
+Label support thresholds do not establish statistical power.
+Formal risk guarantees require a defined risk function, calibration protocol and justified assumptions.
+
+RESEARCH STATUS
+Statistical support audit       : COMPLETED
+Formal statistical power        : NOT ESTABLISHED
+Calibration guarantee           : NOT ESTABLISHED
+Defect-error relationship       : NOT TESTED
+Final experimental protocol     : PENDING
+Final dataset suitability       : PENDING
+Model training                  : NO
+Dataset modified                : NO
+Records removed                 : 0
+Modeling approval               : PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/figures/13_effective_sample_size_sensitivity.png
+dataset/exploration/outputs/figures/13_paired_detectable_difference.png
+dataset/exploration/outputs/figures/13_calibration_zero_event_bounds.png
+dataset/exploration/outputs/figures/13_finegrained_evaluation_support.png
+dataset/exploration/outputs/tables/13_reference_group_compatibility.csv
+dataset/exploration/outputs/tables/13_effective_sample_size.csv
+dataset/exploration/outputs/tables/13_effective_sample_size_summary.csv
+dataset/exploration/outputs/tables/13_error_rate_precision.csv
+dataset/exploration/outputs/tables/13_paired_detectable_differences.csv
+dataset/exploration/outputs/tables/13_expected_error_events.csv
+dataset/exploration/outputs/tables/13_calibration_risk_feasibility.csv
+dataset/exploration/outputs/tables/13_label_evaluation_support.csv
+dataset/exploration/outputs/tables/13_label_evaluation_summary.csv
+dataset/exploration/outputs/tables/13_defect_evaluation_support.csv
+dataset/exploration/outputs/tables/13_selective_review_budget_support.csv
+dataset/exploration/outputs/reports/13_statistical_evaluation_feasibility_report.txt
+
+================================================================================
+13 | STATISTICAL FEASIBILITY ANALYSIS COMPLETED
+================================================================================

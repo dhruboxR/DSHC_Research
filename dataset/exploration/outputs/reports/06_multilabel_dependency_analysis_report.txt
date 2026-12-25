@@ -1,0 +1,312 @@
+================================================================================
+06 | MULTI-LABEL DEPENDENCIES AND TAXONOMY VERIFICATION
+================================================================================
+Execution time: 2026-12-12T02:05:29.122356
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+2. CODEBOOK LABEL COVERAGE
+--------------------------------------------------------------------------------
+
+Family: characteristic
+Documented labels : 9
+Observed labels   : 10
+Zero-support labels: ['Compatibility (C)', 'Flexibility (FL)', 'Functional Suitability (FS)', 'Interaction Capability (IC)', 'Maintainability (MN)', 'Performance Efficiency (PE)', 'Reliability (RE)', 'Safety (SF)', 'Security (SE)']
+Undocumented observed labels: ['C', 'FL', 'FS', 'IC', 'MN', 'PE', 'Quality-in-use', 'RE', 'SE', 'SF']
+
+Family: subCharacteristic
+Documented labels : 40
+Observed labels   : 39
+Zero-support labels: ['SF.SIN']
+Undocumented observed labels: []
+
+Codebook support discrepancies: 0
+
+3. MULTI-LABEL DEPENDENCY ANALYSIS
+--------------------------------------------------------------------------------
+
+================================================================================
+FAMILY: requirementType
+================================================================================
+Labeled population: 3650
+Individual labels : 7
+Multi-label records: 106
+Multi-label rate   : 2.9041%
+
+Possible label pairs: 21
+Observed label pairs: 7
+Pairs with joint support >=5: 6
+
+TOP CO-OCCURRING LABEL PAIRS
+label_a label_b  cooccurrence  joint_supporting_projects  jaccard   lift     phi
+    CON      FR            40                         13   0.0157 0.1155 -0.4378
+     FR     NFR            27                         19   0.0099 0.0612 -0.5412
+    CON     NFR            17                         10   0.0115 0.1131 -0.2263
+     FR      IR             9                          7   0.0045 0.2131 -0.1246
+    CON      IR             7                          5   0.0096 0.4869 -0.0360
+     IR     NFR             5                          4   0.0055 0.2729 -0.0593
+    CON      PR             1                          1   0.0014 0.0713 -0.0642
+
+HIGHEST LIFT PAIRS (JOINT SUPPORT >=5)
+label_a label_b  cooccurrence   lift     phi
+    CON      IR             7 0.4869 -0.0360
+     IR     NFR             5 0.2729 -0.0593
+     FR      IR             9 0.2131 -0.1246
+    CON      FR            40 0.1155 -0.4378
+    CON     NFR            17 0.1131 -0.2263
+     FR     NFR            27 0.0612 -0.5412
+
+Unique label combinations: 14
+Combinations below support 5: 1
+Single-project combinations: 1
+
+================================================================================
+FAMILY: constraintCategory
+================================================================================
+Labeled population: 656
+Individual labels : 6
+Multi-label records: 23
+Multi-label rate   : 3.5061%
+
+Possible label pairs: 15
+Observed label pairs: 9
+Pairs with joint support >=5: 2
+
+TOP CO-OCCURRING LABEL PAIRS
+                           label_a                            label_b  cooccurrence  joint_supporting_projects  jaccard   lift     phi
+          Look and feel constraint    Regulatory/Standards constraint             6                          4   0.0351 0.5038 -0.0773
+         Implementation constraint               Technical constraint             5                          5   0.0191 0.2641 -0.1585
+                 Design constraint           Look and feel constraint             4                          4   0.0202 0.2647 -0.1320
+External/Organizational constraint               Technical constraint             2                          1   0.0062 0.0542 -0.2992
+         Implementation constraint    Regulatory/Standards constraint             2                          2   0.0132 0.2351 -0.0986
+                 Design constraint External/Organizational constraint             1                          1   0.0043 0.0475 -0.2078
+External/Organizational constraint          Implementation constraint             1                          1   0.0057 0.0934 -0.1340
+                 Design constraint          Implementation constraint             1                          1   0.0056 0.0927 -0.1348
+                 Design constraint               Technical constraint             1                          1   0.0031 0.0269 -0.3094
+
+HIGHEST LIFT PAIRS (JOINT SUPPORT >=5)
+                  label_a                         label_b  cooccurrence   lift     phi
+ Look and feel constraint Regulatory/Standards constraint             6 0.5038 -0.0773
+Implementation constraint            Technical constraint             5 0.2641 -0.1585
+
+Unique label combinations: 15
+Combinations below support 5: 7
+Single-project combinations: 5
+
+================================================================================
+FAMILY: characteristic
+================================================================================
+Labeled population: 1868
+Individual labels : 10
+Multi-label records: 48
+Multi-label rate   : 2.5696%
+
+Possible label pairs: 45
+Observed label pairs: 19
+Pairs with joint support >=5: 2
+
+TOP CO-OCCURRING LABEL PAIRS
+label_a label_b  cooccurrence  joint_supporting_projects  jaccard   lift     phi
+     FL      PE             8                          5   0.0328 1.2972  0.0183
+     PE      RE             7                          7   0.0205 0.4366 -0.0576
+     IC      RE             4                          4   0.0123 0.2769 -0.0697
+     RE      SE             4                          4   0.0098 0.1864 -0.0981
+     FS      PE             4                          2   0.0036 0.0426 -0.3172
+      C      PE             3                          3   0.0106 0.3072 -0.0543
+     FL      MN             3                          3   0.0300 2.1721  0.0328
+     FS      SE             2                          2   0.0017 0.0159 -0.3847
+      C      RE             2                          1   0.0080 0.2521 -0.0523
+     FS      RE             2                          2   0.0019 0.0262 -0.2877
+
+HIGHEST LIFT PAIRS (JOINT SUPPORT >=5)
+label_a label_b  cooccurrence   lift     phi
+     FL      PE             8 1.2972  0.0183
+     PE      RE             7 0.4366 -0.0576
+
+Unique label combinations: 29
+Combinations below support 5: 17
+Single-project combinations: 10
+
+================================================================================
+FAMILY: subCharacteristic
+================================================================================
+Labeled population: 1861
+Individual labels : 39
+Multi-label records: 195
+Multi-label rate   : 10.4782%
+
+Possible label pairs: 741
+Observed label pairs: 79
+Pairs with joint support >=5: 12
+
+TOP CO-OCCURRING LABEL PAIRS
+label_a label_b  cooccurrence  joint_supporting_projects  jaccard    lift     phi
+ SE.CON  SE.INT            31                         21   0.1615  5.1317  0.2505
+ SE.AUT  SE.CON            21                         18   0.1154  4.6961  0.1917
+ IC.OPE  IC.UEN            13                         12   0.1548 20.8201  0.3728
+ PE.CAP  PE.TBE            12                          5   0.0674  3.0408  0.0991
+ IC.OPE  IC.SDE            11                         10   0.1028  7.0468  0.1809
+ IC.LEA  IC.OPE            11                         10   0.1068  7.9561  0.1956
+ RE.FTO  RE.REC            10                          7   0.1333 10.3045  0.2174
+ FS.APP  FS.COM             8                          5   0.0100  0.8215 -0.0171
+ FL.SCA  PE.CAP             8                          5   0.1270 16.2179  0.2526
+ PE.RUT  PE.TBE             7                          5   0.0461  4.1646  0.0994
+
+HIGHEST LIFT PAIRS (JOINT SUPPORT >=5)
+label_a label_b  cooccurrence    lift    phi
+ IC.OPE  IC.UEN            13 20.8201 0.3728
+ IC.SDE  IC.UEN             5 18.9898 0.2168
+ FL.SCA  PE.CAP             8 16.2179 0.2526
+ RE.FTO  RE.REC            10 10.3045 0.2174
+ IC.LEA  IC.OPE            11  7.9561 0.1956
+ IC.OPE  IC.SDE            11  7.0468 0.1809
+ SE.CON  SE.INT            31  5.1317 0.2505
+ SE.AUT  SE.CON            21  4.6961 0.1917
+ PE.RUT  PE.TBE             7  4.1646 0.0994
+ PE.CAP  PE.TBE            12  3.0408 0.0991
+
+Unique label combinations: 109
+Combinations below support 5: 69
+Single-project combinations: 46
+
+4. DEFECTS AND LABEL MULTIPLICITY
+--------------------------------------------------------------------------------
+
+Family: requirementType
+Applicable population: 3479
+Single-label records : 3373
+Multi-label records  : 106
+  non_conformance      | single= 64.45% | multi= 66.98% | phi=0.0091
+  non_singularity      | single= 33.50% | multi=100.00% | phi=0.2388
+  ambiguity            | single= 65.28% | multi= 59.43% | phi=-0.0211
+
+Family: constraintCategory
+Applicable population: 656
+Single-label records : 633
+Multi-label records  : 23
+  non_conformance      | single= 63.98% | multi= 78.26% | phi=0.0549
+  non_singularity      | single= 41.55% | multi=100.00% | phi=0.2168
+  ambiguity            | single= 58.61% | multi= 78.26% | phi=0.0736
+
+Family: characteristic
+Applicable population: 1868
+Single-label records : 1820
+Multi-label records  : 48
+  non_conformance      | single= 64.84% | multi= 72.92% | phi=0.0268
+  non_singularity      | single= 38.46% | multi= 85.42% | phi=0.1519
+  ambiguity            | single= 66.76% | multi= 79.17% | phi=0.0418
+
+Family: subCharacteristic
+Applicable population: 1861
+Single-label records : 1666
+Multi-label records  : 195
+  non_conformance      | single= 64.23% | multi= 72.31% | phi=0.0519
+  non_singularity      | single= 37.33% | multi= 57.95% | phi=0.1292
+  ambiguity            | single= 65.85% | multi= 76.92% | phi=0.0722
+
+5. CROSS-FAMILY LABEL DEPENDENCIES
+--------------------------------------------------------------------------------
+
+requirementType vs characteristic
+Jointly labeled records: 1868
+label_a label_b  cooccurrence    lift     phi
+     FR      FS           911  1.9807  0.9661
+     IR       C            80 19.6632  0.9138
+    NFR      FS            10  0.0244 -0.8594
+    NFR      SE           243  2.1127  0.4000
+     FR      SE            10  0.0773 -0.3709
+    NFR      PE           190  2.2112  0.3690
+    NFR      IC           173  2.2344  0.3550
+     FR      PE             6  0.0621 -0.3195
+    NFR      RE           148  2.1199  0.3043
+     FR      IC             8  0.0919 -0.2920
+
+requirementType vs subCharacteristic
+Jointly labeled records: 1861
+label_a label_b  cooccurrence    lift     phi
+     IR   C.IOP            80 21.8941  0.9688
+     FR  FS.APP           786  1.9748  0.8439
+    CON  FL.ADA            21 10.2494  0.3184
+    NFR  PE.TBE           135  2.2284  0.3091
+    NFR  SE.CON           140  2.1526  0.3014
+     FR  SE.CON             7  0.0949 -0.2668
+     FR  FS.COR           110  1.9620  0.2448
+    NFR  IC.OPE            83  2.2449  0.2411
+    NFR  RE.AVA            66  2.1788  0.2058
+    NFR  SE.INT            72  2.0991  0.2047
+
+constraintCategory vs characteristic
+Jointly labeled records: 93
+                           label_a label_b  cooccurrence   lift     phi
+                 Design constraint       C             9 5.4351  0.6838
+External/Organizational constraint      RE             7 3.6989  0.4506
+              Technical constraint      FL            20 1.6174  0.3816
+              Technical constraint      FS            14 1.6275  0.3084
+External/Organizational constraint      SE             6 1.9375  0.2094
+              Technical constraint      SE             6 0.6200 -0.2007
+
+6. HIERARCHY AND SPECIAL LABEL VERIFICATION
+--------------------------------------------------------------------------------
+Documented product parents: 9
+Documented children       : 40
+Observed children         : 39
+Documented zero-support children: ['SF.SIN']
+Undocumented observed children: []
+Parent-child violations: 0
+Edges with undocumented parent codes: 40
+Quality-in-use exceptions: 7
+Quality-in-use records remain separate from the product-quality hierarchy.
+
+================================================================================
+06 | FINAL MULTI-LABEL DEPENDENCY SUMMARY
+================================================================================
+            family  labeled_records  active_labels  multi_label_records  multi_label_pct  possible_pairs  observed_pairs  pairs_with_support_ge_5  unique_combinations  rare_combinations_below_5  single_project_combinations
+   requirementType             3650              7                  106           2.9041              21               7                        6                   14                          1                            1
+constraintCategory              656              6                   23           3.5061              15               9                        2                   15                          7                            5
+    characteristic             1868             10                   48           2.5696              45              19                        2                   29                         17                           10
+ subCharacteristic             1861             39                  195          10.4782             741              79                       12                  109                         69                           46
+
+Within-family pair comparisons: 822
+Cross-family comparisons      : 244
+Defect dependency comparisons : 12
+Codebook support discrepancies: 0
+Hierarchy violations          : 0
+
+Annotation reliability : PENDING
+Annotation circularity : UNDER INVESTIGATION
+Labels removed         : 0
+Records removed        : 0
+Dataset modified       : NO
+Model training         : NO
+Modeling approval      : PENDING
+
+Dependency statistics are descriptive. Structural label exclusions and shared annotation rules must be considered during interpretation.
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/06_requirementType_cooccurrence_matrix.csv
+dataset/exploration/outputs/figures/06_requirementType_cooccurrence_heatmap.png
+dataset/exploration/outputs/tables/06_constraintCategory_cooccurrence_matrix.csv
+dataset/exploration/outputs/figures/06_constraintCategory_cooccurrence_heatmap.png
+dataset/exploration/outputs/tables/06_characteristic_cooccurrence_matrix.csv
+dataset/exploration/outputs/figures/06_characteristic_cooccurrence_heatmap.png
+dataset/exploration/outputs/tables/06_subCharacteristic_cooccurrence_matrix.csv
+dataset/exploration/outputs/figures/06_subCharacteristic_cooccurrence_heatmap.png
+dataset/exploration/outputs/tables/06_multilabel_family_summary.csv
+dataset/exploration/outputs/tables/06_pairwise_label_dependencies.csv
+dataset/exploration/outputs/tables/06_label_combination_support.csv
+dataset/exploration/outputs/tables/06_defect_multiplicity_dependencies.csv
+dataset/exploration/outputs/tables/06_cross_family_dependencies.csv
+dataset/exploration/outputs/tables/06_codebook_label_verification.csv
+dataset/exploration/outputs/tables/06_verified_codebook_edges.csv
+dataset/exploration/outputs/tables/06_quality_in_use_exceptions.csv
+dataset/exploration/outputs/tables/06_codebook_support_discrepancies.csv
+dataset/exploration/outputs/reports/06_multilabel_dependency_analysis_report.txt
+
+================================================================================
+06 | MULTI-LABEL DEPENDENCY ANALYSIS COMPLETED
+================================================================================

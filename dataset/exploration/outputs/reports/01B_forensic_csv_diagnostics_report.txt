@@ -1,0 +1,251 @@
+================================================================================
+01B | FORENSIC CSV AND ENCODING DIAGNOSTICS
+================================================================================
+Execution time: 2026-12-12T01:52:32.191244
+
+1. DATASET COPY INVENTORY
+--------------------------------------------------------------------------------
+
+Source : ZENODO_RAW
+Bytes  : 659346
+SHA256 : 095233af859b620fee83b24bfcfbee466e21eea3d3e6057d3c4f018993d6b156
+BOM    : False
+CRLF   : 0
+LF     : 0
+NUL    : 0
+
+Source : ARCHIVE_DATASET
+Bytes  : 659349
+SHA256 : 45ef5d8e0d808fb3b019164c341b3aca0d88503c46fd4417f6102e0cb0fbf29e
+BOM    : False
+CRLF   : 0
+LF     : 0
+NUL    : 0
+
+Source : REPLICATION_DATASET
+Bytes  : 659349
+SHA256 : e84b2f2bb5bbe2fdd1de09f8783a27df552ac43ff6a03be20769443ec1cc47b5
+BOM    : False
+CRLF   : 0
+LF     : 0
+NUL    : 0
+
+2. INVALID UTF-8 BYTE DIAGNOSTICS
+--------------------------------------------------------------------------------
+
+Source: ZENODO_RAW
+Offset=547440, line=3086, byte=0xa9
+Context: 'ce must be displayed in all user interfaces: \\xa9 2009 - Construction Junction,L,0,CON,Look an'
+Offset=578593, line=3212, byte=0xe2
+Context: 'ple below 1 Million / from 1 Million to 10 / \\xe2...).,L,0,FR,,0,1,1,1,FS,FS.APP\r\n3235,82,A se'
+Invalid UTF-8 bytes: 2
+
+Source: ARCHIVE_DATASET
+Offset=547443, line=3086, byte=0xa9
+Context: 'ce must be displayed in all user interfaces: \\xa9 2009 - Construction Junction,L,0,CON,Look an'
+Offset=578596, line=3212, byte=0xe2
+Context: 'ple below 1 Million / from 1 Million to 10 / \\xe2...).,L,0,FR,,0,1,1,1,FS,FS.APP\r\n3235,82,A se'
+Invalid UTF-8 bytes: 2
+
+Source: REPLICATION_DATASET
+Offset=547443, line=3086, byte=0xa9
+Context: 'ce must be displayed in all user interfaces: \\xa9 2009 - Construction Junction,L,0,CON,Look an'
+Offset=578596, line=3212, byte=0xe2
+Context: 'ple below 1 Million / from 1 Million to 10 / \\xe2...).,L,0,FR,,0,1,1,1,FS,FS.APP\r\n3235,82,A se'
+Invalid UTF-8 bytes: 2
+
+3. ENCODING AND DELIMITER TESTS
+--------------------------------------------------------------------------------
+
+Source: ZENODO_RAW
+iso-8859-1   delimiter=','   rows= 3650 columns=13 malformed=  0
+mac_roman    delimiter=','   rows= 3650 columns=13 malformed=  0
+
+Source: ARCHIVE_DATASET
+iso-8859-1   delimiter=','   rows= 3650 columns=13 malformed=  0
+mac_roman    delimiter=','   rows= 3650 columns=13 malformed=  0
+
+Source: REPLICATION_DATASET
+iso-8859-1   delimiter=','   rows= 3650 columns=13 malformed=  0
+mac_roman    delimiter=','   rows= 3650 columns=13 malformed=  0
+
+4. RAW CSV STRUCTURAL DIAGNOSTICS
+--------------------------------------------------------------------------------
+
+Source: ZENODO_RAW
+Header columns: 13
+  01. 'requirementID'
+  02. 'projectID'
+  03. 'requirementText'
+  04. '_OriginalClass_'
+  05. 'pilotFlag'
+  06. 'requirementType'
+  07. 'constraintCategory'
+  08. 'isConforming'
+  09. 'isAtomic'
+  10. 'isAmbiguous'
+  11. 'hasQualityProperty'
+  12. 'characteristic'
+  13. 'subCharacteristic'
+
+Parsed records: 3650
+Malformed records: 0
+Field count distribution: {13: 3650}
+
+Source: ARCHIVE_DATASET
+Header columns: 13
+  01. 'RequirementID'
+  02. 'ProjectID'
+  03. 'RequirementText'
+  04. '_OriginalClass_'
+  05. 'pilotFlag'
+  06. 'ReqType'
+  07. 'ConstraintCat'
+  08. 'isConforming'
+  09. 'isAtomic'
+  10. 'isAmbiguous'
+  11. 'hasQualityProperties'
+  12. 'SQuaRECharacteristic'
+  13. 'SQuaRESubcharacteristics'
+
+Parsed records: 3650
+Malformed records: 0
+Field count distribution: {13: 3650}
+
+Source: REPLICATION_DATASET
+Header columns: 13
+  01. 'RequirementID'
+  02. 'ProjectID'
+  03. 'RequirementText'
+  04. '_OriginalClass_'
+  05. 'pilotFlag'
+  06. 'ReqType'
+  07. 'ConstraintCat'
+  08. 'isConforming'
+  09. 'isAtomic'
+  10. 'isAmbiguous'
+  11. 'hasQualityProperties'
+  12. 'SQuaRECharacteristic'
+  13. 'SQuaRESubcharacteristics'
+
+Parsed records: 3650
+Malformed records: 0
+Field count distribution: {13: 3650}
+
+5. DATASET BYTE-LEVEL COMPARISON
+--------------------------------------------------------------------------------
+
+ZENODO_RAW vs ARCHIVE_DATASET
+Exact match: False
+Match after newline normalization: False
+Byte length difference: -3
+Aligned byte mismatches: 615966
+Note: aligned mismatches are not an edit-distance measurement.
+Physical line counts: 3651 vs 3651
+
+Different physical line: 1
+A: b'requirementID,projectID,requirementText,_OriginalClass_,pilotFlag,requirementType,constraintCategory,isConforming,isAtomic,isAmbiguous,hasQualityProperty,characteristic,subCharacteristic'
+B: b'RequirementID,ProjectID,RequirementText,_OriginalClass_,pilotFlag,ReqType,ConstraintCat,isConforming,isAtomic,isAmbiguous,hasQualityProperties,SQuaRECharacteristic,SQuaRESubcharacteristics'
+
+Different physical line: 22
+A: b'22,1,The product shall be available during normal business hours. As long as the user has access to the client PC  the system will be available 99% of the time during the first six months of operation.,A,1,NFR,,1,0,1,1,RE,RE.AVA'
+B: b'21,1,The product shall ensure that it can only be accessed by authorized users.  The product will be able to distinguish between authorized and unauthorized users in all access attempts,SE,1,FR; NFR,,0,0,0,1,SE,SE.CON'
+
+Different physical line: 23
+A: b'23,1,The product shall respond fast to keep up-to-date data in the display.,PE,1,NFR,,1,1,1,1,PE,PE.TBE'
+B: b'22,1,The product shall be available during normal business hours. As long as the user has access to the client PC  the system will be available 99% of the time during the first six months of operation.,A,1,NFR,,1,0,1,1,RE,RE.AVA'
+
+Different physical line: 24
+A: b'24,1,The system shall have a MDI form that allows for the viewing of the graph and the data table.,F,1,FR,,1,0,1,0,,'
+B: b'23,1,The product shall respond fast to keep up-to-date data in the display.,PE,1,NFR,,1,1,1,1,PE,PE.TBE'
+
+Different physical line: 25
+A: b'25,1,The system shall display Events in a vertical table by time.,F,1,FR,,1,1,1,0,,'
+B: b'24,1,The system shall have a MDI form that allows for the viewing of the graph and the data table.,F,1,FR,,1,0,1,0,,'
+
+Different physical lines: 1271
+
+ZENODO_RAW vs REPLICATION_DATASET
+Exact match: False
+Match after newline normalization: False
+Byte length difference: -3
+Aligned byte mismatches: 611902
+Note: aligned mismatches are not an edit-distance measurement.
+Physical line counts: 3651 vs 3651
+
+Different physical line: 1
+A: b'requirementID,projectID,requirementText,_OriginalClass_,pilotFlag,requirementType,constraintCategory,isConforming,isAtomic,isAmbiguous,hasQualityProperty,characteristic,subCharacteristic'
+B: b'RequirementID,ProjectID,RequirementText,_OriginalClass_,pilotFlag,ReqType,ConstraintCat,isConforming,isAtomic,isAmbiguous,hasQualityProperties,SQuaRECharacteristic,SQuaRESubcharacteristics'
+
+Different physical line: 198
+A: b'194,4,The Disputes application shall manipulate and view business data. Users will not have direct access to data files or databases.,SE,1,FR; NFR,,0,0,1,1,SE,SE.CON'
+B: b'194,4,The Disputes application shall manipulate and view business data. Users will not have direct access to data files or databases.,SE,0,FR; NFR,,0,0,1,1,SE,SE.CON'
+
+Different physical line: 1635
+A: b'1640,61,The system shall have a Web based interface that works with Internet Explorer and Netscape Navigator.,F,0,CON,Technical constraint,1,0,1,1,FL,FL.ADA'
+B: b'1640,61,The system shall have a Web based interface that works with Internet Explorer and Netscape Navigator.,F,0, CON,Technical constraint,1,0,1,1,FL,FL.ADA'
+
+Different physical lines: 3
+
+ARCHIVE_DATASET vs REPLICATION_DATASET
+Exact match: False
+Match after newline normalization: False
+Byte length difference: 0
+Aligned byte mismatches: 255462
+Note: aligned mismatches are not an edit-distance measurement.
+Physical line counts: 3651 vs 3651
+
+Different physical line: 22
+A: b'21,1,The product shall ensure that it can only be accessed by authorized users.  The product will be able to distinguish between authorized and unauthorized users in all access attempts,SE,1,FR; NFR,,0,0,0,1,SE,SE.CON'
+B: b'22,1,The product shall be available during normal business hours. As long as the user has access to the client PC  the system will be available 99% of the time during the first six months of operation.,A,1,NFR,,1,0,1,1,RE,RE.AVA'
+
+Different physical line: 23
+A: b'22,1,The product shall be available during normal business hours. As long as the user has access to the client PC  the system will be available 99% of the time during the first six months of operation.,A,1,NFR,,1,0,1,1,RE,RE.AVA'
+B: b'23,1,The product shall respond fast to keep up-to-date data in the display.,PE,1,NFR,,1,1,1,1,PE,PE.TBE'
+
+Different physical line: 24
+A: b'23,1,The product shall respond fast to keep up-to-date data in the display.,PE,1,NFR,,1,1,1,1,PE,PE.TBE'
+B: b'24,1,The system shall have a MDI form that allows for the viewing of the graph and the data table.,F,1,FR,,1,0,1,0,,'
+
+Different physical line: 25
+A: b'24,1,The system shall have a MDI form that allows for the viewing of the graph and the data table.,F,1,FR,,1,0,1,0,,'
+B: b'25,1,The system shall display Events in a vertical table by time.,F,1,FR,,1,1,1,0,,'
+
+Different physical line: 26
+A: b'25,1,The system shall display Events in a vertical table by time.,F,1,FR,,1,1,1,0,,'
+B: b'26,1,The system shall display the Events in a graph by time.,F,1,FR,,1,1,1,0,,'
+
+Different physical lines: 1269
+
+6. FINAL DIAGNOSTIC SUMMARY
+--------------------------------------------------------------------------------
+Dataset copies inspected : 3
+Invalid UTF-8 byte events: 6
+Malformed record events : 0
+Version difference events: 2543
+Structurally valid candidates: 6
+  ZENODO_RAW | iso-8859-1 | delimiter=','
+  ZENODO_RAW | mac_roman | delimiter=','
+  ARCHIVE_DATASET | iso-8859-1 | delimiter=','
+  ARCHIVE_DATASET | mac_roman | delimiter=','
+  REPLICATION_DATASET | iso-8859-1 | delimiter=','
+  REPLICATION_DATASET | mac_roman | delimiter=','
+
+Encoding approved      : PENDING
+Dataset version approved: PENDING
+Dataset repaired        : NO
+Original files modified : NO
+Archives extracted      : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/01B_encoding_delimiter_tests.csv
+dataset/exploration/outputs/tables/01B_invalid_utf8_bytes.csv
+dataset/exploration/outputs/tables/01B_malformed_records.csv
+dataset/exploration/outputs/tables/01B_dataset_version_differences.csv
+dataset/exploration/outputs/tables/01B_dataset_headers.csv
+dataset/exploration/outputs/reports/01B_forensic_csv_diagnostics_report.txt
+
+================================================================================
+01B | FORENSIC CSV DIAGNOSTICS COMPLETED
+================================================================================

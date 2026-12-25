@@ -1,0 +1,14 @@
+column,total_rows,empty_values,whitespace_only,blank_values,blank_pct,nonblank_values,unique_raw_values,unique_nonblank_stripped_values,outer_whitespace_rows
+requirementID,3650,0,0,0,0.0,3650,3650,3650,0
+projectID,3650,0,0,0,0.0,3650,88,88,0
+requirementText,3650,0,0,0,0.0,3650,3564,3564,2
+_OriginalClass_,3650,0,0,0,0.0,3650,12,12,0
+pilotFlag,3650,0,0,0,0.0,3650,2,2,0
+requirementType,3650,0,0,0,0.0,3650,14,14,0
+constraintCategory,3650,2994,0,2994,82.0274,656,16,15,0
+isConforming,3650,171,0,171,4.6849,3479,3,2,0
+isAtomic,3650,171,0,171,4.6849,3479,3,2,0
+isAmbiguous,3650,171,0,171,4.6849,3479,3,2,0
+hasQualityProperty,3650,171,0,171,4.6849,3479,3,2,0
+characteristic,3650,1782,0,1782,48.8219,1868,36,35,0
+subCharacteristic,3650,1789,0,1789,49.0137,1861,113,112,0

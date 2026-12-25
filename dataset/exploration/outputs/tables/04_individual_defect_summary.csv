@@ -1,0 +1,4 @@
+defect,positive_records,negative_records,positive_pct,negative_pct,positive_projects,negative_projects,projects_with_both_classes,imbalance_ratio
+non_conformance,2245,1234,64.53,35.47,88,70,70,1.8192868719611022
+non_singularity,1236,2243,35.5275,64.4725,80,86,78,1.814724919093851
+ambiguity,2265,1214,65.1049,34.8951,86,79,77,1.8657331136738056

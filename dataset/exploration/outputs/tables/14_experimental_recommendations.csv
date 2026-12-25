@@ -1,0 +1,15 @@
+recommendation_id,component,recommendation,status
+P01,Dataset,PROMISE++,CONDITIONAL
+P02,Primary population,Non-pilot product-quality requirements,PROVISIONAL
+P03,Outer evaluation,Three-fold grouped evaluation,PROVISIONAL
+P04,Leakage grouping,Normalized duplicates plus lexical similarity >=0.85,PROVISIONAL
+P05,Primary defect candidate,Non-conformance,PROVISIONAL
+P06,Secondary defect candidate,Non-singularity with revision sensitivity,CONDITIONAL
+P07,Exploratory defect,Ambiguity,EXPLORATORY
+P08,Classification,Product characteristic and supported sub-characteristics,PROVISIONAL
+P09,Rare labels,Retain taxonomy; report support limitations,RECOMMENDED
+P10,Selective prediction,Empirical risk-coverage-specificity evaluation,PROVISIONAL
+P11,Gold defects,Oracle and diagnostic analysis only,REQUIRED_CONTROL
+P12,Model development,Independent classification and defect baselines first,PROVISIONAL
+P13,Statistical evaluation,Paired cluster-aware comparisons with uncertainty,REQUIRED_CONTROL
+P14,Joint learning,Optional after independent-learning feasibility,EXPLORATORY

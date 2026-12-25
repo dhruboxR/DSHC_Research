@@ -1,0 +1,297 @@
+================================================================================
+10 | SPECIFICATION QUALITY AND CLASSIFICATION ASSOCIATIONS
+================================================================================
+Execution time: 2026-12-12T02:17:13.226668
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+2. ANALYTICAL POPULATIONS
+--------------------------------------------------------------------------------
+Quality-assessed requirements: 3479
+Product-quality requirements : 1861
+Pilot requirements           : 198
+
+3. INDIVIDUAL LABEL-DEFECT ASSOCIATIONS
+--------------------------------------------------------------------------------
+
+Family: _OriginalClass_
+Applicable records: 3479
+Active labels     : 12
+
+Strongest descriptive associations:
+label          defect  label_support  defect_pct_with_label  defect_pct_without_label     phi
+   PE       ambiguity            153                49.0196                   65.8449 -0.0724
+   US       ambiguity            205                78.5366                   64.2639  0.0705
+    F non_singularity           2161                32.9014                   39.8331 -0.0703
+   SC non_singularity             89                55.0562                   35.0147  0.0661
+   LF non_singularity             86                53.4884                   35.0722  0.0597
+   PO non_singularity             73                54.7945                   35.1145  0.0589
+    L       ambiguity            164                76.8293                   64.5249  0.0547
+   SE non_singularity            226                25.6637                   36.2127 -0.0543
+   SE       ambiguity            226                55.3097                   65.7854 -0.0542
+   US non_singularity            205                45.8537                   34.8809  0.0540
+
+Family: requirementType
+Applicable records: 3479
+Active labels     : 6
+
+Strongest descriptive associations:
+label          defect  label_support  defect_pct_with_label  defect_pct_without_label     phi
+  CON non_singularity            656                43.5976                   33.6521  0.0813
+   IR       ambiguity             80                40.0000                   65.6958 -0.0808
+  CON       ambiguity            656                59.2988                   66.4541 -0.0587
+  NFR       ambiguity            836                69.6172                   63.6776  0.0532
+  NFR non_conformance            836                68.4211                   63.2993  0.0457
+   FR non_conformance           1927                62.6362                   66.8814 -0.0441
+   PR       ambiguity             78                76.9231                   64.8339  0.0375
+   FR non_singularity           1927                36.4816                   34.3428  0.0222
+   IR non_conformance             80                71.2500                   64.3719  0.0215
+   PR non_singularity             78                32.0513                   35.6072 -0.0110
+
+Family: constraintCategory
+Applicable records: 656
+Active labels     : 6
+
+Strongest descriptive associations:
+                             label          defect  label_support  defect_pct_with_label  defect_pct_without_label     phi
+          Look and feel constraint       ambiguity             84                79.7619                   56.2937  0.1596
+External/Organizational constraint non_conformance            117                79.4872                   61.2245  0.1461
+              Technical constraint       ambiguity            207                49.2754                   63.9198 -0.1385
+External/Organizational constraint       ambiguity            117                72.6496                   56.4007  0.1266
+         Implementation constraint non_singularity             60                63.3333                   41.6107  0.1263
+                 Design constraint non_singularity            118                31.3559                   46.2825 -0.1156
+   Regulatory/Standards constraint       ambiguity             93                73.1183                   57.0160  0.1143
+              Technical constraint non_singularity            207                51.6908                   39.8664  0.1108
+                 Design constraint non_conformance            118                53.3898                   66.9145 -0.1085
+          Look and feel constraint non_conformance             84                52.3810                   66.2587 -0.0969
+
+Family: characteristic
+Applicable records: 1868
+Active labels     : 10
+
+Strongest descriptive associations:
+label          defect  label_support  defect_pct_with_label  defect_pct_without_label     phi
+    C       ambiguity             95                45.2632                   68.2459 -0.1074
+   IC       ambiguity            173                82.0809                   65.5457  0.1020
+   SE non_singularity            257                29.1829                   41.3408 -0.0856
+   PE       ambiguity            192                55.2083                   68.4368 -0.0855
+   MN       ambiguity             43                93.0233                   66.4658  0.0848
+   RE       ambiguity            156                80.1282                   65.8879  0.0838
+   FS non_singularity            914                43.6543                   35.8491  0.0798
+   FS non_conformance            914                61.2691                   68.6583 -0.0775
+   FL non_singularity             60                58.3333                   39.0487  0.0695
+   SE       ambiguity            257                59.9222                   68.2185 -0.0608
+
+Family: subCharacteristic
+Applicable records: 1861
+Active labels     : 39
+
+Strongest descriptive associations:
+ label          defect  label_support  defect_pct_with_label  defect_pct_without_label     phi
+FS.COR       ambiguity            111                43.2432                   68.5143 -0.1273
+ C.IOP       ambiguity             85                41.1765                   68.2432 -0.1202
+PE.TBE       ambiguity            136                52.2059                   68.1739 -0.0884
+SE.AUT       ambiguity             57                43.8596                   67.7384 -0.0875
+RE.FTO       ambiguity             43                93.0233                   66.3916  0.0851
+RE.REC non_conformance             42                88.0952                   64.5410  0.0734
+FS.COR non_conformance            111                51.3514                   65.9429 -0.0725
+FS.APP       ambiguity            788                70.8122                   64.2125  0.0694
+IC.LEA       ambiguity             31                90.3226                   66.6120  0.0645
+IC.SDE       ambiguity             35                88.5714                   66.5936  0.0635
+
+4. LABEL CARDINALITY AND DEFECTS
+--------------------------------------------------------------------------------
+
+Family: _OriginalClass_
+  Cardinality=1 | N=3479 | Defects=1.6516 | Non-atomic=35.53%
+
+Family: requirementType
+  Cardinality=1 | N=3373 | Defects=1.6324 | Non-atomic=33.50%
+  Cardinality=2 | N= 106 | Defects=2.2642 | Non-atomic=100.00%
+Spearman correlation, cardinality vs defect count: 0.1176
+
+Family: constraintCategory
+  Cardinality=1 | N= 633 | Defects=1.6414 | Non-atomic=41.55%
+  Cardinality=2 | N=  23 | Defects=2.5652 | Non-atomic=100.00%
+Spearman correlation, cardinality vs defect count: 0.1824
+
+Family: characteristic
+  Cardinality=1 | N=1820 | Defects=1.7005 | Non-atomic=38.46%
+  Cardinality=2 | N=  48 | Defects=2.3750 | Non-atomic=85.42%
+Spearman correlation, cardinality vs defect count: 0.1187
+
+Family: subCharacteristic
+  Cardinality=1 | N=1666 | Defects=1.6741 | Non-atomic=37.33%
+  Cardinality=2 | N= 169 | Defects=1.9941 | Non-atomic=53.85%
+  Cardinality=3 | N=  21 | Defects=2.4762 | Non-atomic=80.95%
+  Cardinality=4 | N=   5 | Defects=3.0000 | Non-atomic=100.00%
+Spearman correlation, cardinality vs defect count: 0.1390
+
+5. LABEL RARITY AND DEFECT PREVALENCE
+--------------------------------------------------------------------------------
+            rarity_band  records  projects  mean_defect_count  mean_words  mean_cardinality  non_conformance_pct  non_singularity_pct  ambiguity_pct
+    01_support_below_10       36        18             1.8611     22.7778            1.4722              69.4444              38.8889        77.7778
+    02_support_10_to_29      225        59             1.9956     27.6622            1.4622              66.6667              50.2222        82.6667
+    03_support_30_to_99      512        78             1.7207     23.0469            1.2012              71.0938              35.9375        65.0391
+04_support_at_least_100     1088        74             1.6507     23.6847            1.0018              61.7647              38.9706        64.3382
+
+6. WITHIN-PROJECT ASSOCIATIONS
+--------------------------------------------------------------------------------
+
+Family: characteristic
+label          defect  comparable_projects  projects_with_5_per_group  mean_within_project_difference_pp
+   FL non_singularity                   31                          1                            25.6244
+    C non_singularity                   32                          6                            18.9714
+   MN       ambiguity                   18                          4                            15.2529
+   IC       ambiguity                   47                         10                            14.4669
+   FS non_singularity                   56                         36                            12.7158
+   PE       ambiguity                   51                         14                           -11.6153
+   SE       ambiguity                   58                         18                           -10.9655
+   PE non_singularity                   51                         14                           -10.2192
+   MN non_conformance                   18                          4                             9.4759
+   SE non_singularity                   58                         18                            -8.9296
+
+Family: subCharacteristic
+ label          defect  comparable_projects  projects_with_5_per_group  mean_within_project_difference_pp
+IC.LEA       ambiguity                   20                          0                            29.3092
+SE.AUT       ambiguity                   31                          1                           -26.7161
+FL.ADA non_singularity                   27                          0                            26.1351
+IC.SDE       ambiguity                   17                          1                            22.1195
+IC.LEA non_singularity                   20                          0                            20.6832
+IC.OPE       ambiguity                   37                          3                            19.9490
+RE.REC       ambiguity                   21                          2                            19.6223
+RE.REC non_conformance                   21                          2                            18.1710
+IC.LEA non_conformance                   20                          0                            18.0241
+ C.IOP non_singularity                   29                          5                            17.6446
+
+7. TEXT-LENGTH STRATIFIED ASSOCIATIONS
+--------------------------------------------------------------------------------
+length_band          defect  population  label_support  defect_pct_with_label  defect_pct_without_label     phi
+ 01_1_to_10 non_conformance         202             11                54.5455                   56.0209 -0.0067
+ 01_1_to_10 non_singularity         202             11                18.1818                    6.8063  0.0985
+ 01_1_to_10       ambiguity         202             11                90.9091                   67.0157  0.1165
+02_11_to_20 non_conformance         823             49                65.3061                   59.8191  0.0265
+02_11_to_20 non_singularity         823             49                30.6122                   24.1602  0.0355
+02_11_to_20       ambiguity         823             49                61.2245                   63.5659 -0.0115
+03_21_to_30 non_conformance         426             49                69.3878                   65.2520  0.0278
+03_21_to_30 non_singularity         426             49                59.1837                   46.6844  0.0798
+03_21_to_30       ambiguity         426             49                73.4694                   64.9867  0.0571
+04_31_to_50 non_conformance         291             44                68.1818                   74.4939 -0.0513
+04_31_to_50 non_singularity         291             44                68.1818                   70.0405 -0.0145
+04_31_to_50       ambiguity         291             44                77.2727                   70.4453  0.0542
+05_above_50 non_conformance         119             42                92.8571                   90.9091  0.0336
+05_above_50 non_singularity         119             42                88.0952                   94.8052 -0.1213
+05_above_50       ambiguity         119             42                95.2381                   75.3247  0.2496
+
+8. ANNOTATION VERSION SENSITIVITY
+--------------------------------------------------------------------------------
+
+Defect: non_conformance
+  all_product_quality                        | N=1861 | Phi=0.0519 | Difference=8.08 pp
+  nonpilot                                   | N=1726 | Phi=0.0554 | Difference=8.49 pp
+  unchanged_text                             | N=1618 | Phi=0.0604 | Difference=9.89 pp
+  original_consensus_preserved               | N=1814 | Phi=0.0529 | Difference=8.19 pp
+  no_consensus_revision                      | N=1828 | Phi=0.0554 | Difference=8.63 pp
+  nonpilot_unchanged_consensus_preserved     | N=1468 | Phi=0.0599 | Difference=9.63 pp
+  original_disagreement                      | N=  14 | Phi=nan | Difference=nan pp
+  original_consensus_revised                 | N=  33 | Phi=-0.0463 | Difference=-6.43 pp
+
+Defect: non_singularity
+  all_product_quality                        | N=1861 | Phi=0.1292 | Difference=20.61 pp
+  nonpilot                                   | N=1726 | Phi=0.1315 | Difference=20.81 pp
+  unchanged_text                             | N=1618 | Phi=0.1309 | Difference=21.83 pp
+  original_consensus_preserved               | N=1281 | Phi=0.2308 | Difference=27.88 pp
+  no_consensus_revision                      | N=1307 | Phi=0.2445 | Difference=29.65 pp
+  nonpilot_unchanged_consensus_preserved     | N=1043 | Phi=0.2226 | Difference=27.35 pp
+  original_disagreement                      | N=  26 | Phi=0.1895 | Difference=18.95 pp
+  original_consensus_revised                 | N= 554 | Phi=-0.0081 | Difference=-0.65 pp
+
+Defect: ambiguity
+  all_product_quality                        | N=1861 | Phi=0.0722 | Difference=11.08 pp
+  nonpilot                                   | N=1726 | Phi=0.0781 | Difference=11.80 pp
+  unchanged_text                             | N=1618 | Phi=0.0398 | Difference=6.49 pp
+  original_consensus_preserved               | N=1205 | Phi=0.0985 | Difference=14.94 pp
+  no_consensus_revision                      | N=1835 | Phi=0.0726 | Difference=11.07 pp
+  nonpilot_unchanged_consensus_preserved     | N= 979 | Phi=0.0621 | Difference=9.93 pp
+  original_disagreement                      | N= 630 | Phi=0.0316 | Difference=4.75 pp
+  original_consensus_revised                 | N=  26 | Phi=nan | Difference=nan pp
+
+9. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+10 | FINAL DEFECT-CLASSIFICATION ASSOCIATION SUMMARY
+================================================================================
+Quality-assessed requirements : 3479
+Product-quality requirements  : 1861
+Classification families       : 5
+Label-defect comparisons      : 219
+Within-project comparisons    : 144
+Length-stratified comparisons : 15
+Version sensitivity comparisons: 24
+
+STRONGEST SUPPORTED PRODUCT-QUALITY ASSOCIATIONS
+           family  label          defect  label_support  supporting_projects  prevalence_difference_pp     phi
+subCharacteristic FS.COR       ambiguity            111                   27                  -25.2710 -0.1273
+subCharacteristic  C.IOP       ambiguity             85                   29                  -27.0668 -0.1202
+   characteristic      C       ambiguity             95                   32                  -22.9828 -0.1074
+   characteristic     IC       ambiguity            173                   47                   16.5352  0.1020
+subCharacteristic PE.TBE       ambiguity            136                   46                  -15.9680 -0.0884
+subCharacteristic SE.AUT       ambiguity             57                   32                  -23.8787 -0.0875
+   characteristic     SE non_singularity            257                   61                  -12.1579 -0.0856
+   characteristic     PE       ambiguity            192                   52                  -13.2284 -0.0855
+subCharacteristic RE.FTO       ambiguity             43                   19                   26.6316  0.0851
+   characteristic     MN       ambiguity             43                   18                   26.5575  0.0848
+   characteristic     RE       ambiguity            156                   53                   14.2404  0.0838
+   characteristic     FS non_singularity            914                   60                    7.8052  0.0798
+   characteristic     FS non_conformance            914                   60                   -7.3891 -0.0775
+subCharacteristic RE.REC non_conformance             42                   21                   23.5543  0.0734
+subCharacteristic FS.COR non_conformance            111                   27                  -14.5915 -0.0725
+
+ANNOTATION VERSION SENSITIVITY
+         defect                                  scope  records  projects  overall_defect_pct  prevalence_difference_pp    phi
+non_conformance                    all_product_quality     1861        85             65.0725                    8.0820 0.0519
+non_conformance nonpilot_unchanged_consensus_preserved     1468        81             66.8256                    9.6253 0.0599
+non_singularity                    all_product_quality     1861        85             39.4949                   20.6138 0.1292
+non_singularity nonpilot_unchanged_consensus_preserved     1043        80             14.4775                   27.3491 0.2226
+      ambiguity                    all_product_quality     1861        85             67.0070                   11.0767 0.0722
+      ambiguity nonpilot_unchanged_consensus_preserved      979        77             61.3892                    9.9326 0.0621
+
+INTERPRETATION LIMITATIONS
+Associations are descriptive and do not establish causation.
+Fisher tests do not account for project-level dependence.
+BH-adjusted p-values are exploratory, not confirmatory.
+Full-corpus label frequencies are used only for dataset exploration.
+Consensus-preserved subsets are sensitivity populations, not independently validated ground truth.
+
+Defect-classification associations: ASSESSED
+Defect-classification error relationship: NOT TESTED
+Annotation circularity: PENDING
+Partition feasibility: PENDING
+Records removed: 0
+Dataset modified: NO
+Model training: NO
+Modeling approval: PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/figures/10_characteristic_defect_prevalence.png
+dataset/exploration/outputs/figures/10_subcharacteristic_defect_associations.png
+dataset/exploration/outputs/figures/10_label_rarity_defect_prevalence.png
+dataset/exploration/outputs/figures/10_cardinality_defect_prevalence.png
+dataset/exploration/outputs/tables/10_label_defect_associations.csv
+dataset/exploration/outputs/tables/10_cardinality_defect_associations.csv
+dataset/exploration/outputs/tables/10_label_rarity_defect_analysis.csv
+dataset/exploration/outputs/tables/10_within_project_associations.csv
+dataset/exploration/outputs/tables/10_length_stratified_associations.csv
+dataset/exploration/outputs/tables/10_annotation_version_sensitivity.csv
+dataset/exploration/outputs/tables/10_product_quality_requirement_profile.csv
+dataset/exploration/outputs/reports/10_defect_classification_associations_report.txt
+
+================================================================================
+10 | DEFECT-CLASSIFICATION ASSOCIATION ANALYSIS COMPLETED
+================================================================================

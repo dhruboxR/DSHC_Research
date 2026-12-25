@@ -1,0 +1,11 @@
+scenario,outer_folds,population,active_child_labels,child_labels_positive_in_every_partition,child_labels_both_classes_every_partition,child_labels_unseen_in_training_at_least_once,unseen_child_label_fold_events,defect_fold_events_missing_class,normalized_duplicate_violations,near_095_violations,near_085_violations,min_train_records,max_train_records,min_train_projects,min_train_components,min_calibration_records,max_calibration_records,min_calibration_projects,min_calibration_components,min_test_records,max_test_records,min_test_projects,min_test_components
+project_only,3,product_quality_nonpilot,39,24,24,5,5,0,116,16,42,773,924,42,42,214,338,11,11,512,615,26,26
+project_only,5,product_quality_nonpilot,39,19,19,4,4,0,186,18,49,996,1220,50,50,192,371,14,14,276,416,15,15
+normalized_duplicates,3,product_quality_nonpilot,39,21,21,5,5,0,0,3,12,755,969,39,38,247,282,12,11,510,689,25,25
+normalized_duplicates,5,product_quality_nonpilot,39,21,21,6,6,0,0,6,15,1000,1147,49,48,232,353,12,12,267,423,14,14
+normalized_plus_near_095,3,product_quality_nonpilot,39,21,21,6,6,0,0,0,7,641,1025,40,39,161,404,11,11,505,681,24,24
+normalized_plus_near_095,5,product_quality_nonpilot,39,19,19,4,4,0,0,0,10,976,1311,49,48,141,457,12,12,274,422,15,15
+normalized_plus_near_090,3,product_quality_nonpilot,39,23,23,5,5,0,0,0,3,796,950,40,39,242,343,11,10,534,605,26,25
+normalized_plus_near_090,5,product_quality_nonpilot,39,17,17,3,3,0,0,0,7,1025,1235,51,48,155,402,11,10,251,455,14,14
+normalized_plus_near_085,3,product_quality_nonpilot,39,21,21,5,5,0,0,0,0,779,934,41,38,285,304,10,10,507,657,26,24
+normalized_plus_near_085,5,product_quality_nonpilot,39,19,19,5,6,0,0,0,0,911,1081,49,47,318,461,13,12,324,410,15,14

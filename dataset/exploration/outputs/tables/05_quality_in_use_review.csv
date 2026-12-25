@@ -1,0 +1,8 @@
+requirementID,projectID,requirementType,characteristic,subCharacteristic,isConforming,isAtomic,isAmbiguous,requirementText
+123,3,NFR,Quality-in-use,,0,1,1,The number of mistakes noted by the students shall be decreased by 50% in the first year.
+246,5,NFR,Quality-in-use,,0,0,1,Users shall feel satisfied using the product.  85% of all users will be satisfied with the product.
+247,5,NFR,Quality-in-use,,1,0,1,The product shall increase productivity of Collision Estimators. 80% of the Collision Estimators shall agree their productivity has increase within 1 month of using the product.
+318,6,NFR,Quality-in-use,,1,0,1,The product shall give users feedback when necessary. 80% of the users surveyed report that the product accurately confirms their actions.
+320,6,NFR,Quality-in-use,,1,0,0,The product shall make the users want to use it. 80% of the users surveyed report they are regularly using the product after the first 2 weeks post-launch.
+421,8,NFR,Quality-in-use,,0,0,1,An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.
+422,8,NFR,Quality-in-use,,0,0,1,An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.

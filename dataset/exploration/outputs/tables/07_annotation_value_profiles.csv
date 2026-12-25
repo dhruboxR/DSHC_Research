@@ -1,0 +1,174 @@
+archive,member_path,column,value,count
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,F,2238
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,SE,237
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,US,212
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,L,209
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,PE,162
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,O,154
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,SC,94
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,LF,89
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,PO,75
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,MN,75
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,A,71
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,_OriginalClass_,FT,35
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,,3038
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Technical constraint,186
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,External/Organizational constraint,141
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Regulatory/Standards constraint,95
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Implementation constraint,64
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Design constraint,62
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Look and feel constraint,56
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Technical constraint; Regulatory/Standards constraint,3
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Technical constraint; Implementation constraint,3
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Regulatory/Standards constraint; Look and feel constraint,1
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Regulatory/Standards constraint; Design constraint,1
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1ConstraintCat,Design constraint; Look and feel constraint,1
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,isConforming,0,2413
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,isConforming,1,1238
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1isAtomic,1,3236
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1isAtomic,0,415
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1isAmbiguous,1,2363
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1isAmbiguous,0,1288
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1hasQualityProperties,1,2157
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1hasQualityProperties,0,1494
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,,1496
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,FS,1153
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,SE,252
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,PE,185
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,IC,185
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,RE,146
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,C,127
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,FL,43
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,MN,41
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,SF,17
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREprimaryCharacteristic,Quality-in-use,6
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,,3479
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,FS,43
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,SE,31
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,IC,24
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,RE,22
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,C,16
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,PE,14
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,SF,10
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,FL,7
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,MN,4
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater1SQuaREsecondaryCharacteristic,MN.MDF,1
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,,3066
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Technical constraint,178
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,External/Organizational constraint,137
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Design constraint,89
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Regulatory/Standards constraint,76
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Look and feel constraint,58
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Implementation constraint,37
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Technical constraint; Regulatory/Standards constraint,3
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Technical constraint; Implementation constraint,3
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Regulatory/Standards constraint; Look and feel constraint,2
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Regulatory/Standards constraint; Design constraint,1
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2ConstraintCat,Design constraint; Look and feel constraint,1
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2isConforming,0,2445
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2isConforming,1,1206
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2isAtomic,1,3229
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2isAtomic,0,422
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2isAmbiguous,1,1912
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2isAmbiguous,0,1739
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2hasQualityProperties,1,2044
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2hasQualityProperties,0,1607
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,,1605
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,FS,1138
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,SE,264
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,PE,185
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,IC,140
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,RE,134
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,C,85
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,FL,46
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,MN,35
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,SF,14
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREprimaryCharacteristic,Quality-in-use,5
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,,3565
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,FS,31
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,SE,15
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,RE,11
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,FL,9
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,PE,8
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,SF,6
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,IC,4
+Archive.zip,outputs/intra_rater_reliability/inputs/original_rater_annotations.csv,Rater2SQuaREsecondaryCharacteristic,MN,2
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,original_Rater1,1,224
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,original_Rater1,0,126
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,original_Rater2,0,176
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,original_Rater2,1,174
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,delayed_Rater1,1,209
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,delayed_Rater1,0,141
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,delayed_Rater2,1,222
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,delayed_Rater2,0,128
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,Expert2,1,209
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,Expert2,0,141
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,benchmark_reference,1,240
+Archive.zip,outputs/intra_rater_reliability/inputs/paired_labels.csv,benchmark_reference,0,110
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,FR,183
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,NFR,78
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,CON,64
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,PR,7
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,IR,7
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,FR; CON,5
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,FR; NFR,3
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,NFR; CON,2
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,ReqType,BR,1
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,pilotFlag,0,350
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,isConforming,0,228
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,isConforming,1,122
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,isAtomic,1,219
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,isAtomic,0,131
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,final_isAmbiguous,1,230
+Archive.zip,outputs/intra_rater_reliability/inputs/sample_key.csv,final_isAmbiguous,0,120
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,original_Rater1,1,69
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,original_Rater1,0,27
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,original_Rater2,0,68
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,original_Rater2,1,28
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,delayed_Rater1,1,54
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,delayed_Rater1,0,42
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,delayed_Rater2,1,76
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,delayed_Rater2,0,20
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,Expert2,1,61
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,Expert2,0,35
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,benchmark_reference,1,82
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,benchmark_reference,0,14
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,exact_text_unchanged,1,86
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,exact_text_unchanged,0,10
+Archive.zip,outputs/intra_rater_reliability/results/changed_labels.csv,typography_only_or_unchanged,1,96
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,FR,183
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,NFR,78
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,CON,64
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,PR,7
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,IR,7
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,FR; CON,5
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,FR; NFR,3
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,NFR; CON,2
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,ReqType,BR,1
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,pilotFlag,0,350
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,isConforming,0,228
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,isConforming,1,122
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,isAtomic,1,219
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,isAtomic,0,131
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,isAmbiguous,1,230
+Archive.zip,outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv,isAmbiguous,0,120
+Archive.zip,outputs/reliability/results/expert_disagreements.csv,expert,0,31
+Archive.zip,outputs/reliability/results/expert_disagreements.csv,released_label,1,31
+Archive.zip,outputs/reliability/results/expert_disagreements.csv,expert_defect_type,NONE,31
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert,1,209
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert,0,141
+Archive.zip,outputs/reliability/results/paired_labels.csv,released_label,1,240
+Archive.zip,outputs/reliability/results/paired_labels.csv,released_label,0,110
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,NONE,136
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,VAGUE,107
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,OPEN,32
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,REF,24
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,OPT,12
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,ATTACH,10
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,GARBLED,10
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,COORD,5
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,,5
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,TBD,5
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,LEX,2
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,ACTOR,1
+Archive.zip,outputs/reliability/results/paired_labels.csv,expert_defect_type,CONFLICT,1

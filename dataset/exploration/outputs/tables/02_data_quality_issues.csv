@@ -1,0 +1,11 @@
+issue_type,severity,requirementID,projectID,column,observed_value,description
+OUTER_WHITESPACE,INFO,595,13,requirementText,Changes to revenue and expense formulae must be applied to the RFS system  every year  prior to the budgeting process start. Revenue and expense formulae will be updated within one week of their receipt  after which 2 weeks will be allotted to testing of ,Value contains leading or trailing whitespace.
+OUTER_WHITESPACE,INFO,2756,73,requirementText,Report compliance on a permit (not wells). Crop reports on permits (not wells) ,Value contains leading or trailing whitespace.
+QUALITY_POSITIVE_WITHOUT_CHILD,REVIEW,123,3,subCharacteristic,,Quality property marked present but subCharacteristic is blank.
+QUALITY_POSITIVE_WITHOUT_CHILD,REVIEW,246,5,subCharacteristic,,Quality property marked present but subCharacteristic is blank.
+QUALITY_POSITIVE_WITHOUT_CHILD,REVIEW,247,5,subCharacteristic,,Quality property marked present but subCharacteristic is blank.
+QUALITY_POSITIVE_WITHOUT_CHILD,REVIEW,318,6,subCharacteristic,,Quality property marked present but subCharacteristic is blank.
+QUALITY_POSITIVE_WITHOUT_CHILD,REVIEW,320,6,subCharacteristic,,Quality property marked present but subCharacteristic is blank.
+QUALITY_POSITIVE_WITHOUT_CHILD,REVIEW,421,8,subCharacteristic,,Quality property marked present but subCharacteristic is blank.
+QUALITY_POSITIVE_WITHOUT_CHILD,REVIEW,422,8,subCharacteristic,,Quality property marked present but subCharacteristic is blank.
+KNOWN_UNRESOLVED_CHARACTER,REVIEW,3234,82,requirementText,WP2 SHOULD provide easy solutions for transforming the contents of context specific evidence into simple context specific representations (e.g. a Balance sheet can have several values but an easy representation could be the fulfilment of certain ranges for example below 1 Million / from 1 Million to 10 / â...).,Original byte 0xE2 provisionally represented as U+00E2 in Script 01C.

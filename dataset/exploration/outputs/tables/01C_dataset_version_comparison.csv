@@ -1,0 +1,4 @@
+source_a,source_b,common_ids,only_in_a,only_in_b,same_record_order,changed_records,content_changed_records,whitespace_differences,content_differences
+ZENODO_RAW,ARCHIVE_DATASET,3650,0,0,False,1,0,1,0
+ZENODO_RAW,REPLICATION_DATASET,3650,0,0,True,2,1,1,1
+ARCHIVE_DATASET,REPLICATION_DATASET,3650,0,0,False,1,1,0,1

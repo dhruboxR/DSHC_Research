@@ -1,0 +1,8 @@
+population,records,projects,pilot_records,isConforming_zero,isConforming_one,isConforming_blank,isAtomic_zero,isAtomic_one,isAtomic_blank,isAmbiguous_zero,isAmbiguous_one,isAmbiguous_blank
+all_entries,3650,88,199,2245,1234,171,1236,2243,171,1214,2265,171
+quality_assessed,3479,88,198,2245,1234,0,1236,2243,0,1214,2265,0
+quality_assessed_nonpilot,3281,85,0,2147,1134,0,1169,2112,0,1128,2153,0
+quality_assessed_pilot,198,4,198,98,100,0,67,131,0,86,112,0
+quality_bearing,1868,85,136,1215,653,0,741,1127,0,615,1253,0
+product_quality,1861,85,135,1211,650,0,735,1126,0,614,1247,0
+product_quality_nonpilot,1726,82,0,1138,588,0,687,1039,0,555,1171,0

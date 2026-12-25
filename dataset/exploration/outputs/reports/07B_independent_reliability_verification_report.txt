@@ -1,0 +1,232 @@
+================================================================================
+07B | INDEPENDENT ANNOTATION RELIABILITY VERIFICATION
+================================================================================
+Execution time: 2026-12-12T02:10:53.320021
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Released records: 3650
+Provenance checksum: PASS
+
+2. ORIGINAL RATER ANNOTATION RECONCILIATION
+--------------------------------------------------------------------------------
+Original annotation records: 3651
+Released records          : 3650
+Common IDs                : 3650
+Original-only IDs         : ['2808']
+Released-only IDs         : []
+Project ID matches       : 3650
+Exact text matches       : 3265
+Normalized text matches  : 3265
+
+3. ORIGINAL INTER-RATER AGREEMENT
+--------------------------------------------------------------------------------
+
+Variable: requirementType
+  all_matched_records            | N=3650 | Agreement=0.8995 | Kappa=0.8420
+  released_nonpilot              | N=3451 | Agreement=0.8983 | Kappa=0.8400
+  quality_assessed               | N=3479 | Agreement=0.9014 | Kappa=0.8396
+  quality_assessed_nonpilot      | N=3281 | Agreement=0.9003 | Kappa=0.8372
+  product_quality                | N=1861 | Agreement=0.8920 | Kappa=0.8179
+  product_quality_nonpilot       | N=1726 | Agreement=0.8905 | Kappa=0.8151
+  exact_text_unchanged           | N=3265 | Agreement=0.9057 | Kappa=0.8500
+
+Variable: constraintCategory
+  all_matched_records            | N= 506 | Agreement=0.8636 | Kappa=0.8303
+  released_nonpilot              | N= 486 | Agreement=0.8642 | Kappa=0.8304
+  quality_assessed               | N= 480 | Agreement=0.8625 | Kappa=0.8292
+  quality_assessed_nonpilot      | N= 460 | Agreement=0.8630 | Kappa=0.8293
+  product_quality                | N=  67 | Agreement=0.8806 | Kappa=0.8212
+  product_quality_nonpilot       | N=  66 | Agreement=0.8788 | Kappa=0.8197
+  exact_text_unchanged           | N= 454 | Agreement=0.8524 | Kappa=0.8161
+
+Variable: isConforming
+  all_matched_records            | N=3650 | Agreement=0.9912 | Kappa=0.9803
+  released_nonpilot              | N=3451 | Agreement=0.9913 | Kappa=0.9801
+  quality_assessed               | N=3479 | Agreement=0.9908 | Kappa=0.9798
+  quality_assessed_nonpilot      | N=3281 | Agreement=0.9909 | Kappa=0.9796
+  product_quality                | N=1861 | Agreement=0.9925 | Kappa=0.9834
+  product_quality_nonpilot       | N=1726 | Agreement=0.9925 | Kappa=0.9831
+  exact_text_unchanged           | N=3265 | Agreement=0.9926 | Kappa=0.9835
+
+Variable: isAtomic
+  all_matched_records            | N=3650 | Agreement=0.9893 | Kappa=0.9474
+  released_nonpilot              | N=3451 | Agreement=0.9910 | Kappa=0.9548
+  quality_assessed               | N=3479 | Agreement=0.9888 | Kappa=0.9451
+  quality_assessed_nonpilot      | N=3281 | Agreement=0.9906 | Kappa=0.9527
+  product_quality                | N=1861 | Agreement=0.9860 | Kappa=0.9393
+  product_quality_nonpilot       | N=1726 | Agreement=0.9873 | Kappa=0.9436
+  exact_text_unchanged           | N=3265 | Agreement=0.9905 | Kappa=0.9514
+
+Variable: isAmbiguous
+  all_matched_records            | N=3650 | Agreement=0.6868 | Kappa=0.3649
+  released_nonpilot              | N=3451 | Agreement=0.6952 | Kappa=0.3759
+  quality_assessed               | N=3479 | Agreement=0.6824 | Kappa=0.3632
+  quality_assessed_nonpilot      | N=3281 | Agreement=0.6909 | Kappa=0.3749
+  product_quality                | N=1861 | Agreement=0.6615 | Kappa=0.3318
+  product_quality_nonpilot       | N=1726 | Agreement=0.6727 | Kappa=0.3456
+  exact_text_unchanged           | N=3265 | Agreement=0.6861 | Kappa=0.3685
+
+Variable: hasQualityProperty
+  all_matched_records            | N=3650 | Agreement=0.8721 | Kappa=0.7384
+  released_nonpilot              | N=3451 | Agreement=0.8739 | Kappa=0.7442
+  quality_assessed               | N=3479 | Agreement=0.8695 | Kappa=0.7293
+  quality_assessed_nonpilot      | N=3281 | Agreement=0.8714 | Kappa=0.7358
+  product_quality                | N=1861 | Agreement=0.8759 | Kappa=0.5895
+  product_quality_nonpilot       | N=1726 | Agreement=0.8743 | Kappa=0.6013
+  exact_text_unchanged           | N=3265 | Agreement=0.8720 | Kappa=0.7395
+
+Variable: characteristic
+  all_matched_records            | N=1873 | Agreement=0.9028 | Kappa=0.8605
+  released_nonpilot              | N=1725 | Agreement=0.9020 | Kappa=0.8584
+  quality_assessed               | N=1851 | Agreement=0.9028 | Kappa=0.8599
+  quality_assessed_nonpilot      | N=1704 | Agreement=0.9020 | Kappa=0.8577
+  product_quality                | N=1404 | Agreement=0.9010 | Kappa=0.8729
+  product_quality_nonpilot       | N=1283 | Agreement=0.9002 | Kappa=0.8714
+  exact_text_unchanged           | N=1649 | Agreement=0.9066 | Kappa=0.8637
+
+Variable: subCharacteristic
+  all_matched_records            | N=1863 | Agreement=0.7574 | Kappa=0.7041
+  released_nonpilot              | N=1716 | Agreement=0.7622 | Kappa=0.7081
+  quality_assessed               | N=1841 | Agreement=0.7588 | Kappa=0.7051
+  quality_assessed_nonpilot      | N=1695 | Agreement=0.7640 | Kappa=0.7094
+  product_quality                | N=1402 | Agreement=0.7247 | Kappa=0.6895
+  product_quality_nonpilot       | N=1281 | Agreement=0.7244 | Kappa=0.6885
+  exact_text_unchanged           | N=1639 | Agreement=0.7688 | Kappa=0.7149
+
+4. RELEASED LABEL AGREEMENT WITH ORIGINAL RATERS
+--------------------------------------------------------------------------------
+requirementType        | Rater1 | N=3650 | Kappa=0.7942
+requirementType        | Rater2 | N=3650 | Kappa=0.7910
+constraintCategory     | Rater1 | N= 504 | Kappa=0.8335
+constraintCategory     | Rater2 | N= 486 | Kappa=0.7825
+isConforming           | Rater1 | N=3479 | Kappa=0.9598
+isConforming           | Rater2 | N=3479 | Kappa=0.9482
+isAtomic               | Rater1 | N=3479 | Kappa=0.2984
+isAtomic               | Rater2 | N=3479 | Kappa=0.3179
+isAmbiguous            | Rater1 | N=3479 | Kappa=0.7823
+isAmbiguous            | Rater2 | N=3479 | Kappa=0.5049
+hasQualityProperty     | Rater1 | N=3479 | Kappa=0.4454
+hasQualityProperty     | Rater2 | N=3479 | Kappa=0.5095
+characteristic         | Rater1 | N=1523 | Kappa=0.8753
+characteristic         | Rater2 | N=1524 | Kappa=0.8936
+subCharacteristic      | Rater1 | N=1514 | Kappa=0.6837
+subCharacteristic      | Rater2 | N=1516 | Kappa=0.7227
+
+5. AMBIGUITY REANNOTATION AGREEMENT
+--------------------------------------------------------------------------------
+Audit sample records : 350
+Audit sample projects: 67
+
+original_inter_rater_sample
+  N            : 350
+  Agreement    : 0.674286
+  Cohen's kappa: 0.349612
+  PABAK        : 0.348571
+
+Rater1_original_vs_delayed
+  N            : 350
+  Agreement    : 0.848571
+  Cohen's kappa: 0.679720
+  PABAK        : 0.697143
+
+Rater2_original_vs_delayed
+  N            : 350
+  Agreement    : 0.857143
+  Cohen's kappa: 0.714724
+  PABAK        : 0.714286
+
+delayed_inter_rater
+  N            : 350
+  Agreement    : 0.768571
+  Cohen's kappa: 0.511662
+  PABAK        : 0.537143
+
+expert_vs_released_labels
+  N            : 350
+  Agreement    : 0.911429
+  Cohen's kappa: 0.809080
+  PABAK        : 0.822857
+
+expert_vs_current_zenodo
+  N            : 350
+  Agreement    : 0.837143
+  Cohen's kappa: 0.653104
+  PABAK        : 0.674286
+
+6. REPORTED VS RECOMPUTED AMBIGUITY METRICS
+--------------------------------------------------------------------------------
+Rater1_original_vs_delayed          | agreement    | reported=0.848571 | computed=0.848571 | MATCH
+Rater1_original_vs_delayed          | cohen_kappa  | reported=0.679720 | computed=0.679720 | MATCH
+Rater1_original_vs_delayed          | pabak        | reported=0.697143 | computed=0.697143 | MATCH
+Rater2_original_vs_delayed          | agreement    | reported=0.857143 | computed=0.857143 | MATCH
+Rater2_original_vs_delayed          | cohen_kappa  | reported=0.714724 | computed=0.714724 | MATCH
+Rater2_original_vs_delayed          | pabak        | reported=0.714286 | computed=0.714286 | MATCH
+delayed_inter_rater                 | agreement    | reported=0.768571 | computed=0.768571 | MATCH
+delayed_inter_rater                 | cohen_kappa  | reported=0.511662 | computed=0.511662 | MATCH
+delayed_inter_rater                 | pabak        | reported=0.537143 | computed=0.537143 | MATCH
+expert_vs_released_labels           | agreement    | reported=0.911429 | computed=0.911429 | MATCH
+expert_vs_released_labels           | cohen_kappa  | reported=0.809080 | computed=0.809080 | MATCH
+expert_vs_released_labels           | pabak        | reported=0.822857 | computed=0.822857 | MATCH
+
+7. AMBIGUITY LABEL VERSION COMPARISON
+--------------------------------------------------------------------------------
+benchmark_reference          | positive=240 | differences=26
+expert_artifact_reference    | positive=240 | differences=26
+sample_key_reference         | positive=230 | differences=0
+current_zenodo_reference     | positive=230 | differences=0
+Records with reference-version disagreement: 26
+Expert disagreements with current Zenodo: 57
+
+8. ORIGINAL SAMPLE PROVENANCE
+--------------------------------------------------------------------------------
+original_Rater1: matches=350, mismatches=0
+original_Rater2: matches=350, mismatches=0
+
+9. ORIGINAL REPORTED INTER-RATER COMPARISON
+--------------------------------------------------------------------------------
+requirementType        | reported=0.8420 | computed=0.8420 | delta=+0.0000
+isConforming           | reported=0.9800 | computed=0.9803 | delta=+0.0003
+isAtomic               | reported=0.9470 | computed=0.9474 | delta=+0.0004
+isAmbiguous            | reported=0.3650 | computed=0.3649 | delta=-0.0001
+hasQualityProperty     | reported=0.7450 | computed=0.7384 | delta=-0.0066
+
+Numerical differences may reflect different annotation versions, eligibility rules or preprocessing.
+
+================================================================================
+07B | FINAL RELIABILITY VERIFICATION SUMMARY
+================================================================================
+Matched original records : 3650
+Original-only records    : 1
+Text version differences : 385
+Reliability comparisons  : 78
+Original disagreement events: 3854
+Reported audit metrics matched: 12/12
+
+Original binary reliability:
+    variable    n  agreement  cohen_kappa  pabak
+isConforming 3479     0.9908       0.9798 0.9816
+    isAtomic 3479     0.9888       0.9451 0.9776
+ isAmbiguous 3479     0.6824       0.3632 0.3648
+
+Annotation reliability approval: PENDING REVIEW
+Codebook version identity      : UNVERIFIED
+Dataset modified               : NO
+Records removed from dataset   : 0
+Model training                 : NO
+Modeling approval              : PENDING
+
+SAVED OUTPUTS
+dataset/exploration/outputs/tables/07B_recomputed_reliability.csv
+dataset/exploration/outputs/tables/07B_original_rater_reconciliation.csv
+dataset/exploration/outputs/tables/07B_original_rater_disagreements.csv
+dataset/exploration/outputs/tables/07B_reported_metric_verification.csv
+dataset/exploration/outputs/tables/07B_ambiguity_annotation_versions.csv
+dataset/exploration/outputs/tables/07B_ambiguity_version_summary.csv
+dataset/exploration/outputs/tables/07B_sample_provenance_checks.csv
+dataset/exploration/outputs/tables/07B_original_reported_kappa_comparison.csv
+dataset/exploration/outputs/reports/07B_independent_reliability_verification_report.txt
+
+================================================================================
+07B | INDEPENDENT RELIABILITY VERIFICATION COMPLETED
+================================================================================

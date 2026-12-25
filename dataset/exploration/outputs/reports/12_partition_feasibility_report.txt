@@ -1,0 +1,228 @@
+================================================================================
+12 | PROJECT-DISJOINT PARTITION FEASIBILITY
+================================================================================
+Execution time: 2026-12-12T02:22:01.869102
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+2. ANALYTICAL POPULATIONS
+--------------------------------------------------------------------------------
+all_entries                         | records=3650 | projects=88
+quality_assessed                    | records=3479 | projects=88
+quality_assessed_nonpilot           | records=3281 | projects=85
+product_quality                     | records=1861 | projects=85
+product_quality_nonpilot            | records=1726 | projects=82
+
+3. DUPLICATE REFERENCE DATA
+--------------------------------------------------------------------------------
+Normalized duplicate groups: 87
+Cross-project near-duplicate pairs: 20
+
+4. PARTITION GENERATION
+--------------------------------------------------------------------------------
+
+Scenario: project_only | Outer folds: 3
+  Fold 1 | Train=1867 | Calibration= 566 | Test=1217
+  Fold 2 | Train=1757 | Calibration= 676 | Test=1217
+  Fold 3 | Train=1970 | Calibration= 464 | Test=1216
+
+Scenario: project_only | Outer folds: 5
+  Fold 1 | Train=2402 | Calibration= 518 | Test= 730
+  Fold 2 | Train=2126 | Calibration= 794 | Test= 730
+  Fold 3 | Train=2316 | Calibration= 604 | Test= 730
+  Fold 4 | Train=2516 | Calibration= 404 | Test= 730
+  Fold 5 | Train=2098 | Calibration= 822 | Test= 730
+
+Scenario: normalized_duplicates | Outer folds: 3
+  Fold 1 | Train=1932 | Calibration= 501 | Test=1217
+  Fold 2 | Train=1876 | Calibration= 557 | Test=1217
+  Fold 3 | Train=2006 | Calibration= 428 | Test=1216
+
+Scenario: normalized_duplicates | Outer folds: 5
+  Fold 1 | Train=2279 | Calibration= 640 | Test= 731
+  Fold 2 | Train=2148 | Calibration= 772 | Test= 730
+  Fold 3 | Train=2390 | Calibration= 530 | Test= 730
+  Fold 4 | Train=2282 | Calibration= 639 | Test= 729
+  Fold 5 | Train=2349 | Calibration= 571 | Test= 730
+
+Scenario: normalized_plus_near_095 | Outer folds: 3
+  Fold 1 | Train=1894 | Calibration= 539 | Test=1217
+  Fold 2 | Train=1594 | Calibration= 839 | Test=1217
+  Fold 3 | Train=2149 | Calibration= 285 | Test=1216
+
+Scenario: normalized_plus_near_095 | Outer folds: 5
+  Fold 1 | Train=2621 | Calibration= 299 | Test= 730
+  Fold 2 | Train=2462 | Calibration= 458 | Test= 730
+  Fold 3 | Train=2479 | Calibration= 440 | Test= 731
+  Fold 4 | Train=1983 | Calibration= 937 | Test= 730
+  Fold 5 | Train=2286 | Calibration= 635 | Test= 729
+
+Scenario: normalized_plus_near_090 | Outer folds: 3
+  Fold 1 | Train=1847 | Calibration= 586 | Test=1217
+  Fold 2 | Train=1901 | Calibration= 533 | Test=1216
+  Fold 3 | Train=1630 | Calibration= 803 | Test=1217
+
+Scenario: normalized_plus_near_090 | Outer folds: 5
+  Fold 1 | Train=2183 | Calibration= 737 | Test= 730
+  Fold 2 | Train=2334 | Calibration= 586 | Test= 730
+  Fold 3 | Train=2199 | Calibration= 721 | Test= 730
+  Fold 4 | Train=2583 | Calibration= 337 | Test= 730
+  Fold 5 | Train=2420 | Calibration= 500 | Test= 730
+
+Scenario: normalized_plus_near_085 | Outer folds: 3
+  Fold 1 | Train=1971 | Calibration= 462 | Test=1217
+  Fold 2 | Train=1703 | Calibration= 730 | Test=1217
+  Fold 3 | Train=1827 | Calibration= 607 | Test=1216
+
+Scenario: normalized_plus_near_085 | Outer folds: 5
+  Fold 1 | Train=2311 | Calibration= 608 | Test= 731
+  Fold 2 | Train=2096 | Calibration= 823 | Test= 731
+  Fold 3 | Train=2035 | Calibration= 885 | Test= 730
+  Fold 4 | Train=2023 | Calibration= 898 | Test= 729
+  Fold 5 | Train=2126 | Calibration= 795 | Test= 729
+
+Outer test coverage validation: PASS
+Project-disjoint validation: PASS
+Scenario-specific leakage validation: PASS
+
+5. PARTITION FEASIBILITY SUMMARY
+--------------------------------------------------------------------------------
+
+Non-pilot product-quality population:
+                scenario  outer_folds  min_train_records  min_calibration_records  min_test_records  min_calibration_components  min_test_components
+            project_only            3                773                      214               512                          11                   26
+            project_only            5                996                      192               276                          14                   15
+   normalized_duplicates            3                755                      247               510                          11                   25
+   normalized_duplicates            5               1000                      232               267                          12                   14
+normalized_plus_near_095            3                641                      161               505                          11                   24
+normalized_plus_near_095            5                976                      141               274                          12                   15
+normalized_plus_near_090            3                796                      242               534                          10                   25
+normalized_plus_near_090            5               1025                      155               251                          10                   14
+normalized_plus_near_085            3                779                      285               507                          10                   24
+normalized_plus_near_085            5                911                      318               324                          12                   14
+
+Fine-grained label coverage:
+                scenario  outer_folds  active_child_labels  child_labels_positive_in_every_partition  unseen_child_label_fold_events  defect_fold_events_missing_class
+            project_only            3                   39                                        24                               5                                 0
+            project_only            5                   39                                        19                               4                                 0
+   normalized_duplicates            3                   39                                        21                               5                                 0
+   normalized_duplicates            5                   39                                        21                               6                                 0
+normalized_plus_near_095            3                   39                                        21                               6                                 0
+normalized_plus_near_095            5                   39                                        19                               4                                 0
+normalized_plus_near_090            3                   39                                        23                               5                                 0
+normalized_plus_near_090            5                   39                                        17                               3                                 0
+normalized_plus_near_085            3                   39                                        21                               5                                 0
+normalized_plus_near_085            5                   39                                        19                               6                                 0
+
+Leakage comparison:
+                scenario  outer_folds  normalized_duplicate_violations  near_095_violations  near_085_violations
+            project_only            3                              116                   16                   42
+            project_only            5                              186                   18                   49
+   normalized_duplicates            3                                0                    3                   12
+   normalized_duplicates            5                                0                    6                   15
+normalized_plus_near_095            3                                0                    0                    7
+normalized_plus_near_095            5                                0                    0                   10
+normalized_plus_near_090            3                                0                    0                    3
+normalized_plus_near_090            5                                0                    0                    7
+normalized_plus_near_085            3                                0                    0                    0
+normalized_plus_near_085            5                                0                    0                    0
+
+6. MINIMUM LABEL SUPPORT SENSITIVITY
+--------------------------------------------------------------------------------
+ outer_folds            family  minimum_train_positive  minimum_calibration_positive  minimum_test_positive  eligible_labels_in_every_fold
+           3    characteristic                       1                             1                      1                              8
+           3    characteristic                      10                             2                      2                              8
+           3    characteristic                      20                             5                      5                              6
+           3    characteristic                      30                             5                     10                              5
+           3 subCharacteristic                       1                             1                      1                             21
+           3 subCharacteristic                      10                             2                      2                             13
+           3 subCharacteristic                      20                             5                      5                              6
+           3 subCharacteristic                      30                             5                     10                              5
+           5    characteristic                       1                             1                      1                              8
+           5    characteristic                      10                             2                      2                              7
+           5    characteristic                      20                             5                      5                              5
+           5    characteristic                      30                             5                     10                              5
+           5 subCharacteristic                       1                             1                      1                             19
+           5 subCharacteristic                      10                             2                      2                             11
+           5 subCharacteristic                      20                             5                      5                              6
+           5 subCharacteristic                      30                             5                     10                              4
+
+7. AUTHORS' REFERENCE PARTITION ARTIFACTS
+--------------------------------------------------------------------------------
+
+Reference: leakage_groups.csv
+Rows: 3650
+Columns: ['RequirementID', 'ProjectID', 'RequirementText', 'norm_text', 'leakage_group']
+
+Reference: leakage_controlled_fold_assignments.csv
+Rows: 109720
+Columns: ['method', 'task', 'fold', 'RequirementID']
+  method: {'leakage_controlled': 109720}
+  task: {'requirementType': 18250, 'isConforming': 17395, 'isAtomic': 17395, 'isAmbiguous': 17395, 'hasQualityProperty': 17395, 'characteristic': 9305, 'subCharacteristic': 9305, 'constraintCategory': 3280}
+
+Reference: leakage_controlled_fold_diagnostics.csv
+Rows: 200
+Columns: ['method', 'task', 'fold', 'splitter', 'n_train', 'n_test', 'n_train_projects', 'n_test_projects', 'n_train_leakage_groups', 'n_test_leakage_groups', 'project_overlap', 'leakage_group_overlap']
+  method: {'leakage_controlled': 200}
+  task: {'requirementType': 25, 'constraintCategory': 25, 'isConforming': 25, 'isAtomic': 25, 'isAmbiguous': 25, 'hasQualityProperty': 25, 'characteristic': 25, 'subCharacteristic': 25}
+  splitter: {'StratifiedGroupKFold': 200}
+  project_overlap: {'0': 200}
+  leakage_group_overlap: {'0': 200}
+
+Reference artifacts inspected, but equivalence to our partitions is not established.
+
+8. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+12 | FINAL PARTITION FEASIBILITY SUMMARY
+================================================================================
+Grouping scenarios          : 5
+Fold designs per scenario   : 2
+Total candidate outer folds : 40
+Partition assignments       : 146000
+Population support events   : 600
+Label support events        : 15000
+Defect support events       : 600
+
+Project overlap              : NONE
+Outer test coverage          : PASS
+Scenario leakage checks      : PASS
+Reference partition identity : UNVERIFIED
+Final partition selection    : PENDING
+Statistical power assessment : PENDING
+Model training               : NO
+Dataset modified             : NO
+Records removed              : 0
+Modeling approval            : PENDING
+
+INTERPRETATION LIMITATIONS
+Candidate partitions are exploratory and must not be selected using model test performance.
+Minimum support thresholds are descriptive, not statistical power guarantees.
+Leakage components control detected text overlap but do not prove statistical independence.
+Calibration partitions are feasibility candidates, not finalized calibration protocols.
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/12_reference_leakage_groups.csv
+dataset/exploration/outputs/tables/12_reference_leakage_controlled_fold_assignments.csv
+dataset/exploration/outputs/tables/12_reference_leakage_controlled_fold_diagnostics.csv
+dataset/exploration/outputs/figures/12_finegrained_partition_coverage.png
+dataset/exploration/outputs/figures/12_calibration_test_component_support.png
+dataset/exploration/outputs/tables/12_candidate_partition_assignments.csv
+dataset/exploration/outputs/tables/12_partition_population_support.csv
+dataset/exploration/outputs/tables/12_partition_label_support.csv
+dataset/exploration/outputs/tables/12_partition_defect_support.csv
+dataset/exploration/outputs/tables/12_partition_leakage_checks.csv
+dataset/exploration/outputs/tables/12_partition_feasibility_summary.csv
+dataset/exploration/outputs/tables/12_minimum_support_sensitivity.csv
+dataset/exploration/outputs/tables/12_reference_partition_profiles.csv
+dataset/exploration/outputs/reports/12_partition_feasibility_report.txt
+
+================================================================================
+12 | PARTITION FEASIBILITY ANALYSIS COMPLETED
+================================================================================

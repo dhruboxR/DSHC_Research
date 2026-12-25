@@ -1,0 +1,5 @@
+population,records,duplicate_affected_records,extra_duplicate_occurrences,cross_project_duplicate_records,cross_project_duplicate_groups
+all_entries,3650,174,87,174,87
+quality_assessed,3479,172,86,172,86
+product_quality,1861,74,37,74,37
+product_quality_nonpilot,1726,74,37,74,37

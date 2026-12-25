@@ -1,0 +1,347 @@
+mode,group_id,requirementID,projectID,pilotFlag,requirementText,_OriginalClass_,requirementType,constraintCategory,isConforming,isAtomic,isAmbiguous,hasQualityProperty,characteristic,subCharacteristic
+exact,EXACT_0001,756,34,0,The system's back-end servers shall only be accessible to authenticated administrators.,SE,NFR,,1,1,0,1,SE,SE.CON
+exact,EXACT_0001,2128,67,0,The system's back-end servers shall only be accessible to authenticated administrators.,SE,NFR,,0,1,0,1,SE,SE.CON
+exact,EXACT_0002,875,46,0,The system shall allow user to select available promotion.,F,FR,,1,1,0,0,,
+exact,EXACT_0002,2127,67,0,The system shall allow user to select available promotion.,F,FR,,1,1,0,0,,
+exact,EXACT_0003,876,46,0,The system shall display all the available promotions to the user.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0003,2116,67,0,The system shall display all the available promotions to the user.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0004,877,46,0,The system shall allow user to view detailed sitemap.,F,FR,,1,1,1,0,,
+exact,EXACT_0004,2146,67,0,The system shall allow user to view detailed sitemap.,F,FR,,1,1,0,0,,
+exact,EXACT_0005,878,46,0,The system shall notify the use about the financing request.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0005,2159,67,0,The system shall notify the use about the financing request.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0006,879,46,0,The system shall allow user to select the financing option.,F,FR,,1,1,0,0,,
+exact,EXACT_0006,2186,67,0,The system shall allow user to select the financing option.,F,FR,,1,1,0,0,,
+exact,EXACT_0007,880,46,0,The system shall display all the available financing options.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0007,2161,67,0,The system shall display all the available financing options.,F,FR,,1,1,1,0,,
+exact,EXACT_0008,881,46,0,The system shall enable the user to enter their reviews and ratings.,F,FR,,1,0,0,0,,
+exact,EXACT_0008,2193,67,0,The system shall enable the user to enter their reviews and ratings.,F,FR,,1,1,0,0,,
+exact,EXACT_0009,882,46,0,The system shall display the current tracking information about the order.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0009,2202,67,0,The system shall display the current tracking information about the order.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0010,884,46,0,The system shall allow user to select the order to be changed.,F,FR,,1,1,0,0,,
+exact,EXACT_0010,2196,67,0,The system shall allow user to select the order to be changed.,F,FR,,1,1,0,0,,
+exact,EXACT_0011,885,46,0,The system shall display the orders that are eligible to change.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0011,2197,67,0,The system shall display the orders that are eligible to change.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0012,886,46,0,The system shall allow user to select the payment method for order.,F,FR,,1,1,0,0,,
+exact,EXACT_0012,2198,67,0,The system shall allow user to select the payment method for order.,F,FR,,1,1,0,0,,
+exact,EXACT_0013,887,46,0,The system shall display available payment methods for payment.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0013,2199,67,0,The system shall display available payment methods for payment.,F,FR,,1,1,0,0,,
+exact,EXACT_0014,888,46,0,The system shall display tax information for the order.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0014,2200,67,0,The system shall display tax information for the order.,F,FR,,1,1,0,0,,
+exact,EXACT_0015,889,46,0,The system shall calculate tax for the order.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0015,2201,67,0,The system shall calculate tax for the order.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0016,890,46,0,The system shall allow user to confirm the purchase.,F,FR,,1,1,0,0,,
+exact,EXACT_0016,2126,67,0,The system shall allow user to confirm the purchase.,F,FR,,1,1,0,0,,
+exact,EXACT_0017,891,46,0,The system shall notify the user about any changes made to the order.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0017,2203,67,0,The system shall notify the user about any changes made to the order.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0018,892,46,0,The system shall enable user to enter the payment information.,F,FR,,1,1,1,0,,
+exact,EXACT_0018,2125,67,0,The system shall enable user to enter the payment information.,F,FR,,1,1,0,0,,
+exact,EXACT_0019,893,46,0,The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.,PE,NFR,,1,1,1,1,PE,PE.TBE
+exact,EXACT_0019,2105,67,0,The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.,PE,NFR,,1,1,1,1,PE,PE.RUT; PE.TBE
+exact,EXACT_0020,894,46,0,The system shall provide a digital image for each product in the product catalog.,US,FR,,1,1,0,0,,
+exact,EXACT_0020,2123,67,0,The system shall provide a digital image for each product in the product catalog.,US,FR,,1,1,0,0,,
+exact,EXACT_0021,895,46,0,The system shall allow user to enter the order information for tracking.,F,FR,,1,1,1,0,,
+exact,EXACT_0021,2205,67,0,The system shall allow user to enter the order information for tracking.,F,FR,,1,1,1,0,,
+exact,EXACT_0022,896,46,0,The system's back-end databases shall be encrypted.,SE,NFR,,0,1,1,1,SE,SE.INT
+exact,EXACT_0022,2130,67,0,The system's back-end databases shall be encrypted.,SE,NFR,,0,1,1,1,SE,SE.INT
+exact,EXACT_0023,897,46,0,The system's back-end servers shall never display a customer's password.  The customer's password may be reset but never shown.,SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+exact,EXACT_0023,2109,67,0,The system's back-end servers shall never display a customer's password.  The customer's password may be reset but never shown.,SE,NFR,,0,0,0,1,SE,SE.CON
+exact,EXACT_0024,898,46,0,The customer's web browser shall never display a customer's credit card number after retrieving from the database.  It shall always be shown with just the last 4 digits of the credit card number.,SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+exact,EXACT_0024,2112,67,0,The customer's web browser shall never display a customer's credit card number after retrieving from the database.  It shall always be shown with just the last 4 digits of the credit card number.,SE,NFR,,0,1,0,1,SE,SE.CON
+exact,EXACT_0025,899,46,0,The customer's web browser shall never display a customer's password.  It shall always be echoed with special characters representing typed characters.,SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+exact,EXACT_0025,2111,67,0,The customer's web browser shall never display a customer's password.  It shall always be echoed with special characters representing typed characters.,SE,NFR,,0,1,1,1,SE,SE.CON
+exact,EXACT_0026,900,46,0,The system shall not leave any cookies on the customer's computer containing any of the user's confidential information.,SE,NFR,,0,1,1,1,SE,SE.CON
+exact,EXACT_0026,2110,67,0,The system shall not leave any cookies on the customer's computer containing any of the user's confidential information.,SE,NFR,,0,1,1,1,SE,SE.CON
+exact,EXACT_0027,901,46,0,The system shall not leave any cookies on the customer's computer containing the user's password.,SE,NFR,,0,1,0,1,SE,SE.CON
+exact,EXACT_0027,2114,67,0,The system shall not leave any cookies on the customer's computer containing the user's password.,SE,NFR,,0,1,0,1,SE,SE.CON
+exact,EXACT_0028,902,46,0,The system shall provide a uniform look and feel between all the web pages.,LF,CON,Look and feel constraint,1,1,1,0,,
+exact,EXACT_0028,2124,67,0,The system shall provide a uniform look and feel between all the web pages.,US,CON,Look and feel constraint,1,1,1,0,,
+exact,EXACT_0029,903,46,0,The system shall automatically log out all customers after a period of inactivity.,SE,NFR,,1,1,1,1,SE,SE.CON
+exact,EXACT_0029,2104,67,0,The system shall automatically log out all customers after a period of inactivity.,SE,NFR,,1,1,1,1,SE,SE.INT
+exact,EXACT_0030,904,46,0,The performance shall depend upon hardware components of the client/customer.,PE,CON,Technical constraint,1,1,1,0,,
+exact,EXACT_0030,2106,67,0,The performance shall depend upon hardware components of the client/customer.,PE,NFR,,1,1,1,1,PE,PE.RUT
+exact,EXACT_0031,905,46,0,The product shall be based on web and has to be run from a web server.,O,CON,Technical constraint,0,0,0,0,,
+exact,EXACT_0031,2113,67,0,The product shall be based on web and has to be run from a web server.,PE,CON,Technical constraint,1,0,0,0,,
+exact,EXACT_0032,906,46,0,The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.,A,NFR,,1,1,0,1,RE,RE.AVA
+exact,EXACT_0032,2115,67,0,The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.,A,NFR; CON,External/Organizational constraint,1,0,0,1,RE,RE.AVA
+exact,EXACT_0033,907,46,0,The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.,A,CON,External/Organizational constraint,1,0,0,1,RE,RE.AVA
+exact,EXACT_0033,2129,67,0,The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.,A,NFR; CON,External/Organizational constraint,1,0,0,1,RE,RE.AVA
+exact,EXACT_0034,908,46,0,The system shall provide multi language support.,US,NFR,,1,1,1,1,IC,IC.ARE; IC.INC
+exact,EXACT_0034,2120,67,0,The system shall provide multi language support.,US,NFR,,1,1,1,1,IC,IC.INC
+exact,EXACT_0035,909,46,0,The system shall provide handicap access.,US,NFR,,1,1,1,1,IC,IC.INC
+exact,EXACT_0035,2121,67,0,The system shall provide handicap access.,US,NFR,,1,1,1,1,IC,IC.INC
+exact,EXACT_0036,910,46,0,The system shall provide use of icons and toolbars.,US,NFR,,1,1,1,1,IC,IC.OPE
+exact,EXACT_0036,2122,67,0,The system shall provide use of icons and toolbars.,US,NFR,,1,0,1,1,IC,IC.OPE
+exact,EXACT_0037,911,46,0,The system shall use secure sockets in all transactions that include any confidential customer information.,SE,NFR,,1,1,1,1,SE,SE.INT
+exact,EXACT_0037,2107,67,0,The system shall use secure sockets in all transactions that include any confidential customer information.,SE,CON,Technical constraint,1,1,1,1,SE,SE.INT
+exact,EXACT_0038,912,46,0,The system shall display tentative duration for shipping.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0038,2204,67,0,The system shall display tentative duration for shipping.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0039,913,46,0,The system shall confirm all transactions with the customer's web browser.,US,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0039,2108,67,0,The system shall confirm all transactions with the customer's web browser.,SE,FR,,1,1,1,0,,
+exact,EXACT_0040,914,46,0,The system shall enable user to select the shipping method during payment process.,F,FR,,1,1,0,0,,
+exact,EXACT_0040,2213,67,0,The system shall enable user to select the shipping method during payment process.,F,FR,,1,1,0,0,,
+exact,EXACT_0041,915,46,0,The system shall allow user to create profile and set his credential.,F,FR,,1,0,0,0,,
+exact,EXACT_0041,2170,67,0,The system shall allow user to create profile and set his credential.,F,FR,,1,0,1,0,,
+exact,EXACT_0042,916,46,0,The system shall notify the user when no matching product is found on the search.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0042,2171,67,0,The system shall notify the user when no matching product is found on the search.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0043,917,46,0,The system shall enable user to navigate between the search results.,F,FR,,1,1,0,0,,
+exact,EXACT_0043,2172,67,0,The system shall enable user to navigate between the search results.,F,FR,,1,1,0,0,,
+exact,EXACT_0044,918,46,0,The system shall display only 10 matching result on the current screen.,F,CON,Design constraint,1,1,0,0,,
+exact,EXACT_0044,2173,67,0,The system shall display only 10 matching result on the current screen.,F,CON,Design constraint,1,1,0,0,,
+exact,EXACT_0045,920,46,0,The system shall enable user to enter the search text on the screen.,F,FR,,1,1,0,0,,
+exact,EXACT_0045,2176,67,0,The system shall enable user to enter the search text on the screen.,F,FR,,1,1,0,0,,
+exact,EXACT_0046,921,46,0,The system shall display detailed product categorization to the user.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0046,2177,67,0,The system shall display detailed product categorization to the user.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0047,922,46,0,The system shall authenticate user credentials to view the profile.,F,FR,,1,1,1,0,,
+exact,EXACT_0047,2169,67,0,The system shall authenticate user credentials to view the profile.,F,FR,,1,1,0,0,,
+exact,EXACT_0048,923,46,0,The system shall provide browsing options to see product details.,F,FR,,1,1,0,0,,
+exact,EXACT_0048,2178,67,0,The system shall provide browsing options to see product details.,F,FR,,1,1,1,0,,
+exact,EXACT_0049,924,46,0,The system shall display the shipping charges.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0049,2214,67,0,The system shall display the shipping charges.,F,FR,,1,1,0,0,,
+exact,EXACT_0050,926,46,0,The system shall notify the user about any conflict in the current configuration.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0050,2182,67,0,The system shall notify the user about any conflict in the current configuration.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0051,927,46,0,The system shall enable user to add one or more component to the configuration.,F,FR,,1,1,0,0,,
+exact,EXACT_0051,2189,67,0,The system shall enable user to add one or more component to the configuration.,F,FR,,1,1,1,0,,
+exact,EXACT_0052,929,46,0,The system shall allow user to select the product to configure.,F,FR,,1,1,0,0,,
+exact,EXACT_0052,2184,67,0,The system shall allow user to select the product to configure.,F,FR,,1,1,0,0,,
+exact,EXACT_0053,930,46,0,The system shall display all the products that can be configured.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0053,2185,67,0,The system shall display all the products that can be configured.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0054,931,46,0,The system shall display detailed information of the selected products.,F,FR,,1,1,1,0,,
+exact,EXACT_0054,2179,67,0,The system shall display detailed information of the selected products.,F,FR,,1,1,1,0,,
+exact,EXACT_0055,932,46,0,The system shall allow user to update the profile information.,F,FR,,1,1,1,0,,
+exact,EXACT_0055,2168,67,0,The system shall allow user to update the profile information.,F,FR,,1,1,0,0,,
+exact,EXACT_0056,933,46,0,The system shall enable user to select multiple options on the screen to search.,F,FR,,1,1,1,0,,
+exact,EXACT_0056,2175,67,0,The system shall enable user to select multiple options on the screen to search.,F,FR,,1,1,1,0,,
+exact,EXACT_0057,934,46,0,The system shall allow user to select the order from the order history.,F,FR,,1,1,0,0,,
+exact,EXACT_0057,2166,67,0,The system shall allow user to select the order from the order history.,F,FR,,1,1,0,0,,
+exact,EXACT_0058,935,46,0,The system shall display different shipping options provided by shipping department.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0058,2212,67,0,The system shall display different shipping options provided by shipping department.,F,FR,,1,1,1,0,,
+exact,EXACT_0059,936,46,0,The system shall display both the active and completed order history in the customer profile.,F,FR,,1,0,0,1,FS,FS.APP
+exact,EXACT_0059,2167,67,0,The system shall display both the active and completed order history in the customer profile.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0060,937,46,0,The system shall provide shopping cart during online purchase.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0060,2215,67,0,The system shall provide shopping cart during online purchase.,F,FR,,1,1,0,0,,
+exact,EXACT_0061,938,46,0,The system shall optionally allow user to print the invoice.,F,FR,,1,1,1,0,,
+exact,EXACT_0061,2209,67,0,The system shall optionally allow user to print the invoice.,F,FR,,1,1,0,0,,
+exact,EXACT_0062,939,46,0,The system shall display detailed invoice for current order once it is confirmed.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0062,2208,67,0,The system shall display detailed invoice for current order once it is confirmed.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0063,940,46,0,The system shall send an order confirmation to the user through email.,F,FR,,1,1,0,1,FS,FS.APP
+exact,EXACT_0063,2207,67,0,The system shall send an order confirmation to the user through email.,F,FR,,1,1,0,0,,
+exact,EXACT_0064,941,46,0,The system shall maintain customer email information as a required part of customer profile.,F,FR,,1,1,1,0,,
+exact,EXACT_0064,2206,67,0,The system shall maintain customer email information as a required part of customer profile.,F,FR,,1,1,0,0,,
+exact,EXACT_0065,943,46,0,The system shall allow user to add/remove products in the shopping cart.,F,FR,,1,0,0,0,,
+exact,EXACT_0065,2211,67,0,The system shall allow user to add/remove products in the shopping cart.,F,FR,,1,0,1,0,,
+exact,EXACT_0066,944,46,0,The system shall allow user to enter the contact number for support personnel to call.,F,FR,,1,1,0,0,,
+exact,EXACT_0066,2190,67,0,The system shall allow user to enter the contact number for support personnel to call.,F,FR,,1,1,0,0,,
+exact,EXACT_0067,945,46,0,The system shall display the customer support contact numbers on the screen.,F,FR,,1,1,0,0,,
+exact,EXACT_0067,2191,67,0,The system shall display the customer support contact numbers on the screen.,F,FR,,1,1,0,0,,
+exact,EXACT_0068,946,46,0,The system shall allow user to enter the customer and product information for the support.,F,FR,,1,0,1,0,,
+exact,EXACT_0068,2188,67,0,The system shall allow user to enter the customer and product information for the support.,F,FR,,1,1,1,0,,
+exact,EXACT_0069,947,46,0,The system shall allow user to select the support type he wants.,F,FR,,1,1,1,0,,
+exact,EXACT_0069,2187,67,0,The system shall allow user to select the support type he wants.,F,FR,,1,1,1,0,,
+exact,EXACT_0070,948,46,0,The system shall allow user to register for newsletters and surveys in the profile.,F,FR,,1,0,0,0,,
+exact,EXACT_0070,2163,67,0,The system shall allow user to register for newsletters and surveys in the profile.,F,FR,,1,1,1,0,,
+exact,EXACT_0071,949,46,0,The system shall display the most frequently searched items by the user in the profile.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0071,2164,67,0,The system shall display the most frequently searched items by the user in the profile.,F,FR,,1,1,1,1,FS,FS.APP
+exact,EXACT_0072,950,46,0,The system shall display the detailed information about the selected order.,F,FR,,1,1,1,0,,
+exact,EXACT_0072,2165,67,0,The system shall display the detailed information about the selected order.,F,FR,,1,1,1,0,,
+exact,EXACT_0073,951,46,0,The system shall display the online help upon request.,F,FR,,1,1,0,0,,
+exact,EXACT_0073,2216,67,0,The system shall display the online help upon request.,F,FR,,1,1,0,0,,
+exact,EXACT_0074,1462,58,0,"Hardware - the hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power.",A,NFR,,0,1,1,1,RE,RE.FTO
+exact,EXACT_0074,1567,59,0,"Hardware - the hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power.",A,NFR,,0,1,1,1,RE,RE.FTO
+exact,EXACT_0075,1464,58,0,The administrator shall have the ability to block all access to the system for all users or selectively by user. (All blocked users with active sessions shall automatically be logged off.),SE,NFR,,1,1,0,1,SE,SE.CON
+exact,EXACT_0075,1585,59,0,The administrator shall have the ability to block all access to the system for all users or selectively by user. (All blocked users with active sessions shall automatically be logged off.),SE,NFR,,1,1,1,1,SE,SE.INT
+exact,EXACT_0076,1465,58,0,The administrator shall have the ability to edit a user's system access properties.,SE,FR,,0,1,1,0,,
+exact,EXACT_0076,1586,59,0,The administrator shall have the ability to edit a user's system access properties.,SE,FR,,0,1,0,0,,
+exact,EXACT_0077,1466,58,0,The administrator shall have the ability to remove a user from the system.,SE,FR,,0,1,0,0,,
+exact,EXACT_0077,1587,59,0,The administrator shall have the ability to remove a user from the system.,SE,FR,,0,1,0,0,,
+exact,EXACT_0078,1467,58,0,The administrator shall have the ability to create and add a new user to the system.,SE,FR,,0,0,0,0,,
+exact,EXACT_0078,1588,59,0,The administrator shall have the ability to create and add a new user to the system.,SE,FR,,0,0,0,0,,
+exact,EXACT_0079,1468,58,0,"Each user shall have a set of system access properties that defines the user's privileges within the system. (e.g., the subsystems a user may control or system tools the user may access).",SE,NFR,,1,1,0,1,SE,SE.CON; SE.INT
+exact,EXACT_0079,1577,59,0,"Each user shall have a set of system access properties that defines the user's privileges within the system. (e.g., the subsystems a user may control or system tools the user may access).",SE,NFR,,1,1,1,1,SE,SE.CON
+exact,EXACT_0080,1469,58,0,A system administrator shall have unrestricted access to all aspects of the system.,SE,FR,,1,1,1,0,,
+exact,EXACT_0080,1578,59,0,A system administrator shall have unrestricted access to all aspects of the system.,SE,NFR,,1,1,0,1,SE,SE.CON
+exact,EXACT_0081,1470,58,0,"All login attempts shall be done in a secure manner. (e.g., encrypted passwords)",SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+exact,EXACT_0081,1575,59,0,"All login attempts shall be done in a secure manner. (e.g., encrypted passwords)",SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+exact,EXACT_0082,1471,58,0,"All users of the system shall login using some form of unique identification. (e.g., username and password)",SE,NFR,,1,1,1,1,SE,SE.AUT
+exact,EXACT_0082,1574,59,0,"All users of the system shall login using some form of unique identification. (e.g., username and password)",SE,NFR,,1,1,1,1,SE,SE.AUT
+exact,EXACT_0083,1474,58,0,"Seamlessness - 3.7.1, above, shall be accomplished in a manner that is seamless, in that it does not affect hardware modules or software functionality that it meets at interfaces.",SC,NFR,,0,1,1,1,RE,RE.FAU
+exact,EXACT_0083,1573,59,0,"Seamlessness - 3.7.1, above, shall be accomplished in a manner that is seamless, in that it does not affect hardware modules or software functionality that it meets at interfaces.",SC,NRQ,,,,,,,
+exact,EXACT_0084,1475,58,0,Operating Systems - operating system software shall either have source code available or come with sufficient diagnostics and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+exact,EXACT_0084,1570,59,0,Operating Systems - operating system software shall either have source code available or come with sufficient diagnostics and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+exact,EXACT_0085,1476,58,0,Software tools - software tools and pre-built applications that do not have source code available shall come with a complete diagnostic package and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+exact,EXACT_0085,1569,59,0,Software tools - software tools and pre-built applications that do not have source code available shall come with a complete diagnostic package and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+exact,EXACT_0086,1481,58,0,Standby Mode - the system shall be able to sit at idle and resume operations with minimal (amount TBD) delay.,A,NFR,,0,1,1,1,RE,RE.AVA
+exact,EXACT_0086,1568,59,0,Standby Mode - the system shall be able to sit at idle and resume operations with minimal (amount TBD) delay.,A,NFR,,0,1,1,1,PE,PE.TBE
+normalized,NORMALIZED_0001,756,34,0,The system's back-end servers shall only be accessible to authenticated administrators.,SE,NFR,,1,1,0,1,SE,SE.CON
+normalized,NORMALIZED_0001,2128,67,0,The system's back-end servers shall only be accessible to authenticated administrators.,SE,NFR,,0,1,0,1,SE,SE.CON
+normalized,NORMALIZED_0002,875,46,0,The system shall allow user to select available promotion.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0002,2127,67,0,The system shall allow user to select available promotion.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0003,876,46,0,The system shall display all the available promotions to the user.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0003,2116,67,0,The system shall display all the available promotions to the user.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0004,877,46,0,The system shall allow user to view detailed sitemap.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0004,2146,67,0,The system shall allow user to view detailed sitemap.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0005,878,46,0,The system shall notify the use about the financing request.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0005,2159,67,0,The system shall notify the use about the financing request.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0006,879,46,0,The system shall allow user to select the financing option.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0006,2186,67,0,The system shall allow user to select the financing option.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0007,880,46,0,The system shall display all the available financing options.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0007,2161,67,0,The system shall display all the available financing options.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0008,881,46,0,The system shall enable the user to enter their reviews and ratings.,F,FR,,1,0,0,0,,
+normalized,NORMALIZED_0008,2193,67,0,The system shall enable the user to enter their reviews and ratings.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0009,882,46,0,The system shall display the current tracking information about the order.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0009,2202,67,0,The system shall display the current tracking information about the order.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0010,884,46,0,The system shall allow user to select the order to be changed.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0010,2196,67,0,The system shall allow user to select the order to be changed.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0011,885,46,0,The system shall display the orders that are eligible to change.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0011,2197,67,0,The system shall display the orders that are eligible to change.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0012,886,46,0,The system shall allow user to select the payment method for order.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0012,2198,67,0,The system shall allow user to select the payment method for order.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0013,887,46,0,The system shall display available payment methods for payment.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0013,2199,67,0,The system shall display available payment methods for payment.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0014,888,46,0,The system shall display tax information for the order.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0014,2200,67,0,The system shall display tax information for the order.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0015,889,46,0,The system shall calculate tax for the order.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0015,2201,67,0,The system shall calculate tax for the order.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0016,890,46,0,The system shall allow user to confirm the purchase.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0016,2126,67,0,The system shall allow user to confirm the purchase.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0017,891,46,0,The system shall notify the user about any changes made to the order.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0017,2203,67,0,The system shall notify the user about any changes made to the order.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0018,892,46,0,The system shall enable user to enter the payment information.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0018,2125,67,0,The system shall enable user to enter the payment information.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0019,893,46,0,The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.,PE,NFR,,1,1,1,1,PE,PE.TBE
+normalized,NORMALIZED_0019,2105,67,0,The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.,PE,NFR,,1,1,1,1,PE,PE.RUT; PE.TBE
+normalized,NORMALIZED_0020,894,46,0,The system shall provide a digital image for each product in the product catalog.,US,FR,,1,1,0,0,,
+normalized,NORMALIZED_0020,2123,67,0,The system shall provide a digital image for each product in the product catalog.,US,FR,,1,1,0,0,,
+normalized,NORMALIZED_0021,895,46,0,The system shall allow user to enter the order information for tracking.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0021,2205,67,0,The system shall allow user to enter the order information for tracking.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0022,896,46,0,The system's back-end databases shall be encrypted.,SE,NFR,,0,1,1,1,SE,SE.INT
+normalized,NORMALIZED_0022,2130,67,0,The system's back-end databases shall be encrypted.,SE,NFR,,0,1,1,1,SE,SE.INT
+normalized,NORMALIZED_0023,897,46,0,The system's back-end servers shall never display a customer's password.  The customer's password may be reset but never shown.,SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+normalized,NORMALIZED_0023,2109,67,0,The system's back-end servers shall never display a customer's password.  The customer's password may be reset but never shown.,SE,NFR,,0,0,0,1,SE,SE.CON
+normalized,NORMALIZED_0024,898,46,0,The customer's web browser shall never display a customer's credit card number after retrieving from the database.  It shall always be shown with just the last 4 digits of the credit card number.,SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+normalized,NORMALIZED_0024,2112,67,0,The customer's web browser shall never display a customer's credit card number after retrieving from the database.  It shall always be shown with just the last 4 digits of the credit card number.,SE,NFR,,0,1,0,1,SE,SE.CON
+normalized,NORMALIZED_0025,899,46,0,The customer's web browser shall never display a customer's password.  It shall always be echoed with special characters representing typed characters.,SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+normalized,NORMALIZED_0025,2111,67,0,The customer's web browser shall never display a customer's password.  It shall always be echoed with special characters representing typed characters.,SE,NFR,,0,1,1,1,SE,SE.CON
+normalized,NORMALIZED_0026,900,46,0,The system shall not leave any cookies on the customer's computer containing any of the user's confidential information.,SE,NFR,,0,1,1,1,SE,SE.CON
+normalized,NORMALIZED_0026,2110,67,0,The system shall not leave any cookies on the customer's computer containing any of the user's confidential information.,SE,NFR,,0,1,1,1,SE,SE.CON
+normalized,NORMALIZED_0027,901,46,0,The system shall not leave any cookies on the customer's computer containing the user's password.,SE,NFR,,0,1,0,1,SE,SE.CON
+normalized,NORMALIZED_0027,2114,67,0,The system shall not leave any cookies on the customer's computer containing the user's password.,SE,NFR,,0,1,0,1,SE,SE.CON
+normalized,NORMALIZED_0028,902,46,0,The system shall provide a uniform look and feel between all the web pages.,LF,CON,Look and feel constraint,1,1,1,0,,
+normalized,NORMALIZED_0028,2124,67,0,The system shall provide a uniform look and feel between all the web pages.,US,CON,Look and feel constraint,1,1,1,0,,
+normalized,NORMALIZED_0029,903,46,0,The system shall automatically log out all customers after a period of inactivity.,SE,NFR,,1,1,1,1,SE,SE.CON
+normalized,NORMALIZED_0029,2104,67,0,The system shall automatically log out all customers after a period of inactivity.,SE,NFR,,1,1,1,1,SE,SE.INT
+normalized,NORMALIZED_0030,904,46,0,The performance shall depend upon hardware components of the client/customer.,PE,CON,Technical constraint,1,1,1,0,,
+normalized,NORMALIZED_0030,2106,67,0,The performance shall depend upon hardware components of the client/customer.,PE,NFR,,1,1,1,1,PE,PE.RUT
+normalized,NORMALIZED_0031,905,46,0,The product shall be based on web and has to be run from a web server.,O,CON,Technical constraint,0,0,0,0,,
+normalized,NORMALIZED_0031,2113,67,0,The product shall be based on web and has to be run from a web server.,PE,CON,Technical constraint,1,0,0,0,,
+normalized,NORMALIZED_0032,906,46,0,The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.,A,NFR,,1,1,0,1,RE,RE.AVA
+normalized,NORMALIZED_0032,2115,67,0,The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.,A,NFR; CON,External/Organizational constraint,1,0,0,1,RE,RE.AVA
+normalized,NORMALIZED_0033,907,46,0,The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.,A,CON,External/Organizational constraint,1,0,0,1,RE,RE.AVA
+normalized,NORMALIZED_0033,2129,67,0,The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.,A,NFR; CON,External/Organizational constraint,1,0,0,1,RE,RE.AVA
+normalized,NORMALIZED_0034,908,46,0,The system shall provide multi language support.,US,NFR,,1,1,1,1,IC,IC.ARE; IC.INC
+normalized,NORMALIZED_0034,2120,67,0,The system shall provide multi language support.,US,NFR,,1,1,1,1,IC,IC.INC
+normalized,NORMALIZED_0035,909,46,0,The system shall provide handicap access.,US,NFR,,1,1,1,1,IC,IC.INC
+normalized,NORMALIZED_0035,2121,67,0,The system shall provide handicap access.,US,NFR,,1,1,1,1,IC,IC.INC
+normalized,NORMALIZED_0036,910,46,0,The system shall provide use of icons and toolbars.,US,NFR,,1,1,1,1,IC,IC.OPE
+normalized,NORMALIZED_0036,2122,67,0,The system shall provide use of icons and toolbars.,US,NFR,,1,0,1,1,IC,IC.OPE
+normalized,NORMALIZED_0037,911,46,0,The system shall use secure sockets in all transactions that include any confidential customer information.,SE,NFR,,1,1,1,1,SE,SE.INT
+normalized,NORMALIZED_0037,2107,67,0,The system shall use secure sockets in all transactions that include any confidential customer information.,SE,CON,Technical constraint,1,1,1,1,SE,SE.INT
+normalized,NORMALIZED_0038,912,46,0,The system shall display tentative duration for shipping.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0038,2204,67,0,The system shall display tentative duration for shipping.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0039,913,46,0,The system shall confirm all transactions with the customer's web browser.,US,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0039,2108,67,0,The system shall confirm all transactions with the customer's web browser.,SE,FR,,1,1,1,0,,
+normalized,NORMALIZED_0040,914,46,0,The system shall enable user to select the shipping method during payment process.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0040,2213,67,0,The system shall enable user to select the shipping method during payment process.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0041,915,46,0,The system shall allow user to create profile and set his credential.,F,FR,,1,0,0,0,,
+normalized,NORMALIZED_0041,2170,67,0,The system shall allow user to create profile and set his credential.,F,FR,,1,0,1,0,,
+normalized,NORMALIZED_0042,916,46,0,The system shall notify the user when no matching product is found on the search.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0042,2171,67,0,The system shall notify the user when no matching product is found on the search.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0043,917,46,0,The system shall enable user to navigate between the search results.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0043,2172,67,0,The system shall enable user to navigate between the search results.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0044,918,46,0,The system shall display only 10 matching result on the current screen.,F,CON,Design constraint,1,1,0,0,,
+normalized,NORMALIZED_0044,2173,67,0,The system shall display only 10 matching result on the current screen.,F,CON,Design constraint,1,1,0,0,,
+normalized,NORMALIZED_0045,920,46,0,The system shall enable user to enter the search text on the screen.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0045,2176,67,0,The system shall enable user to enter the search text on the screen.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0046,921,46,0,The system shall display detailed product categorization to the user.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0046,2177,67,0,The system shall display detailed product categorization to the user.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0047,922,46,0,The system shall authenticate user credentials to view the profile.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0047,2169,67,0,The system shall authenticate user credentials to view the profile.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0048,923,46,0,The system shall provide browsing options to see product details.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0048,2178,67,0,The system shall provide browsing options to see product details.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0049,924,46,0,The system shall display the shipping charges.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0049,2214,67,0,The system shall display the shipping charges.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0050,926,46,0,The system shall notify the user about any conflict in the current configuration.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0050,2182,67,0,The system shall notify the user about any conflict in the current configuration.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0051,927,46,0,The system shall enable user to add one or more component to the configuration.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0051,2189,67,0,The system shall enable user to add one or more component to the configuration.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0052,929,46,0,The system shall allow user to select the product to configure.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0052,2184,67,0,The system shall allow user to select the product to configure.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0053,930,46,0,The system shall display all the products that can be configured.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0053,2185,67,0,The system shall display all the products that can be configured.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0054,931,46,0,The system shall display detailed information of the selected products.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0054,2179,67,0,The system shall display detailed information of the selected products.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0055,932,46,0,The system shall allow user to update the profile information.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0055,2168,67,0,The system shall allow user to update the profile information.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0056,933,46,0,The system shall enable user to select multiple options on the screen to search.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0056,2175,67,0,The system shall enable user to select multiple options on the screen to search.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0057,934,46,0,The system shall allow user to select the order from the order history.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0057,2166,67,0,The system shall allow user to select the order from the order history.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0058,935,46,0,The system shall display different shipping options provided by shipping department.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0058,2212,67,0,The system shall display different shipping options provided by shipping department.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0059,936,46,0,The system shall display both the active and completed order history in the customer profile.,F,FR,,1,0,0,1,FS,FS.APP
+normalized,NORMALIZED_0059,2167,67,0,The system shall display both the active and completed order history in the customer profile.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0060,937,46,0,The system shall provide shopping cart during online purchase.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0060,2215,67,0,The system shall provide shopping cart during online purchase.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0061,938,46,0,The system shall optionally allow user to print the invoice.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0061,2209,67,0,The system shall optionally allow user to print the invoice.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0062,939,46,0,The system shall display detailed invoice for current order once it is confirmed.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0062,2208,67,0,The system shall display detailed invoice for current order once it is confirmed.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0063,940,46,0,The system shall send an order confirmation to the user through email.,F,FR,,1,1,0,1,FS,FS.APP
+normalized,NORMALIZED_0063,2207,67,0,The system shall send an order confirmation to the user through email.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0064,941,46,0,The system shall maintain customer email information as a required part of customer profile.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0064,2206,67,0,The system shall maintain customer email information as a required part of customer profile.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0065,943,46,0,The system shall allow user to add/remove products in the shopping cart.,F,FR,,1,0,0,0,,
+normalized,NORMALIZED_0065,2211,67,0,The system shall allow user to add/remove products in the shopping cart.,F,FR,,1,0,1,0,,
+normalized,NORMALIZED_0066,944,46,0,The system shall allow user to enter the contact number for support personnel to call.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0066,2190,67,0,The system shall allow user to enter the contact number for support personnel to call.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0067,945,46,0,The system shall display the customer support contact numbers on the screen.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0067,2191,67,0,The system shall display the customer support contact numbers on the screen.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0068,946,46,0,The system shall allow user to enter the customer and product information for the support.,F,FR,,1,0,1,0,,
+normalized,NORMALIZED_0068,2188,67,0,The system shall allow user to enter the customer and product information for the support.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0069,947,46,0,The system shall allow user to select the support type he wants.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0069,2187,67,0,The system shall allow user to select the support type he wants.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0070,948,46,0,The system shall allow user to register for newsletters and surveys in the profile.,F,FR,,1,0,0,0,,
+normalized,NORMALIZED_0070,2163,67,0,The system shall allow user to register for newsletters and surveys in the profile.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0071,949,46,0,The system shall display the most frequently searched items by the user in the profile.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0071,2164,67,0,The system shall display the most frequently searched items by the user in the profile.,F,FR,,1,1,1,1,FS,FS.APP
+normalized,NORMALIZED_0072,950,46,0,The system shall display the detailed information about the selected order.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0072,2165,67,0,The system shall display the detailed information about the selected order.,F,FR,,1,1,1,0,,
+normalized,NORMALIZED_0073,951,46,0,The system shall display the online help upon request.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0073,2216,67,0,The system shall display the online help upon request.,F,FR,,1,1,0,0,,
+normalized,NORMALIZED_0074,1127,50,0,backup operation are executed periodically.,F,CON,External/Organizational constraint,0,1,1,0,,
+normalized,NORMALIZED_0074,1146,51,0,Backup operation are executed periodically.,SE,CON,External/Organizational constraint,0,1,1,1,RE,RE.REC
+normalized,NORMALIZED_0075,1462,58,0,"Hardware - the hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power.",A,NFR,,0,1,1,1,RE,RE.FTO
+normalized,NORMALIZED_0075,1567,59,0,"Hardware - the hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power.",A,NFR,,0,1,1,1,RE,RE.FTO
+normalized,NORMALIZED_0076,1464,58,0,The administrator shall have the ability to block all access to the system for all users or selectively by user. (All blocked users with active sessions shall automatically be logged off.),SE,NFR,,1,1,0,1,SE,SE.CON
+normalized,NORMALIZED_0076,1585,59,0,The administrator shall have the ability to block all access to the system for all users or selectively by user. (All blocked users with active sessions shall automatically be logged off.),SE,NFR,,1,1,1,1,SE,SE.INT
+normalized,NORMALIZED_0077,1465,58,0,The administrator shall have the ability to edit a user's system access properties.,SE,FR,,0,1,1,0,,
+normalized,NORMALIZED_0077,1586,59,0,The administrator shall have the ability to edit a user's system access properties.,SE,FR,,0,1,0,0,,
+normalized,NORMALIZED_0078,1466,58,0,The administrator shall have the ability to remove a user from the system.,SE,FR,,0,1,0,0,,
+normalized,NORMALIZED_0078,1587,59,0,The administrator shall have the ability to remove a user from the system.,SE,FR,,0,1,0,0,,
+normalized,NORMALIZED_0079,1467,58,0,The administrator shall have the ability to create and add a new user to the system.,SE,FR,,0,0,0,0,,
+normalized,NORMALIZED_0079,1588,59,0,The administrator shall have the ability to create and add a new user to the system.,SE,FR,,0,0,0,0,,
+normalized,NORMALIZED_0080,1468,58,0,"Each user shall have a set of system access properties that defines the user's privileges within the system. (e.g., the subsystems a user may control or system tools the user may access).",SE,NFR,,1,1,0,1,SE,SE.CON; SE.INT
+normalized,NORMALIZED_0080,1577,59,0,"Each user shall have a set of system access properties that defines the user's privileges within the system. (e.g., the subsystems a user may control or system tools the user may access).",SE,NFR,,1,1,1,1,SE,SE.CON
+normalized,NORMALIZED_0081,1469,58,0,A system administrator shall have unrestricted access to all aspects of the system.,SE,FR,,1,1,1,0,,
+normalized,NORMALIZED_0081,1578,59,0,A system administrator shall have unrestricted access to all aspects of the system.,SE,NFR,,1,1,0,1,SE,SE.CON
+normalized,NORMALIZED_0082,1470,58,0,"All login attempts shall be done in a secure manner. (e.g., encrypted passwords)",SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+normalized,NORMALIZED_0082,1575,59,0,"All login attempts shall be done in a secure manner. (e.g., encrypted passwords)",SE,NFR,,0,1,1,1,SE,SE.CON; SE.INT
+normalized,NORMALIZED_0083,1471,58,0,"All users of the system shall login using some form of unique identification. (e.g., username and password)",SE,NFR,,1,1,1,1,SE,SE.AUT
+normalized,NORMALIZED_0083,1574,59,0,"All users of the system shall login using some form of unique identification. (e.g., username and password)",SE,NFR,,1,1,1,1,SE,SE.AUT
+normalized,NORMALIZED_0084,1474,58,0,"Seamlessness - 3.7.1, above, shall be accomplished in a manner that is seamless, in that it does not affect hardware modules or software functionality that it meets at interfaces.",SC,NFR,,0,1,1,1,RE,RE.FAU
+normalized,NORMALIZED_0084,1573,59,0,"Seamlessness - 3.7.1, above, shall be accomplished in a manner that is seamless, in that it does not affect hardware modules or software functionality that it meets at interfaces.",SC,NRQ,,,,,,,
+normalized,NORMALIZED_0085,1475,58,0,Operating Systems - operating system software shall either have source code available or come with sufficient diagnostics and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+normalized,NORMALIZED_0085,1570,59,0,Operating Systems - operating system software shall either have source code available or come with sufficient diagnostics and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+normalized,NORMALIZED_0086,1476,58,0,Software tools - software tools and pre-built applications that do not have source code available shall come with a complete diagnostic package and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+normalized,NORMALIZED_0086,1569,59,0,Software tools - software tools and pre-built applications that do not have source code available shall come with a complete diagnostic package and customer support.,MN,NFR,,1,0,1,1,MN,MN.ANA
+normalized,NORMALIZED_0087,1481,58,0,Standby Mode - the system shall be able to sit at idle and resume operations with minimal (amount TBD) delay.,A,NFR,,0,1,1,1,RE,RE.AVA
+normalized,NORMALIZED_0087,1568,59,0,Standby Mode - the system shall be able to sit at idle and resume operations with minimal (amount TBD) delay.,A,NFR,,0,1,1,1,PE,PE.TBE

@@ -1,0 +1,484 @@
+================================================================================
+07 | ANNOTATION RELIABILITY ASSESSMENT
+================================================================================
+Execution time: 2026-12-12T02:08:56.453865
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Dataset : Promise++_utf8_candidate.csv
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+2. CORRECTED TAXONOMY VERIFICATION
+--------------------------------------------------------------------------------
+Documented product parents: 9
+Documented children       : 40
+Observed children         : 39
+Unknown product parents   : []
+Undocumented children     : []
+Zero-support children     : ['SF.SIN']
+
+Normalized parent codes:
+  Functional Suitability (FS)         -> FS
+  Performance Efficiency (PE)         -> PE
+  Compatibility (C)                   -> C
+  Interaction Capability (IC)         -> IC
+  Reliability (RE)                    -> RE
+  Security (SE)                       -> SE
+  Maintainability (MN)                -> MN
+  Flexibility (FL)                    -> FL
+  Safety (SF)                         -> SF
+
+Hierarchy violations     : 0
+Undocumented parent edges: 0
+Support discrepancies    : 0
+Taxonomy verification    : PASS
+
+3. RELIABILITY ARTIFACT INVENTORY
+--------------------------------------------------------------------------------
+
+Archive: Archive.zip
+Unique reliability paths: 26
+  Selected: outputs/intra_rater_reliability/inputs/original_rater_annotations.csv
+  Selected: outputs/intra_rater_reliability/inputs/paired_labels.csv
+  Selected: outputs/intra_rater_reliability/inputs/sample_key.csv
+  Selected: outputs/intra_rater_reliability/results/changed_labels.csv
+  Selected: outputs/intra_rater_reliability/results/delayed_inter_rater_secondary.csv
+  Selected: outputs/intra_rater_reliability/results/intra_rater_summary.csv
+  Selected: outputs/intra_rater_reliability/results/label_counts.csv
+  Selected: outputs/intra_rater_reliability/results/text_version_sensitivity.csv
+  Selected: outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv
+  Selected: outputs/reliability/results/expert_agreement.csv
+  Selected: outputs/reliability/results/expert_disagreements.csv
+  Selected: outputs/reliability/results/paired_labels.csv
+  Selected: outputs/reliability_reannotation/ambiguity_reannotation_sample_key.csv
+
+Archive: replication_package.zip
+Unique reliability paths: 55
+  Selected: PROMISEpp_OSF_replication_package_2026-07-16/outputs/inter_rater_reliability/irr_results_full.csv
+  Selected: PROMISEpp_OSF_replication_package_2026-07-16/outputs/inter_rater_reliability/irr_results_nonpilot.csv
+  Selected: PROMISEpp_OSF_replication_package_2026-07-16/outputs/inter_rater_reliability/sensitivity_analysis.csv
+
+Selected reliability artifacts: 16
+
+4. PUBLISHED RELIABILITY RESULTS
+--------------------------------------------------------------------------------
+
+================================================================================
+RELIABILITY TABLE: delayed_inter_rater_secondary.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/results/delayed_inter_rater_secondary.csv
+Rows    : 1
+Columns : 24
+Encoding: STRICT_UTF8
+                       status   n projects n00 n01 n10 n11 a_label1 b_label1 agreements disagreements          agreement        cohen_kappa              pabak agreement_cluster_ci_low agreement_cluster_ci_high kappa_cluster_ci_low kappa_cluster_ci_high agreement_stratified_item_ci_low agreement_stratified_item_ci_high kappa_stratified_item_ci_low kappa_stratified_item_ci_high bootstrap_iterations bootstrap_seed
+FINAL_INPUTS_AUTHOR_CONFIRMED 350       67  94  47  34 175      209      222        269            81 0.7685714285714286 0.5116615564818962 0.5371428571428571       0.7235746215983061        0.8163859686762497   0.4181148548320589    0.6081770838403131               0.7228571428571429                0.8114285714285714           0.4198743029868141            0.6013667425968109                10000       20260917
+
+================================================================================
+RELIABILITY TABLE: intra_rater_summary.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/results/intra_rater_summary.csv
+Rows    : 2
+Columns : 28
+Encoding: STRICT_UTF8
+                comparison                        status   n projects n00 n01 n10 n11 a_label1 b_label1 agreements disagreements          agreement        cohen_kappa              pabak agreement_cluster_ci_low agreement_cluster_ci_high kappa_cluster_ci_low kappa_cluster_ci_high agreement_stratified_item_ci_low agreement_stratified_item_ci_high kappa_stratified_item_ci_low kappa_stratified_item_ci_high bootstrap_iterations bootstrap_seed ambiguous_proportion_change ambiguous_change_cluster_ci_low ambiguous_change_cluster_ci_high
+Rater1_original_vs_delayed FINAL_INPUTS_AUTHOR_CONFIRMED 350       67 107  19  34 190      224      209        297            53 0.8485714285714285 0.6797196035774715 0.6971428571428571       0.8099163350678502        0.8853868194842407   0.6054405509327042    0.7501151869094709               0.8085714285714286                0.8857142857142857           0.6002632393513946            0.7552539545497133                10000       20260917        -0.04285714285714286            -0.08651460657662947                              0.0
+Rater2_original_vs_delayed FINAL_INPUTS_AUTHOR_CONFIRMED 350       67 127  49   1 173      174      222        300            50 0.8571428571428571 0.7147235263432447 0.7142857142857142       0.8181818181818182        0.8981499151823579    0.638569161566305     0.794594737670439                             0.82                0.8914285714285715           0.6478873239436619             0.780802953391786                10000       20260917         0.13714285714285715             0.09814063556457066               0.1746031746031746
+
+================================================================================
+RELIABILITY TABLE: label_counts.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/results/label_counts.csv
+Rows    : 4
+Columns : 4
+Encoding: STRICT_UTF8
+       assessor   n label0 label1
+original_Rater1 350    126    224
+ delayed_Rater1 350    141    209
+original_Rater2 350    176    174
+ delayed_Rater2 350    128    222
+
+================================================================================
+RELIABILITY TABLE: text_version_sensitivity.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/results/text_version_sensitivity.csv
+Rows    : 4
+Columns : 26
+Encoding: STRICT_UTF8
+                       scope rater                        status   n projects n00 n01 n10 n11 a_label1 b_label1 agreements disagreements          agreement        cohen_kappa              pabak agreement_cluster_ci_low agreement_cluster_ci_high kappa_cluster_ci_low kappa_cluster_ci_high agreement_stratified_item_ci_low agreement_stratified_item_ci_high kappa_stratified_item_ci_low kappa_stratified_item_ci_high bootstrap_iterations bootstrap_seed
+        exact_text_unchanged     1 FINAL_INPUTS_AUTHOR_CONFIRMED 316       64  98  17  30 171      201      188        269            47 0.8512658227848101 0.6863225479428908 0.7025316455696202       0.8111840049984379        0.8896332972303883   0.6091233921041211    0.7601668492448493                0.810126582278481                0.8892405063291139           0.6028919411034099            0.7647033784257433                10000       20260917
+        exact_text_unchanged     2 FINAL_INPUTS_AUTHOR_CONFIRMED 316       64 115  44   1 156      157      200        271            45 0.8575949367088608 0.7156682396224906 0.7151898734177216                   0.8125        0.9019607843137255   0.6273271835548657    0.8023248739596575                0.819620253164557                0.8924050632911392            0.643036699559409            0.7843672456575682                10000       20260917
+typography_only_or_unchanged     1 FINAL_INPUTS_AUTHOR_CONFIRMED 345       66 105  19  34 187      221      206        292            53 0.8463768115942029 0.6750084424932903 0.6927536231884057       0.8075801749271136        0.8837209302325582    0.598277169583251    0.7465921411474146               0.8057971014492754                0.8840579710144928             0.59459424429787             0.751593044605249                10000       20260917
+typography_only_or_unchanged     2 FINAL_INPUTS_AUTHOR_CONFIRMED 345       66 124  49   1 171      172      220        295            50  0.855072463768116 0.7103760913364675 0.7101449275362319       0.8136977792903939        0.8967978591199232   0.6301320501586015     0.791578015560205               0.8173913043478261                0.8898550724637682           0.6411767619236294            0.7775526679500313                10000       20260917
+
+================================================================================
+RELIABILITY TABLE: expert_agreement.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/reliability/results/expert_agreement.csv
+Rows    : 1
+Columns : 24
+Encoding: STRICT_UTF8
+               comparison   n projects n00 n01 n10 n11 a_label1 b_label1 agreements disagreements   agreement cohen_kappa       pabak agreement_cluster_ci_low agreement_cluster_ci_high kappa_cluster_ci_low kappa_cluster_ci_high agreement_stratified_item_ci_low agreement_stratified_item_ci_high kappa_stratified_item_ci_low kappa_stratified_item_ci_high bootstrap_iterations bootstrap_seed
+expert_vs_released_labels 350       67 110  31   0 209      209      240        319            31 0.911428571 0.809079711 0.822857143              0.876513135               0.944300766          0.742241772           0.874676014                             0.88                              0.94                  0.747682801                   0.867639114                10000       20260917
+
+================================================================================
+RELIABILITY TABLE: irr_results_full.csv
+================================================================================
+Archive : replication_package.zip
+Path    : PROMISEpp_OSF_replication_package_2026-07-16/outputs/inter_rater_reliability/irr_results_full.csv
+Rows    : 10
+Columns : 21
+Encoding: STRICT_UTF8
+                  Variable    N agreement_pct n_categories kappa kappa_interp ci_lo ci_hi pabak    pi    bi pabak_interp kripp_alpha_missing alpha_interp n_valid_both_alpha n_both_missing                            display       primary n_r1_valid n_r2_valid agreement_both_valid
+           requirementType 3650         89.97           17 0.842    Al. Perf. 0.828 0.858                             --                               --                                                      requirementType         kappa                                           
+             conCat_scopeA  507         86.39           11 0.831    Al. Perf. 0.792 0.864                             --                               --                                         constraintCategory (Scope A)         kappa                                           
+             conCat_scopeB  692         63.29           12  0.56     Moderate 0.518 0.603                             --                               --                                         constraintCategory (Scope B) supplementary                                           
+              isConforming 3650         99.12            2  0.98    Al. Perf. 0.973 0.987 0.982  0.33 0.009    Al. Perf.                               --                                                         isConforming   kappa+pabak                                           
+                  isAtomic 3650         98.93            2 0.947    Al. Perf. 0.931 0.964 0.979  0.77 0.002    Al. Perf.                               --                                                             isAtomic   kappa+pabak                                           
+               isAmbiguous 3650         68.68            2 0.365         Fair 0.336 0.394 0.374 0.171 0.124         Fair                               --                                                          isAmbiguous   kappa+pabak                                           
+        hasQualityProperty 3650         87.53            2 0.745  Substantial 0.724 0.766 0.751 0.151 0.028  Substantial                               --                                                   hasQualityProperty   kappa+pabak                                           
+            characteristic 3650         82.63           36 0.759  Substantial 0.742 0.776                             --               0.861    Al. Perf.             1876.0         1322.0                     characteristic         kappa     2155.0     2049.0                     
+characteristic_singlelabel 1720         94.65            9 0.918    Al. Perf. 0.903 0.934                             --                               --                                   characteristic (single-label rows)         kappa                                           
+         subcharacteristic 3650         75.12          189 0.674  Substantial 0.658 0.692                             --               0.705  Substantial             1866.0         1328.0                  subCharacteristic         alpha     2145.0     2043.0                75.78
+
+================================================================================
+RELIABILITY TABLE: irr_results_nonpilot.csv
+================================================================================
+Archive : replication_package.zip
+Path    : PROMISEpp_OSF_replication_package_2026-07-16/outputs/inter_rater_reliability/irr_results_nonpilot.csv
+Rows    : 10
+Columns : 21
+Encoding: STRICT_UTF8
+                  Variable    N agreement_pct n_categories kappa kappa_interp ci_lo ci_hi pabak    pi    bi pabak_interp kripp_alpha_missing alpha_interp n_valid_both_alpha n_both_missing                            display       primary n_r1_valid n_r2_valid agreement_both_valid
+           requirementType 3450         89.86           17  0.84    Al. Perf. 0.824 0.856                             --                               --                                                      requirementType         kappa                                           
+             conCat_scopeA  487         86.45           10 0.831    Al. Perf. 0.789 0.868                             --                               --                                         constraintCategory (Scope A)         kappa                                           
+             conCat_scopeB  670         62.84           12 0.554     Moderate 0.507 0.597                             --                               --                                         constraintCategory (Scope B) supplementary                                           
+              isConforming 3450         99.13            2  0.98    Al. Perf. 0.973 0.987 0.983  0.35 0.009    Al. Perf.                               --                                                         isConforming   kappa+pabak                                           
+                  isAtomic 3450          99.1            2 0.955    Al. Perf. 0.938  0.97 0.982 0.777 0.004    Al. Perf.                               --                                                             isAtomic   kappa+pabak                                           
+               isAmbiguous 3450         69.51            2 0.376         Fair 0.344 0.407  0.39 0.185 0.108         Fair                               --                                                          isAmbiguous   kappa+pabak                                           
+        hasQualityProperty 3450         87.77            2 0.752  Substantial 0.731 0.773 0.755 0.121  0.02  Substantial                               --                                                   hasQualityProperty   kappa+pabak                                           
+            characteristic 3450         82.96           36  0.76  Substantial 0.743 0.777                             --               0.859    Al. Perf.             1726.0         1305.0                     characteristic         kappa     1972.0     1899.0                     
+characteristic_singlelabel 1582         94.44            9 0.914    Al. Perf. 0.895  0.93                             --                               --                                   characteristic (single-label rows)         kappa                                           
+         subcharacteristic 3450         75.97          182 0.681  Substantial 0.663 0.699                             --                0.71  Substantial             1717.0         1310.0                  subCharacteristic         alpha     1963.0     1894.0                76.35
+
+================================================================================
+RELIABILITY TABLE: sensitivity_analysis.csv
+================================================================================
+Archive : replication_package.zip
+Path    : PROMISEpp_OSF_replication_package_2026-07-16/outputs/inter_rater_reliability/sensitivity_analysis.csv
+Rows    : 10
+Columns : 22
+Encoding: STRICT_UTF8
+                          Variable N_full N_excl Agree_full Agree_excl kappa_full kappa_excl delta_kappa kappa_interp_full kappa_interp_excl pabak_full pabak_excl delta_pabak pi_full pi_excl bi_full bi_excl alpha_full alpha_excl delta_alpha alpha_interp_full alpha_interp_excl
+                   requirementType   3650   3450      89.97      89.86      0.842       0.84      -0.002         Al. Perf.         Al. Perf.                                                                                                                    --                --
+      constraintCategory (Scope A)    507    487      86.39      86.45      0.831      0.831         0.0         Al. Perf.         Al. Perf.                                                                                                                    --                --
+      constraintCategory (Scope B)    692    670      63.29      62.84       0.56      0.554      -0.006          Moderate          Moderate                                                                                                                    --                --
+                      isConforming   3650   3450      99.12      99.13       0.98       0.98         0.0         Al. Perf.         Al. Perf.      0.982      0.983       0.001    0.33    0.35   0.009   0.009                                                  --                --
+                          isAtomic   3650   3450      98.93       99.1      0.947      0.955       0.008         Al. Perf.         Al. Perf.      0.979      0.982       0.003    0.77   0.777   0.002   0.004                                                  --                --
+                       isAmbiguous   3650   3450      68.68      69.51      0.365      0.376       0.011              Fair              Fair      0.374       0.39       0.016   0.171   0.185   0.124   0.108                                                  --                --
+                hasQualityProperty   3650   3450      87.53      87.77      0.745      0.752       0.007       Substantial       Substantial      0.751      0.755       0.004   0.151   0.121   0.028    0.02                                                  --                --
+                    characteristic   3650   3450      82.63      82.96      0.759       0.76       0.001       Substantial       Substantial                                                                        0.861      0.859      -0.002         Al. Perf.         Al. Perf.
+characteristic (single-label rows)   1720   1582      94.65      94.44      0.918      0.914      -0.004         Al. Perf.         Al. Perf.                                                                                                                    --                --
+                 subCharacteristic   3650   3450      75.12      75.97      0.674      0.681       0.007       Substantial       Substantial                                                                        0.705       0.71       0.005       Substantial       Substantial
+
+5. ORIGINAL RATER ANNOTATION INSPECTION
+--------------------------------------------------------------------------------
+
+================================================================================
+ANNOTATION ARTIFACT: original_rater_annotations.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/inputs/original_rater_annotations.csv
+Rows    : 3651
+Columns : 28
+Encoding: STRICT_UTF8
+  RequirementID                       | blank=    0 | unique= 3651
+  ProjectID                           | blank=    0 | unique=   88
+  RequirementText                     | blank=    0 | unique= 3562
+  _OriginalClass_                     | blank=    0 | unique=   12
+    Values: {'F': 2238, 'SE': 237, 'US': 212, 'L': 209, 'PE': 162, 'O': 154, 'SC': 94, 'LF': 89, 'PO': 75, 'MN': 75, 'A': 71, 'FT': 35}
+  Rater1ReqType                       | blank=    0 | unique=   16
+  Rater1ConstraintCat                 | blank= 3038 | unique=   11
+    Values: {'': 3038, 'Technical constraint': 186, 'External/Organizational constraint': 141, 'Regulatory/Standards constraint': 95, 'Implementation constraint': 64, 'Design constraint': 62, 'Look and feel constraint': 56, 'Technical constraint; Regulatory/Standards constraint': 3, 'Technical constraint; Implementation constraint': 3, 'Regulatory/Standards constraint; Look and feel constraint': 1, 'Regulatory/Standards constraint; Design constraint': 1, 'Design constraint; Look and feel constraint': 1}
+  isConforming                        | blank=    0 | unique=    2
+    Values: {'0': 2413, '1': 1238}
+  Rater1isAtomic                      | blank=    0 | unique=    2
+    Values: {'1': 3236, '0': 415}
+  Rater1isAmbiguous                   | blank=    0 | unique=    2
+    Values: {'1': 2363, '0': 1288}
+  Rater1hasQualityProperties          | blank=    0 | unique=    2
+    Values: {'1': 2157, '0': 1494}
+  Rater1SQuaREprimaryCharacteristic   | blank= 1496 | unique=   10
+    Values: {'': 1496, 'FS': 1153, 'SE': 252, 'PE': 185, 'IC': 185, 'RE': 146, 'C': 127, 'FL': 43, 'MN': 41, 'SF': 17, 'Quality-in-use': 6}
+  Rater1SQuaREprimarySubcharacteristics | blank= 1508 | unique=  100
+  Rater1SQuaREsecondaryCharacteristic | blank= 3479 | unique=   10
+    Values: {'': 3479, 'FS': 43, 'SE': 31, 'IC': 24, 'RE': 22, 'C': 16, 'PE': 14, 'SF': 10, 'FL': 7, 'MN': 4, 'MN.MDF': 1}
+  Rater1SQuaREsecondarySubcharacteristics | blank= 3483 | unique=   32
+  Rater1SQuaRECharacteristic          | blank= 1493 | unique=   46
+  Rater1SQuaRESubcharacteristics      | blank= 1506 | unique=  175
+  Rater2ReqType                       | blank=    0 | unique=   17
+  Rater2ConstraintCat                 | blank= 3066 | unique=   11
+    Values: {'': 3066, 'Technical constraint': 178, 'External/Organizational constraint': 137, 'Design constraint': 89, 'Regulatory/Standards constraint': 76, 'Look and feel constraint': 58, 'Implementation constraint': 37, 'Technical constraint; Regulatory/Standards constraint': 3, 'Technical constraint; Implementation constraint': 3, 'Regulatory/Standards constraint; Look and feel constraint': 2, 'Regulatory/Standards constraint; Design constraint': 1, 'Design constraint; Look and feel constraint': 1}
+  Rater2isConforming                  | blank=    0 | unique=    2
+    Values: {'0': 2445, '1': 1206}
+  Rater2isAtomic                      | blank=    0 | unique=    2
+    Values: {'1': 3229, '0': 422}
+  Rater2isAmbiguous                   | blank=    0 | unique=    2
+    Values: {'1': 1912, '0': 1739}
+  Rater2hasQualityProperties          | blank=    0 | unique=    2
+    Values: {'1': 2044, '0': 1607}
+  Rater2SQuaREprimaryCharacteristic   | blank= 1605 | unique=   10
+    Values: {'': 1605, 'FS': 1138, 'SE': 264, 'PE': 185, 'IC': 140, 'RE': 134, 'C': 85, 'FL': 46, 'MN': 35, 'SF': 14, 'Quality-in-use': 5}
+  Rater2SQuaREprimarySubcharacteristics | blank= 1611 | unique=   97
+  Rater2SQuaREsecondaryCharacteristic | blank= 3565 | unique=    8
+    Values: {'': 3565, 'FS': 31, 'SE': 15, 'RE': 11, 'FL': 9, 'PE': 8, 'SF': 6, 'IC': 4, 'MN': 2}
+  Rater2SQuaRESecondarySubcharacteristics | blank= 3565 | unique=   20
+  Rater2SQuaRECharacteristic          | blank= 1605 | unique=   37
+  Rater2SQuaRESubcharacteristics      | blank= 1611 | unique=  131
+
+Identifier column: RequirementID
+Matched requirement IDs: 3650
+Unknown requirement IDs: 1
+Duplicate ID rows: 0
+
+================================================================================
+ANNOTATION ARTIFACT: paired_labels.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/inputs/paired_labels.csv
+Rows    : 350
+Columns : 10
+Encoding: STRICT_UTF8
+  AuditItemID                         | blank=    0 | unique=  350
+  RequirementID                       | blank=    0 | unique=  350
+  ProjectID                           | blank=    0 | unique=   67
+  original_Rater1                     | blank=    0 | unique=    2
+    Values: {'1': 224, '0': 126}
+  original_Rater2                     | blank=    0 | unique=    2
+    Values: {'0': 176, '1': 174}
+  delayed_Rater1                      | blank=    0 | unique=    2
+    Values: {'1': 209, '0': 141}
+  delayed_Rater2                      | blank=    0 | unique=    2
+    Values: {'1': 222, '0': 128}
+  Expert2                             | blank=    0 | unique=    2
+    Values: {'1': 209, '0': 141}
+  benchmark_reference                 | blank=    0 | unique=    2
+    Values: {'1': 240, '0': 110}
+  RequirementText                     | blank=    0 | unique=  348
+
+Identifier column: RequirementID
+Matched requirement IDs: 350
+Unknown requirement IDs: 0
+Duplicate ID rows: 0
+
+================================================================================
+ANNOTATION ARTIFACT: sample_key.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/inputs/sample_key.csv
+Rows    : 350
+Columns : 10
+Encoding: STRICT_UTF8
+  AuditItemID                         | blank=    0 | unique=  350
+  RequirementID                       | blank=    0 | unique=  350
+  ProjectID                           | blank=    0 | unique=   67
+  ReqType                             | blank=    0 | unique=    9
+    Values: {'FR': 183, 'NFR': 78, 'CON': 64, 'PR': 7, 'IR': 7, 'FR; CON': 5, 'FR; NFR': 3, 'NFR; CON': 2, 'BR': 1}
+  pilotFlag                           | blank=    0 | unique=    1
+    Values: {'0': 350}
+  isConforming                        | blank=    0 | unique=    2
+    Values: {'0': 228, '1': 122}
+  isAtomic                            | blank=    0 | unique=    2
+    Values: {'1': 219, '0': 131}
+  final_isAmbiguous                   | blank=    0 | unique=    2
+    Values: {'1': 230, '0': 120}
+  RequirementText                     | blank=    0 | unique=  348
+  _source_row_index                   | blank=    0 | unique=  350
+
+Identifier column: RequirementID
+Matched requirement IDs: 350
+Unknown requirement IDs: 0
+Duplicate ID rows: 0
+
+================================================================================
+ANNOTATION ARTIFACT: changed_labels.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/intra_rater_reliability/results/changed_labels.csv
+Rows    : 96
+Columns : 12
+Encoding: STRICT_UTF8
+  AuditItemID                         | blank=    0 | unique=   96
+  RequirementID                       | blank=    0 | unique=   96
+  ProjectID                           | blank=    0 | unique=   40
+  original_Rater1                     | blank=    0 | unique=    2
+    Values: {'1': 69, '0': 27}
+  original_Rater2                     | blank=    0 | unique=    2
+    Values: {'0': 68, '1': 28}
+  delayed_Rater1                      | blank=    0 | unique=    2
+    Values: {'1': 54, '0': 42}
+  delayed_Rater2                      | blank=    0 | unique=    2
+    Values: {'1': 76, '0': 20}
+  Expert2                             | blank=    0 | unique=    2
+    Values: {'1': 61, '0': 35}
+  benchmark_reference                 | blank=    0 | unique=    2
+    Values: {'1': 82, '0': 14}
+  RequirementText                     | blank=    0 | unique=   96
+  exact_text_unchanged                | blank=    0 | unique=    2
+    Values: {'1': 86, '0': 10}
+  typography_only_or_unchanged        | blank=    0 | unique=    1
+    Values: {'1': 96}
+
+Identifier column: RequirementID
+Matched requirement IDs: 96
+Unknown requirement IDs: 0
+Duplicate ID rows: 0
+
+================================================================================
+ANNOTATION ARTIFACT: ambiguity_reannotation_sample_key.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/reliability/inputs/ambiguity_reannotation_sample_key.csv
+Rows    : 350
+Columns : 10
+Encoding: STRICT_UTF8
+  AuditItemID                         | blank=    0 | unique=  350
+  RequirementID                       | blank=    0 | unique=  350
+  ProjectID                           | blank=    0 | unique=   67
+  ReqType                             | blank=    0 | unique=    9
+    Values: {'FR': 183, 'NFR': 78, 'CON': 64, 'PR': 7, 'IR': 7, 'FR; CON': 5, 'FR; NFR': 3, 'NFR; CON': 2, 'BR': 1}
+  pilotFlag                           | blank=    0 | unique=    1
+    Values: {'0': 350}
+  isConforming                        | blank=    0 | unique=    2
+    Values: {'0': 228, '1': 122}
+  isAtomic                            | blank=    0 | unique=    2
+    Values: {'1': 219, '0': 131}
+  isAmbiguous                         | blank=    0 | unique=    2
+    Values: {'1': 230, '0': 120}
+  RequirementText                     | blank=    0 | unique=  348
+  _source_row_index                   | blank=    0 | unique=  350
+
+Identifier column: RequirementID
+Matched requirement IDs: 350
+Unknown requirement IDs: 0
+Duplicate ID rows: 0
+
+================================================================================
+ANNOTATION ARTIFACT: expert_disagreements.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/reliability/results/expert_disagreements.csv
+Rows    : 31
+Columns : 7
+Encoding: STRICT_UTF8
+  AuditItemID                         | blank=    0 | unique=   31
+  RequirementID                       | blank=    0 | unique=   31
+  ProjectID                           | blank=    0 | unique=   18
+  expert                              | blank=    0 | unique=    1
+    Values: {'0': 31}
+  released_label                      | blank=    0 | unique=    1
+    Values: {'1': 31}
+  expert_defect_type                  | blank=    0 | unique=    1
+    Values: {'NONE': 31}
+  RequirementText                     | blank=    0 | unique=   31
+
+Identifier column: RequirementID
+Matched requirement IDs: 31
+Unknown requirement IDs: 0
+Duplicate ID rows: 0
+
+================================================================================
+ANNOTATION ARTIFACT: paired_labels.csv
+================================================================================
+Archive : Archive.zip
+Path    : outputs/reliability/results/paired_labels.csv
+Rows    : 350
+Columns : 7
+Encoding: STRICT_UTF8
+  AuditItemID                         | blank=    0 | unique=  350
+  RequirementID                       | blank=    0 | unique=  350
+  ProjectID                           | blank=    0 | unique=   67
+  expert                              | blank=    0 | unique=    2
+    Values: {'1': 209, '0': 141}
+  released_label                      | blank=    0 | unique=    2
+    Values: {'1': 240, '0': 110}
+  expert_defect_type                  | blank=    5 | unique=   12
+    Values: {'NONE': 136, 'VAGUE': 107, 'OPEN': 32, 'REF': 24, 'OPT': 12, 'ATTACH': 10, 'GARBLED': 10, 'COORD': 5, '': 5, 'TBD': 5, 'LEX': 2, 'ACTOR': 1, 'CONFLICT': 1}
+  RequirementText                     | blank=    0 | unique=  348
+
+Identifier column: RequirementID
+Matched requirement IDs: 350
+Unknown requirement IDs: 0
+Duplicate ID rows: 0
+
+6. RELIABILITY-RELEVANT DATASET POPULATIONS
+--------------------------------------------------------------------------------
+               population  records  projects  pilot_records  isConforming_zero  isConforming_one  isConforming_blank  isAtomic_zero  isAtomic_one  isAtomic_blank  isAmbiguous_zero  isAmbiguous_one  isAmbiguous_blank
+              all_entries     3650        88            199               2245              1234                 171           1236          2243             171              1214             2265                171
+         quality_assessed     3479        88            198               2245              1234                   0           1236          2243               0              1214             2265                  0
+quality_assessed_nonpilot     3281        85              0               2147              1134                   0           1169          2112               0              1128             2153                  0
+   quality_assessed_pilot      198         4            198                 98               100                   0             67           131               0                86              112                  0
+          quality_bearing     1868        85            136               1215               653                   0            741          1127               0               615             1253                  0
+          product_quality     1861        85            135               1211               650                   0            735          1126               0               614             1247                  0
+ product_quality_nonpilot     1726        82              0               1138               588                   0            687          1039               0               555             1171                  0
+
+7. CODEBOOK VERSION PROVENANCE
+--------------------------------------------------------------------------------
+Codebook source dataset SHA-256: 2ea98003f14ca754b76975fa373d80697dced24436f97ed7785827ae1406a77c
+Matching known versions: []
+REVIEW: Codebook source checksum does not match the three acquired dataset versions.
+Matching taxonomy support is useful evidence, but does not prove complete version equivalence.
+
+================================================================================
+07 | FINAL ANNOTATION RELIABILITY SUMMARY
+================================================================================
+Dataset records              : 3650
+Quality-assessed requirements: 3479
+Reliability artifact paths   : 81
+Selected artifacts           : 16
+Published metric tables      : 8
+Annotation column profiles   : 84
+Artifact read issues         : 0
+Hierarchy violations         : 0
+Undocumented parent edges    : 0
+Codebook support differences : 0
+
+Taxonomy verification: PASS
+Codebook version identity: UNVERIFIED
+Published reliability extraction: COMPLETED
+Independent reliability recomputation: PENDING
+Annotation reliability approval: PENDING
+Dataset modeling approval: PENDING
+Original files modified: NO
+Records removed: 0
+Model training: NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/07_corrected_taxonomy_edges.csv
+dataset/exploration/outputs/tables/07_corrected_codebook_support_discrepancies.csv
+dataset/exploration/outputs/tables/07_source_delayed_inter_rater_secondary_d046eef2.csv
+dataset/exploration/outputs/tables/07_source_intra_rater_summary_a9224ffc.csv
+dataset/exploration/outputs/tables/07_source_label_counts_886a3285.csv
+dataset/exploration/outputs/tables/07_source_text_version_sensitivity_4c6173d8.csv
+dataset/exploration/outputs/tables/07_source_expert_agreement_f4639022.csv
+dataset/exploration/outputs/tables/07_source_irr_results_full_2295d9ae.csv
+dataset/exploration/outputs/tables/07_source_irr_results_nonpilot_1c4db1d1.csv
+dataset/exploration/outputs/tables/07_source_sensitivity_analysis_543aadfe.csv
+dataset/exploration/outputs/tables/07_reliability_artifact_inventory.csv
+dataset/exploration/outputs/tables/07_annotation_schema_profiles.csv
+dataset/exploration/outputs/tables/07_annotation_value_profiles.csv
+dataset/exploration/outputs/tables/07_reliability_population_support.csv
+dataset/exploration/outputs/tables/07_reliability_artifact_read_issues.csv
+dataset/exploration/outputs/tables/07_combined_reported_reliability_results.csv
+dataset/exploration/outputs/reports/07_annotation_reliability_assessment_report.txt
+
+================================================================================
+07 | ANNOTATION RELIABILITY ASSESSMENT COMPLETED
+================================================================================

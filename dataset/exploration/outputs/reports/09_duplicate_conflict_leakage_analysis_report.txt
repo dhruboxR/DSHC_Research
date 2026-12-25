@@ -1,0 +1,212 @@
+================================================================================
+09 | DUPLICATE, CONFLICT AND LEAKAGE ANALYSIS
+================================================================================
+Execution time: 2026-12-12T02:14:47.744261
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Records : 3650
+Projects: 88
+Provenance checksum: PASS
+
+2. EXACT AND NORMALIZED DUPLICATES
+--------------------------------------------------------------------------------
+
+Mode: exact
+  duplicate_groups              : 86
+  affected_records              : 172
+  extra_occurrences             : 86
+  affected_record_pct           : 4.712328767123288
+  cross_project_groups          : 86
+  within_project_groups         : 0
+  conflicting_groups            : 46
+
+Conflicting groups by annotation:
+  _OriginalClass_          : 3
+  requirementType          : 6
+  constraintCategory       : 0
+  isConforming             : 2
+  isAtomic                 : 7
+  isAmbiguous              : 23
+  hasQualityProperty       : 10
+  characteristic           : 1
+  subCharacteristic        : 9
+
+Mode: normalized
+  duplicate_groups              : 87
+  affected_records              : 174
+  extra_occurrences             : 87
+  affected_record_pct           : 4.767123287671233
+  cross_project_groups          : 87
+  within_project_groups         : 0
+  conflicting_groups            : 47
+
+Conflicting groups by annotation:
+  _OriginalClass_          : 4
+  requirementType          : 6
+  constraintCategory       : 0
+  isConforming             : 2
+  isAtomic                 : 7
+  isAmbiguous              : 23
+  hasQualityProperty       : 11
+  characteristic           : 1
+  subCharacteristic        : 9
+
+3. NEAR-DUPLICATE DETECTION
+--------------------------------------------------------------------------------
+TF-IDF matrix shape: (3650, 84016)
+Minimum candidate similarity: 0.85
+Candidate near-duplicate pairs: 90
+ similarity_threshold  candidate_pairs  affected_records  cross_project_pairs  within_project_pairs  pairs_with_annotation_differences
+                 0.85               90               138                   20                    70                                 13
+                 0.90               52                94                   17                    35                                  8
+                 0.95               19                37                    9                    10                                  3
+                 0.98                4                 8                    4                     0                                  0
+
+Top cross-project near-duplicate candidates:
+requirementID_a requirementID_b projectID_a projectID_b  cosine_similarity              annotation_difference_columns
+            925            2180          46          67             0.9940                                           
+            747             810          33          39             0.9909                                           
+           1485            1572          58          59             0.9863                                           
+            928            2183          46          67             0.9807                                           
+            919            2174          46          67             0.9791                                           
+            883            2195          46          67             0.9737                                           
+            702             800          29          38             0.9710                         constraintCategory
+            759             901          34          46             0.9531                                           
+            759            2114          34          67             0.9531                                           
+           3179            3677          81          90             0.9455                                           
+            758             903          34          46             0.9401                                           
+            758            2104          34          67             0.9401                          subCharacteristic
+           1461            1571          58          59             0.9270                                           
+            761            2119          34          67             0.9244 _OriginalClass_; isConforming; isAmbiguous
+           1473            1566          58          59             0.9198                                           
+
+4. LEAKAGE-CONNECTED PROJECT GROUPS
+--------------------------------------------------------------------------------
+                scenario  cross_project_edges  independent_components  multi_project_components  largest_component_projects  largest_component_records  largest_component_share_pct  effective_components_by_size
+            project_only                    0                      88                         0                           1                        241                       6.6027                       38.7792
+   normalized_duplicates                    4                      84                         3                           3                        241                       6.6027                       35.2434
+normalized_plus_near_098                    5                      83                         4                           3                        241                       6.6027                       35.2414
+normalized_plus_near_095                    7                      82                         5                           3                        241                       6.6027                       35.2162
+normalized_plus_near_090                    9                      80                         7                           3                        241                       6.6027                       34.5341
+normalized_plus_near_085                   11                      78                         8                           3                        241                       6.6027                       32.7262
+
+Project grouping validation: PASS
+
+5. DUPLICATE EXPOSURE BY RESEARCH POPULATION
+--------------------------------------------------------------------------------
+              population  records  duplicate_affected_records  extra_duplicate_occurrences  cross_project_duplicate_records  cross_project_duplicate_groups
+             all_entries     3650                         174                           87                              174                              87
+        quality_assessed     3479                         172                           86                              172                              86
+         product_quality     1861                          74                           37                               74                              37
+product_quality_nonpilot     1726                          74                           37                               74                              37
+
+6. AUTHORS' LEAKAGE CONTROL ARTIFACTS
+--------------------------------------------------------------------------------
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_controlled_fold_assignments.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/gpt4o_leakage_controlled_folds_1_5_cache.jsonl
+Archive.zip::outputs/leakage_controlled_sensitivity/gpt4o_leakage_controlled_folds_1_5_predictions_long.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_group_audit.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/manuscript_leakage_controlled_interpretation.tex
+Archive.zip::outputs/leakage_controlled_sensitivity/gpt4o_leakage_controlled_folds_1_5_demonstration_audit.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/llama_leakage_controlled_folds_1_5_predictions_long.manifest.json
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_controlled_supervised_table.tex
+Archive.zip::outputs/leakage_controlled_sensitivity/gpt4o_leakage_controlled_folds_1_5_predictions_long.manifest.json
+Archive.zip::outputs/leakage_controlled_sensitivity/llama_leakage_controlled_folds_1_5_predictions_long.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/llama_leakage_controlled_folds_1_5_demonstration_audit.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/manifest.json
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_controlled_tfidf_predictions_long.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/llm_demonstration_test_leakage_audit.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/llm_demonstration_test_leakage_pairs_ge_0_95.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/llama_leakage_controlled_folds_1_5_cache.jsonl
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_controlled_supervised_summary.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_groups.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_controlled_supervised_per_fold.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_controlled_fold_diagnostics.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/leakage_controlled_supervised_predictions_long.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/six_model_folds/leakage_controlled_six_model_predictions_long.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/six_model_folds/leakage_controlled_six_model_per_fold.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/six_model_folds/leakage_controlled_six_model_coverage.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/six_model_folds/leakage_controlled_six_model_summary.csv
+Archive.zip::outputs/leakage_controlled_sensitivity/six_model_folds/leakage_controlled_six_model_table.tex
+Archive.zip::outputs/leakage_controlled_sensitivity/six_model_folds/leakage_controlled_six_model_manifest.json
+Archive.zip::outputs/leakage_controlled_sensitivity/six_model_folds/parser_replay_manifest.json
+Archive.zip::scripts/RUN_LEAKAGE_CONTROLLED_LLMS.md
+Archive.zip::scripts/run_leakage_controlled_gpt4o_folds_1_5.cmd
+Archive.zip::scripts/RUN_LEAKAGE_CONTROLLED_SENSITIVITY.md
+Archive.zip::scripts/build_leakage_controlled_six_model_report.cmd
+Archive.zip::scripts/build_leakage_controlled_supervised_report.cmd
+Archive.zip::scripts/run_leakage_controlled_llama_smoke.cmd
+Archive.zip::scripts/run_leakage_controlled_tfidf_sensitivity.cmd
+Archive.zip::scripts/run_leakage_controlled_plm_full.cmd
+Archive.zip::scripts/run_leakage_controlled_llama_folds_1_5.cmd
+Archive.zip::scripts/run_leakage_controlled_plm_smoke.cmd
+Archive.zip::scripts/run_leakage_controlled_gpt4o_smoke.cmd
+Archive.zip::scripts/run_leakage_and_adjusted_significance.cmd
+Archive.zip::src/benchmarking/build_leakage_controlled_six_model_report.py
+Archive.zip::src/benchmarking/audit_llm_demonstration_leakage.py
+Archive.zip::src/benchmarking/leakage_and_stats_corrected.py
+Archive.zip::src/benchmarking/promisepp_leakage_controlled_sensitivity.py
+Archive.zip::src/benchmarking/promisepp_llm_leakage_controlled.py
+replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/outputs/predictions_long/fold_assignments.csv
+
+Relevant artifact versions found: 46
+
+7. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+09 | FINAL DUPLICATE AND LEAKAGE SUMMARY
+================================================================================
+      mode  duplicate_groups  affected_records  extra_occurrences  affected_record_pct  cross_project_groups  within_project_groups  conflicting_groups
+     exact                86               172                 86               4.7123                    86                      0                  46
+normalized                87               174                 87               4.7671                    87                      0                  47
+
+NEAR-DUPLICATE SUMMARY
+ similarity_threshold  candidate_pairs  affected_records  cross_project_pairs  within_project_pairs  pairs_with_annotation_differences
+                 0.85               90               138                   20                    70                                 13
+                 0.90               52                94                   17                    35                                  8
+                 0.95               19                37                    9                    10                                  3
+                 0.98                4                 8                    4                     0                                  0
+
+LEAKAGE GROUPING SUMMARY
+                scenario  cross_project_edges  independent_components  multi_project_components  largest_component_projects  largest_component_records  largest_component_share_pct  effective_components_by_size
+            project_only                    0                      88                         0                           1                        241                       6.6027                       38.7792
+   normalized_duplicates                    4                      84                         3                           3                        241                       6.6027                       35.2434
+normalized_plus_near_098                    5                      83                         4                           3                        241                       6.6027                       35.2414
+normalized_plus_near_095                    7                      82                         5                           3                        241                       6.6027                       35.2162
+normalized_plus_near_090                    9                      80                         7                           3                        241                       6.6027                       34.5341
+normalized_plus_near_085                   11                      78                         8                           3                        241                       6.6027                       32.7262
+
+Normalized cross-project connections: 4
+Annotation conflict events: 184
+Near-duplicate manual verification: PENDING
+Reference leakage group verification: PENDING
+Final partition strategy: PENDING
+Records removed: 0
+Labels modified: 0
+Original dataset modified: NO
+Model training: NO
+Modeling approval: PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/figures/09_duplicate_conflict_summary.png
+dataset/exploration/outputs/figures/09_near_duplicate_threshold_sensitivity.png
+dataset/exploration/outputs/figures/09_leakage_group_sensitivity.png
+dataset/exploration/outputs/tables/09_duplicate_summary.csv
+dataset/exploration/outputs/tables/09_duplicate_groups.csv
+dataset/exploration/outputs/tables/09_duplicate_records.csv
+dataset/exploration/outputs/tables/09_annotation_conflict_events.csv
+dataset/exploration/outputs/tables/09_near_duplicate_candidates.csv
+dataset/exploration/outputs/tables/09_near_duplicate_threshold_summary.csv
+dataset/exploration/outputs/tables/09_leakage_group_assignments.csv
+dataset/exploration/outputs/tables/09_leakage_component_profiles.csv
+dataset/exploration/outputs/tables/09_leakage_scenario_summary.csv
+dataset/exploration/outputs/tables/09_population_duplicate_exposure.csv
+dataset/exploration/outputs/tables/09_reference_leakage_artifact_inventory.csv
+dataset/exploration/outputs/reports/09_duplicate_conflict_leakage_analysis_report.txt
+
+================================================================================
+09 | DUPLICATE, CONFLICT AND LEAKAGE ANALYSIS COMPLETED
+================================================================================

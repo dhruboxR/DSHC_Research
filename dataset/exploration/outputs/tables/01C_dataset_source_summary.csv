@@ -1,0 +1,4 @@
+source,sha256,rows,columns,unique_requirement_ids,unique_project_values,character_conversions,structural_status
+ZENODO_RAW,095233af859b620fee83b24bfcfbee466e21eea3d3e6057d3c4f018993d6b156,3650,13,3650,88,2,PASS
+ARCHIVE_DATASET,45ef5d8e0d808fb3b019164c341b3aca0d88503c46fd4417f6102e0cb0fbf29e,3650,13,3650,88,2,PASS
+REPLICATION_DATASET,e84b2f2bb5bbe2fdd1de09f8783a27df552ac43ff6a03be20769443ec1cc47b5,3650,13,3650,88,2,PASS

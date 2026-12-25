@@ -1,0 +1,117 @@
+grouping_column,group_value,group_size,annotation_column,blank_count,nonblank_count,nonblank_pct
+requirementType,BR,8,constraintCategory,8,0,0.0
+requirementType,BR,8,isConforming,0,8,100.0
+requirementType,BR,8,isAtomic,0,8,100.0
+requirementType,BR,8,isAmbiguous,0,8,100.0
+requirementType,BR,8,hasQualityProperty,0,8,100.0
+requirementType,BR,8,characteristic,8,0,0.0
+requirementType,BR,8,subCharacteristic,8,0,0.0
+requirementType,CON,591,constraintCategory,0,591,100.0
+requirementType,CON,591,isConforming,0,591,100.0
+requirementType,CON,591,isAtomic,0,591,100.0
+requirementType,CON,591,isAmbiguous,0,591,100.0
+requirementType,CON,591,hasQualityProperty,0,591,100.0
+requirementType,CON,591,characteristic,538,53,8.9679
+requirementType,CON,591,subCharacteristic,538,53,8.9679
+requirementType,FR,1851,constraintCategory,1851,0,0.0
+requirementType,FR,1851,isConforming,0,1851,100.0
+requirementType,FR,1851,isAtomic,0,1851,100.0
+requirementType,FR,1851,isAmbiguous,0,1851,100.0
+requirementType,FR,1851,hasQualityProperty,0,1851,100.0
+requirementType,FR,1851,characteristic,963,888,47.9741
+requirementType,FR,1851,subCharacteristic,963,888,47.9741
+requirementType,FR; CON,40,constraintCategory,0,40,100.0
+requirementType,FR; CON,40,isConforming,0,40,100.0
+requirementType,FR; CON,40,isAtomic,0,40,100.0
+requirementType,FR; CON,40,isAmbiguous,0,40,100.0
+requirementType,FR; CON,40,hasQualityProperty,0,40,100.0
+requirementType,FR; CON,40,characteristic,24,16,40.0
+requirementType,FR; CON,40,subCharacteristic,24,16,40.0
+requirementType,FR; NFR,27,constraintCategory,27,0,0.0
+requirementType,FR; NFR,27,isConforming,0,27,100.0
+requirementType,FR; NFR,27,isAtomic,0,27,100.0
+requirementType,FR; NFR,27,isAmbiguous,0,27,100.0
+requirementType,FR; NFR,27,hasQualityProperty,0,27,100.0
+requirementType,FR; NFR,27,characteristic,0,27,100.0
+requirementType,FR; NFR,27,subCharacteristic,0,27,100.0
+requirementType,IR,59,constraintCategory,59,0,0.0
+requirementType,IR,59,isConforming,0,59,100.0
+requirementType,IR,59,isAtomic,0,59,100.0
+requirementType,IR,59,isAmbiguous,0,59,100.0
+requirementType,IR,59,hasQualityProperty,0,59,100.0
+requirementType,IR,59,characteristic,0,59,100.0
+requirementType,IR,59,subCharacteristic,0,59,100.0
+requirementType,IR; CON,7,constraintCategory,0,7,100.0
+requirementType,IR; CON,7,isConforming,0,7,100.0
+requirementType,IR; CON,7,isAtomic,0,7,100.0
+requirementType,IR; CON,7,isAmbiguous,0,7,100.0
+requirementType,IR; CON,7,hasQualityProperty,0,7,100.0
+requirementType,IR; CON,7,characteristic,0,7,100.0
+requirementType,IR; CON,7,subCharacteristic,0,7,100.0
+requirementType,IR; FR,9,constraintCategory,9,0,0.0
+requirementType,IR; FR,9,isConforming,0,9,100.0
+requirementType,IR; FR,9,isAtomic,0,9,100.0
+requirementType,IR; FR,9,isAmbiguous,0,9,100.0
+requirementType,IR; FR,9,hasQualityProperty,0,9,100.0
+requirementType,IR; FR,9,characteristic,0,9,100.0
+requirementType,IR; FR,9,subCharacteristic,0,9,100.0
+requirementType,IR; NFR,5,constraintCategory,5,0,0.0
+requirementType,IR; NFR,5,isConforming,0,5,100.0
+requirementType,IR; NFR,5,isAtomic,0,5,100.0
+requirementType,IR; NFR,5,isAmbiguous,0,5,100.0
+requirementType,IR; NFR,5,hasQualityProperty,0,5,100.0
+requirementType,IR; NFR,5,characteristic,0,5,100.0
+requirementType,IR; NFR,5,subCharacteristic,0,5,100.0
+requirementType,NFR,787,constraintCategory,787,0,0.0
+requirementType,NFR,787,isConforming,0,787,100.0
+requirementType,NFR,787,isAtomic,0,787,100.0
+requirementType,NFR,787,isAmbiguous,0,787,100.0
+requirementType,NFR,787,hasQualityProperty,0,787,100.0
+requirementType,NFR,787,characteristic,0,787,100.0
+requirementType,NFR,787,subCharacteristic,7,780,99.1105
+requirementType,NFR; CON,17,constraintCategory,0,17,100.0
+requirementType,NFR; CON,17,isConforming,0,17,100.0
+requirementType,NFR; CON,17,isAtomic,0,17,100.0
+requirementType,NFR; CON,17,isAmbiguous,0,17,100.0
+requirementType,NFR; CON,17,hasQualityProperty,0,17,100.0
+requirementType,NFR; CON,17,characteristic,0,17,100.0
+requirementType,NFR; CON,17,subCharacteristic,0,17,100.0
+requirementType,NRQ,171,constraintCategory,171,0,0.0
+requirementType,NRQ,171,isConforming,171,0,0.0
+requirementType,NRQ,171,isAtomic,171,0,0.0
+requirementType,NRQ,171,isAmbiguous,171,0,0.0
+requirementType,NRQ,171,hasQualityProperty,171,0,0.0
+requirementType,NRQ,171,characteristic,171,0,0.0
+requirementType,NRQ,171,subCharacteristic,171,0,0.0
+requirementType,PR,77,constraintCategory,77,0,0.0
+requirementType,PR,77,isConforming,0,77,100.0
+requirementType,PR,77,isAtomic,0,77,100.0
+requirementType,PR,77,isAmbiguous,0,77,100.0
+requirementType,PR,77,hasQualityProperty,0,77,100.0
+requirementType,PR,77,characteristic,77,0,0.0
+requirementType,PR,77,subCharacteristic,77,0,0.0
+requirementType,PR; CON,1,constraintCategory,0,1,100.0
+requirementType,PR; CON,1,isConforming,0,1,100.0
+requirementType,PR; CON,1,isAtomic,0,1,100.0
+requirementType,PR; CON,1,isAmbiguous,0,1,100.0
+requirementType,PR; CON,1,hasQualityProperty,0,1,100.0
+requirementType,PR; CON,1,characteristic,1,0,0.0
+requirementType,PR; CON,1,subCharacteristic,1,0,0.0
+hasQualityProperty,<BLANK>,171,constraintCategory,171,0,0.0
+hasQualityProperty,<BLANK>,171,isConforming,171,0,0.0
+hasQualityProperty,<BLANK>,171,isAtomic,171,0,0.0
+hasQualityProperty,<BLANK>,171,isAmbiguous,171,0,0.0
+hasQualityProperty,<BLANK>,171,characteristic,171,0,0.0
+hasQualityProperty,<BLANK>,171,subCharacteristic,171,0,0.0
+hasQualityProperty,0,1611,constraintCategory,1048,563,34.9472
+hasQualityProperty,0,1611,isConforming,0,1611,100.0
+hasQualityProperty,0,1611,isAtomic,0,1611,100.0
+hasQualityProperty,0,1611,isAmbiguous,0,1611,100.0
+hasQualityProperty,0,1611,characteristic,1611,0,0.0
+hasQualityProperty,0,1611,subCharacteristic,1611,0,0.0
+hasQualityProperty,1,1868,constraintCategory,1775,93,4.9786
+hasQualityProperty,1,1868,isConforming,0,1868,100.0
+hasQualityProperty,1,1868,isAtomic,0,1868,100.0
+hasQualityProperty,1,1868,isAmbiguous,0,1868,100.0
+hasQualityProperty,1,1868,characteristic,0,1868,100.0
+hasQualityProperty,1,1868,subCharacteristic,7,1861,99.6253

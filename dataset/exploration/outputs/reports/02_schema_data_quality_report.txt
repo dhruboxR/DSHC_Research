@@ -1,0 +1,443 @@
+================================================================================
+02 | SCHEMA AND DATA QUALITY AUDIT
+================================================================================
+Execution time: 2026-12-12T01:56:08.672129
+
+1. DATASET PROVENANCE VALIDATION
+--------------------------------------------------------------------------------
+Dataset: Promise++_utf8_candidate.csv
+SHA-256: 898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70
+Provenance checksum: PASS
+
+2. DATASET OVERVIEW
+--------------------------------------------------------------------------------
+Rows                 : 3650
+Columns              : 13
+Unique requirement IDs: 3650
+Unique project IDs    : 88
+Expected project count: 88
+
+Schema verification: PASS
+
+3. COLUMN-LEVEL DATA QUALITY
+--------------------------------------------------------------------------------
+            column  blank_values  blank_pct  unique_nonblank_stripped_values  outer_whitespace_rows
+     requirementID             0     0.0000                             3650                      0
+         projectID             0     0.0000                               88                      0
+   requirementText             0     0.0000                             3564                      2
+   _OriginalClass_             0     0.0000                               12                      0
+         pilotFlag             0     0.0000                                2                      0
+   requirementType             0     0.0000                               14                      0
+constraintCategory          2994    82.0274                               15                      0
+      isConforming           171     4.6849                                2                      0
+          isAtomic           171     4.6849                                2                      0
+       isAmbiguous           171     4.6849                                2                      0
+hasQualityProperty           171     4.6849                                2                      0
+    characteristic          1782    48.8219                               35                      0
+ subCharacteristic          1789    49.0137                              112                      0
+
+4. CORE FIELD VALIDATION
+--------------------------------------------------------------------------------
+requirementID             blank=0
+projectID                 blank=0
+requirementText           blank=0
+_OriginalClass_           blank=0
+pilotFlag                 blank=0
+Duplicate requirement ID rows: 0
+Non-numeric requirementID: 0
+Non-numeric projectID: 0
+
+5. BINARY ANNOTATION VALIDATION
+--------------------------------------------------------------------------------
+
+Column: pilotFlag
+  '0'            :  3451 (94.55%)
+  '1'            :   199 (5.45%)
+Unexpected values: 0
+
+Column: isConforming
+  '0'            :  2245 (61.51%)
+  '1'            :  1234 (33.81%)
+  '<BLANK>'      :   171 (4.68%)
+Unexpected values: 0
+
+Column: isAtomic
+  '1'            :  2243 (61.45%)
+  '0'            :  1236 (33.86%)
+  '<BLANK>'      :   171 (4.68%)
+Unexpected values: 0
+
+Column: isAmbiguous
+  '1'            :  2265 (62.05%)
+  '0'            :  1214 (33.26%)
+  '<BLANK>'      :   171 (4.68%)
+Unexpected values: 0
+
+Column: hasQualityProperty
+  '1'            :  1868 (51.18%)
+  '0'            :  1611 (44.14%)
+  '<BLANK>'      :   171 (4.68%)
+Unexpected values: 0
+
+6. CATEGORICAL ANNOTATION PROFILES
+--------------------------------------------------------------------------------
+
+Column: _OriginalClass_
+Observed value combinations: 12
+  F                                            : 2237
+  SE                                           : 237
+  US                                           : 212
+  L                                            : 209
+  PE                                           : 162
+  O                                            : 154
+  SC                                           : 94
+  LF                                           : 89
+  PO                                           : 75
+  MN                                           : 75
+  A                                            : 71
+  FT                                           : 35
+
+Column: pilotFlag
+Observed value combinations: 2
+  0                                            : 3451
+  1                                            : 199
+
+Column: requirementType
+Observed value combinations: 14
+  FR                                           : 1851
+  NFR                                          : 787
+  CON                                          : 591
+  NRQ                                          : 171
+  PR                                           : 77
+  IR                                           : 59
+  FR; CON                                      : 40
+  FR; NFR                                      : 27
+  NFR; CON                                     : 17
+  IR; FR                                       : 9
+  BR                                           : 8
+  IR; CON                                      : 7
+  IR; NFR                                      : 5
+  PR; CON                                      : 1
+
+Column: constraintCategory
+Observed value combinations: 16
+  <BLANK>                                      : 2994
+  Technical constraint                         : 199
+  External/Organizational constraint           : 113
+  Design constraint                            : 111
+  Regulatory/Standards constraint              : 85
+  Look and feel constraint                     : 74
+  Implementation constraint                    : 51
+  Look and feel constraint; Regulatory/Standards constraint: 6
+  Technical constraint; Implementation constraint: 5
+  Design constraint; Look and feel constraint  : 4
+  Implementation constraint; Regulatory/Standards constraint: 2
+  Technical constraint; External/Organizational constraint: 2
+  Design constraint; External/Organizational constraint: 1
+  Design constraint; Technical constraint      : 1
+  Implementation constraint; External/Organizational constraint: 1
+  ... 1 additional combinations saved to CSV.
+
+Column: isConforming
+Observed value combinations: 3
+  0                                            : 2245
+  1                                            : 1234
+  <BLANK>                                      : 171
+
+Column: isAtomic
+Observed value combinations: 3
+  1                                            : 2243
+  0                                            : 1236
+  <BLANK>                                      : 171
+
+Column: isAmbiguous
+Observed value combinations: 3
+  1                                            : 2265
+  0                                            : 1214
+  <BLANK>                                      : 171
+
+Column: hasQualityProperty
+Observed value combinations: 3
+  1                                            : 1868
+  0                                            : 1611
+  <BLANK>                                      : 171
+
+Column: characteristic
+Observed value combinations: 36
+  <BLANK>                                      : 1782
+  FS                                           : 904
+  SE                                           : 248
+  PE                                           : 168
+  IC                                           : 165
+  RE                                           : 137
+  C                                            : 88
+  FL                                           : 49
+  MN                                           : 37
+  SF                                           : 17
+  PE; FL                                       : 7
+  Quality-in-use                               : 7
+  PE; RE                                       : 5
+  C; PE                                        : 3
+  SE; RE                                       : 3
+  ... 21 additional combinations saved to CSV.
+
+Column: subCharacteristic
+Observed value combinations: 113
+  <BLANK>                                      : 1789
+  FS.APP                                       : 776
+  PE.TBE                                       : 109
+  FS.COR                                       : 107
+  SE.CON                                       : 94
+  C.IOP                                        : 78
+  RE.AVA                                       : 58
+  IC.OPE                                       : 53
+  SE.INT                                       : 40
+  FL.ADA                                       : 36
+  SE.AUT                                       : 32
+  PE.CAP                                       : 31
+  RE.REC                                       : 29
+  SE.CON; SE.INT                               : 25
+  RE.FTO                                       : 23
+  ... 98 additional combinations saved to CSV.
+
+7. ANNOTATION APPLICABILITY PROFILES
+--------------------------------------------------------------------------------
+
+Grouping variable: requirementType
+
+  BR: 8 records
+    constraintCategory     nonblank=    0 blank=    8
+    isConforming           nonblank=    8 blank=    0
+    isAtomic               nonblank=    8 blank=    0
+    isAmbiguous            nonblank=    8 blank=    0
+    hasQualityProperty     nonblank=    8 blank=    0
+    characteristic         nonblank=    0 blank=    8
+    subCharacteristic      nonblank=    0 blank=    8
+
+  CON: 591 records
+    constraintCategory     nonblank=  591 blank=    0
+    isConforming           nonblank=  591 blank=    0
+    isAtomic               nonblank=  591 blank=    0
+    isAmbiguous            nonblank=  591 blank=    0
+    hasQualityProperty     nonblank=  591 blank=    0
+    characteristic         nonblank=   53 blank=  538
+    subCharacteristic      nonblank=   53 blank=  538
+
+  FR: 1851 records
+    constraintCategory     nonblank=    0 blank= 1851
+    isConforming           nonblank= 1851 blank=    0
+    isAtomic               nonblank= 1851 blank=    0
+    isAmbiguous            nonblank= 1851 blank=    0
+    hasQualityProperty     nonblank= 1851 blank=    0
+    characteristic         nonblank=  888 blank=  963
+    subCharacteristic      nonblank=  888 blank=  963
+
+  FR; CON: 40 records
+    constraintCategory     nonblank=   40 blank=    0
+    isConforming           nonblank=   40 blank=    0
+    isAtomic               nonblank=   40 blank=    0
+    isAmbiguous            nonblank=   40 blank=    0
+    hasQualityProperty     nonblank=   40 blank=    0
+    characteristic         nonblank=   16 blank=   24
+    subCharacteristic      nonblank=   16 blank=   24
+
+  FR; NFR: 27 records
+    constraintCategory     nonblank=    0 blank=   27
+    isConforming           nonblank=   27 blank=    0
+    isAtomic               nonblank=   27 blank=    0
+    isAmbiguous            nonblank=   27 blank=    0
+    hasQualityProperty     nonblank=   27 blank=    0
+    characteristic         nonblank=   27 blank=    0
+    subCharacteristic      nonblank=   27 blank=    0
+
+  IR: 59 records
+    constraintCategory     nonblank=    0 blank=   59
+    isConforming           nonblank=   59 blank=    0
+    isAtomic               nonblank=   59 blank=    0
+    isAmbiguous            nonblank=   59 blank=    0
+    hasQualityProperty     nonblank=   59 blank=    0
+    characteristic         nonblank=   59 blank=    0
+    subCharacteristic      nonblank=   59 blank=    0
+
+  IR; CON: 7 records
+    constraintCategory     nonblank=    7 blank=    0
+    isConforming           nonblank=    7 blank=    0
+    isAtomic               nonblank=    7 blank=    0
+    isAmbiguous            nonblank=    7 blank=    0
+    hasQualityProperty     nonblank=    7 blank=    0
+    characteristic         nonblank=    7 blank=    0
+    subCharacteristic      nonblank=    7 blank=    0
+
+  IR; FR: 9 records
+    constraintCategory     nonblank=    0 blank=    9
+    isConforming           nonblank=    9 blank=    0
+    isAtomic               nonblank=    9 blank=    0
+    isAmbiguous            nonblank=    9 blank=    0
+    hasQualityProperty     nonblank=    9 blank=    0
+    characteristic         nonblank=    9 blank=    0
+    subCharacteristic      nonblank=    9 blank=    0
+
+  IR; NFR: 5 records
+    constraintCategory     nonblank=    0 blank=    5
+    isConforming           nonblank=    5 blank=    0
+    isAtomic               nonblank=    5 blank=    0
+    isAmbiguous            nonblank=    5 blank=    0
+    hasQualityProperty     nonblank=    5 blank=    0
+    characteristic         nonblank=    5 blank=    0
+    subCharacteristic      nonblank=    5 blank=    0
+
+  NFR: 787 records
+    constraintCategory     nonblank=    0 blank=  787
+    isConforming           nonblank=  787 blank=    0
+    isAtomic               nonblank=  787 blank=    0
+    isAmbiguous            nonblank=  787 blank=    0
+    hasQualityProperty     nonblank=  787 blank=    0
+    characteristic         nonblank=  787 blank=    0
+    subCharacteristic      nonblank=  780 blank=    7
+
+  NFR; CON: 17 records
+    constraintCategory     nonblank=   17 blank=    0
+    isConforming           nonblank=   17 blank=    0
+    isAtomic               nonblank=   17 blank=    0
+    isAmbiguous            nonblank=   17 blank=    0
+    hasQualityProperty     nonblank=   17 blank=    0
+    characteristic         nonblank=   17 blank=    0
+    subCharacteristic      nonblank=   17 blank=    0
+
+  NRQ: 171 records
+    constraintCategory     nonblank=    0 blank=  171
+    isConforming           nonblank=    0 blank=  171
+    isAtomic               nonblank=    0 blank=  171
+    isAmbiguous            nonblank=    0 blank=  171
+    hasQualityProperty     nonblank=    0 blank=  171
+    characteristic         nonblank=    0 blank=  171
+    subCharacteristic      nonblank=    0 blank=  171
+
+  PR: 77 records
+    constraintCategory     nonblank=    0 blank=   77
+    isConforming           nonblank=   77 blank=    0
+    isAtomic               nonblank=   77 blank=    0
+    isAmbiguous            nonblank=   77 blank=    0
+    hasQualityProperty     nonblank=   77 blank=    0
+    characteristic         nonblank=    0 blank=   77
+    subCharacteristic      nonblank=    0 blank=   77
+
+  PR; CON: 1 records
+    constraintCategory     nonblank=    1 blank=    0
+    isConforming           nonblank=    1 blank=    0
+    isAtomic               nonblank=    1 blank=    0
+    isAmbiguous            nonblank=    1 blank=    0
+    hasQualityProperty     nonblank=    1 blank=    0
+    characteristic         nonblank=    0 blank=    1
+    subCharacteristic      nonblank=    0 blank=    1
+
+Grouping variable: hasQualityProperty
+
+  <BLANK>: 171 records
+    constraintCategory     nonblank=    0 blank=  171
+    isConforming           nonblank=    0 blank=  171
+    isAtomic               nonblank=    0 blank=  171
+    isAmbiguous            nonblank=    0 blank=  171
+    characteristic         nonblank=    0 blank=  171
+    subCharacteristic      nonblank=    0 blank=  171
+
+  0: 1611 records
+    constraintCategory     nonblank=  563 blank= 1048
+    isConforming           nonblank= 1611 blank=    0
+    isAtomic               nonblank= 1611 blank=    0
+    isAmbiguous            nonblank= 1611 blank=    0
+    characteristic         nonblank=    0 blank= 1611
+    subCharacteristic      nonblank=    0 blank= 1611
+
+  1: 1868 records
+    constraintCategory     nonblank=   93 blank= 1775
+    isConforming           nonblank= 1868 blank=    0
+    isAtomic               nonblank= 1868 blank=    0
+    isAmbiguous            nonblank= 1868 blank=    0
+    characteristic         nonblank= 1868 blank=    0
+    subCharacteristic      nonblank= 1861 blank=    7
+
+8. PROVISIONAL ANNOTATION CONSISTENCY
+--------------------------------------------------------------------------------
+QUALITY_POSITIVE_WITHOUT_PARENT    : 0
+QUALITY_POSITIVE_WITHOUT_CHILD     : 7
+QUALITY_NEGATIVE_WITH_PARENT       : 0
+QUALITY_NEGATIVE_WITH_CHILD        : 0
+CHILD_WITHOUT_PARENT               : 0
+
+9. REQUIREMENT TEXT QUALITY
+--------------------------------------------------------------------------------
+       character_count  word_count
+count          3650.00     3650.00
+mean            142.66       22.71
+std             101.93       16.22
+min              25.00        3.00
+25%              78.00       13.00
+50%             113.00       18.00
+75%             169.00       27.00
+90%             263.00       41.00
+95%             341.00       54.00
+99%             516.51       80.51
+max            1135.00      208.00
+contains_non_ascii              : 9
+contains_replacement_character  : 0
+contains_control_character      : 0
+
+Five shortest records:
+  ID=2773 | words=3
+  ID=820 | words=4
+  ID=2770 | words=4
+  ID=2795 | words=4
+  ID=702 | words=5
+
+Five longest records:
+  ID=2721 | words=208
+  ID=1353 | words=160
+  ID=2876 | words=158
+  ID=1030 | words=150
+  ID=3383 | words=144
+
+10. PILOT ANNOTATION PROFILE
+--------------------------------------------------------------------------------
+Pilot records    : 199
+Non-pilot records: 3451
+Other values     : 0
+Requirement 194 pilotFlag: ['1']
+Published retained pilot count: 199
+Pilot count comparison: MATCH
+
+11. FINAL DATA QUALITY SUMMARY
+--------------------------------------------------------------------------------
+Records                  : 3650
+Columns                  : 13
+Projects                 : 88
+Pilot records            : 199
+Non-pilot records        : 3451
+Quality issue events     : 10
+High-severity events     : 0
+Review events            : 8
+Informational events     : 2
+Records with any event   : 10
+Records requiring review : 8
+
+Issue events are not equivalent to confirmed annotation errors.
+
+Structural schema validation: PASS
+Annotation semantics        : PENDING CODEBOOK AUDIT
+Dataset modeling approval   : PENDING
+Records removed             : 0
+Dataset modified            : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/02_column_quality_profile.csv
+dataset/exploration/outputs/tables/02_annotation_value_distribution.csv
+dataset/exploration/outputs/tables/02_annotation_applicability.csv
+dataset/exploration/outputs/tables/02_requirement_text_statistics.csv
+dataset/exploration/outputs/tables/02_text_length_summary.csv
+dataset/exploration/outputs/tables/02_data_quality_issues.csv
+dataset/exploration/outputs/reports/02_schema_data_quality_report.txt
+
+================================================================================
+02 | SCHEMA AND DATA QUALITY AUDIT COMPLETED
+================================================================================

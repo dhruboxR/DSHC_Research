@@ -1,0 +1,251 @@
+================================================================================
+11 | ANNOTATION CIRCULARITY AND SHORTCUT ANALYSIS
+================================================================================
+Execution time: 2026-12-12T02:19:34.507314
+
+1. DATASET PROVENANCE
+--------------------------------------------------------------------------------
+Dataset records: 3650
+Projects       : 88
+Checksum verification: PASS
+
+2. ANALYTICAL POPULATIONS
+--------------------------------------------------------------------------------
+quality_assessed                    | records=3479 | projects=88
+quality_assessed_nonpilot           | records=3281 | projects=85
+product_quality                     | records=1861 | projects=85
+product_quality_nonpilot            | records=1726 | projects=82
+
+3. CODEBOOK RULE AUDIT
+--------------------------------------------------------------------------------
+CONFORMANCE_SYNTAX            : 2 matching rules
+SINGULARITY_OBLIGATIONS       : 3 matching rules
+AMBIGUITY_CUES                : 3 matching rules
+COMPOUND_LABELS               : 3 matching rules
+QUALITY_GATE                  : 2 matching rules
+HIERARCHICAL_DEPENDENCY       : 1 matching rules
+
+4. TEXT-ONLY LINGUISTIC FEATURES
+--------------------------------------------------------------------------------
+contains_shall                            : 1907 (54.81%)
+contains_must                             :  558 (16.04%)
+contains_mandatory_modal                  : 2429 (69.82%)
+contains_weak_modal                       :  484 (13.91%)
+contains_will                             :  369 (10.61%)
+contains_can                              :  171 (4.92%)
+contains_and                              : 1326 (38.11%)
+contains_or                               :  475 (13.65%)
+contains_and_or                           :   30 (0.86%)
+contains_multiple_modal_occurrences       :  450 (12.93%)
+contains_vague_word                       :  165 (4.74%)
+contains_open_ended_phrase                :   42 (1.21%)
+contains_tbd                              :    8 (0.23%)
+contains_reference_phrase                 :   41 (1.18%)
+contains_condition                        :  336 (9.66%)
+contains_ability_phrase                   :  553 (15.90%)
+contains_numeric_value                    :  535 (15.38%)
+contains_measurement_unit                 :  229 (6.58%)
+contains_negation                         :  343 (9.86%)
+contains_parentheses                      :  458 (13.16%)
+contains_semicolon                        :   72 (2.07%)
+contains_list_marker                      :   12 (0.34%)
+missing_mandatory_modal                   : 1050 (30.18%)
+word_count_above_10                       : 3036 (87.27%)
+word_count_above_20                       : 1392 (40.01%)
+word_count_above_30                       :  642 (18.45%)
+word_count_above_50                       :  195 (5.61%)
+
+These features approximate linguistic cues. They do not fully implement the authors' codebook.
+
+5. TEXT-ONLY SHORTCUT ASSOCIATIONS
+--------------------------------------------------------------------------------
+
+Defect: non_conformance
+                 feature  feature_positive  feature_positive_defect_pct  feature_negative_defect_pct     phi  balanced_accuracy
+contains_mandatory_modal              1215                      51.6872                      99.8043 -0.4635             0.2768
+ missing_mandatory_modal               511                      99.8043                      51.6872  0.4635             0.7232
+          contains_shall               986                      50.5071                      86.4865 -0.3757             0.3038
+ contains_ability_phrase               284                      98.2394                      59.5700  0.3025             0.6183
+     contains_weak_modal               269                      95.9108                      60.3981  0.2718             0.6040
+           contains_will               181                      91.7127                      62.9126  0.1862             0.5602
+     word_count_above_30               388                      79.1237                      62.1076  0.1499             0.5660
+     word_count_above_50               118                      91.5254                      64.0547  0.1463             0.5389
+
+Defect: non_singularity
+                            feature  feature_positive  feature_positive_defect_pct  feature_negative_defect_pct    phi  balanced_accuracy
+                       contains_and               674                      70.6231                      20.0570 0.5040             0.7511
+                word_count_above_20               789                      62.1039                      21.0245 0.4181             0.7127
+                word_count_above_30               388                      76.5464                      29.1480 0.4042             0.6724
+contains_multiple_modal_occurrences               278                      82.3741                      31.6298 0.3811             0.6431
+                word_count_above_50               118                      92.3729                      35.9453 0.2909             0.5750
+                word_count_above_10              1542                      43.7743                       6.5217 0.2349             0.5740
+                        contains_or               252                      65.0794                      35.4817 0.2135             0.5770
+                contains_weak_modal               269                      55.0186                      36.9938 0.1336             0.5495
+
+Defect: ambiguity
+                 feature  feature_positive  feature_positive_defect_pct  feature_negative_defect_pct     phi  balanced_accuracy
+          contains_shall               986                      61.3590                      76.4865 -0.1603             0.4151
+     contains_vague_word               122                      94.2623                      65.8354  0.1560             0.5428
+            contains_and               674                      75.6677                      62.8327  0.1341             0.5700
+     contains_weak_modal               269                      82.1561                      65.2025  0.1317             0.5511
+  contains_numeric_value               309                      55.0162                      70.6422 -0.1283             0.4474
+             contains_or               252                      80.1587                      65.7395  0.1090             0.5412
+contains_mandatory_modal              1215                      64.7737                      75.1468 -0.1014             0.4505
+ missing_mandatory_modal               511                      75.1468                      64.7737  0.1014             0.5495
+
+6. GOLD ANNOTATION DEPENDENCIES
+--------------------------------------------------------------------------------
+                    feature  feature_positive  feature_positive_defect_pct  feature_negative_defect_pct    phi  perfect_positive_implication
+              compound_type               106                     100.0000                      33.5013 0.2388                          True
+       multiple_constraints                23                     100.0000                      41.5482 0.2168                          True
+   multiple_characteristics                48                      85.4167                      38.4615 0.1519                         False
+multiple_subcharacteristics               195                      57.9487                      37.3349 0.1292                         False
+      quality_gate_positive              1868                      39.6681                      30.7263 0.0932                         False
+
+Gold classification labels are diagnostic variables. They must not be used as operational model inputs.
+
+7. WITHIN-PROJECT SHORTCUT STABILITY
+--------------------------------------------------------------------------------
+                            feature          defect  comparable_projects  projects_with_5_per_group  supported_mean_difference_pp
+contains_multiple_modal_occurrences non_singularity                   43                         14                       48.1361
+                       contains_and non_singularity                   71                         35                       44.2374
+                word_count_above_50 non_singularity                   23                         10                       44.1448
+                word_count_above_30 non_singularity                   43                         22                       39.0644
+            missing_mandatory_modal non_conformance                   45                         16                       38.8169
+           contains_mandatory_modal non_conformance                   45                         16                      -38.8169
+                     contains_shall non_conformance                   31                          6                      -37.7894
+                word_count_above_20 non_singularity                   65                         30                       35.7876
+                      contains_will non_conformance                   40                          6                       34.2198
+            contains_ability_phrase non_conformance                   41                         15                       32.6339
+                word_count_above_10 non_singularity                   42                         12                       32.3527
+                  contains_negation non_conformance                   53                         17                       23.6599
+                      contains_will non_singularity                   40                          6                       23.5442
+                      contains_must non_conformance                   38                         10                      -21.7867
+                contains_weak_modal non_conformance                   48                         14                       21.6105
+
+8. LENGTH-STRATIFIED SHORTCUT ANALYSIS
+--------------------------------------------------------------------------------
+Length-stratified comparisons: 105
+length_band  records  feature_positive  prevalence_difference_pp     phi
+01_up_to_10      184                15                   80.0000  0.8866
+02_11_to_20      753               202                   44.2265  0.4552
+03_21_to_30      401               180                   37.6672  0.3750
+04_31_to_50      270               171                   14.2477  0.1493
+05_above_50      118               106                   -8.4906 -0.0967
+
+9. ANNOTATION REVISION SENSITIVITY
+--------------------------------------------------------------------------------
+Revision sensitivity comparisons: 105
+         defect                         scope                 feature  records    phi
+non_conformance          all_nonpilot_product missing_mandatory_modal     1726 0.4635
+non_conformance          all_nonpilot_product            contains_and     1726 0.1043
+non_conformance          all_nonpilot_product     contains_vague_word     1726 0.0408
+non_conformance unchanged_consensus_preserved missing_mandatory_modal     1468 0.4774
+non_conformance unchanged_consensus_preserved            contains_and     1468 0.1013
+non_conformance unchanged_consensus_preserved     contains_vague_word     1468 0.0466
+non_singularity          all_nonpilot_product missing_mandatory_modal     1726 0.0819
+non_singularity          all_nonpilot_product            contains_and     1726 0.5040
+non_singularity          all_nonpilot_product     contains_vague_word     1726 0.1313
+non_singularity unchanged_consensus_preserved missing_mandatory_modal     1043 0.0788
+non_singularity unchanged_consensus_preserved            contains_and     1043 0.4426
+non_singularity unchanged_consensus_preserved     contains_vague_word     1043 0.0785
+      ambiguity          all_nonpilot_product missing_mandatory_modal     1726 0.1014
+      ambiguity          all_nonpilot_product            contains_and     1726 0.1341
+      ambiguity          all_nonpilot_product     contains_vague_word     1726 0.1560
+      ambiguity unchanged_consensus_preserved missing_mandatory_modal      979 0.1600
+      ambiguity unchanged_consensus_preserved            contains_and      979 0.1938
+      ambiguity unchanged_consensus_preserved     contains_vague_word      979 0.2127
+
+10. FEATURE AVAILABILITY AND LEAKAGE REGISTER
+--------------------------------------------------------------------------------
+research_role
+CANDIDATE_RESEARCH_FEATURE     3
+DESCRIPTIVE_CONTROL            1
+DIAGNOSTIC_ONLY                5
+GROUPING_VARIABLE              1
+ORACLE_COMPARISON              3
+SENSITIVITY_ANALYSIS           2
+TEXT_ONLY_CONTROL             29
+UNCERTAINTY_BASELINE           1
+
+11. GENERATE FIGURES
+--------------------------------------------------------------------------------
+
+================================================================================
+11 | FINAL CIRCULARITY AND SHORTCUT SUMMARY
+================================================================================
+Quality-assessed requirements : 3479
+Nonpilot product requirements : 1726
+Text-only shortcut features   : 27
+Codebook evidence events      : 14
+Text-shortcut comparisons     : 324
+Gold annotation comparisons   : 60
+Within-project comparisons    : 81
+Length-stratified comparisons : 105
+Revision sensitivity tests    : 105
+Perfect gold-label implications: 2
+
+STRONGEST TEXT-ONLY ASSOCIATIONS
+                            feature          defect  feature_positive     phi  balanced_accuracy
+                       contains_and non_singularity               674  0.5040             0.7511
+           contains_mandatory_modal non_conformance              1215 -0.4635             0.2768
+            missing_mandatory_modal non_conformance               511  0.4635             0.7232
+                word_count_above_20 non_singularity               789  0.4181             0.7127
+                word_count_above_30 non_singularity               388  0.4042             0.6724
+contains_multiple_modal_occurrences non_singularity               278  0.3811             0.6431
+                     contains_shall non_conformance               986 -0.3757             0.3038
+            contains_ability_phrase non_conformance               284  0.3025             0.6183
+                word_count_above_50 non_singularity               118  0.2909             0.5750
+                contains_weak_modal non_conformance               269  0.2718             0.6040
+                word_count_above_10 non_singularity              1542  0.2349             0.5740
+                        contains_or non_singularity               252  0.2135             0.5770
+                      contains_will non_conformance               181  0.1862             0.5602
+                     contains_shall       ambiguity               986 -0.1603             0.4151
+                contains_vague_word       ambiguity               122  0.1560             0.5428
+
+PERFECT GOLD ANNOTATION IMPLICATIONS
+             feature          defect  feature_positive  feature_positive_defect_pct
+       compound_type non_singularity               106                        100.0
+multiple_constraints non_singularity                23                        100.0
+
+RESEARCH CONTROLS IDENTIFIED
+1. Text length and simple linguistic cues
+2. Conventional classification uncertainty
+3. Training-only label frequency
+4. Predicted classification multiplicity
+5. Gold-defect oracle comparison
+6. Annotation revision sensitivity
+7. Project-disjoint defect predictions
+
+INTERPRETATION LIMITATIONS
+Fixed-rule accuracy measures are in-sample descriptive diagnostics, not held-out predictive performance.
+Gold classification dependencies must not be interpreted as deployment-available predictive features.
+Observed annotation dependencies do not independently establish circularity or causation.
+
+Shortcut risks             : ASSESSED
+Annotation circularity     : NOT PROVEN
+Control baseline design    : PROVISIONAL
+Partition feasibility      : PENDING
+Defect-error relationship  : NOT TESTED
+Model training             : NO
+Records removed            : 0
+Dataset modified           : NO
+Modeling approval          : PENDING
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/figures/11_linguistic_shortcut_associations.png
+dataset/exploration/outputs/figures/11_gold_annotation_dependency.png
+dataset/exploration/outputs/tables/11_codebook_dependency_evidence.csv
+dataset/exploration/outputs/tables/11_text_shortcut_associations.csv
+dataset/exploration/outputs/tables/11_gold_annotation_dependencies.csv
+dataset/exploration/outputs/tables/11_within_project_shortcut_stability.csv
+dataset/exploration/outputs/tables/11_length_stratified_shortcuts.csv
+dataset/exploration/outputs/tables/11_revision_shortcut_sensitivity.csv
+dataset/exploration/outputs/tables/11_feature_availability_register.csv
+dataset/exploration/outputs/tables/11_requirement_shortcut_profile.csv
+dataset/exploration/outputs/reports/11_annotation_circularity_shortcuts_report.txt
+
+================================================================================
+11 | ANNOTATION CIRCULARITY AUDIT COMPLETED
+================================================================================

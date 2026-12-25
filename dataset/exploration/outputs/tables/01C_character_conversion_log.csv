@@ -1,0 +1,7 @@
+source,byte_offset,original_byte,converted_character,unicode_codepoint,status,context
+ZENODO_RAW,547440,0xA9,©,U+00A9,CONTEXT_SUPPORTED,"' notice must be displayed in all user interfaces: \\xa9 2009 - Construction Junction,L,0,CON,Look and fee'"
+ZENODO_RAW,578593,0xE2,â,U+00E2,SEMANTICALLY_UNRESOLVED,"' example below 1 Million / from 1 Million to 10 / \\xe2...).,L,0,FR,,0,1,1,1,FS,FS.APP\r\n3235,82,A semanti'"
+ARCHIVE_DATASET,547443,0xA9,©,U+00A9,CONTEXT_SUPPORTED,"' notice must be displayed in all user interfaces: \\xa9 2009 - Construction Junction,L,0,CON,Look and fee'"
+ARCHIVE_DATASET,578596,0xE2,â,U+00E2,SEMANTICALLY_UNRESOLVED,"' example below 1 Million / from 1 Million to 10 / \\xe2...).,L,0,FR,,0,1,1,1,FS,FS.APP\r\n3235,82,A semanti'"
+REPLICATION_DATASET,547443,0xA9,©,U+00A9,CONTEXT_SUPPORTED,"' notice must be displayed in all user interfaces: \\xa9 2009 - Construction Junction,L,0,CON,Look and fee'"
+REPLICATION_DATASET,578596,0xE2,â,U+00E2,SEMANTICALLY_UNRESOLVED,"' example below 1 Million / from 1 Million to 10 / \\xe2...).,L,0,FR,,0,1,1,1,FS,FS.APP\r\n3235,82,A semanti'"

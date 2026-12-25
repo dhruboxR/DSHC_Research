@@ -1,0 +1,46 @@
+feature,source,available_at_inference,research_role,restriction
+contains_shall,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_must,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_mandatory_modal,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_weak_modal,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_will,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_can,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_and,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_or,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_and_or,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_multiple_modal_occurrences,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_vague_word,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_open_ended_phrase,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_tbd,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_reference_phrase,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_condition,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_ability_phrase,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_numeric_value,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_measurement_unit,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_negation,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_parentheses,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_semicolon,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+contains_list_marker,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+missing_mandatory_modal,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+word_count_above_10,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+word_count_above_20,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+word_count_above_30,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+word_count_above_50,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+word_count,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+character_count,requirement_text,True,TEXT_ONLY_CONTROL,Any learned selection or threshold must use training or validation data.
+compound_type,gold_classification_annotation,False,DIAGNOSTIC_ONLY,Do not use as an operational predictor.
+multiple_constraints,gold_classification_annotation,False,DIAGNOSTIC_ONLY,Do not use as an operational predictor.
+multiple_characteristics,gold_classification_annotation,False,DIAGNOSTIC_ONLY,Do not use as an operational predictor.
+multiple_subcharacteristics,gold_classification_annotation,False,DIAGNOSTIC_ONLY,Do not use as an operational predictor.
+quality_gate_positive,gold_classification_annotation,False,DIAGNOSTIC_ONLY,Do not use as an operational predictor.
+gold_non_conformance,released_quality_annotation,False,ORACLE_COMPARISON,Separate oracle analysis from predicted-defect evaluation.
+predicted_non_conformance_probability,future_defect_prediction_model,True,CANDIDATE_RESEARCH_FEATURE,Use project-disjoint out-of-fold predictions for downstream estimator training.
+gold_non_singularity,released_quality_annotation,False,ORACLE_COMPARISON,Separate oracle analysis from predicted-defect evaluation.
+predicted_non_singularity_probability,future_defect_prediction_model,True,CANDIDATE_RESEARCH_FEATURE,Use project-disjoint out-of-fold predictions for downstream estimator training.
+gold_ambiguity,released_quality_annotation,False,ORACLE_COMPARISON,Separate oracle analysis from predicted-defect evaluation.
+predicted_ambiguity_probability,future_defect_prediction_model,True,CANDIDATE_RESEARCH_FEATURE,Use project-disjoint out-of-fold predictions for downstream estimator training.
+classifier_confidence,future_classification_model,True,UNCERTAINTY_BASELINE,Calibrate using permitted validation data.
+original_rater_disagreement,historical_annotation_artifacts,False,SENSITIVITY_ANALYSIS,Do not use as an operational predictor.
+original_consensus_revision,historical_annotation_artifacts,False,SENSITIVITY_ANALYSIS,Do not use as an operational predictor.
+projectID,dataset_metadata,False,GROUPING_VARIABLE,Use for splitting and grouped evaluation.
+gold_label_frequency,classification_annotations,False,DESCRIPTIVE_CONTROL,Operational frequency features must use predicted labels and training-only frequency estimates.

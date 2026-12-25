@@ -1,0 +1,34 @@
+source,encoding,delimiter,status,rows,columns,malformed_rows,error
+ZENODO_RAW,utf-8-sig,,DECODE_FAIL,,,,'utf-8' codec can't decode byte 0xa9 in position 547440: invalid start byte
+ZENODO_RAW,utf-8,,DECODE_FAIL,,,,'utf-8' codec can't decode byte 0xa9 in position 547440: invalid start byte
+ZENODO_RAW,cp1252,,DECODE_FAIL,,,,'charmap' codec can't decode byte 0x9d in position 620079: character maps to <undefined>
+ZENODO_RAW,iso-8859-1,"','",STRUCTURAL_PASS,3650,13,0,
+ZENODO_RAW,iso-8859-1,';',PARSE_FAIL,,,,"';' expected after '""'"
+ZENODO_RAW,iso-8859-1,'\t',STRUCTURAL_FAIL,3650,1,1,
+ZENODO_RAW,iso-8859-1,'|',STRUCTURAL_FAIL,3650,1,0,
+ZENODO_RAW,mac_roman,"','",STRUCTURAL_PASS,3650,13,0,
+ZENODO_RAW,mac_roman,';',PARSE_FAIL,,,,"';' expected after '""'"
+ZENODO_RAW,mac_roman,'\t',STRUCTURAL_FAIL,3650,1,1,
+ZENODO_RAW,mac_roman,'|',STRUCTURAL_FAIL,3650,1,0,
+ARCHIVE_DATASET,utf-8-sig,,DECODE_FAIL,,,,'utf-8' codec can't decode byte 0xa9 in position 547443: invalid start byte
+ARCHIVE_DATASET,utf-8,,DECODE_FAIL,,,,'utf-8' codec can't decode byte 0xa9 in position 547443: invalid start byte
+ARCHIVE_DATASET,cp1252,,DECODE_FAIL,,,,'charmap' codec can't decode byte 0x9d in position 620082: character maps to <undefined>
+ARCHIVE_DATASET,iso-8859-1,"','",STRUCTURAL_PASS,3650,13,0,
+ARCHIVE_DATASET,iso-8859-1,';',PARSE_FAIL,,,,"';' expected after '""'"
+ARCHIVE_DATASET,iso-8859-1,'\t',STRUCTURAL_FAIL,3650,1,1,
+ARCHIVE_DATASET,iso-8859-1,'|',STRUCTURAL_FAIL,3650,1,0,
+ARCHIVE_DATASET,mac_roman,"','",STRUCTURAL_PASS,3650,13,0,
+ARCHIVE_DATASET,mac_roman,';',PARSE_FAIL,,,,"';' expected after '""'"
+ARCHIVE_DATASET,mac_roman,'\t',STRUCTURAL_FAIL,3650,1,1,
+ARCHIVE_DATASET,mac_roman,'|',STRUCTURAL_FAIL,3650,1,0,
+REPLICATION_DATASET,utf-8-sig,,DECODE_FAIL,,,,'utf-8' codec can't decode byte 0xa9 in position 547443: invalid start byte
+REPLICATION_DATASET,utf-8,,DECODE_FAIL,,,,'utf-8' codec can't decode byte 0xa9 in position 547443: invalid start byte
+REPLICATION_DATASET,cp1252,,DECODE_FAIL,,,,'charmap' codec can't decode byte 0x9d in position 620082: character maps to <undefined>
+REPLICATION_DATASET,iso-8859-1,"','",STRUCTURAL_PASS,3650,13,0,
+REPLICATION_DATASET,iso-8859-1,';',PARSE_FAIL,,,,"';' expected after '""'"
+REPLICATION_DATASET,iso-8859-1,'\t',STRUCTURAL_FAIL,3650,1,1,
+REPLICATION_DATASET,iso-8859-1,'|',STRUCTURAL_FAIL,3650,1,0,
+REPLICATION_DATASET,mac_roman,"','",STRUCTURAL_PASS,3650,13,0,
+REPLICATION_DATASET,mac_roman,';',PARSE_FAIL,,,,"';' expected after '""'"
+REPLICATION_DATASET,mac_roman,'\t',STRUCTURAL_FAIL,3650,1,1,
+REPLICATION_DATASET,mac_roman,'|',STRUCTURAL_FAIL,3650,1,0,

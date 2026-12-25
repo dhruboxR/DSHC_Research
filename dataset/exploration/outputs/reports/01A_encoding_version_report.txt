@@ -1,0 +1,99 @@
+================================================================================
+01A | DATASET ENCODING AND VERSION VERIFICATION
+================================================================================
+Execution time : 2026-12-12T01:51:10.074635
+Dataset        : /home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/dataset/raw/Promise++_full.csv
+
+1. RAW DATASET ENCODING
+--------------------------------------------------------------------------------
+
+Encoding   : utf-8-sig
+Decoding   : FAIL
+CSV parsing: NOT_TESTED
+Error      : 'utf-8' codec can't decode byte 0xa9 in position 547440: invalid start byte
+
+Encoding   : utf-8
+Decoding   : FAIL
+CSV parsing: NOT_TESTED
+Error      : 'utf-8' codec can't decode byte 0xa9 in position 547440: invalid start byte
+
+Encoding   : cp1252
+Decoding   : FAIL
+CSV parsing: NOT_TESTED
+Error      : 'charmap' codec can't decode byte 0x9d in position 620079: character maps to <undefined>
+
+Encoding   : iso-8859-1
+Decoding   : PASS
+CSV parsing: MALFORMED
+Rows       : 3650
+Columns    : 13
+Malformed  : 24
+Controls   : 26
+
+Encoding   : mac_roman
+Decoding   : PASS
+CSV parsing: MALFORMED
+Rows       : 3650
+Columns    : 13
+Malformed  : 24
+Controls   : 0
+
+2. ENCODING CANDIDATE COMPARISON
+--------------------------------------------------------------------------------
+
+3. ARCHIVE DUPLICATE MEMBER AUDIT
+--------------------------------------------------------------------------------
+
+Archive: Archive.zip
+Total entries       : 380
+Metadata entries    : 197
+Research entries    : 183
+Unique research paths: 109
+Repeated paths      : 69
+Conflicting paths   : 0
+
+Archive: replication_package.zip
+Total entries       : 424
+Metadata entries    : 103
+Research entries    : 321
+Unique research paths: 163
+Repeated paths      : 158
+Conflicting paths   : 0
+
+4. DATASET VERSION COMPARISON
+--------------------------------------------------------------------------------
+
+Source: Archive.zip::outputs/reliability/inputs/Dataset.csv
+Bytes : 659349
+SHA256: 45ef5d8e0d808fb3b019164c341b3aca0d88503c46fd4417f6102e0cb0fbf29e
+Exact byte match: False
+Parsed content matches: 0
+
+Source: replication_package.zip::PROMISEpp_OSF_replication_package_2026-07-16/data/Promise_Plus_Plus_Final.csv
+Bytes : 659349
+SHA256: e84b2f2bb5bbe2fdd1de09f8783a27df552ac43ff6a03be20769443ec1cc47b5
+Exact byte match: False
+Parsed content matches: 0
+
+5. FINAL SUMMARY
+--------------------------------------------------------------------------------
+Compatible encodings : 0
+Published row count  : 3650
+Matching encodings   : []
+Dataset copies found : 2
+
+Encoding approved    : PENDING REVIEW
+Dataset approved     : NO
+Original files changed: NO
+Archives extracted   : NO
+
+SAVED OUTPUTS
+--------------------------------------------------------------------------------
+dataset/exploration/outputs/tables/01A_encoding_candidates.csv
+dataset/exploration/outputs/tables/01A_dataset_version_comparison.csv
+dataset/exploration/outputs/tables/01A_archive_duplicate_members.csv
+dataset/exploration/outputs/reports/01A_encoding_version_report.txt
+
+================================================================================
+01A | ENCODING AND VERSION VERIFICATION COMPLETED
+================================================================================

@@ -1,0 +1,174 @@
+mode,group_id,records,extra_occurrences,projects,cross_project,projectIDs,requirementIDs,conflicting_columns,applicability_difference_columns,has_substantive_conflict,pilot_records,product_quality_records,representative_text
+exact,EXACT_0001,2,1,2,True,34; 67,756; 2128,isConforming,,True,0,2,The system's back-end servers shall only be accessible to authenticated administrators.
+exact,EXACT_0002,2,1,2,True,46; 67,875; 2127,,,False,0,0,The system shall allow user to select available promotion.
+exact,EXACT_0003,2,1,2,True,46; 67,876; 2116,isAmbiguous,,True,0,2,The system shall display all the available promotions to the user.
+exact,EXACT_0004,2,1,2,True,46; 67,877; 2146,isAmbiguous,,True,0,0,The system shall allow user to view detailed sitemap.
+exact,EXACT_0005,2,1,2,True,46; 67,878; 2159,,,False,0,2,The system shall notify the use about the financing request.
+exact,EXACT_0006,2,1,2,True,46; 67,879; 2186,,,False,0,0,The system shall allow user to select the financing option.
+exact,EXACT_0007,2,1,2,True,46; 67,880; 2161,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display all the available financing options.
+exact,EXACT_0008,2,1,2,True,46; 67,881; 2193,isAtomic,,True,0,0,The system shall enable the user to enter their reviews and ratings.
+exact,EXACT_0009,2,1,2,True,46; 67,882; 2202,isAmbiguous,,True,0,2,The system shall display the current tracking information about the order.
+exact,EXACT_0010,2,1,2,True,46; 67,884; 2196,,,False,0,0,The system shall allow user to select the order to be changed.
+exact,EXACT_0011,2,1,2,True,46; 67,885; 2197,isAmbiguous,,True,0,2,The system shall display the orders that are eligible to change.
+exact,EXACT_0012,2,1,2,True,46; 67,886; 2198,,,False,0,0,The system shall allow user to select the payment method for order.
+exact,EXACT_0013,2,1,2,True,46; 67,887; 2199,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display available payment methods for payment.
+exact,EXACT_0014,2,1,2,True,46; 67,888; 2200,isAmbiguous; hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display tax information for the order.
+exact,EXACT_0015,2,1,2,True,46; 67,889; 2201,isAmbiguous,,True,0,2,The system shall calculate tax for the order.
+exact,EXACT_0016,2,1,2,True,46; 67,890; 2126,,,False,0,0,The system shall allow user to confirm the purchase.
+exact,EXACT_0017,2,1,2,True,46; 67,891; 2203,,,False,0,2,The system shall notify the user about any changes made to the order.
+exact,EXACT_0018,2,1,2,True,46; 67,892; 2125,isAmbiguous,,True,0,0,The system shall enable user to enter the payment information.
+exact,EXACT_0019,2,1,2,True,46; 67,893; 2105,subCharacteristic,,True,0,2,The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.
+exact,EXACT_0020,2,1,2,True,46; 67,894; 2123,,,False,0,0,The system shall provide a digital image for each product in the product catalog.
+exact,EXACT_0021,2,1,2,True,46; 67,895; 2205,,,False,0,0,The system shall allow user to enter the order information for tracking.
+exact,EXACT_0022,2,1,2,True,46; 67,896; 2130,,,False,0,2,The system's back-end databases shall be encrypted.
+exact,EXACT_0023,2,1,2,True,46; 67,897; 2109,isAtomic; isAmbiguous; subCharacteristic,,True,0,2,The system's back-end servers shall never display a customer's password.  The customer's password may be reset but never shown.
+exact,EXACT_0024,2,1,2,True,46; 67,898; 2112,isAmbiguous; subCharacteristic,,True,0,2,The customer's web browser shall never display a customer's credit card number after retrieving from the database.  It shall always be shown with just the last 4 digits of the credit card number.
+exact,EXACT_0025,2,1,2,True,46; 67,899; 2111,subCharacteristic,,True,0,2,The customer's web browser shall never display a customer's password.  It shall always be echoed with special characters representing typed characters.
+exact,EXACT_0026,2,1,2,True,46; 67,900; 2110,,,False,0,2,The system shall not leave any cookies on the customer's computer containing any of the user's confidential information.
+exact,EXACT_0027,2,1,2,True,46; 67,901; 2114,,,False,0,2,The system shall not leave any cookies on the customer's computer containing the user's password.
+exact,EXACT_0028,2,1,2,True,46; 67,902; 2124,_OriginalClass_,,True,0,0,The system shall provide a uniform look and feel between all the web pages.
+exact,EXACT_0029,2,1,2,True,46; 67,903; 2104,subCharacteristic,,True,0,2,The system shall automatically log out all customers after a period of inactivity.
+exact,EXACT_0030,2,1,2,True,46; 67,904; 2106,requirementType; hasQualityProperty,constraintCategory; characteristic; subCharacteristic,True,0,1,The performance shall depend upon hardware components of the client/customer.
+exact,EXACT_0031,2,1,2,True,46; 67,905; 2113,_OriginalClass_; isConforming,,True,0,0,The product shall be based on web and has to be run from a web server.
+exact,EXACT_0032,2,1,2,True,46; 67,906; 2115,requirementType; isAtomic,constraintCategory,True,0,2,The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.
+exact,EXACT_0033,2,1,2,True,46; 67,907; 2129,requirementType,,True,0,2,The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.
+exact,EXACT_0034,2,1,2,True,46; 67,908; 2120,subCharacteristic,,True,0,2,The system shall provide multi language support.
+exact,EXACT_0035,2,1,2,True,46; 67,909; 2121,,,False,0,2,The system shall provide handicap access.
+exact,EXACT_0036,2,1,2,True,46; 67,910; 2122,isAtomic,,True,0,2,The system shall provide use of icons and toolbars.
+exact,EXACT_0037,2,1,2,True,46; 67,911; 2107,requirementType,constraintCategory,True,0,2,The system shall use secure sockets in all transactions that include any confidential customer information.
+exact,EXACT_0038,2,1,2,True,46; 67,912; 2204,,,False,0,2,The system shall display tentative duration for shipping.
+exact,EXACT_0039,2,1,2,True,46; 67,913; 2108,_OriginalClass_; hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall confirm all transactions with the customer's web browser.
+exact,EXACT_0040,2,1,2,True,46; 67,914; 2213,,,False,0,0,The system shall enable user to select the shipping method during payment process.
+exact,EXACT_0041,2,1,2,True,46; 67,915; 2170,isAmbiguous,,True,0,0,The system shall allow user to create profile and set his credential.
+exact,EXACT_0042,2,1,2,True,46; 67,916; 2171,,,False,0,2,The system shall notify the user when no matching product is found on the search.
+exact,EXACT_0043,2,1,2,True,46; 67,917; 2172,,,False,0,0,The system shall enable user to navigate between the search results.
+exact,EXACT_0044,2,1,2,True,46; 67,918; 2173,,,False,0,0,The system shall display only 10 matching result on the current screen.
+exact,EXACT_0045,2,1,2,True,46; 67,920; 2176,,,False,0,0,The system shall enable user to enter the search text on the screen.
+exact,EXACT_0046,2,1,2,True,46; 67,921; 2177,,,False,0,2,The system shall display detailed product categorization to the user.
+exact,EXACT_0047,2,1,2,True,46; 67,922; 2169,isAmbiguous,,True,0,0,The system shall authenticate user credentials to view the profile.
+exact,EXACT_0048,2,1,2,True,46; 67,923; 2178,isAmbiguous,,True,0,0,The system shall provide browsing options to see product details.
+exact,EXACT_0049,2,1,2,True,46; 67,924; 2214,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display the shipping charges.
+exact,EXACT_0050,2,1,2,True,46; 67,926; 2182,,,False,0,2,The system shall notify the user about any conflict in the current configuration.
+exact,EXACT_0051,2,1,2,True,46; 67,927; 2189,isAmbiguous,,True,0,0,The system shall enable user to add one or more component to the configuration.
+exact,EXACT_0052,2,1,2,True,46; 67,929; 2184,,,False,0,0,The system shall allow user to select the product to configure.
+exact,EXACT_0053,2,1,2,True,46; 67,930; 2185,,,False,0,2,The system shall display all the products that can be configured.
+exact,EXACT_0054,2,1,2,True,46; 67,931; 2179,,,False,0,0,The system shall display detailed information of the selected products.
+exact,EXACT_0055,2,1,2,True,46; 67,932; 2168,isAmbiguous,,True,0,0,The system shall allow user to update the profile information.
+exact,EXACT_0056,2,1,2,True,46; 67,933; 2175,,,False,0,0,The system shall enable user to select multiple options on the screen to search.
+exact,EXACT_0057,2,1,2,True,46; 67,934; 2166,,,False,0,0,The system shall allow user to select the order from the order history.
+exact,EXACT_0058,2,1,2,True,46; 67,935; 2212,isAmbiguous; hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display different shipping options provided by shipping department.
+exact,EXACT_0059,2,1,2,True,46; 67,936; 2167,isAtomic,,True,0,2,The system shall display both the active and completed order history in the customer profile.
+exact,EXACT_0060,2,1,2,True,46; 67,937; 2215,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall provide shopping cart during online purchase.
+exact,EXACT_0061,2,1,2,True,46; 67,938; 2209,isAmbiguous,,True,0,0,The system shall optionally allow user to print the invoice.
+exact,EXACT_0062,2,1,2,True,46; 67,939; 2208,,,False,0,2,The system shall display detailed invoice for current order once it is confirmed.
+exact,EXACT_0063,2,1,2,True,46; 67,940; 2207,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall send an order confirmation to the user through email.
+exact,EXACT_0064,2,1,2,True,46; 67,941; 2206,isAmbiguous,,True,0,0,The system shall maintain customer email information as a required part of customer profile.
+exact,EXACT_0065,2,1,2,True,46; 67,943; 2211,isAmbiguous,,True,0,0,The system shall allow user to add/remove products in the shopping cart.
+exact,EXACT_0066,2,1,2,True,46; 67,944; 2190,,,False,0,0,The system shall allow user to enter the contact number for support personnel to call.
+exact,EXACT_0067,2,1,2,True,46; 67,945; 2191,,,False,0,0,The system shall display the customer support contact numbers on the screen.
+exact,EXACT_0068,2,1,2,True,46; 67,946; 2188,isAtomic,,True,0,0,The system shall allow user to enter the customer and product information for the support.
+exact,EXACT_0069,2,1,2,True,46; 67,947; 2187,,,False,0,0,The system shall allow user to select the support type he wants.
+exact,EXACT_0070,2,1,2,True,46; 67,948; 2163,isAtomic; isAmbiguous,,True,0,0,The system shall allow user to register for newsletters and surveys in the profile.
+exact,EXACT_0071,2,1,2,True,46; 67,949; 2164,,,False,0,2,The system shall display the most frequently searched items by the user in the profile.
+exact,EXACT_0072,2,1,2,True,46; 67,950; 2165,,,False,0,0,The system shall display the detailed information about the selected order.
+exact,EXACT_0073,2,1,2,True,46; 67,951; 2216,,,False,0,0,The system shall display the online help upon request.
+exact,EXACT_0074,2,1,2,True,58; 59,1462; 1567,,,False,0,2,"Hardware - the hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power."
+exact,EXACT_0075,2,1,2,True,58; 59,1464; 1585,isAmbiguous; subCharacteristic,,True,0,2,The administrator shall have the ability to block all access to the system for all users or selectively by user. (All blocked users with active sessions shall automatically be logged off.)
+exact,EXACT_0076,2,1,2,True,58; 59,1465; 1586,isAmbiguous,,True,0,0,The administrator shall have the ability to edit a user's system access properties.
+exact,EXACT_0077,2,1,2,True,58; 59,1466; 1587,,,False,0,0,The administrator shall have the ability to remove a user from the system.
+exact,EXACT_0078,2,1,2,True,58; 59,1467; 1588,,,False,0,0,The administrator shall have the ability to create and add a new user to the system.
+exact,EXACT_0079,2,1,2,True,58; 59,1468; 1577,isAmbiguous; subCharacteristic,,True,0,2,"Each user shall have a set of system access properties that defines the user's privileges within the system. (e.g., the subsystems a user may control or system tools the user may access)."
+exact,EXACT_0080,2,1,2,True,58; 59,1469; 1578,requirementType; isAmbiguous; hasQualityProperty,characteristic; subCharacteristic,True,0,1,A system administrator shall have unrestricted access to all aspects of the system.
+exact,EXACT_0081,2,1,2,True,58; 59,1470; 1575,,,False,0,2,"All login attempts shall be done in a secure manner. (e.g., encrypted passwords)"
+exact,EXACT_0082,2,1,2,True,58; 59,1471; 1574,,,False,0,2,"All users of the system shall login using some form of unique identification. (e.g., username and password)"
+exact,EXACT_0083,2,1,2,True,58; 59,1474; 1573,requirementType,isConforming; isAtomic; isAmbiguous; hasQualityProperty; characteristic; subCharacteristic,True,0,1,"Seamlessness - 3.7.1, above, shall be accomplished in a manner that is seamless, in that it does not affect hardware modules or software functionality that it meets at interfaces."
+exact,EXACT_0084,2,1,2,True,58; 59,1475; 1570,,,False,0,2,Operating Systems - operating system software shall either have source code available or come with sufficient diagnostics and customer support.
+exact,EXACT_0085,2,1,2,True,58; 59,1476; 1569,,,False,0,2,Software tools - software tools and pre-built applications that do not have source code available shall come with a complete diagnostic package and customer support.
+exact,EXACT_0086,2,1,2,True,58; 59,1481; 1568,characteristic; subCharacteristic,,True,0,2,Standby Mode - the system shall be able to sit at idle and resume operations with minimal (amount TBD) delay.
+normalized,NORMALIZED_0001,2,1,2,True,34; 67,756; 2128,isConforming,,True,0,2,The system's back-end servers shall only be accessible to authenticated administrators.
+normalized,NORMALIZED_0002,2,1,2,True,46; 67,875; 2127,,,False,0,0,The system shall allow user to select available promotion.
+normalized,NORMALIZED_0003,2,1,2,True,46; 67,876; 2116,isAmbiguous,,True,0,2,The system shall display all the available promotions to the user.
+normalized,NORMALIZED_0004,2,1,2,True,46; 67,877; 2146,isAmbiguous,,True,0,0,The system shall allow user to view detailed sitemap.
+normalized,NORMALIZED_0005,2,1,2,True,46; 67,878; 2159,,,False,0,2,The system shall notify the use about the financing request.
+normalized,NORMALIZED_0006,2,1,2,True,46; 67,879; 2186,,,False,0,0,The system shall allow user to select the financing option.
+normalized,NORMALIZED_0007,2,1,2,True,46; 67,880; 2161,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display all the available financing options.
+normalized,NORMALIZED_0008,2,1,2,True,46; 67,881; 2193,isAtomic,,True,0,0,The system shall enable the user to enter their reviews and ratings.
+normalized,NORMALIZED_0009,2,1,2,True,46; 67,882; 2202,isAmbiguous,,True,0,2,The system shall display the current tracking information about the order.
+normalized,NORMALIZED_0010,2,1,2,True,46; 67,884; 2196,,,False,0,0,The system shall allow user to select the order to be changed.
+normalized,NORMALIZED_0011,2,1,2,True,46; 67,885; 2197,isAmbiguous,,True,0,2,The system shall display the orders that are eligible to change.
+normalized,NORMALIZED_0012,2,1,2,True,46; 67,886; 2198,,,False,0,0,The system shall allow user to select the payment method for order.
+normalized,NORMALIZED_0013,2,1,2,True,46; 67,887; 2199,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display available payment methods for payment.
+normalized,NORMALIZED_0014,2,1,2,True,46; 67,888; 2200,isAmbiguous; hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display tax information for the order.
+normalized,NORMALIZED_0015,2,1,2,True,46; 67,889; 2201,isAmbiguous,,True,0,2,The system shall calculate tax for the order.
+normalized,NORMALIZED_0016,2,1,2,True,46; 67,890; 2126,,,False,0,0,The system shall allow user to confirm the purchase.
+normalized,NORMALIZED_0017,2,1,2,True,46; 67,891; 2203,,,False,0,2,The system shall notify the user about any changes made to the order.
+normalized,NORMALIZED_0018,2,1,2,True,46; 67,892; 2125,isAmbiguous,,True,0,0,The system shall enable user to enter the payment information.
+normalized,NORMALIZED_0019,2,1,2,True,46; 67,893; 2105,subCharacteristic,,True,0,2,The product shall take initial load time depending on internet connection strength which also depends on the media from which the product is run.
+normalized,NORMALIZED_0020,2,1,2,True,46; 67,894; 2123,,,False,0,0,The system shall provide a digital image for each product in the product catalog.
+normalized,NORMALIZED_0021,2,1,2,True,46; 67,895; 2205,,,False,0,0,The system shall allow user to enter the order information for tracking.
+normalized,NORMALIZED_0022,2,1,2,True,46; 67,896; 2130,,,False,0,2,The system's back-end databases shall be encrypted.
+normalized,NORMALIZED_0023,2,1,2,True,46; 67,897; 2109,isAtomic; isAmbiguous; subCharacteristic,,True,0,2,The system's back-end servers shall never display a customer's password.  The customer's password may be reset but never shown.
+normalized,NORMALIZED_0024,2,1,2,True,46; 67,898; 2112,isAmbiguous; subCharacteristic,,True,0,2,The customer's web browser shall never display a customer's credit card number after retrieving from the database.  It shall always be shown with just the last 4 digits of the credit card number.
+normalized,NORMALIZED_0025,2,1,2,True,46; 67,899; 2111,subCharacteristic,,True,0,2,The customer's web browser shall never display a customer's password.  It shall always be echoed with special characters representing typed characters.
+normalized,NORMALIZED_0026,2,1,2,True,46; 67,900; 2110,,,False,0,2,The system shall not leave any cookies on the customer's computer containing any of the user's confidential information.
+normalized,NORMALIZED_0027,2,1,2,True,46; 67,901; 2114,,,False,0,2,The system shall not leave any cookies on the customer's computer containing the user's password.
+normalized,NORMALIZED_0028,2,1,2,True,46; 67,902; 2124,_OriginalClass_,,True,0,0,The system shall provide a uniform look and feel between all the web pages.
+normalized,NORMALIZED_0029,2,1,2,True,46; 67,903; 2104,subCharacteristic,,True,0,2,The system shall automatically log out all customers after a period of inactivity.
+normalized,NORMALIZED_0030,2,1,2,True,46; 67,904; 2106,requirementType; hasQualityProperty,constraintCategory; characteristic; subCharacteristic,True,0,1,The performance shall depend upon hardware components of the client/customer.
+normalized,NORMALIZED_0031,2,1,2,True,46; 67,905; 2113,_OriginalClass_; isConforming,,True,0,0,The product shall be based on web and has to be run from a web server.
+normalized,NORMALIZED_0032,2,1,2,True,46; 67,906; 2115,requirementType; isAtomic,constraintCategory,True,0,2,The system shall provide a contractual agreement with an internet service provider who can provide 99.999% availability through their network facilities onto the internet.
+normalized,NORMALIZED_0033,2,1,2,True,46; 67,907; 2129,requirementType,,True,0,2,The system shall provide a contractual agreement with an internet service provider for T3 access with 99.9999% availability.
+normalized,NORMALIZED_0034,2,1,2,True,46; 67,908; 2120,subCharacteristic,,True,0,2,The system shall provide multi language support.
+normalized,NORMALIZED_0035,2,1,2,True,46; 67,909; 2121,,,False,0,2,The system shall provide handicap access.
+normalized,NORMALIZED_0036,2,1,2,True,46; 67,910; 2122,isAtomic,,True,0,2,The system shall provide use of icons and toolbars.
+normalized,NORMALIZED_0037,2,1,2,True,46; 67,911; 2107,requirementType,constraintCategory,True,0,2,The system shall use secure sockets in all transactions that include any confidential customer information.
+normalized,NORMALIZED_0038,2,1,2,True,46; 67,912; 2204,,,False,0,2,The system shall display tentative duration for shipping.
+normalized,NORMALIZED_0039,2,1,2,True,46; 67,913; 2108,_OriginalClass_; hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall confirm all transactions with the customer's web browser.
+normalized,NORMALIZED_0040,2,1,2,True,46; 67,914; 2213,,,False,0,0,The system shall enable user to select the shipping method during payment process.
+normalized,NORMALIZED_0041,2,1,2,True,46; 67,915; 2170,isAmbiguous,,True,0,0,The system shall allow user to create profile and set his credential.
+normalized,NORMALIZED_0042,2,1,2,True,46; 67,916; 2171,,,False,0,2,The system shall notify the user when no matching product is found on the search.
+normalized,NORMALIZED_0043,2,1,2,True,46; 67,917; 2172,,,False,0,0,The system shall enable user to navigate between the search results.
+normalized,NORMALIZED_0044,2,1,2,True,46; 67,918; 2173,,,False,0,0,The system shall display only 10 matching result on the current screen.
+normalized,NORMALIZED_0045,2,1,2,True,46; 67,920; 2176,,,False,0,0,The system shall enable user to enter the search text on the screen.
+normalized,NORMALIZED_0046,2,1,2,True,46; 67,921; 2177,,,False,0,2,The system shall display detailed product categorization to the user.
+normalized,NORMALIZED_0047,2,1,2,True,46; 67,922; 2169,isAmbiguous,,True,0,0,The system shall authenticate user credentials to view the profile.
+normalized,NORMALIZED_0048,2,1,2,True,46; 67,923; 2178,isAmbiguous,,True,0,0,The system shall provide browsing options to see product details.
+normalized,NORMALIZED_0049,2,1,2,True,46; 67,924; 2214,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display the shipping charges.
+normalized,NORMALIZED_0050,2,1,2,True,46; 67,926; 2182,,,False,0,2,The system shall notify the user about any conflict in the current configuration.
+normalized,NORMALIZED_0051,2,1,2,True,46; 67,927; 2189,isAmbiguous,,True,0,0,The system shall enable user to add one or more component to the configuration.
+normalized,NORMALIZED_0052,2,1,2,True,46; 67,929; 2184,,,False,0,0,The system shall allow user to select the product to configure.
+normalized,NORMALIZED_0053,2,1,2,True,46; 67,930; 2185,,,False,0,2,The system shall display all the products that can be configured.
+normalized,NORMALIZED_0054,2,1,2,True,46; 67,931; 2179,,,False,0,0,The system shall display detailed information of the selected products.
+normalized,NORMALIZED_0055,2,1,2,True,46; 67,932; 2168,isAmbiguous,,True,0,0,The system shall allow user to update the profile information.
+normalized,NORMALIZED_0056,2,1,2,True,46; 67,933; 2175,,,False,0,0,The system shall enable user to select multiple options on the screen to search.
+normalized,NORMALIZED_0057,2,1,2,True,46; 67,934; 2166,,,False,0,0,The system shall allow user to select the order from the order history.
+normalized,NORMALIZED_0058,2,1,2,True,46; 67,935; 2212,isAmbiguous; hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall display different shipping options provided by shipping department.
+normalized,NORMALIZED_0059,2,1,2,True,46; 67,936; 2167,isAtomic,,True,0,2,The system shall display both the active and completed order history in the customer profile.
+normalized,NORMALIZED_0060,2,1,2,True,46; 67,937; 2215,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall provide shopping cart during online purchase.
+normalized,NORMALIZED_0061,2,1,2,True,46; 67,938; 2209,isAmbiguous,,True,0,0,The system shall optionally allow user to print the invoice.
+normalized,NORMALIZED_0062,2,1,2,True,46; 67,939; 2208,,,False,0,2,The system shall display detailed invoice for current order once it is confirmed.
+normalized,NORMALIZED_0063,2,1,2,True,46; 67,940; 2207,hasQualityProperty,characteristic; subCharacteristic,True,0,1,The system shall send an order confirmation to the user through email.
+normalized,NORMALIZED_0064,2,1,2,True,46; 67,941; 2206,isAmbiguous,,True,0,0,The system shall maintain customer email information as a required part of customer profile.
+normalized,NORMALIZED_0065,2,1,2,True,46; 67,943; 2211,isAmbiguous,,True,0,0,The system shall allow user to add/remove products in the shopping cart.
+normalized,NORMALIZED_0066,2,1,2,True,46; 67,944; 2190,,,False,0,0,The system shall allow user to enter the contact number for support personnel to call.
+normalized,NORMALIZED_0067,2,1,2,True,46; 67,945; 2191,,,False,0,0,The system shall display the customer support contact numbers on the screen.
+normalized,NORMALIZED_0068,2,1,2,True,46; 67,946; 2188,isAtomic,,True,0,0,The system shall allow user to enter the customer and product information for the support.
+normalized,NORMALIZED_0069,2,1,2,True,46; 67,947; 2187,,,False,0,0,The system shall allow user to select the support type he wants.
+normalized,NORMALIZED_0070,2,1,2,True,46; 67,948; 2163,isAtomic; isAmbiguous,,True,0,0,The system shall allow user to register for newsletters and surveys in the profile.
+normalized,NORMALIZED_0071,2,1,2,True,46; 67,949; 2164,,,False,0,2,The system shall display the most frequently searched items by the user in the profile.
+normalized,NORMALIZED_0072,2,1,2,True,46; 67,950; 2165,,,False,0,0,The system shall display the detailed information about the selected order.
+normalized,NORMALIZED_0073,2,1,2,True,46; 67,951; 2216,,,False,0,0,The system shall display the online help upon request.
+normalized,NORMALIZED_0074,2,1,2,True,50; 51,1127; 1146,_OriginalClass_; hasQualityProperty,characteristic; subCharacteristic,True,0,1,backup operation are executed periodically.
+normalized,NORMALIZED_0075,2,1,2,True,58; 59,1462; 1567,,,False,0,2,"Hardware - the hardware part of the system shall be able to perform indefinitely without complete loss of service, except in the event of total failure of primary and backup power."
+normalized,NORMALIZED_0076,2,1,2,True,58; 59,1464; 1585,isAmbiguous; subCharacteristic,,True,0,2,The administrator shall have the ability to block all access to the system for all users or selectively by user. (All blocked users with active sessions shall automatically be logged off.)
+normalized,NORMALIZED_0077,2,1,2,True,58; 59,1465; 1586,isAmbiguous,,True,0,0,The administrator shall have the ability to edit a user's system access properties.
+normalized,NORMALIZED_0078,2,1,2,True,58; 59,1466; 1587,,,False,0,0,The administrator shall have the ability to remove a user from the system.
+normalized,NORMALIZED_0079,2,1,2,True,58; 59,1467; 1588,,,False,0,0,The administrator shall have the ability to create and add a new user to the system.
+normalized,NORMALIZED_0080,2,1,2,True,58; 59,1468; 1577,isAmbiguous; subCharacteristic,,True,0,2,"Each user shall have a set of system access properties that defines the user's privileges within the system. (e.g., the subsystems a user may control or system tools the user may access)."
+normalized,NORMALIZED_0081,2,1,2,True,58; 59,1469; 1578,requirementType; isAmbiguous; hasQualityProperty,characteristic; subCharacteristic,True,0,1,A system administrator shall have unrestricted access to all aspects of the system.
+normalized,NORMALIZED_0082,2,1,2,True,58; 59,1470; 1575,,,False,0,2,"All login attempts shall be done in a secure manner. (e.g., encrypted passwords)"
+normalized,NORMALIZED_0083,2,1,2,True,58; 59,1471; 1574,,,False,0,2,"All users of the system shall login using some form of unique identification. (e.g., username and password)"
+normalized,NORMALIZED_0084,2,1,2,True,58; 59,1474; 1573,requirementType,isConforming; isAtomic; isAmbiguous; hasQualityProperty; characteristic; subCharacteristic,True,0,1,"Seamlessness - 3.7.1, above, shall be accomplished in a manner that is seamless, in that it does not affect hardware modules or software functionality that it meets at interfaces."
+normalized,NORMALIZED_0085,2,1,2,True,58; 59,1475; 1570,,,False,0,2,Operating Systems - operating system software shall either have source code available or come with sufficient diagnostics and customer support.
+normalized,NORMALIZED_0086,2,1,2,True,58; 59,1476; 1569,,,False,0,2,Software tools - software tools and pre-built applications that do not have source code available shall come with a complete diagnostic package and customer support.
+normalized,NORMALIZED_0087,2,1,2,True,58; 59,1481; 1568,characteristic; subCharacteristic,,True,0,2,Standby Mode - the system shall be able to sit at idle and resume operations with minimal (amount TBD) delay.

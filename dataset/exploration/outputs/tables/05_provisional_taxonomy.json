@@ -1,0 +1,99 @@
+{
+  "status": "PROVISIONAL",
+  "mapping_basis": "Observed code prefixes",
+  "source_dataset": "Promise++_utf8_candidate.csv",
+  "source_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+  "product_quality_characteristics": {
+    "FS": {
+      "name": "Functional suitability",
+      "observed_children": [
+        "FS.APP",
+        "FS.COM",
+        "FS.COR"
+      ]
+    },
+    "PE": {
+      "name": "Performance efficiency",
+      "observed_children": [
+        "PE.CAP",
+        "PE.RUT",
+        "PE.TBE"
+      ]
+    },
+    "C": {
+      "name": "Compatibility",
+      "observed_children": [
+        "C.CEX",
+        "C.IOP"
+      ]
+    },
+    "IC": {
+      "name": "Interaction capability",
+      "observed_children": [
+        "IC.ARE",
+        "IC.INC",
+        "IC.LEA",
+        "IC.OPE",
+        "IC.SDE",
+        "IC.UAS",
+        "IC.UEN",
+        "IC.UEP"
+      ]
+    },
+    "RE": {
+      "name": "Reliability",
+      "observed_children": [
+        "RE.AVA",
+        "RE.FAU",
+        "RE.FTO",
+        "RE.REC"
+      ]
+    },
+    "SE": {
+      "name": "Security",
+      "observed_children": [
+        "SE.ACC",
+        "SE.AUT",
+        "SE.CON",
+        "SE.INT",
+        "SE.NRE",
+        "SE.RES"
+      ]
+    },
+    "MN": {
+      "name": "Maintainability",
+      "observed_children": [
+        "MN.ANA",
+        "MN.MDF",
+        "MN.MOD",
+        "MN.REU",
+        "MN.TST"
+      ]
+    },
+    "FL": {
+      "name": "Flexibility",
+      "observed_children": [
+        "FL.ADA",
+        "FL.INS",
+        "FL.REP",
+        "FL.SCA"
+      ]
+    },
+    "SF": {
+      "name": "Safety",
+      "observed_children": [
+        "SF.FSA",
+        "SF.HAW",
+        "SF.OPC",
+        "SF.RID"
+      ]
+    }
+  },
+  "special_observed_labels": [
+    "Quality-in-use"
+  ],
+  "unexpected_parent_labels": [],
+  "formal_codebook_verification": "PENDING",
+  "labels_removed": 0,
+  "records_removed": 0
+}

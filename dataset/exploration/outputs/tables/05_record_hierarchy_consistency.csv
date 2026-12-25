@@ -1,0 +1,1869 @@
+requirementID,projectID,observed_parents,observed_children,inferred_parents,parent_count,child_count,exact_parent_match,product_parent_match,child_without_parent,parent_without_child
+1,1,PE,PE.TBE,PE,1,1,True,True,False,False
+2,1,FS,FS.APP,FS,1,1,True,True,False,False
+3,1,FS,FS.APP,FS,1,1,True,True,False,False
+6,1,FS,FS.APP,FS,1,1,True,True,False,False
+9,1,FS,FS.APP,FS,1,1,True,True,False,False
+10,1,FS,FS.APP,FS,1,1,True,True,False,False
+11,1,FS,FS.APP,FS,1,1,True,True,False,False
+15,1,FS,FS.APP,FS,1,1,True,True,False,False
+19,1,IC,IC.OPE,IC,1,1,True,True,False,False
+20,1,IC,IC.ARE,IC,1,1,True,True,False,False
+22,1,RE,RE.AVA,RE,1,1,True,True,False,False
+23,1,PE,PE.TBE,PE,1,1,True,True,False,False
+28,1,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,1,4,True,True,False,False
+21,1,SE,SE.CON,SE,1,1,True,True,False,False
+29,2,FL; PE,FL.SCA; PE.CAP,FL; PE,2,2,True,True,False,False
+30,2,FS,FS.APP,FS,1,1,True,True,False,False
+31,2,IC,IC.LEA,IC,1,1,True,True,False,False
+32,2,IC,IC.LEA,IC,1,1,True,True,False,False
+33,2,SE,SE.CON,SE,1,1,True,True,False,False
+34,2,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+35,2,SE,SE.INT,SE,1,1,True,True,False,False
+36,2,FS,FS.APP,FS,1,1,True,True,False,False
+37,2,FS,FS.APP,FS,1,1,True,True,False,False
+39,2,FS,FS.APP,FS,1,1,True,True,False,False
+40,2,FS,FS.APP,FS,1,1,True,True,False,False
+41,2,FS,FS.APP,FS,1,1,True,True,False,False
+42,2,FS,FS.APP,FS,1,1,True,True,False,False
+43,2,FS,FS.APP,FS,1,1,True,True,False,False
+44,2,FS,FS.APP,FS,1,1,True,True,False,False
+45,2,PE,PE.CAP,PE,1,1,True,True,False,False
+46,2,FS,FS.APP,FS,1,1,True,True,False,False
+47,2,PE,PE.CAP,PE,1,1,True,True,False,False
+48,2,FL,FL.ADA,FL,1,1,True,True,False,False
+49,2,RE,RE.REC,RE,1,1,True,True,False,False
+50,2,RE,RE.REC,RE,1,1,True,True,False,False
+54,2,IC,IC.LEA,IC,1,1,True,True,False,False
+55,2,IC,IC.OPE; IC.SDE; IC.UEN,IC,1,3,True,True,False,False
+56,2,IC,IC.LEA,IC,1,1,True,True,False,False
+57,2,IC,IC.ARE,IC,1,1,True,True,False,False
+58,2,PE,PE.TBE,PE,1,1,True,True,False,False
+60,2,PE,PE.TBE,PE,1,1,True,True,False,False
+61,2,PE,PE.TBE,PE,1,1,True,True,False,False
+62,2,PE,PE.TBE,PE,1,1,True,True,False,False
+63,2,PE,PE.TBE,PE,1,1,True,True,False,False
+64,2,RE,RE.AVA,RE,1,1,True,True,False,False
+65,2,RE,RE.AVA,RE,1,1,True,True,False,False
+66,2,RE,RE.FTO,RE,1,1,True,True,False,False
+67,2,PE,PE.TBE,PE,1,1,True,True,False,False
+69,3,FS,FS.APP,FS,1,1,True,True,False,False
+70,3,FS,FS.APP,FS,1,1,True,True,False,False
+72,3,FS,FS.APP,FS,1,1,True,True,False,False
+74,3,FS,FS.APP,FS,1,1,True,True,False,False
+75,3,FS,FS.APP,FS,1,1,True,True,False,False
+76,3,FS,FS.APP,FS,1,1,True,True,False,False
+82,3,FS,FS.APP,FS,1,1,True,True,False,False
+83,3,FS,FS.APP,FS,1,1,True,True,False,False
+84,3,FS,FS.APP,FS,1,1,True,True,False,False
+85,3,FS,FS.APP,FS,1,1,True,True,False,False
+86,3,FS,FS.APP,FS,1,1,True,True,False,False
+87,3,FS,FS.APP,FS,1,1,True,True,False,False
+88,3,FS,FS.APP,FS,1,1,True,True,False,False
+89,3,FS,FS.APP,FS,1,1,True,True,False,False
+95,3,FS,FS.APP,FS,1,1,True,True,False,False
+96,3,FS,FS.APP,FS,1,1,True,True,False,False
+97,3,FS,FS.APP,FS,1,1,True,True,False,False
+98,3,FS,FS.APP,FS,1,1,True,True,False,False
+102,3,FS,FS.APP,FS,1,1,True,True,False,False
+103,3,FS,FS.APP,FS,1,1,True,True,False,False
+104,3,FS,FS.APP,FS,1,1,True,True,False,False
+105,3,FS,FS.APP,FS,1,1,True,True,False,False
+106,3,FS,FS.APP,FS,1,1,True,True,False,False
+107,3,FS,FS.APP,FS,1,1,True,True,False,False
+109,3,FS,FS.APP,FS,1,1,True,True,False,False
+112,3,PE; RE,PE.CAP; RE.AVA,PE; RE,2,2,True,True,False,False
+113,3,PE,PE.CAP,PE,1,1,True,True,False,False
+114,3,PE,PE.CAP,PE,1,1,True,True,False,False
+115,3,RE,RE.AVA,RE,1,1,True,True,False,False
+116,3,RE,RE.AVA,RE,1,1,True,True,False,False
+117,3,PE,PE.TBE,PE,1,1,True,True,False,False
+118,3,PE,PE.TBE,PE,1,1,True,True,False,False
+120,3,FS,FS.APP,FS,1,1,True,True,False,False
+121,3,IC,IC.LEA,IC,1,1,True,True,False,False
+122,3,IC,IC.OPE; IC.UEN,IC,1,2,True,True,False,False
+123,3,Quality-in-use,,,1,0,False,True,False,False
+124,3,IC,IC.UEP,IC,1,1,True,True,False,False
+125,3,IC,IC.LEA,IC,1,1,True,True,False,False
+126,3,IC,IC.OPE,IC,1,1,True,True,False,False
+129,3,IC,IC.ARE,IC,1,1,True,True,False,False
+130,3,C,C.IOP,C,1,1,True,True,False,False
+131,3,C,C.IOP,C,1,1,True,True,False,False
+135,3,SE,SE.RES,SE,1,1,True,True,False,False
+136,3,SE,SE.RES,SE,1,1,True,True,False,False
+137,3,SE,SE.CON,SE,1,1,True,True,False,False
+138,3,SE,SE.INT,SE,1,1,True,True,False,False
+140,3,SE,SE.CON,SE,1,1,True,True,False,False
+141,3,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+142,3,SE,SE.CON,SE,1,1,True,True,False,False
+143,3,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+144,3,SE,SE.CON,SE,1,1,True,True,False,False
+145,3,C,C.IOP,C,1,1,True,True,False,False
+146,3,C; SE,C.IOP; SE.CON,C; SE,2,2,True,True,False,False
+147,3,C,C.IOP,C,1,1,True,True,False,False
+151,4,FS,FS.APP,FS,1,1,True,True,False,False
+153,4,SE,SE.CON,SE,1,1,True,True,False,False
+154,4,FS,FS.COR,FS,1,1,True,True,False,False
+155,4,FS,FS.APP,FS,1,1,True,True,False,False
+156,4,RE,RE.AVA,RE,1,1,True,True,False,False
+159,4,SE,SE.CON,SE,1,1,True,True,False,False
+160,4,FS,FS.APP,FS,1,1,True,True,False,False
+162,4,FS,FS.APP,FS,1,1,True,True,False,False
+163,4,FS,FS.COR,FS,1,1,True,True,False,False
+164,4,FS,FS.COR,FS,1,1,True,True,False,False
+168,4,FS,FS.APP,FS,1,1,True,True,False,False
+169,4,FS,FS.APP,FS,1,1,True,True,False,False
+170,4,FS,FS.APP,FS,1,1,True,True,False,False
+171,4,FS,FS.COR,FS,1,1,True,True,False,False
+173,4,FS,FS.APP,FS,1,1,True,True,False,False
+174,4,SE,SE.ACC,SE,1,1,True,True,False,False
+181,4,IC,IC.LEA,IC,1,1,True,True,False,False
+182,4,IC,IC.LEA,IC,1,1,True,True,False,False
+183,4,PE,PE.TBE,PE,1,1,True,True,False,False
+184,4,PE,PE.CAP,PE,1,1,True,True,False,False
+185,4,RE,RE.AVA,RE,1,1,True,True,False,False
+189,4,IC,IC.LEA,IC,1,1,True,True,False,False
+193,4,SE,SE.INT,SE,1,1,True,True,False,False
+195,4,SE,SE.CON,SE,1,1,True,True,False,False
+196,4,SE,SE.CON,SE,1,1,True,True,False,False
+197,4,SE,SE.ACC,SE,1,1,True,True,False,False
+198,4,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+199,4,SE,SE.CON,SE,1,1,True,True,False,False
+200,4,SE,SE.CON,SE,1,1,True,True,False,False
+201,4,SE,SE.CON,SE,1,1,True,True,False,False
+202,4,SE,SE.ACC,SE,1,1,True,True,False,False
+194,4,SE,SE.CON,SE,1,1,True,True,False,False
+186,4,C,C.IOP,C,1,1,True,True,False,False
+187,4,C,C.IOP,C,1,1,True,True,False,False
+188,4,C,C.IOP,C,1,1,True,True,False,False
+190,4,C,C.IOP,C,1,1,True,True,False,False
+192,4,C,C.IOP,C,1,1,True,True,False,False
+203,5,FS,FS.APP,FS,1,1,True,True,False,False
+204,5,FS,FS.APP,FS,1,1,True,True,False,False
+207,5,FS,FS.APP,FS,1,1,True,True,False,False
+208,5,FS,FS.APP,FS,1,1,True,True,False,False
+209,5,FS,FS.APP,FS,1,1,True,True,False,False
+212,5,FS,FS.APP,FS,1,1,True,True,False,False
+213,5,FS,FS.APP,FS,1,1,True,True,False,False
+214,5,FS,FS.APP,FS,1,1,True,True,False,False
+215,5,FS,FS.COR,FS,1,1,True,True,False,False
+217,5,FS,FS.COR,FS,1,1,True,True,False,False
+218,5,FS,FS.APP,FS,1,1,True,True,False,False
+220,5,FS,FS.APP,FS,1,1,True,True,False,False
+221,5,FS,FS.APP,FS,1,1,True,True,False,False
+228,5,FS,FS.APP,FS,1,1,True,True,False,False
+236,5,FS,FS.APP,FS,1,1,True,True,False,False
+238,5,FS,FS.APP,FS,1,1,True,True,False,False
+241,5,PE,PE.TBE,PE,1,1,True,True,False,False
+242,5,PE,PE.TBE,PE,1,1,True,True,False,False
+243,5,PE,PE.TBE,PE,1,1,True,True,False,False
+244,5,IC,IC.UAS,IC,1,1,True,True,False,False
+245,5,IC,IC.LEA,IC,1,1,True,True,False,False
+246,5,Quality-in-use,,,1,0,False,True,False,False
+247,5,Quality-in-use,,,1,0,False,True,False,False
+248,5,IC,IC.OPE,IC,1,1,True,True,False,False
+253,5,C,C.IOP,C,1,1,True,True,False,False
+256,5,PE,PE.TBE,PE,1,1,True,True,False,False
+259,5,PE,PE.CAP,PE,1,1,True,True,False,False
+260,5,RE,RE.AVA,RE,1,1,True,True,False,False
+262,5,SE,SE.RES,SE,1,1,True,True,False,False
+263,5,SE,SE.RES,SE,1,1,True,True,False,False
+264,5,SE,SE.CON,SE,1,1,True,True,False,False
+266,5,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+267,5,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+273,5,PE,PE.CAP,PE,1,1,True,True,False,False
+274,5,PE,PE.CAP,PE,1,1,True,True,False,False
+275,5,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+271,5,C; PE,C.IOP; PE.TBE,C; PE,2,2,True,True,False,False
+257,5,RE,RE.AVA,RE,1,1,True,True,False,False
+276,6,FS,FS.APP,FS,1,1,True,True,False,False
+277,6,FS,FS.APP,FS,1,1,True,True,False,False
+278,6,FS,FS.APP,FS,1,1,True,True,False,False
+279,6,FS,FS.APP,FS,1,1,True,True,False,False
+280,6,FS,FS.APP,FS,1,1,True,True,False,False
+282,6,SE,SE.INT,SE,1,1,True,True,False,False
+283,6,IC,IC.ARE,IC,1,1,True,True,False,False
+284,6,IC,IC.INC,IC,1,1,True,True,False,False
+285,6,SE,SE.RES,SE,1,1,True,True,False,False
+286,6,RE; SE,RE.FTO; SE.INT; SE.RES,RE; SE,2,3,True,True,False,False
+287,6,IC; RE,IC.UEP; RE.FTO,IC; RE,2,2,True,True,False,False
+288,6,FS,FS.APP,FS,1,1,True,True,False,False
+289,6,SE,SE.CON,SE,1,1,True,True,False,False
+291,6,FS,FS.APP,FS,1,1,True,True,False,False
+292,6,FS,FS.APP,FS,1,1,True,True,False,False
+293,6,FS,FS.APP,FS,1,1,True,True,False,False
+294,6,FS,FS.APP,FS,1,1,True,True,False,False
+295,6,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+296,6,IC,IC.OPE; IC.UEN,IC,1,2,True,True,False,False
+298,6,FS,FS.APP,FS,1,1,True,True,False,False
+299,6,FS,FS.APP,FS,1,1,True,True,False,False
+300,6,FS,FS.APP,FS,1,1,True,True,False,False
+301,6,FS,FS.APP,FS,1,1,True,True,False,False
+302,6,FS,FS.APP,FS,1,1,True,True,False,False
+303,6,FS,FS.APP,FS,1,1,True,True,False,False
+304,6,FS,FS.APP,FS,1,1,True,True,False,False
+305,6,FS,FS.APP,FS,1,1,True,True,False,False
+307,6,FS,FS.APP,FS,1,1,True,True,False,False
+308,6,FS,FS.APP,FS,1,1,True,True,False,False
+309,6,FS,FS.APP,FS,1,1,True,True,False,False
+311,6,FL,FL.ADA; FL.INS,FL,1,2,True,True,False,False
+312,6,FS,FS.APP,FS,1,1,True,True,False,False
+313,6,MN,MN.MDF,MN,1,1,True,True,False,False
+314,6,IC,IC.OPE; IC.UEN,IC,1,2,True,True,False,False
+315,6,IC,IC.OPE,IC,1,1,True,True,False,False
+316,6,IC,IC.OPE,IC,1,1,True,True,False,False
+318,6,Quality-in-use,,,1,0,False,True,False,False
+319,6,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+320,6,Quality-in-use,,,1,0,False,True,False,False
+326,6,C,C.CEX,C,1,1,True,True,False,False
+327,6,FL,FL.ADA,FL,1,1,True,True,False,False
+330,6,PE,PE.TBE,PE,1,1,True,True,False,False
+331,6,IC,IC.LEA,IC,1,1,True,True,False,False
+332,6,MN,MN.ANA,MN,1,1,True,True,False,False
+333,6,MN,MN.MDF,MN,1,1,True,True,False,False
+334,6,IC,IC.UAS,IC,1,1,True,True,False,False
+335,6,PE,PE.TBE,PE,1,1,True,True,False,False
+336,6,RE,RE.AVA,RE,1,1,True,True,False,False
+338,6,PE,PE.TBE,PE,1,1,True,True,False,False
+341,6,FL; MN,FL.ADA; MN.MDF,FL; MN,2,2,True,True,False,False
+347,6,FL; PE,FL.SCA; PE.CAP,FL; PE,2,2,True,True,False,False
+348,6,FL; PE,FL.SCA; PE.CAP,FL; PE,2,2,True,True,False,False
+342,6,C,C.IOP,C,1,1,True,True,False,False
+343,6,C; RE,C.IOP; RE.FAU,C; RE,2,2,True,True,False,False
+344,6,C; RE,C.IOP; RE.FAU,C; RE,2,2,True,True,False,False
+337,6,MN,MN.MDF; MN.REU,MN,1,2,True,True,False,False
+350,7,FS,FS.APP,FS,1,1,True,True,False,False
+351,7,FS,FS.APP,FS,1,1,True,True,False,False
+353,7,FS,FS.APP,FS,1,1,True,True,False,False
+355,7,FS,FS.APP,FS,1,1,True,True,False,False
+356,7,FS,FS.APP,FS,1,1,True,True,False,False
+357,7,FS,FS.APP,FS,1,1,True,True,False,False
+358,7,FS,FS.APP,FS,1,1,True,True,False,False
+360,7,FS,FS.APP,FS,1,1,True,True,False,False
+362,7,FS,FS.APP,FS,1,1,True,True,False,False
+363,7,FS,FS.APP,FS,1,1,True,True,False,False
+364,7,PE,PE.CAP,PE,1,1,True,True,False,False
+366,7,RE,RE.REC,RE,1,1,True,True,False,False
+367,7,PE,PE.TBE,PE,1,1,True,True,False,False
+368,7,SE,SE.CON,SE,1,1,True,True,False,False
+371,7,FS,FS.APP,FS,1,1,True,True,False,False
+372,7,SE,SE.INT,SE,1,1,True,True,False,False
+373,8,SE,SE.INT,SE,1,1,True,True,False,False
+374,8,IC,IC.INC,IC,1,1,True,True,False,False
+375,8,SE,SE.RES,SE,1,1,True,True,False,False
+376,8,SE,SE.CON,SE,1,1,True,True,False,False
+377,8,SE,SE.CON,SE,1,1,True,True,False,False
+378,8,SE,SE.CON,SE,1,1,True,True,False,False
+379,8,FS,FS.APP,FS,1,1,True,True,False,False
+381,8,SE,SE.RES,SE,1,1,True,True,False,False
+382,8,FS,FS.COR,FS,1,1,True,True,False,False
+383,8,SE,SE.CON,SE,1,1,True,True,False,False
+384,8,SE,SE.CON,SE,1,1,True,True,False,False
+385,8,SE,SE.CON,SE,1,1,True,True,False,False
+386,8,IC,IC.INC,IC,1,1,True,True,False,False
+387,8,SE,SE.CON,SE,1,1,True,True,False,False
+388,8,FL,FL.INS,FL,1,1,True,True,False,False
+392,8,IC,IC.UEP,IC,1,1,True,True,False,False
+393,8,IC,IC.INC,IC,1,1,True,True,False,False
+394,8,FS,FS.APP,FS,1,1,True,True,False,False
+396,8,PE,PE.TBE,PE,1,1,True,True,False,False
+398,8,FS,FS.APP,FS,1,1,True,True,False,False
+400,8,FS,FS.APP,FS,1,1,True,True,False,False
+401,8,FS,FS.APP,FS,1,1,True,True,False,False
+404,8,FS,FS.APP,FS,1,1,True,True,False,False
+406,8,FS,FS.APP,FS,1,1,True,True,False,False
+407,8,FS,FS.APP,FS,1,1,True,True,False,False
+408,8,FS,FS.APP,FS,1,1,True,True,False,False
+409,8,FS,FS.APP,FS,1,1,True,True,False,False
+410,8,FS,FS.APP,FS,1,1,True,True,False,False
+411,8,FS,FS.APP,FS,1,1,True,True,False,False
+412,8,FS,FS.APP,FS,1,1,True,True,False,False
+413,8,FS,FS.APP,FS,1,1,True,True,False,False
+416,8,FS,FS.APP,FS,1,1,True,True,False,False
+417,8,PE,PE.TBE,PE,1,1,True,True,False,False
+418,8,FS,FS.APP,FS,1,1,True,True,False,False
+420,8,FS,FS.APP,FS,1,1,True,True,False,False
+421,8,Quality-in-use,,,1,0,False,True,False,False
+422,8,Quality-in-use,,,1,0,False,True,False,False
+423,8,IC,IC.OPE,IC,1,1,True,True,False,False
+424,8,IC,IC.LEA,IC,1,1,True,True,False,False
+429,8,IC; PE,IC.LEA; PE.TBE,IC; PE,2,2,True,True,False,False
+430,8,PE,PE.TBE,PE,1,1,True,True,False,False
+433,8,PE,PE.TBE,PE,1,1,True,True,False,False
+435,8,PE,PE.TBE,PE,1,1,True,True,False,False
+436,8,PE,PE.TBE,PE,1,1,True,True,False,False
+437,8,PE,PE.TBE,PE,1,1,True,True,False,False
+438,8,PE,PE.TBE,PE,1,1,True,True,False,False
+439,8,PE,PE.TBE,PE,1,1,True,True,False,False
+440,8,PE,PE.TBE,PE,1,1,True,True,False,False
+441,8,IC,IC.OPE; IC.SDE,IC,1,2,True,True,False,False
+442,8,IC,IC.OPE,IC,1,1,True,True,False,False
+443,8,PE,PE.TBE,PE,1,1,True,True,False,False
+447,8,C,C.IOP,C,1,1,True,True,False,False
+451,8,PE,PE.CAP,PE,1,1,True,True,False,False
+452,8,PE,PE.CAP,PE,1,1,True,True,False,False
+453,8,FL; PE,FL.SCA; PE.CAP,FL; PE,2,2,True,True,False,False
+455,8,RE,RE.FTO,RE,1,1,True,True,False,False
+456,8,RE,RE.FTO,RE,1,1,True,True,False,False
+457,8,RE,RE.AVA,RE,1,1,True,True,False,False
+458,8,RE,RE.AVA,RE,1,1,True,True,False,False
+459,8,RE,RE.AVA,RE,1,1,True,True,False,False
+460,8,SE,SE.CON,SE,1,1,True,True,False,False
+461,8,PE,PE.RUT,PE,1,1,True,True,False,False
+462,8,PE,PE.TBE,PE,1,1,True,True,False,False
+463,8,PE,PE.TBE,PE,1,1,True,True,False,False
+464,8,PE,PE.CAP,PE,1,1,True,True,False,False
+428,8,FS; PE,FS.COR; PE.TBE,FS; PE,2,2,True,True,False,False
+432,8,FS; PE,FS.COM; PE.TBE,FS; PE,2,2,True,True,False,False
+434,8,FS; PE,FS.COM; PE.TBE,FS; PE,2,2,True,True,False,False
+446,8,C,C.IOP,C,1,1,True,True,False,False
+465,9,FS,FS.APP,FS,1,1,True,True,False,False
+466,9,FS,FS.APP,FS,1,1,True,True,False,False
+467,9,FS,FS.APP,FS,1,1,True,True,False,False
+468,9,FS,FS.APP,FS,1,1,True,True,False,False
+469,9,FS,FS.APP,FS,1,1,True,True,False,False
+471,9,FS,FS.APP,FS,1,1,True,True,False,False
+472,9,FS,FS.APP,FS,1,1,True,True,False,False
+473,9,FS,FS.APP,FS,1,1,True,True,False,False
+474,9,FS,FS.APP,FS,1,1,True,True,False,False
+476,9,FS,FS.APP,FS,1,1,True,True,False,False
+477,9,PE,PE.TBE,PE,1,1,True,True,False,False
+478,9,FS,FS.APP,FS,1,1,True,True,False,False
+482,9,RE,RE.AVA,RE,1,1,True,True,False,False
+484,9,C,C.CEX,C,1,1,True,True,False,False
+485,9,PE,PE.TBE,PE,1,1,True,True,False,False
+486,9,FS,FS.APP,FS,1,1,True,True,False,False
+487,9,PE,PE.TBE,PE,1,1,True,True,False,False
+488,9,FS,FS.APP,FS,1,1,True,True,False,False
+489,10,FS,FS.APP,FS,1,1,True,True,False,False
+490,10,FS,FS.APP,FS,1,1,True,True,False,False
+491,10,FS,FS.APP,FS,1,1,True,True,False,False
+492,10,FS,FS.APP,FS,1,1,True,True,False,False
+493,10,FS,FS.APP,FS,1,1,True,True,False,False
+494,10,FS,FS.APP,FS,1,1,True,True,False,False
+495,10,FS,FS.APP,FS,1,1,True,True,False,False
+496,10,FS,FS.APP,FS,1,1,True,True,False,False
+497,10,FS,FS.APP,FS,1,1,True,True,False,False
+498,10,FS,FS.APP,FS,1,1,True,True,False,False
+499,10,FS,FS.APP,FS,1,1,True,True,False,False
+500,10,FS,FS.APP,FS,1,1,True,True,False,False
+501,10,FS,FS.APP,FS,1,1,True,True,False,False
+502,10,FS,FS.APP,FS,1,1,True,True,False,False
+503,10,FS,FS.APP,FS,1,1,True,True,False,False
+504,10,FS,FS.APP,FS,1,1,True,True,False,False
+505,10,FS,FS.APP,FS,1,1,True,True,False,False
+507,10,FS,FS.APP,FS,1,1,True,True,False,False
+508,10,FS,FS.APP,FS,1,1,True,True,False,False
+509,10,FS,FS.APP,FS,1,1,True,True,False,False
+511,10,FS,FS.APP,FS,1,1,True,True,False,False
+512,10,FS,FS.APP,FS,1,1,True,True,False,False
+513,10,FS,FS.APP,FS,1,1,True,True,False,False
+514,10,FS,FS.APP,FS,1,1,True,True,False,False
+515,10,FS,FS.APP,FS,1,1,True,True,False,False
+516,10,FS,FS.APP,FS,1,1,True,True,False,False
+517,10,FS,FS.APP,FS,1,1,True,True,False,False
+525,10,RE,RE.AVA,RE,1,1,True,True,False,False
+526,10,PE,PE.CAP,PE,1,1,True,True,False,False
+527,10,SE,SE.CON,SE,1,1,True,True,False,False
+528,10,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,1,4,True,True,False,False
+529,10,PE,PE.TBE,PE,1,1,True,True,False,False
+530,10,SE,SE.CON,SE,1,1,True,True,False,False
+531,10,FS,FS.APP,FS,1,1,True,True,False,False
+532,10,FS,FS.APP,FS,1,1,True,True,False,False
+533,10,FS,FS.APP,FS,1,1,True,True,False,False
+535,10,FS,FS.APP,FS,1,1,True,True,False,False
+536,10,FS,FS.APP,FS,1,1,True,True,False,False
+537,10,FS,FS.APP,FS,1,1,True,True,False,False
+538,10,FS,FS.APP,FS,1,1,True,True,False,False
+541,10,FS,FS.APP,FS,1,1,True,True,False,False
+534,10,IC,IC.ARE; IC.INC,IC,1,2,True,True,False,False
+545,11,SE,SE.CON,SE,1,1,True,True,False,False
+546,11,SE,SE.CON,SE,1,1,True,True,False,False
+547,11,RE,RE.AVA,RE,1,1,True,True,False,False
+548,11,SE,SE.CON,SE,1,1,True,True,False,False
+549,11,PE,PE.TBE,PE,1,1,True,True,False,False
+550,11,PE,PE.TBE,PE,1,1,True,True,False,False
+551,11,PE,PE.TBE,PE,1,1,True,True,False,False
+552,11,IC,IC.LEA,IC,1,1,True,True,False,False
+553,11,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+554,11,RE,RE.AVA,RE,1,1,True,True,False,False
+543,11,IC,IC.UEN,IC,1,1,True,True,False,False
+555,12,SE,SE.ACC; SE.NRE,SE,1,2,True,True,False,False
+556,12,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+557,12,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+558,12,FL,FL.ADA,FL,1,1,True,True,False,False
+559,12,MN,MN.MDF,MN,1,1,True,True,False,False
+560,12,RE,RE.FTO,RE,1,1,True,True,False,False
+561,12,C,C.IOP,C,1,1,True,True,False,False
+562,12,FL,FL.ADA,FL,1,1,True,True,False,False
+564,12,RE,RE.FTO,RE,1,1,True,True,False,False
+565,12,RE,RE.FTO,RE,1,1,True,True,False,False
+566,12,FL; MN,FL.SCA; MN.MDF,FL; MN,2,2,True,True,False,False
+567,12,RE,RE.AVA,RE,1,1,True,True,False,False
+570,12,FS,FS.APP,FS,1,1,True,True,False,False
+572,12,PE,PE.RUT,PE,1,1,True,True,False,False
+573,12,PE,PE.RUT,PE,1,1,True,True,False,False
+574,12,PE,PE.TBE,PE,1,1,True,True,False,False
+575,12,PE,PE.TBE,PE,1,1,True,True,False,False
+576,12,FS,FS.APP,FS,1,1,True,True,False,False
+563,12,PE,PE.CAP,PE,1,1,True,True,False,False
+569,12,FS; IC,FS.APP; IC.LEA,FS; IC,2,2,True,True,False,False
+577,13,RE,RE.AVA,RE,1,1,True,True,False,False
+578,13,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+581,13,IC,IC.OPE,IC,1,1,True,True,False,False
+582,13,C,C.CEX,C,1,1,True,True,False,False
+584,13,C,C.IOP,C,1,1,True,True,False,False
+587,13,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+588,13,IC,IC.OPE,IC,1,1,True,True,False,False
+590,13,IC,IC.OPE,IC,1,1,True,True,False,False
+583,13,SE,SE.CON,SE,1,1,True,True,False,False
+585,13,IC,IC.ARE,IC,1,1,True,True,False,False
+589,13,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+593,13,FL,FL.ADA,FL,1,1,True,True,False,False
+606,14,FS,FS.APP,FS,1,1,True,True,False,False
+600,14,RE,RE.AVA,RE,1,1,True,True,False,False
+601,14,PE,PE.TBE,PE,1,1,True,True,False,False
+604,14,IC,IC.OPE,IC,1,1,True,True,False,False
+605,14,IC,IC.OPE,IC,1,1,True,True,False,False
+609,14,SE,SE.CON,SE,1,1,True,True,False,False
+610,14,SE,SE.AUT,SE,1,1,True,True,False,False
+611,14,IC,IC.OPE,IC,1,1,True,True,False,False
+612,15,PE,PE.TBE,PE,1,1,True,True,False,False
+613,15,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+616,15,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+617,15,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+622,15,RE,RE.AVA,RE,1,1,True,True,False,False
+619,15,C; PE,C.IOP; PE.TBE,C; PE,2,2,True,True,False,False
+624,16,IC,IC.SDE,IC,1,1,True,True,False,False
+626,16,FS,FS.APP,FS,1,1,True,True,False,False
+627,16,FS,FS.APP,FS,1,1,True,True,False,False
+629,16,FL,FL.ADA,FL,1,1,True,True,False,False
+638,17,FS,FS.COR,FS,1,1,True,True,False,False
+639,17,FS,FS.APP,FS,1,1,True,True,False,False
+641,17,FS,FS.COR,FS,1,1,True,True,False,False
+642,18,FS,FS.APP,FS,1,1,True,True,False,False
+644,18,FS,FS.APP,FS,1,1,True,True,False,False
+646,18,FS,FS.APP,FS,1,1,True,True,False,False
+647,18,FS,FS.APP,FS,1,1,True,True,False,False
+649,18,FS,FS.APP,FS,1,1,True,True,False,False
+650,18,FS,FS.APP,FS,1,1,True,True,False,False
+652,18,FS,FS.APP,FS,1,1,True,True,False,False
+653,19,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+654,19,PE,PE.TBE,PE,1,1,True,True,False,False
+655,19,IC,IC.OPE; IC.UEN,IC,1,2,True,True,False,False
+656,19,IC,IC.OPE; IC.SDE,IC,1,2,True,True,False,False
+657,19,RE,RE.AVA,RE,1,1,True,True,False,False
+658,19,FS,FS.COR,FS,1,1,True,True,False,False
+660,20,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+663,20,SE,SE.CON,SE,1,1,True,True,False,False
+664,20,PE,PE.TBE,PE,1,1,True,True,False,False
+665,20,PE,PE.TBE,PE,1,1,True,True,False,False
+666,20,PE,PE.RUT; PE.TBE,PE,1,2,True,True,False,False
+667,20,SE,SE.INT,SE,1,1,True,True,False,False
+669,21,SE,SE.CON,SE,1,1,True,True,False,False
+672,23,MN,MN.MDF; MN.MOD,MN,1,2,True,True,False,False
+673,23,IC,IC.OPE,IC,1,1,True,True,False,False
+675,24,C,C.IOP,C,1,1,True,True,False,False
+676,24,MN,MN.MDF; MN.MOD,MN,1,2,True,True,False,False
+678,24,FL,FL.ADA,FL,1,1,True,True,False,False
+683,25,FS,FS.APP,FS,1,1,True,True,False,False
+679,25,IC,IC.OPE,IC,1,1,True,True,False,False
+680,25,IC,IC.OPE,IC,1,1,True,True,False,False
+682,25,IC,IC.OPE,IC,1,1,True,True,False,False
+684,26,FS,FS.APP,FS,1,1,True,True,False,False
+685,26,FS,FS.APP,FS,1,1,True,True,False,False
+688,27,SE,SE.ACC; SE.AUT,SE,1,2,True,True,False,False
+689,27,SE,SE.ACC; SE.AUT,SE,1,2,True,True,False,False
+690,27,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+691,27,FS,FS.COR,FS,1,1,True,True,False,False
+692,27,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+695,27,RE,RE.REC,RE,1,1,True,True,False,False
+697,27,SE,SE.CON; SE.RES,SE,1,2,True,True,False,False
+698,28,FL,FL.ADA,FL,1,1,True,True,False,False
+699,28,FL,FL.ADA,FL,1,1,True,True,False,False
+700,29,PE,PE.TBE,PE,1,1,True,True,False,False
+701,29,RE,RE.FAU,RE,1,1,True,True,False,False
+703,29,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+704,29,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+705,30,SE,SE.INT,SE,1,1,True,True,False,False
+706,30,FS,FS.APP,FS,1,1,True,True,False,False
+710,30,IC,IC.OPE; IC.UEN,IC,1,2,True,True,False,False
+712,30,FS,FS.APP,FS,1,1,True,True,False,False
+718,31,SE,SE.INT,SE,1,1,True,True,False,False
+719,31,SE,SE.ACC; SE.NRE,SE,1,2,True,True,False,False
+721,31,SE,SE.AUT,SE,1,1,True,True,False,False
+723,31,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+722,31,C,C.IOP,C,1,1,True,True,False,False
+726,32,SE,SE.INT,SE,1,1,True,True,False,False
+727,32,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+728,32,RE,RE.REC,RE,1,1,True,True,False,False
+729,32,SE,SE.CON,SE,1,1,True,True,False,False
+730,32,FS,FS.APP,FS,1,1,True,True,False,False
+735,32,FS,FS.APP,FS,1,1,True,True,False,False
+736,32,FS,FS.APP,FS,1,1,True,True,False,False
+737,32,SE,SE.AUT,SE,1,1,True,True,False,False
+738,32,SE,SE.CON,SE,1,1,True,True,False,False
+740,32,FL,FL.ADA,FL,1,1,True,True,False,False
+743,32,FS,FS.APP,FS,1,1,True,True,False,False
+745,33,RE,RE.AVA,RE,1,1,True,True,False,False
+756,34,SE,SE.CON,SE,1,1,True,True,False,False
+757,34,SE,SE.INT,SE,1,1,True,True,False,False
+758,34,SE,SE.CON,SE,1,1,True,True,False,False
+759,34,SE,SE.CON,SE,1,1,True,True,False,False
+760,34,SE,SE.INT,SE,1,1,True,True,False,False
+761,34,RE,RE.FTO,RE,1,1,True,True,False,False
+762,34,RE,RE.REC,RE,1,1,True,True,False,False
+763,34,FL,FL.ADA,FL,1,1,True,True,False,False
+764,35,SE,SE.INT,SE,1,1,True,True,False,False
+765,35,FL,FL.ADA,FL,1,1,True,True,False,False
+766,35,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+767,35,IC,IC.SDE,IC,1,1,True,True,False,False
+769,35,FL,FL.ADA,FL,1,1,True,True,False,False
+771,35,C,C.CEX,C,1,1,True,True,False,False
+772,36,RE,RE.FAU,RE,1,1,True,True,False,False
+773,36,RE,RE.AVA,RE,1,1,True,True,False,False
+774,36,SE,SE.CON,SE,1,1,True,True,False,False
+775,36,SE,SE.AUT,SE,1,1,True,True,False,False
+779,37,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+780,37,RE,RE.AVA,RE,1,1,True,True,False,False
+781,37,PE,PE.RUT,PE,1,1,True,True,False,False
+782,37,PE; RE,PE.TBE; RE.FAU,PE; RE,2,2,True,True,False,False
+786,38,FS,FS.APP,FS,1,1,True,True,False,False
+790,38,FS,FS.COR,FS,1,1,True,True,False,False
+791,38,FS,FS.APP,FS,1,1,True,True,False,False
+796,38,FS,FS.APP,FS,1,1,True,True,False,False
+798,38,PE; RE,PE.CAP; RE.FAU,PE; RE,2,2,True,True,False,False
+799,38,SF,SF.OPC,SF,1,1,True,True,False,False
+801,38,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+802,38,SE,SE.CON,SE,1,1,True,True,False,False
+805,38,SE,SE.AUT,SE,1,1,True,True,False,False
+811,40,IC,IC.OPE,IC,1,1,True,True,False,False
+812,40,SF,SF.HAW,SF,1,1,True,True,False,False
+814,40,SE,SE.INT,SE,1,1,True,True,False,False
+815,40,SE,SE.INT,SE,1,1,True,True,False,False
+813,40,SE,SE.RES,SE,1,1,True,True,False,False
+816,40,PE,PE.TBE,PE,1,1,True,True,False,False
+818,42,FS,FS.APP,FS,1,1,True,True,False,False
+819,42,FS,FS.APP,FS,1,1,True,True,False,False
+828,42,FS,FS.APP,FS,1,1,True,True,False,False
+829,42,FS,FS.APP,FS,1,1,True,True,False,False
+831,42,SE,SE.AUT,SE,1,1,True,True,False,False
+834,43,SE,SE.AUT; SE.CON; SE.INT,SE,1,3,True,True,False,False
+835,43,SE,SE.AUT,SE,1,1,True,True,False,False
+840,45,FS,FS.APP,FS,1,1,True,True,False,False
+847,45,PE,PE.TBE,PE,1,1,True,True,False,False
+848,45,SE,SE.CON,SE,1,1,True,True,False,False
+850,45,SE,SE.AUT,SE,1,1,True,True,False,False
+852,45,FL,FL.ADA,FL,1,1,True,True,False,False
+867,45,FS,FS.APP,FS,1,1,True,True,False,False
+870,45,SE,SE.AUT,SE,1,1,True,True,False,False
+871,45,FS,FS.APP,FS,1,1,True,True,False,False
+872,45,FS,FS.APP,FS,1,1,True,True,False,False
+876,46,FS,FS.APP,FS,1,1,True,True,False,False
+878,46,FS,FS.APP,FS,1,1,True,True,False,False
+880,46,FS,FS.APP,FS,1,1,True,True,False,False
+882,46,FS,FS.APP,FS,1,1,True,True,False,False
+885,46,FS,FS.APP,FS,1,1,True,True,False,False
+887,46,FS,FS.APP,FS,1,1,True,True,False,False
+888,46,FS,FS.APP,FS,1,1,True,True,False,False
+889,46,FS,FS.APP,FS,1,1,True,True,False,False
+891,46,FS,FS.APP,FS,1,1,True,True,False,False
+893,46,PE,PE.TBE,PE,1,1,True,True,False,False
+896,46,SE,SE.INT,SE,1,1,True,True,False,False
+897,46,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+898,46,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+899,46,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+900,46,SE,SE.CON,SE,1,1,True,True,False,False
+901,46,SE,SE.CON,SE,1,1,True,True,False,False
+903,46,SE,SE.CON,SE,1,1,True,True,False,False
+906,46,RE,RE.AVA,RE,1,1,True,True,False,False
+907,46,RE,RE.AVA,RE,1,1,True,True,False,False
+908,46,IC,IC.ARE; IC.INC,IC,1,2,True,True,False,False
+909,46,IC,IC.INC,IC,1,1,True,True,False,False
+910,46,IC,IC.OPE,IC,1,1,True,True,False,False
+911,46,SE,SE.INT,SE,1,1,True,True,False,False
+912,46,FS,FS.APP,FS,1,1,True,True,False,False
+913,46,FS,FS.APP,FS,1,1,True,True,False,False
+916,46,FS,FS.APP,FS,1,1,True,True,False,False
+921,46,FS,FS.APP,FS,1,1,True,True,False,False
+924,46,FS,FS.APP,FS,1,1,True,True,False,False
+926,46,FS,FS.APP,FS,1,1,True,True,False,False
+928,46,FS,FS.APP,FS,1,1,True,True,False,False
+930,46,FS,FS.APP,FS,1,1,True,True,False,False
+935,46,FS,FS.APP,FS,1,1,True,True,False,False
+936,46,FS,FS.APP,FS,1,1,True,True,False,False
+937,46,FS,FS.APP,FS,1,1,True,True,False,False
+939,46,FS,FS.APP,FS,1,1,True,True,False,False
+940,46,FS,FS.APP,FS,1,1,True,True,False,False
+949,46,FS,FS.APP,FS,1,1,True,True,False,False
+952,47,FS,FS.APP,FS,1,1,True,True,False,False
+953,47,SE,SE.AUT,SE,1,1,True,True,False,False
+954,47,SE,SE.INT,SE,1,1,True,True,False,False
+955,48,MN,MN.MDF,MN,1,1,True,True,False,False
+956,48,PE,PE.TBE,PE,1,1,True,True,False,False
+957,48,PE,PE.TBE,PE,1,1,True,True,False,False
+958,48,IC,IC.OPE; IC.UEN,IC,1,2,True,True,False,False
+959,48,SE,SE.CON,SE,1,1,True,True,False,False
+960,48,PE,PE.TBE,PE,1,1,True,True,False,False
+961,48,FL,FL.SCA,FL,1,1,True,True,False,False
+962,48,PE,PE.CAP,PE,1,1,True,True,False,False
+963,48,PE; RE,PE.CAP; PE.TBE; RE.AVA,PE; RE,2,3,True,True,False,False
+964,48,FL,FL.ADA,FL,1,1,True,True,False,False
+965,48,RE,RE.FAU,RE,1,1,True,True,False,False
+966,49,FL; PE,FL.SCA; PE.CAP; PE.RUT; PE.TBE,FL; PE,2,4,True,True,False,False
+967,49,SE,SE.ACC; SE.AUT; SE.CON; SE.INT,SE,1,4,True,True,False,False
+968,49,RE; SE,RE.AVA; SE.AUT,RE; SE,2,2,True,True,False,False
+970,49,PE,PE.CAP; PE.TBE,PE,1,2,True,True,False,False
+977,49,IC,IC.UAS,IC,1,1,True,True,False,False
+978,49,IC,IC.INC,IC,1,1,True,True,False,False
+979,49,IC,IC.SDE; IC.UEP,IC,1,2,True,True,False,False
+980,49,IC; RE,IC.UEP; RE.REC,IC; RE,2,2,True,True,False,False
+981,49,PE,PE.TBE,PE,1,1,True,True,False,False
+982,49,PE,PE.CAP; PE.TBE,PE,1,2,True,True,False,False
+984,49,IC,IC.OPE,IC,1,1,True,True,False,False
+985,49,IC,IC.OPE; IC.UEP,IC,1,2,True,True,False,False
+986,49,IC,IC.OPE,IC,1,1,True,True,False,False
+987,49,IC,IC.OPE,IC,1,1,True,True,False,False
+988,49,IC,IC.UAS,IC,1,1,True,True,False,False
+989,49,IC,IC.SDE,IC,1,1,True,True,False,False
+990,49,IC,IC.SDE,IC,1,1,True,True,False,False
+991,49,IC,IC.INC,IC,1,1,True,True,False,False
+993,49,IC,IC.OPE,IC,1,1,True,True,False,False
+994,49,FL,FL.SCA,FL,1,1,True,True,False,False
+995,49,IC,IC.ARE; IC.SDE,IC,1,2,True,True,False,False
+996,49,IC,IC.INC; IC.OPE; IC.UAS,IC,1,3,True,True,False,False
+997,49,IC,IC.ARE; IC.SDE,IC,1,2,True,True,False,False
+998,49,IC,IC.OPE; IC.SDE,IC,1,2,True,True,False,False
+999,49,PE,PE.CAP; PE.TBE,PE,1,2,True,True,False,False
+1000,49,RE,RE.REC,RE,1,1,True,True,False,False
+1001,49,RE,RE.AVA,RE,1,1,True,True,False,False
+1002,49,RE,RE.AVA,RE,1,1,True,True,False,False
+1003,49,RE,RE.AVA,RE,1,1,True,True,False,False
+1004,49,RE,RE.AVA,RE,1,1,True,True,False,False
+1005,49,RE,RE.AVA,RE,1,1,True,True,False,False
+1007,49,FS,FS.COM,FS,1,1,True,True,False,False
+1008,49,IC,IC.SDE,IC,1,1,True,True,False,False
+1009,49,IC,IC.SDE,IC,1,1,True,True,False,False
+1011,49,IC,IC.INC; IC.UAS,IC,1,2,True,True,False,False
+1013,49,IC,IC.SDE,IC,1,1,True,True,False,False
+1014,49,IC,IC.OPE,IC,1,1,True,True,False,False
+1015,49,IC,IC.OPE,IC,1,1,True,True,False,False
+1018,49,IC,IC.ARE; IC.SDE,IC,1,2,True,True,False,False
+1019,49,IC,IC.OPE,IC,1,1,True,True,False,False
+1020,49,IC,IC.INC,IC,1,1,True,True,False,False
+1023,49,IC,IC.UAS,IC,1,1,True,True,False,False
+1024,49,IC,IC.SDE,IC,1,1,True,True,False,False
+1025,49,PE,PE.TBE,PE,1,1,True,True,False,False
+1027,49,IC,IC.OPE,IC,1,1,True,True,False,False
+1028,49,IC,IC.UAS,IC,1,1,True,True,False,False
+1029,49,IC,IC.UAS,IC,1,1,True,True,False,False
+1032,49,SE,SE.AUT; SE.CON; SE.INT,SE,1,3,True,True,False,False
+1034,49,FL,FL.ADA,FL,1,1,True,True,False,False
+1035,49,SE,SE.INT,SE,1,1,True,True,False,False
+1036,49,SE,SE.CON,SE,1,1,True,True,False,False
+1037,49,SE,SE.INT,SE,1,1,True,True,False,False
+1041,49,C,C.CEX,C,1,1,True,True,False,False
+1042,49,FL,FL.ADA,FL,1,1,True,True,False,False
+1049,49,PE,PE.TBE,PE,1,1,True,True,False,False
+1050,49,RE,RE.AVA; RE.FTO,RE,1,2,True,True,False,False
+1051,49,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1052,49,IC,IC.INC,IC,1,1,True,True,False,False
+1053,49,IC,IC.OPE,IC,1,1,True,True,False,False
+1056,49,SE,SE.AUT,SE,1,1,True,True,False,False
+1058,49,FS,FS.APP,FS,1,1,True,True,False,False
+1059,49,FS,FS.APP,FS,1,1,True,True,False,False
+1060,49,IC,IC.OPE,IC,1,1,True,True,False,False
+1061,49,FS,FS.APP,FS,1,1,True,True,False,False
+1063,49,IC,IC.SDE,IC,1,1,True,True,False,False
+1064,49,FS,FS.APP,FS,1,1,True,True,False,False
+1065,49,SE,SE.ACC; SE.NRE,SE,1,2,True,True,False,False
+1066,49,SE,SE.CON,SE,1,1,True,True,False,False
+1071,49,IC,IC.INC; IC.OPE; IC.UEN,IC,1,3,True,True,False,False
+1075,49,FS,FS.APP,FS,1,1,True,True,False,False
+1076,49,FS,FS.APP,FS,1,1,True,True,False,False
+1077,49,IC; SE,IC.LEA; SE.ACC; SE.CON,IC; SE,2,3,True,True,False,False
+1078,49,FS,FS.APP,FS,1,1,True,True,False,False
+1080,49,FS,FS.APP,FS,1,1,True,True,False,False
+1081,49,FS,FS.APP,FS,1,1,True,True,False,False
+1082,49,FS,FS.APP,FS,1,1,True,True,False,False
+1070,49,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+969,49,IC,IC.ARE; IC.OPE; IC.SDE,IC,1,3,True,True,False,False
+1030,49,PE,PE.CAP; PE.RUT,PE,1,2,True,True,False,False
+1031,49,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+1084,50,PE,PE.TBE,PE,1,1,True,True,False,False
+1086,50,PE,PE.TBE,PE,1,1,True,True,False,False
+1087,50,PE,PE.CAP,PE,1,1,True,True,False,False
+1088,50,PE,PE.CAP,PE,1,1,True,True,False,False
+1089,50,PE,PE.TBE,PE,1,1,True,True,False,False
+1090,50,PE,PE.TBE,PE,1,1,True,True,False,False
+1091,50,IC,IC.OPE,IC,1,1,True,True,False,False
+1092,50,PE,PE.TBE,PE,1,1,True,True,False,False
+1093,50,PE,PE.TBE,PE,1,1,True,True,False,False
+1094,50,IC,IC.SDE,IC,1,1,True,True,False,False
+1095,50,PE,PE.TBE,PE,1,1,True,True,False,False
+1096,50,SE,SE.RES,SE,1,1,True,True,False,False
+1097,50,SE,SE.INT,SE,1,1,True,True,False,False
+1098,50,SE,SE.INT,SE,1,1,True,True,False,False
+1099,50,SE,SE.RES,SE,1,1,True,True,False,False
+1100,50,SE,SE.ACC; SE.INT,SE,1,2,True,True,False,False
+1101,50,RE,RE.AVA,RE,1,1,True,True,False,False
+1102,50,FL,FL.REP,FL,1,1,True,True,False,False
+1103,50,MN,MN.MDF,MN,1,1,True,True,False,False
+1104,50,MN,MN.ANA,MN,1,1,True,True,False,False
+1105,50,MN,MN.MDF,MN,1,1,True,True,False,False
+1106,50,FL,FL.ADA,FL,1,1,True,True,False,False
+1107,50,FL,FL.ADA,FL,1,1,True,True,False,False
+1108,50,IC,IC.UAS,IC,1,1,True,True,False,False
+1109,50,SE,SE.INT,SE,1,1,True,True,False,False
+1110,50,IC,IC.LEA,IC,1,1,True,True,False,False
+1117,50,IC,IC.OPE,IC,1,1,True,True,False,False
+1118,50,FS,FS.APP,FS,1,1,True,True,False,False
+1120,50,FS,FS.APP,FS,1,1,True,True,False,False
+1121,50,IC,IC.SDE,IC,1,1,True,True,False,False
+1123,50,FL,FL.ADA,FL,1,1,True,True,False,False
+1124,50,C,C.IOP,C,1,1,True,True,False,False
+1126,50,RE,RE.REC,RE,1,1,True,True,False,False
+1129,50,MN,MN.MDF,MN,1,1,True,True,False,False
+1132,50,MN,MN.TST,MN,1,1,True,True,False,False
+1133,50,FS,FS.COR,FS,1,1,True,True,False,False
+1135,50,FS,FS.APP,FS,1,1,True,True,False,False
+1136,50,FS,FS.COR,FS,1,1,True,True,False,False
+1138,50,MN,MN.ANA,MN,1,1,True,True,False,False
+1139,51,RE,RE.AVA,RE,1,1,True,True,False,False
+1143,51,IC,IC.LEA,IC,1,1,True,True,False,False
+1144,51,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+1145,51,FL,FL.ADA; FL.INS,FL,1,2,True,True,False,False
+1146,51,RE,RE.REC,RE,1,1,True,True,False,False
+1147,51,SE,SE.AUT,SE,1,1,True,True,False,False
+1148,51,SE,SE.CON,SE,1,1,True,True,False,False
+1149,51,SE,SE.CON,SE,1,1,True,True,False,False
+1150,51,PE,PE.TBE,PE,1,1,True,True,False,False
+1152,51,FS,FS.APP,FS,1,1,True,True,False,False
+1153,51,FL,FL.ADA,FL,1,1,True,True,False,False
+1154,51,FS,FS.APP,FS,1,1,True,True,False,False
+1165,51,FS,FS.APP,FS,1,1,True,True,False,False
+1166,51,SE,SE.CON,SE,1,1,True,True,False,False
+1169,51,FS,FS.COR,FS,1,1,True,True,False,False
+1170,51,FS,FS.APP,FS,1,1,True,True,False,False
+1171,52,C,C.IOP,C,1,1,True,True,False,False
+1172,52,PE,PE.CAP; PE.TBE,PE,1,2,True,True,False,False
+1173,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1174,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1175,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1176,52,MN,MN.TST,MN,1,1,True,True,False,False
+1177,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1180,52,MN,MN.TST,MN,1,1,True,True,False,False
+1182,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1184,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1185,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1186,52,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1187,52,PE,PE.CAP; PE.RUT,PE,1,2,True,True,False,False
+1189,52,MN,MN.TST,MN,1,1,True,True,False,False
+1191,52,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1193,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1194,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1195,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1196,52,PE,PE.TBE,PE,1,1,True,True,False,False
+1197,53,FS,FS.COR,FS,1,1,True,True,False,False
+1198,53,FS,FS.APP,FS,1,1,True,True,False,False
+1200,53,FS,FS.APP,FS,1,1,True,True,False,False
+1201,53,FS,FS.COR,FS,1,1,True,True,False,False
+1202,53,FS,FS.APP,FS,1,1,True,True,False,False
+1203,53,FS,FS.APP,FS,1,1,True,True,False,False
+1204,53,FS,FS.APP,FS,1,1,True,True,False,False
+1205,53,FS,FS.COR,FS,1,1,True,True,False,False
+1206,53,FS,FS.APP,FS,1,1,True,True,False,False
+1207,53,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+1208,53,FS,FS.APP,FS,1,1,True,True,False,False
+1209,53,FS,FS.COR,FS,1,1,True,True,False,False
+1210,53,FS,FS.APP,FS,1,1,True,True,False,False
+1212,53,FS,FS.COR,FS,1,1,True,True,False,False
+1213,53,FS,FS.APP,FS,1,1,True,True,False,False
+1214,53,FS,FS.APP,FS,1,1,True,True,False,False
+1215,53,FS,FS.COR,FS,1,1,True,True,False,False
+1219,54,FS,FS.APP,FS,1,1,True,True,False,False
+1220,54,FS,FS.APP,FS,1,1,True,True,False,False
+1221,54,PE,PE.CAP,PE,1,1,True,True,False,False
+1222,54,PE,PE.TBE,PE,1,1,True,True,False,False
+1223,54,FS,FS.APP,FS,1,1,True,True,False,False
+1224,54,PE,PE.TBE,PE,1,1,True,True,False,False
+1230,54,FS,FS.APP,FS,1,1,True,True,False,False
+1231,54,C,C.IOP,C,1,1,True,True,False,False
+1233,54,FS,FS.APP,FS,1,1,True,True,False,False
+1236,54,FS,FS.APP,FS,1,1,True,True,False,False
+1252,55,FS,FS.APP,FS,1,1,True,True,False,False
+1254,55,MN,MN.ANA; MN.TST,MN,1,2,True,True,False,False
+1275,55,FS,FS.APP,FS,1,1,True,True,False,False
+1277,55,FS,FS.APP,FS,1,1,True,True,False,False
+1279,55,FS,FS.APP,FS,1,1,True,True,False,False
+1281,55,FS,FS.APP,FS,1,1,True,True,False,False
+1253,55,C,C.IOP,C,1,1,True,True,False,False
+1293,56,RE,RE.FAU,RE,1,1,True,True,False,False
+1308,56,FS,FS.APP,FS,1,1,True,True,False,False
+1309,56,FS,FS.APP,FS,1,1,True,True,False,False
+1310,56,FS,FS.APP,FS,1,1,True,True,False,False
+1311,56,FS,FS.APP,FS,1,1,True,True,False,False
+1312,56,FS,FS.APP,FS,1,1,True,True,False,False
+1313,56,FS,FS.APP,FS,1,1,True,True,False,False
+1314,56,FS,FS.APP,FS,1,1,True,True,False,False
+1315,56,FS,FS.APP,FS,1,1,True,True,False,False
+1316,56,SE,SE.CON,SE,1,1,True,True,False,False
+1317,56,RE,RE.FTO,RE,1,1,True,True,False,False
+1318,56,SE,SE.CON,SE,1,1,True,True,False,False
+1324,57,FS,FS.APP,FS,1,1,True,True,False,False
+1325,57,FS,FS.APP,FS,1,1,True,True,False,False
+1326,57,FS,FS.APP,FS,1,1,True,True,False,False
+1327,57,FS,FS.APP,FS,1,1,True,True,False,False
+1328,57,FS,FS.APP,FS,1,1,True,True,False,False
+1329,57,FS,FS.APP,FS,1,1,True,True,False,False
+1331,57,IC,IC.OPE; IC.SDE,IC,1,2,True,True,False,False
+1336,57,FS,FS.APP,FS,1,1,True,True,False,False
+1338,57,FS,FS.APP,FS,1,1,True,True,False,False
+1339,57,FS,FS.APP,FS,1,1,True,True,False,False
+1341,57,FS,FS.APP,FS,1,1,True,True,False,False
+1342,57,FS,FS.COR,FS,1,1,True,True,False,False
+1343,57,FS,FS.COR,FS,1,1,True,True,False,False
+1344,57,FS,FS.APP,FS,1,1,True,True,False,False
+1345,57,FS,FS.APP,FS,1,1,True,True,False,False
+1346,57,FS,FS.COR,FS,1,1,True,True,False,False
+1347,57,FS,FS.APP,FS,1,1,True,True,False,False
+1348,57,FS,FS.COR,FS,1,1,True,True,False,False
+1350,57,FS,FS.APP,FS,1,1,True,True,False,False
+1351,57,FS,FS.APP,FS,1,1,True,True,False,False
+1353,57,FS,FS.APP,FS,1,1,True,True,False,False
+1357,57,PE,PE.TBE,PE,1,1,True,True,False,False
+1358,57,PE,PE.TBE,PE,1,1,True,True,False,False
+1359,57,PE,PE.TBE,PE,1,1,True,True,False,False
+1360,57,PE,PE.CAP; PE.TBE,PE,1,2,True,True,False,False
+1362,57,PE,PE.CAP; PE.TBE,PE,1,2,True,True,False,False
+1363,57,PE,PE.TBE,PE,1,1,True,True,False,False
+1364,57,FS,FS.COR,FS,1,1,True,True,False,False
+1365,57,FS,FS.APP,FS,1,1,True,True,False,False
+1366,57,IC,IC.OPE,IC,1,1,True,True,False,False
+1372,57,FS,FS.APP,FS,1,1,True,True,False,False
+1373,57,FS,FS.APP,FS,1,1,True,True,False,False
+1374,57,FS,FS.APP,FS,1,1,True,True,False,False
+1375,57,FS,FS.APP,FS,1,1,True,True,False,False
+1377,57,FS,FS.APP,FS,1,1,True,True,False,False
+1379,57,FS,FS.COR,FS,1,1,True,True,False,False
+1381,57,FS,FS.APP,FS,1,1,True,True,False,False
+1388,57,FS,FS.COR,FS,1,1,True,True,False,False
+1394,57,FS,FS.COR,FS,1,1,True,True,False,False
+1403,57,FS,FS.COR,FS,1,1,True,True,False,False
+1405,57,FS,FS.APP,FS,1,1,True,True,False,False
+1406,57,FS,FS.COR,FS,1,1,True,True,False,False
+1409,57,FS,FS.APP,FS,1,1,True,True,False,False
+1412,57,FS,FS.APP,FS,1,1,True,True,False,False
+1415,57,IC,IC.OPE,IC,1,1,True,True,False,False
+1417,57,FS,FS.COR,FS,1,1,True,True,False,False
+1418,57,FS,FS.APP,FS,1,1,True,True,False,False
+1434,57,FS,FS.COM,FS,1,1,True,True,False,False
+1435,57,IC,IC.SDE; IC.UEP,IC,1,2,True,True,False,False
+1330,57,IC,IC.OPE,IC,1,1,True,True,False,False
+1433,57,C,C.IOP,C,1,1,True,True,False,False
+1354,57,FL,FL.ADA,FL,1,1,True,True,False,False
+1438,58,FS; RE,FS.APP; RE.FTO,FS; RE,2,2,True,True,False,False
+1439,58,PE,PE.RUT,PE,1,1,True,True,False,False
+1440,58,PE,PE.RUT; PE.TBE,PE,1,2,True,True,False,False
+1441,58,PE; RE,PE.CAP; PE.TBE; RE.REC,PE; RE,2,3,True,True,False,False
+1442,58,PE,PE.RUT; PE.TBE,PE,1,2,True,True,False,False
+1443,58,PE,PE.CAP; PE.RUT; PE.TBE,PE,1,3,True,True,False,False
+1444,58,FL; PE,FL.SCA; PE.CAP; PE.TBE,FL; PE,2,3,True,True,False,False
+1445,58,FL; PE,FL.SCA; PE.CAP; PE.TBE,FL; PE,2,3,True,True,False,False
+1446,58,PE,PE.RUT,PE,1,1,True,True,False,False
+1447,58,RE,RE.AVA; RE.FTO,RE,1,2,True,True,False,False
+1448,58,MN,MN.ANA,MN,1,1,True,True,False,False
+1452,58,FS,FS.APP,FS,1,1,True,True,False,False
+1453,58,FS,FS.APP,FS,1,1,True,True,False,False
+1454,58,FS,FS.APP,FS,1,1,True,True,False,False
+1459,58,FS,FS.COR,FS,1,1,True,True,False,False
+1460,58,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1461,58,FL,FL.ADA; FL.REP; FL.SCA,FL,1,3,True,True,False,False
+1462,58,RE,RE.FTO,RE,1,1,True,True,False,False
+1464,58,SE,SE.CON,SE,1,1,True,True,False,False
+1468,58,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+1470,58,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+1471,58,SE,SE.AUT,SE,1,1,True,True,False,False
+1472,58,FL; PE,FL.SCA; PE.CAP,FL; PE,2,2,True,True,False,False
+1473,58,RE,RE.FTO,RE,1,1,True,True,False,False
+1474,58,RE,RE.FAU,RE,1,1,True,True,False,False
+1475,58,MN,MN.ANA,MN,1,1,True,True,False,False
+1476,58,MN,MN.ANA,MN,1,1,True,True,False,False
+1477,58,MN,MN.ANA; MN.TST,MN,1,2,True,True,False,False
+1478,58,MN,MN.ANA,MN,1,1,True,True,False,False
+1480,58,MN,MN.ANA; MN.MDF,MN,1,2,True,True,False,False
+1481,58,RE,RE.AVA,RE,1,1,True,True,False,False
+1482,58,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1483,58,RE,RE.AVA; RE.FTO,RE,1,2,True,True,False,False
+1484,58,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1485,58,C,C.CEX,C,1,1,True,True,False,False
+1486,58,PE,PE.RUT,PE,1,1,True,True,False,False
+1487,58,RE,RE.FTO,RE,1,1,True,True,False,False
+1489,58,FS,FS.APP,FS,1,1,True,True,False,False
+1490,58,FS,FS.APP,FS,1,1,True,True,False,False
+1491,58,FS,FS.COR,FS,1,1,True,True,False,False
+1492,58,FS,FS.APP,FS,1,1,True,True,False,False
+1493,58,FS,FS.APP,FS,1,1,True,True,False,False
+1494,58,FS,FS.APP,FS,1,1,True,True,False,False
+1495,58,FS,FS.APP,FS,1,1,True,True,False,False
+1496,58,FS,FS.APP,FS,1,1,True,True,False,False
+1497,58,FS,FS.APP,FS,1,1,True,True,False,False
+1498,58,FS,FS.COR,FS,1,1,True,True,False,False
+1500,58,FS,FS.APP,FS,1,1,True,True,False,False
+1501,58,FS,FS.APP,FS,1,1,True,True,False,False
+1502,58,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+1504,58,PE,PE.CAP,PE,1,1,True,True,False,False
+1505,58,PE,PE.CAP,PE,1,1,True,True,False,False
+1507,58,FS,FS.APP,FS,1,1,True,True,False,False
+1508,58,FS,FS.APP,FS,1,1,True,True,False,False
+1511,58,FS,FS.APP,FS,1,1,True,True,False,False
+1512,58,FS,FS.APP,FS,1,1,True,True,False,False
+1513,58,FS,FS.APP,FS,1,1,True,True,False,False
+1514,58,FS,FS.COR,FS,1,1,True,True,False,False
+1516,58,C,C.IOP,C,1,1,True,True,False,False
+1524,58,FS,FS.COR,FS,1,1,True,True,False,False
+1528,58,FS,FS.APP,FS,1,1,True,True,False,False
+1532,58,FS,FS.APP,FS,1,1,True,True,False,False
+1533,58,FS,FS.APP,FS,1,1,True,True,False,False
+1534,58,FS,FS.APP,FS,1,1,True,True,False,False
+1535,58,FS,FS.APP,FS,1,1,True,True,False,False
+1536,58,FS,FS.APP,FS,1,1,True,True,False,False
+1538,59,RE,RE.AVA,RE,1,1,True,True,False,False
+1543,59,SE,SE.CON,SE,1,1,True,True,False,False
+1545,59,FS,FS.APP,FS,1,1,True,True,False,False
+1546,59,FL,FL.INS,FL,1,1,True,True,False,False
+1547,59,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1548,59,PE,PE.RUT,PE,1,1,True,True,False,False
+1549,59,MN,MN.ANA,MN,1,1,True,True,False,False
+1550,59,PE,PE.TBE,PE,1,1,True,True,False,False
+1551,59,PE,PE.TBE,PE,1,1,True,True,False,False
+1552,59,FS,FS.APP,FS,1,1,True,True,False,False
+1553,59,FS,FS.APP,FS,1,1,True,True,False,False
+1554,59,FS,FS.COR,FS,1,1,True,True,False,False
+1555,59,MN; SE,MN.TST; SE.CON,MN; SE,2,2,True,True,False,False
+1556,59,IC,IC.OPE,IC,1,1,True,True,False,False
+1557,59,MN,MN.ANA; MN.MDF,MN,1,2,True,True,False,False
+1559,59,FS,FS.COR,FS,1,1,True,True,False,False
+1560,59,MN,MN.ANA; MN.TST,MN,1,2,True,True,False,False
+1561,59,RE,RE.FTO,RE,1,1,True,True,False,False
+1563,59,RE,RE.FTO,RE,1,1,True,True,False,False
+1565,59,FS; RE,FS.APP; RE.FTO,FS; RE,2,2,True,True,False,False
+1566,59,RE,RE.FTO,RE,1,1,True,True,False,False
+1567,59,RE,RE.FTO,RE,1,1,True,True,False,False
+1568,59,PE,PE.TBE,PE,1,1,True,True,False,False
+1569,59,MN,MN.ANA,MN,1,1,True,True,False,False
+1570,59,MN,MN.ANA,MN,1,1,True,True,False,False
+1571,59,FL,FL.ADA; FL.REP; FL.SCA,FL,1,3,True,True,False,False
+1572,59,C,C.CEX,C,1,1,True,True,False,False
+1574,59,SE,SE.AUT,SE,1,1,True,True,False,False
+1575,59,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+1576,59,RE,RE.FTO,RE,1,1,True,True,False,False
+1577,59,SE,SE.CON,SE,1,1,True,True,False,False
+1578,59,SE,SE.CON,SE,1,1,True,True,False,False
+1580,59,RE,RE.FTO,RE,1,1,True,True,False,False
+1583,59,SE,SE.CON,SE,1,1,True,True,False,False
+1585,59,SE,SE.INT,SE,1,1,True,True,False,False
+1544,59,RE,RE.FTO,RE,1,1,True,True,False,False
+1584,59,C,C.IOP,C,1,1,True,True,False,False
+1592,60,C,C.IOP,C,1,1,True,True,False,False
+1593,60,PE,PE.CAP,PE,1,1,True,True,False,False
+1594,60,PE; RE,PE.TBE; RE.AVA,PE; RE,2,2,True,True,False,False
+1595,60,FL,FL.ADA,FL,1,1,True,True,False,False
+1596,60,FL; MN,FL.SCA; MN.MDF,FL; MN,2,2,True,True,False,False
+1597,60,FL,FL.ADA,FL,1,1,True,True,False,False
+1602,60,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+1603,60,RE,RE.FAU,RE,1,1,True,True,False,False
+1604,60,RE,RE.FAU,RE,1,1,True,True,False,False
+1605,60,IC,IC.OPE,IC,1,1,True,True,False,False
+1606,60,FS,FS.APP,FS,1,1,True,True,False,False
+1608,60,IC,IC.LEA,IC,1,1,True,True,False,False
+1610,60,IC,IC.SDE,IC,1,1,True,True,False,False
+1612,60,FS,FS.APP,FS,1,1,True,True,False,False
+1613,60,FS,FS.APP,FS,1,1,True,True,False,False
+1614,60,FS,FS.APP,FS,1,1,True,True,False,False
+1615,60,FS,FS.APP,FS,1,1,True,True,False,False
+1617,60,FS,FS.APP,FS,1,1,True,True,False,False
+1619,60,IC,IC.OPE,IC,1,1,True,True,False,False
+1620,60,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+1598,60,C,C.IOP,C,1,1,True,True,False,False
+1627,61,FS,FS.COM,FS,1,1,True,True,False,False
+1630,61,FS,FS.COR,FS,1,1,True,True,False,False
+1637,61,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+1639,61,SE,SE.INT,SE,1,1,True,True,False,False
+1640,61,FL,FL.ADA,FL,1,1,True,True,False,False
+1642,61,PE,PE.TBE,PE,1,1,True,True,False,False
+1643,61,SE,SE.AUT,SE,1,1,True,True,False,False
+1646,61,SE,SE.CON,SE,1,1,True,True,False,False
+1647,61,FS,FS.APP,FS,1,1,True,True,False,False
+1651,61,FS,FS.APP,FS,1,1,True,True,False,False
+1653,61,FS,FS.COR,FS,1,1,True,True,False,False
+1670,61,FS,FS.APP,FS,1,1,True,True,False,False
+1675,61,FS,FS.APP,FS,1,1,True,True,False,False
+1680,62,FS,FS.APP,FS,1,1,True,True,False,False
+1681,62,FS,FS.APP,FS,1,1,True,True,False,False
+1682,62,FS,FS.APP,FS,1,1,True,True,False,False
+1683,62,FS,FS.APP,FS,1,1,True,True,False,False
+1684,62,FS,FS.APP,FS,1,1,True,True,False,False
+1685,62,FS,FS.APP,FS,1,1,True,True,False,False
+1693,62,FS,FS.APP,FS,1,1,True,True,False,False
+1694,62,FS,FS.APP,FS,1,1,True,True,False,False
+1695,62,C; MN,C.IOP; MN.MDF,C; MN,2,2,True,True,False,False
+1705,62,FS,FS.APP,FS,1,1,True,True,False,False
+1706,62,FS,FS.APP,FS,1,1,True,True,False,False
+1708,62,RE; SE,RE.REC; SE.CON; SE.INT,RE; SE,2,3,True,True,False,False
+1717,62,FS,FS.APP,FS,1,1,True,True,False,False
+1719,62,FS,FS.APP,FS,1,1,True,True,False,False
+1721,62,FS,FS.APP,FS,1,1,True,True,False,False
+1723,62,FS,FS.APP,FS,1,1,True,True,False,False
+1726,62,C,C.IOP,C,1,1,True,True,False,False
+1728,62,FS,FS.APP,FS,1,1,True,True,False,False
+1729,62,FS,FS.APP,FS,1,1,True,True,False,False
+1730,62,FS,FS.APP,FS,1,1,True,True,False,False
+1731,62,FS,FS.APP,FS,1,1,True,True,False,False
+1733,62,FS,FS.APP,FS,1,1,True,True,False,False
+1736,62,C,C.IOP,C,1,1,True,True,False,False
+1739,62,FS,FS.APP,FS,1,1,True,True,False,False
+1747,62,FS,FS.APP,FS,1,1,True,True,False,False
+1758,62,FS,FS.APP,FS,1,1,True,True,False,False
+1760,62,FS,FS.APP,FS,1,1,True,True,False,False
+1761,62,FL,FL.ADA,FL,1,1,True,True,False,False
+1762,62,FS,FS.APP,FS,1,1,True,True,False,False
+1765,62,FS,FS.APP,FS,1,1,True,True,False,False
+1768,62,FS,FS.APP,FS,1,1,True,True,False,False
+1769,62,FS,FS.APP,FS,1,1,True,True,False,False
+1771,62,FS,FS.APP,FS,1,1,True,True,False,False
+1773,62,FS,FS.APP,FS,1,1,True,True,False,False
+1775,62,FS,FS.APP,FS,1,1,True,True,False,False
+1778,62,FS,FS.APP,FS,1,1,True,True,False,False
+1782,62,FS,FS.APP,FS,1,1,True,True,False,False
+1783,62,FS,FS.APP,FS,1,1,True,True,False,False
+1786,62,FS,FS.APP,FS,1,1,True,True,False,False
+1795,62,FS,FS.APP,FS,1,1,True,True,False,False
+1759,62,C,C.CEX,C,1,1,True,True,False,False
+1718,62,C,C.IOP,C,1,1,True,True,False,False
+1798,63,FS,FS.COR,FS,1,1,True,True,False,False
+1799,63,SE,SE.CON,SE,1,1,True,True,False,False
+1800,63,SE,SE.ACC,SE,1,1,True,True,False,False
+1801,63,PE,PE.CAP,PE,1,1,True,True,False,False
+1803,63,FS,FS.APP,FS,1,1,True,True,False,False
+1805,63,SE,SE.AUT,SE,1,1,True,True,False,False
+1807,63,FS,FS.APP,FS,1,1,True,True,False,False
+1808,63,SE,SE.INT,SE,1,1,True,True,False,False
+1818,63,FS,FS.APP,FS,1,1,True,True,False,False
+1828,63,FS,FS.APP,FS,1,1,True,True,False,False
+1833,63,FS,FS.COR,FS,1,1,True,True,False,False
+1834,63,C,C.CEX,C,1,1,True,True,False,False
+1844,63,PE,PE.RUT,PE,1,1,True,True,False,False
+1846,63,PE,PE.RUT,PE,1,1,True,True,False,False
+1848,63,PE,PE.TBE,PE,1,1,True,True,False,False
+1849,63,RE,RE.AVA,RE,1,1,True,True,False,False
+1858,63,SE,SE.AUT; SE.CON; SE.INT,SE,1,3,True,True,False,False
+1859,63,SE,SE.INT,SE,1,1,True,True,False,False
+1860,63,SE,SE.CON,SE,1,1,True,True,False,False
+1863,63,FS,FS.APP,FS,1,1,True,True,False,False
+1871,63,FS,FS.APP,FS,1,1,True,True,False,False
+1872,63,FS,FS.APP,FS,1,1,True,True,False,False
+1875,63,IC,IC.ARE; IC.INC,IC,1,2,True,True,False,False
+1876,63,C,C.IOP,C,1,1,True,True,False,False
+1879,63,FS,FS.APP,FS,1,1,True,True,False,False
+1884,63,IC,IC.OPE; IC.SDE; IC.UEN,IC,1,3,True,True,False,False
+1886,63,IC,IC.LEA,IC,1,1,True,True,False,False
+1890,63,FS,FS.APP,FS,1,1,True,True,False,False
+1891,63,FS,FS.COR,FS,1,1,True,True,False,False
+1893,63,FS,FS.APP,FS,1,1,True,True,False,False
+1895,63,FS,FS.APP,FS,1,1,True,True,False,False
+1904,63,SE,SE.CON,SE,1,1,True,True,False,False
+1909,63,FS,FS.APP,FS,1,1,True,True,False,False
+1911,63,FS,FS.APP,FS,1,1,True,True,False,False
+1912,63,FS,FS.APP,FS,1,1,True,True,False,False
+1914,63,FS,FS.APP,FS,1,1,True,True,False,False
+1918,63,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+1919,63,FS,FS.APP,FS,1,1,True,True,False,False
+1920,63,FS,FS.APP,FS,1,1,True,True,False,False
+1921,63,FS,FS.APP,FS,1,1,True,True,False,False
+1926,63,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+1927,63,FS,FS.APP,FS,1,1,True,True,False,False
+1928,63,FS,FS.APP,FS,1,1,True,True,False,False
+1934,63,FS,FS.APP,FS,1,1,True,True,False,False
+1917,63,SE,SE.CON,SE,1,1,True,True,False,False
+1945,63,FS,FS.APP,FS,1,1,True,True,False,False
+1946,63,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+1955,63,FS,FS.APP,FS,1,1,True,True,False,False
+1956,63,FS,FS.APP,FS,1,1,True,True,False,False
+1957,63,FS,FS.APP,FS,1,1,True,True,False,False
+1958,63,FS,FS.APP,FS,1,1,True,True,False,False
+1960,63,FS,FS.APP,FS,1,1,True,True,False,False
+1962,63,FS,FS.APP,FS,1,1,True,True,False,False
+1964,63,FS,FS.APP,FS,1,1,True,True,False,False
+1965,63,FS,FS.APP,FS,1,1,True,True,False,False
+1966,63,FS,FS.APP,FS,1,1,True,True,False,False
+1967,63,FS,FS.APP,FS,1,1,True,True,False,False
+1969,63,FS,FS.APP,FS,1,1,True,True,False,False
+1937,63,SE,SE.CON,SE,1,1,True,True,False,False
+1971,63,FS,FS.APP,FS,1,1,True,True,False,False
+1972,63,FS,FS.APP,FS,1,1,True,True,False,False
+1973,63,FS,FS.APP,FS,1,1,True,True,False,False
+1974,63,FS,FS.APP,FS,1,1,True,True,False,False
+1975,63,FS,FS.APP,FS,1,1,True,True,False,False
+1976,63,FS,FS.APP,FS,1,1,True,True,False,False
+1977,63,FS,FS.APP,FS,1,1,True,True,False,False
+1978,63,FS,FS.APP,FS,1,1,True,True,False,False
+1979,63,FS,FS.APP,FS,1,1,True,True,False,False
+1980,63,FS,FS.APP,FS,1,1,True,True,False,False
+1982,63,FS,FS.APP,FS,1,1,True,True,False,False
+1970,63,SE,SE.CON,SE,1,1,True,True,False,False
+1821,63,SE,SE.INT,SE,1,1,True,True,False,False
+1822,63,PE,PE.CAP,PE,1,1,True,True,False,False
+1985,64,RE,RE.FAU,RE,1,1,True,True,False,False
+1986,64,PE,PE.TBE,PE,1,1,True,True,False,False
+1997,64,FS,FS.APP,FS,1,1,True,True,False,False
+1999,64,FS,FS.APP,FS,1,1,True,True,False,False
+2000,64,IC,IC.OPE,IC,1,1,True,True,False,False
+2003,64,IC,IC.OPE,IC,1,1,True,True,False,False
+2006,64,FS,FS.APP,FS,1,1,True,True,False,False
+2007,64,FL,FL.ADA,FL,1,1,True,True,False,False
+2022,65,FS,FS.APP,FS,1,1,True,True,False,False
+2009,65,FS,FS.COM,FS,1,1,True,True,False,False
+2010,65,IC,IC.OPE,IC,1,1,True,True,False,False
+2012,65,PE,PE.RUT,PE,1,1,True,True,False,False
+2013,65,SE,SE.INT; SE.RES,SE,1,2,True,True,False,False
+2020,65,FS,FS.APP,FS,1,1,True,True,False,False
+2018,65,IC,IC.OPE,IC,1,1,True,True,False,False
+2026,65,RE,RE.FAU,RE,1,1,True,True,False,False
+2027,65,FS,FS.APP,FS,1,1,True,True,False,False
+2029,65,FS,FS.APP,FS,1,1,True,True,False,False
+2030,65,FS,FS.COM,FS,1,1,True,True,False,False
+2033,65,FS,FS.APP,FS,1,1,True,True,False,False
+2034,65,FS,FS.APP,FS,1,1,True,True,False,False
+2035,65,FS,FS.APP,FS,1,1,True,True,False,False
+2036,65,FS,FS.APP,FS,1,1,True,True,False,False
+2037,65,FS,FS.APP,FS,1,1,True,True,False,False
+2038,65,FS,FS.APP,FS,1,1,True,True,False,False
+2039,65,FS,FS.APP,FS,1,1,True,True,False,False
+2058,66,IC,IC.SDE,IC,1,1,True,True,False,False
+2059,66,FS,FS.APP,FS,1,1,True,True,False,False
+2060,66,IC,IC.SDE,IC,1,1,True,True,False,False
+2067,66,IC,IC.LEA; IC.OPE; IC.SDE; IC.UEN,IC,1,4,True,True,False,False
+2071,66,IC,IC.SDE,IC,1,1,True,True,False,False
+2072,66,RE,RE.REC,RE,1,1,True,True,False,False
+2075,66,PE,PE.CAP,PE,1,1,True,True,False,False
+2086,66,FL,FL.ADA,FL,1,1,True,True,False,False
+2091,66,FS,FS.APP,FS,1,1,True,True,False,False
+2092,66,FS,FS.APP,FS,1,1,True,True,False,False
+2095,66,RE,RE.AVA,RE,1,1,True,True,False,False
+2096,66,SE,SE.CON,SE,1,1,True,True,False,False
+2099,66,RE,RE.FTO; RE.REC,RE,1,2,True,True,False,False
+2100,66,PE,PE.TBE,PE,1,1,True,True,False,False
+2101,66,PE,PE.TBE,PE,1,1,True,True,False,False
+2102,66,FL,FL.ADA,FL,1,1,True,True,False,False
+2103,66,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+2104,67,SE,SE.INT,SE,1,1,True,True,False,False
+2105,67,PE,PE.RUT; PE.TBE,PE,1,2,True,True,False,False
+2106,67,PE,PE.RUT,PE,1,1,True,True,False,False
+2107,67,SE,SE.INT,SE,1,1,True,True,False,False
+2109,67,SE,SE.CON,SE,1,1,True,True,False,False
+2110,67,SE,SE.CON,SE,1,1,True,True,False,False
+2111,67,SE,SE.CON,SE,1,1,True,True,False,False
+2112,67,SE,SE.CON,SE,1,1,True,True,False,False
+2114,67,SE,SE.CON,SE,1,1,True,True,False,False
+2116,67,FS,FS.APP,FS,1,1,True,True,False,False
+2118,67,RE,RE.AVA,RE,1,1,True,True,False,False
+2119,67,RE,RE.FTO,RE,1,1,True,True,False,False
+2120,67,IC,IC.INC,IC,1,1,True,True,False,False
+2121,67,IC,IC.INC,IC,1,1,True,True,False,False
+2122,67,IC,IC.OPE,IC,1,1,True,True,False,False
+2128,67,SE,SE.CON,SE,1,1,True,True,False,False
+2130,67,SE,SE.INT,SE,1,1,True,True,False,False
+2131,67,FL,FL.ADA,FL,1,1,True,True,False,False
+2135,67,C,C.IOP,C,1,1,True,True,False,False
+2138,67,C,C.IOP,C,1,1,True,True,False,False
+2139,67,C,C.IOP,C,1,1,True,True,False,False
+2140,67,C,C.IOP,C,1,1,True,True,False,False
+2142,67,FS,FS.APP,FS,1,1,True,True,False,False
+2143,67,FS,FS.APP,FS,1,1,True,True,False,False
+2152,67,IC,IC.SDE,IC,1,1,True,True,False,False
+2155,67,PE,PE.TBE,PE,1,1,True,True,False,False
+2159,67,FS,FS.APP,FS,1,1,True,True,False,False
+2160,67,RE,RE.AVA,RE,1,1,True,True,False,False
+2162,67,IC,IC.SDE,IC,1,1,True,True,False,False
+2164,67,FS,FS.APP,FS,1,1,True,True,False,False
+2167,67,FS,FS.APP,FS,1,1,True,True,False,False
+2171,67,FS,FS.APP,FS,1,1,True,True,False,False
+2177,67,FS,FS.APP,FS,1,1,True,True,False,False
+2182,67,FS,FS.APP,FS,1,1,True,True,False,False
+2183,67,FS,FS.APP,FS,1,1,True,True,False,False
+2185,67,FS,FS.APP,FS,1,1,True,True,False,False
+2197,67,FS,FS.APP,FS,1,1,True,True,False,False
+2201,67,FS,FS.APP,FS,1,1,True,True,False,False
+2202,67,FS,FS.APP,FS,1,1,True,True,False,False
+2203,67,FS,FS.APP,FS,1,1,True,True,False,False
+2204,67,FS,FS.APP,FS,1,1,True,True,False,False
+2208,67,FS,FS.APP,FS,1,1,True,True,False,False
+2136,67,C,C.IOP,C,1,1,True,True,False,False
+2141,67,C,C.IOP,C,1,1,True,True,False,False
+2115,67,RE,RE.AVA,RE,1,1,True,True,False,False
+2129,67,RE,RE.AVA,RE,1,1,True,True,False,False
+2217,68,SF,SF.FSA,SF,1,1,True,True,False,False
+2220,68,SF,SF.FSA,SF,1,1,True,True,False,False
+2221,68,FS,FS.COR,FS,1,1,True,True,False,False
+2222,68,FS,FS.APP,FS,1,1,True,True,False,False
+2223,68,FS,FS.APP,FS,1,1,True,True,False,False
+2225,68,FS,FS.APP,FS,1,1,True,True,False,False
+2226,68,SF,SF.FSA,SF,1,1,True,True,False,False
+2228,68,FS,FS.APP,FS,1,1,True,True,False,False
+2233,68,FS,FS.APP,FS,1,1,True,True,False,False
+2235,68,FS,FS.APP,FS,1,1,True,True,False,False
+2236,68,FS,FS.APP,FS,1,1,True,True,False,False
+2237,68,SF,SF.FSA,SF,1,1,True,True,False,False
+2239,68,SF,SF.OPC,SF,1,1,True,True,False,False
+2242,68,FS,FS.APP,FS,1,1,True,True,False,False
+2245,68,FS,FS.APP,FS,1,1,True,True,False,False
+2246,68,FS,FS.APP,FS,1,1,True,True,False,False
+2250,68,FS,FS.APP,FS,1,1,True,True,False,False
+2256,68,FS,FS.APP,FS,1,1,True,True,False,False
+2259,68,FS,FS.APP,FS,1,1,True,True,False,False
+2260,68,FS,FS.COR,FS,1,1,True,True,False,False
+2263,68,FS,FS.APP,FS,1,1,True,True,False,False
+2268,68,FS,FS.APP,FS,1,1,True,True,False,False
+2269,68,FS,FS.APP,FS,1,1,True,True,False,False
+2270,68,C,C.CEX,C,1,1,True,True,False,False
+2271,68,FS,FS.APP,FS,1,1,True,True,False,False
+2272,68,FS,FS.APP,FS,1,1,True,True,False,False
+2273,68,FS,FS.APP,FS,1,1,True,True,False,False
+2274,68,FS,FS.COR,FS,1,1,True,True,False,False
+2276,68,FS,FS.COR,FS,1,1,True,True,False,False
+2277,68,FS,FS.APP,FS,1,1,True,True,False,False
+2278,68,FS,FS.COR,FS,1,1,True,True,False,False
+2279,68,FS,FS.COR,FS,1,1,True,True,False,False
+2280,68,FS,FS.APP,FS,1,1,True,True,False,False
+2283,68,FS,FS.COR,FS,1,1,True,True,False,False
+2284,68,FS,FS.COR,FS,1,1,True,True,False,False
+2285,68,FS,FS.APP,FS,1,1,True,True,False,False
+2286,68,SF,SF.FSA,SF,1,1,True,True,False,False
+2287,68,RE,RE.FAU,RE,1,1,True,True,False,False
+2289,68,FS,FS.APP,FS,1,1,True,True,False,False
+2292,68,FS,FS.COR,FS,1,1,True,True,False,False
+2295,68,FS,FS.APP,FS,1,1,True,True,False,False
+2297,68,FS,FS.APP,FS,1,1,True,True,False,False
+2298,68,C,C.IOP,C,1,1,True,True,False,False
+2302,68,FS,FS.COR,FS,1,1,True,True,False,False
+2305,68,FS,FS.APP,FS,1,1,True,True,False,False
+2306,68,FS,FS.APP,FS,1,1,True,True,False,False
+2308,68,FS,FS.COR,FS,1,1,True,True,False,False
+2309,68,FS,FS.APP,FS,1,1,True,True,False,False
+2312,68,FS,FS.APP,FS,1,1,True,True,False,False
+2313,68,FS,FS.APP,FS,1,1,True,True,False,False
+2314,68,SF,SF.OPC; SF.RID,SF,1,2,True,True,False,False
+2316,68,FS,FS.APP,FS,1,1,True,True,False,False
+2317,68,FS,FS.COR,FS,1,1,True,True,False,False
+2322,68,FS,FS.APP,FS,1,1,True,True,False,False
+2323,68,FS,FS.COR,FS,1,1,True,True,False,False
+2324,68,FS,FS.APP,FS,1,1,True,True,False,False
+2327,68,FS,FS.APP,FS,1,1,True,True,False,False
+2329,68,FS,FS.COR,FS,1,1,True,True,False,False
+2331,68,FS,FS.APP,FS,1,1,True,True,False,False
+2332,68,FS,FS.COR,FS,1,1,True,True,False,False
+2333,68,FS,FS.APP,FS,1,1,True,True,False,False
+2334,68,FS,FS.COR,FS,1,1,True,True,False,False
+2336,68,FS,FS.APP,FS,1,1,True,True,False,False
+2338,68,FS,FS.APP,FS,1,1,True,True,False,False
+2339,68,FS,FS.APP,FS,1,1,True,True,False,False
+2341,68,FS,FS.COR,FS,1,1,True,True,False,False
+2344,68,SE,SE.CON,SE,1,1,True,True,False,False
+2345,68,FS,FS.APP,FS,1,1,True,True,False,False
+2347,68,SF,SF.OPC,SF,1,1,True,True,False,False
+2348,68,FS,FS.APP,FS,1,1,True,True,False,False
+2349,68,FS,FS.APP,FS,1,1,True,True,False,False
+2350,68,FS,FS.COR,FS,1,1,True,True,False,False
+2351,68,FS,FS.COR,FS,1,1,True,True,False,False
+2353,68,FS,FS.APP,FS,1,1,True,True,False,False
+2354,68,PE,PE.TBE,PE,1,1,True,True,False,False
+2356,68,FS,FS.APP,FS,1,1,True,True,False,False
+2357,68,FS,FS.APP,FS,1,1,True,True,False,False
+2359,68,FS,FS.COR,FS,1,1,True,True,False,False
+2360,68,FS,FS.COR,FS,1,1,True,True,False,False
+2361,68,FS,FS.APP,FS,1,1,True,True,False,False
+2362,68,FS,FS.APP,FS,1,1,True,True,False,False
+2363,68,FS,FS.COR,FS,1,1,True,True,False,False
+2367,68,FS,FS.APP,FS,1,1,True,True,False,False
+2368,68,SF,SF.FSA,SF,1,1,True,True,False,False
+2369,68,FS,FS.COR,FS,1,1,True,True,False,False
+2370,68,FS,FS.COR,FS,1,1,True,True,False,False
+2371,68,FS,FS.APP,FS,1,1,True,True,False,False
+2372,68,SF,SF.OPC,SF,1,1,True,True,False,False
+2373,68,SF,SF.RID,SF,1,1,True,True,False,False
+2375,68,FS,FS.APP,FS,1,1,True,True,False,False
+2376,68,FS,FS.APP,FS,1,1,True,True,False,False
+2377,68,FS,FS.COR,FS,1,1,True,True,False,False
+2378,68,FS,FS.APP,FS,1,1,True,True,False,False
+2379,68,FS,FS.COR,FS,1,1,True,True,False,False
+2380,68,FS,FS.APP,FS,1,1,True,True,False,False
+2381,68,FS,FS.APP,FS,1,1,True,True,False,False
+2382,68,SF,SF.HAW,SF,1,1,True,True,False,False
+2383,68,FS,FS.COR,FS,1,1,True,True,False,False
+2384,68,PE; SF,PE.TBE; SF.HAW,PE; SF,2,2,True,True,False,False
+2385,68,FS,FS.COR,FS,1,1,True,True,False,False
+2386,68,FS; SF,FS.COR; SF.FSA; SF.OPC,FS; SF,2,3,True,True,False,False
+2387,68,SF,SF.OPC,SF,1,1,True,True,False,False
+2388,68,SF,SF.OPC,SF,1,1,True,True,False,False
+2389,68,IC,IC.ARE,IC,1,1,True,True,False,False
+2390,68,FS,FS.COR,FS,1,1,True,True,False,False
+2391,68,FS,FS.COR,FS,1,1,True,True,False,False
+2392,68,FS,FS.APP,FS,1,1,True,True,False,False
+2394,68,FS,FS.APP,FS,1,1,True,True,False,False
+2395,68,FS,FS.APP,FS,1,1,True,True,False,False
+2397,68,FS,FS.COR,FS,1,1,True,True,False,False
+2398,68,IC,IC.ARE,IC,1,1,True,True,False,False
+2399,68,FS,FS.COR,FS,1,1,True,True,False,False
+2400,68,FS,FS.APP,FS,1,1,True,True,False,False
+2401,68,SF,SF.OPC,SF,1,1,True,True,False,False
+2402,68,FS,FS.APP,FS,1,1,True,True,False,False
+2406,68,FS,FS.APP,FS,1,1,True,True,False,False
+2410,68,FS,FS.COR,FS,1,1,True,True,False,False
+2416,69,PE,PE.TBE,PE,1,1,True,True,False,False
+2420,70,FS,FS.APP,FS,1,1,True,True,False,False
+2421,70,FS,FS.APP,FS,1,1,True,True,False,False
+2422,70,FS,FS.APP,FS,1,1,True,True,False,False
+2423,70,FS,FS.APP,FS,1,1,True,True,False,False
+2426,70,FS,FS.APP,FS,1,1,True,True,False,False
+2427,70,FS,FS.APP,FS,1,1,True,True,False,False
+2428,70,FS,FS.APP,FS,1,1,True,True,False,False
+2429,70,FS,FS.APP,FS,1,1,True,True,False,False
+2431,70,FS,FS.APP,FS,1,1,True,True,False,False
+2432,70,FS,FS.COR,FS,1,1,True,True,False,False
+2433,70,FS,FS.APP,FS,1,1,True,True,False,False
+2435,70,FS,FS.APP,FS,1,1,True,True,False,False
+2453,70,FS,FS.APP,FS,1,1,True,True,False,False
+2424,70,FS,FS.APP,FS,1,1,True,True,False,False
+2425,70,FS,FS.APP,FS,1,1,True,True,False,False
+2430,70,FS,FS.APP,FS,1,1,True,True,False,False
+2434,70,FS,FS.APP,FS,1,1,True,True,False,False
+2436,70,FS,FS.APP,FS,1,1,True,True,False,False
+2438,70,FS,FS.APP,FS,1,1,True,True,False,False
+2439,70,FS,FS.APP,FS,1,1,True,True,False,False
+2441,70,FS,FS.APP,FS,1,1,True,True,False,False
+2442,70,FS,FS.APP,FS,1,1,True,True,False,False
+2443,70,FS,FS.APP,FS,1,1,True,True,False,False
+2444,70,FS,FS.APP,FS,1,1,True,True,False,False
+2445,70,FS,FS.APP,FS,1,1,True,True,False,False
+2446,70,FS,FS.APP,FS,1,1,True,True,False,False
+2447,70,FS,FS.APP,FS,1,1,True,True,False,False
+2448,70,FS,FS.APP,FS,1,1,True,True,False,False
+2449,70,FS,FS.APP,FS,1,1,True,True,False,False
+2450,70,FS,FS.APP,FS,1,1,True,True,False,False
+2451,70,FS,FS.APP,FS,1,1,True,True,False,False
+2456,70,IC,IC.ARE,IC,1,1,True,True,False,False
+2458,70,SE,SE.AUT,SE,1,1,True,True,False,False
+2459,70,SE,SE.AUT,SE,1,1,True,True,False,False
+2460,70,SE,SE.AUT,SE,1,1,True,True,False,False
+2461,70,FS,FS.APP,FS,1,1,True,True,False,False
+2470,70,FS,FS.APP,FS,1,1,True,True,False,False
+2471,70,SE,SE.CON,SE,1,1,True,True,False,False
+2476,70,FS,FS.APP,FS,1,1,True,True,False,False
+2478,70,FS,FS.APP,FS,1,1,True,True,False,False
+2480,70,FS,FS.APP,FS,1,1,True,True,False,False
+2481,70,FS,FS.APP,FS,1,1,True,True,False,False
+2492,70,FS,FS.APP,FS,1,1,True,True,False,False
+2494,70,FS,FS.APP,FS,1,1,True,True,False,False
+2495,70,FS,FS.APP,FS,1,1,True,True,False,False
+2496,70,FS,FS.APP,FS,1,1,True,True,False,False
+2499,70,C,C.IOP,C,1,1,True,True,False,False
+2500,70,C,C.IOP,C,1,1,True,True,False,False
+2501,70,C,C.IOP,C,1,1,True,True,False,False
+2502,70,C,C.IOP,C,1,1,True,True,False,False
+2503,70,C,C.IOP,C,1,1,True,True,False,False
+2504,70,C,C.IOP,C,1,1,True,True,False,False
+2505,70,C,C.IOP,C,1,1,True,True,False,False
+2506,70,C,C.IOP,C,1,1,True,True,False,False
+2507,70,C,C.IOP,C,1,1,True,True,False,False
+2508,70,C,C.IOP,C,1,1,True,True,False,False
+2509,70,FS,FS.APP,FS,1,1,True,True,False,False
+2511,70,FS,FS.APP,FS,1,1,True,True,False,False
+2512,70,FS,FS.APP,FS,1,1,True,True,False,False
+2513,70,C,C.IOP,C,1,1,True,True,False,False
+2514,70,FS,FS.APP,FS,1,1,True,True,False,False
+2515,70,FS,FS.APP,FS,1,1,True,True,False,False
+2517,70,C,C.IOP,C,1,1,True,True,False,False
+2518,70,C,C.IOP,C,1,1,True,True,False,False
+2519,70,C,C.IOP,C,1,1,True,True,False,False
+2520,70,C,C.IOP,C,1,1,True,True,False,False
+2521,70,C,C.IOP,C,1,1,True,True,False,False
+2522,70,C,C.IOP,C,1,1,True,True,False,False
+2523,70,C,C.IOP,C,1,1,True,True,False,False
+2524,70,C,C.IOP,C,1,1,True,True,False,False
+2525,70,C,C.IOP,C,1,1,True,True,False,False
+2526,70,FS,FS.APP,FS,1,1,True,True,False,False
+2527,70,C,C.IOP,C,1,1,True,True,False,False
+2528,70,C,C.IOP,C,1,1,True,True,False,False
+2529,70,C,C.IOP,C,1,1,True,True,False,False
+2530,70,C,C.IOP,C,1,1,True,True,False,False
+2531,70,C,C.IOP,C,1,1,True,True,False,False
+2532,70,FS,FS.APP,FS,1,1,True,True,False,False
+2533,70,FS,FS.APP,FS,1,1,True,True,False,False
+2534,70,FS,FS.APP,FS,1,1,True,True,False,False
+2535,70,FS,FS.APP,FS,1,1,True,True,False,False
+2536,70,FS,FS.APP,FS,1,1,True,True,False,False
+2537,70,FS,FS.APP,FS,1,1,True,True,False,False
+2538,70,FS,FS.APP,FS,1,1,True,True,False,False
+2539,70,FS,FS.APP,FS,1,1,True,True,False,False
+2540,70,FS,FS.APP,FS,1,1,True,True,False,False
+2541,70,FS,FS.APP,FS,1,1,True,True,False,False
+2542,70,FS,FS.APP,FS,1,1,True,True,False,False
+2543,70,FS,FS.APP,FS,1,1,True,True,False,False
+2544,70,FS,FS.APP,FS,1,1,True,True,False,False
+2545,70,FS,FS.APP,FS,1,1,True,True,False,False
+2546,70,FS,FS.APP,FS,1,1,True,True,False,False
+2547,70,FS,FS.APP,FS,1,1,True,True,False,False
+2548,70,FS,FS.APP,FS,1,1,True,True,False,False
+2549,70,FS,FS.APP,FS,1,1,True,True,False,False
+2550,70,FS,FS.APP,FS,1,1,True,True,False,False
+2551,70,FS,FS.APP,FS,1,1,True,True,False,False
+2552,70,FS,FS.APP,FS,1,1,True,True,False,False
+2553,70,FS,FS.APP,FS,1,1,True,True,False,False
+2554,70,FS,FS.COM,FS,1,1,True,True,False,False
+2555,70,FS,FS.COM,FS,1,1,True,True,False,False
+2556,70,FS,FS.COM,FS,1,1,True,True,False,False
+2557,70,SE,SE.CON,SE,1,1,True,True,False,False
+2558,70,FS,FS.APP,FS,1,1,True,True,False,False
+2559,70,FS,FS.COM,FS,1,1,True,True,False,False
+2560,70,FS,FS.COM,FS,1,1,True,True,False,False
+2561,70,FS,FS.APP,FS,1,1,True,True,False,False
+2562,70,FS,FS.APP,FS,1,1,True,True,False,False
+2563,70,FS,FS.APP,FS,1,1,True,True,False,False
+2564,70,FS,FS.APP,FS,1,1,True,True,False,False
+2565,70,FS,FS.APP,FS,1,1,True,True,False,False
+2566,70,FS,FS.APP,FS,1,1,True,True,False,False
+2567,70,FS,FS.COR,FS,1,1,True,True,False,False
+2608,71,RE,RE.AVA,RE,1,1,True,True,False,False
+2569,71,FS,FS.APP,FS,1,1,True,True,False,False
+2570,71,FS,FS.COR,FS,1,1,True,True,False,False
+2571,71,RE,RE.AVA; RE.FTO,RE,1,2,True,True,False,False
+2572,71,FL,FL.SCA,FL,1,1,True,True,False,False
+2579,71,C,C.IOP,C,1,1,True,True,False,False
+2580,71,FS,FS.APP,FS,1,1,True,True,False,False
+2581,71,RE,RE.FAU,RE,1,1,True,True,False,False
+2582,71,RE,RE.FAU,RE,1,1,True,True,False,False
+2583,71,FS,FS.APP,FS,1,1,True,True,False,False
+2584,71,FS,FS.APP,FS,1,1,True,True,False,False
+2585,71,C,C.IOP,C,1,1,True,True,False,False
+2586,71,C; PE,C.IOP; PE.TBE,C; PE,2,2,True,True,False,False
+2591,71,FS,FS.APP,FS,1,1,True,True,False,False
+2592,71,PE,PE.CAP,PE,1,1,True,True,False,False
+2593,71,FS,FS.APP,FS,1,1,True,True,False,False
+2594,71,PE,PE.TBE,PE,1,1,True,True,False,False
+2595,71,FS,FS.APP,FS,1,1,True,True,False,False
+2596,71,C,C.IOP,C,1,1,True,True,False,False
+2597,71,SE,SE.CON,SE,1,1,True,True,False,False
+2598,71,RE,RE.REC,RE,1,1,True,True,False,False
+2599,71,RE,RE.REC,RE,1,1,True,True,False,False
+2600,71,SE,SE.INT,SE,1,1,True,True,False,False
+2601,71,SE,SE.INT,SE,1,1,True,True,False,False
+2602,71,SE,SE.INT,SE,1,1,True,True,False,False
+2603,71,RE,RE.REC,RE,1,1,True,True,False,False
+2604,71,RE,RE.REC,RE,1,1,True,True,False,False
+2605,71,RE,RE.REC,RE,1,1,True,True,False,False
+2607,71,PE,PE.TBE,PE,1,1,True,True,False,False
+2609,71,PE,PE.TBE,PE,1,1,True,True,False,False
+2610,71,RE,RE.AVA,RE,1,1,True,True,False,False
+2611,71,RE,RE.AVA,RE,1,1,True,True,False,False
+2612,71,RE,RE.AVA,RE,1,1,True,True,False,False
+2613,71,RE,RE.AVA,RE,1,1,True,True,False,False
+2614,71,RE,RE.AVA,RE,1,1,True,True,False,False
+2616,71,PE,PE.CAP,PE,1,1,True,True,False,False
+2617,71,PE,PE.CAP,PE,1,1,True,True,False,False
+2618,71,PE,PE.CAP,PE,1,1,True,True,False,False
+2620,71,FS,FS.APP,FS,1,1,True,True,False,False
+2621,71,FS,FS.APP,FS,1,1,True,True,False,False
+2622,71,PE,PE.TBE,PE,1,1,True,True,False,False
+2623,71,C,C.IOP,C,1,1,True,True,False,False
+2624,71,MN,MN.REU,MN,1,1,True,True,False,False
+2626,71,FS,FS.APP,FS,1,1,True,True,False,False
+2627,71,FS,FS.APP,FS,1,1,True,True,False,False
+2628,71,FS,FS.APP,FS,1,1,True,True,False,False
+2629,71,FS,FS.APP,FS,1,1,True,True,False,False
+2630,71,FS,FS.APP,FS,1,1,True,True,False,False
+2631,71,FS,FS.APP,FS,1,1,True,True,False,False
+2632,71,FS,FS.APP,FS,1,1,True,True,False,False
+2633,71,FS,FS.APP,FS,1,1,True,True,False,False
+2634,71,FS,FS.APP,FS,1,1,True,True,False,False
+2635,71,FS,FS.APP,FS,1,1,True,True,False,False
+2636,71,FS,FS.APP,FS,1,1,True,True,False,False
+2637,71,FS,FS.APP,FS,1,1,True,True,False,False
+2638,71,C,C.IOP,C,1,1,True,True,False,False
+2640,71,FS,FS.APP,FS,1,1,True,True,False,False
+2642,71,PE,PE.CAP,PE,1,1,True,True,False,False
+2643,71,MN,MN.TST,MN,1,1,True,True,False,False
+2644,71,FS,FS.APP,FS,1,1,True,True,False,False
+2646,71,FS,FS.APP,FS,1,1,True,True,False,False
+2647,71,SE,SE.CON,SE,1,1,True,True,False,False
+2648,71,FS,FS.APP,FS,1,1,True,True,False,False
+2649,71,RE,RE.FTO,RE,1,1,True,True,False,False
+2650,71,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+2651,71,FS,FS.APP,FS,1,1,True,True,False,False
+2652,71,FS,FS.APP,FS,1,1,True,True,False,False
+2653,71,FS,FS.APP,FS,1,1,True,True,False,False
+2654,71,PE,PE.TBE,PE,1,1,True,True,False,False
+2655,71,FS,FS.APP,FS,1,1,True,True,False,False
+2656,71,C,C.IOP,C,1,1,True,True,False,False
+2657,71,C,C.IOP,C,1,1,True,True,False,False
+2663,71,FS,FS.APP,FS,1,1,True,True,False,False
+2665,71,SE,SE.INT,SE,1,1,True,True,False,False
+2666,71,RE,RE.FTO,RE,1,1,True,True,False,False
+2668,71,FS,FS.APP,FS,1,1,True,True,False,False
+2670,71,RE,RE.REC,RE,1,1,True,True,False,False
+2679,71,SE,SE.CON,SE,1,1,True,True,False,False
+2690,72,FS; SE,FS.COR; SE.CON,FS; SE,2,2,True,True,False,False
+2702,72,IC; MN,IC.OPE; MN.ANA,IC; MN,2,2,True,True,False,False
+2681,72,IC,IC.OPE,IC,1,1,True,True,False,False
+2685,72,FS,FS.APP,FS,1,1,True,True,False,False
+2687,72,FS,FS.APP,FS,1,1,True,True,False,False
+2688,72,FS,FS.APP,FS,1,1,True,True,False,False
+2691,72,FS,FS.APP,FS,1,1,True,True,False,False
+2692,72,FS,FS.APP,FS,1,1,True,True,False,False
+2695,72,IC,IC.OPE,IC,1,1,True,True,False,False
+2696,72,RE,RE.REC,RE,1,1,True,True,False,False
+2697,72,RE,RE.REC,RE,1,1,True,True,False,False
+2698,72,RE,RE.AVA,RE,1,1,True,True,False,False
+2700,72,IC,IC.SDE,IC,1,1,True,True,False,False
+2704,72,MN,MN.MDF,MN,1,1,True,True,False,False
+2706,72,IC,IC.OPE,IC,1,1,True,True,False,False
+2707,72,PE,PE.CAP,PE,1,1,True,True,False,False
+2709,72,RE,RE.REC,RE,1,1,True,True,False,False
+2713,72,FS,FS.APP,FS,1,1,True,True,False,False
+2717,72,FS,FS.APP,FS,1,1,True,True,False,False
+2718,72,FS,FS.APP,FS,1,1,True,True,False,False
+2721,72,FS,FS.APP,FS,1,1,True,True,False,False
+2727,72,FS,FS.APP,FS,1,1,True,True,False,False
+2730,72,FS,FS.APP,FS,1,1,True,True,False,False
+2739,72,FS,FS.APP,FS,1,1,True,True,False,False
+2741,72,FS,FS.APP,FS,1,1,True,True,False,False
+2742,73,FS,FS.APP,FS,1,1,True,True,False,False
+2749,73,RE,RE.AVA,RE,1,1,True,True,False,False
+2752,73,RE,RE.FAU,RE,1,1,True,True,False,False
+2754,73,FS,FS.APP,FS,1,1,True,True,False,False
+2757,73,FS,FS.APP,FS,1,1,True,True,False,False
+2758,73,FS,FS.APP,FS,1,1,True,True,False,False
+2760,73,FS,FS.APP,FS,1,1,True,True,False,False
+2761,73,FS,FS.APP,FS,1,1,True,True,False,False
+2762,73,FS,FS.APP,FS,1,1,True,True,False,False
+2763,73,FS,FS.APP,FS,1,1,True,True,False,False
+2772,73,FS,FS.APP,FS,1,1,True,True,False,False
+2773,73,PE,PE.TBE,PE,1,1,True,True,False,False
+2774,73,PE,PE.TBE,PE,1,1,True,True,False,False
+2777,73,IC,IC.UAS,IC,1,1,True,True,False,False
+2778,73,FL,FL.ADA,FL,1,1,True,True,False,False
+2781,73,IC,IC.UAS,IC,1,1,True,True,False,False
+2783,73,RE,RE.AVA,RE,1,1,True,True,False,False
+2787,73,IC,IC.LEA; IC.OPE,IC,1,2,True,True,False,False
+2794,73,PE,PE.TBE,PE,1,1,True,True,False,False
+2803,73,FS,FS.APP,FS,1,1,True,True,False,False
+2805,73,FS,FS.APP,FS,1,1,True,True,False,False
+2806,73,FS,FS.APP,FS,1,1,True,True,False,False
+2809,73,FS,FS.APP,FS,1,1,True,True,False,False
+2810,73,FS,FS.APP,FS,1,1,True,True,False,False
+2811,73,FS,FS.APP,FS,1,1,True,True,False,False
+2812,73,FS,FS.APP,FS,1,1,True,True,False,False
+2813,73,FS,FS.APP,FS,1,1,True,True,False,False
+2815,73,FS,FS.APP,FS,1,1,True,True,False,False
+2816,73,FS,FS.APP,FS,1,1,True,True,False,False
+2817,73,FS,FS.APP,FS,1,1,True,True,False,False
+2818,73,FS,FS.APP,FS,1,1,True,True,False,False
+2819,73,FS,FS.APP,FS,1,1,True,True,False,False
+2820,73,FS,FS.APP,FS,1,1,True,True,False,False
+2822,73,FS,FS.APP,FS,1,1,True,True,False,False
+2823,73,FS,FS.APP,FS,1,1,True,True,False,False
+2824,73,FS,FS.APP,FS,1,1,True,True,False,False
+2825,73,FS,FS.APP,FS,1,1,True,True,False,False
+2826,73,FS,FS.APP,FS,1,1,True,True,False,False
+2829,73,FS,FS.APP,FS,1,1,True,True,False,False
+2830,73,FS,FS.APP,FS,1,1,True,True,False,False
+2831,73,FS,FS.APP,FS,1,1,True,True,False,False
+2833,73,FS,FS.APP,FS,1,1,True,True,False,False
+2834,73,FS,FS.APP,FS,1,1,True,True,False,False
+2835,73,FS,FS.APP,FS,1,1,True,True,False,False
+2836,73,FS,FS.APP,FS,1,1,True,True,False,False
+2837,73,FS,FS.APP,FS,1,1,True,True,False,False
+2838,73,FS,FS.APP,FS,1,1,True,True,False,False
+2839,73,FS,FS.APP,FS,1,1,True,True,False,False
+2840,73,FS,FS.APP,FS,1,1,True,True,False,False
+2841,73,FS,FS.APP,FS,1,1,True,True,False,False
+2843,73,FS,FS.APP,FS,1,1,True,True,False,False
+2844,73,FS,FS.APP,FS,1,1,True,True,False,False
+2845,73,FS,FS.APP,FS,1,1,True,True,False,False
+2847,73,FS,FS.APP,FS,1,1,True,True,False,False
+2848,73,FS,FS.APP,FS,1,1,True,True,False,False
+2849,73,FS,FS.APP,FS,1,1,True,True,False,False
+2850,73,FS,FS.APP,FS,1,1,True,True,False,False
+2852,73,FS,FS.APP,FS,1,1,True,True,False,False
+2854,73,FS,FS.APP,FS,1,1,True,True,False,False
+2856,73,FS,FS.APP,FS,1,1,True,True,False,False
+2857,73,FS,FS.APP,FS,1,1,True,True,False,False
+2858,73,FS,FS.APP,FS,1,1,True,True,False,False
+2859,73,FS,FS.APP,FS,1,1,True,True,False,False
+2860,73,FS,FS.APP,FS,1,1,True,True,False,False
+2867,74,PE,PE.TBE,PE,1,1,True,True,False,False
+2870,74,RE,RE.REC,RE,1,1,True,True,False,False
+2879,75,SE,SE.RES,SE,1,1,True,True,False,False
+2896,75,SE,SE.RES,SE,1,1,True,True,False,False
+2903,76,IC,IC.OPE,IC,1,1,True,True,False,False
+2950,76,FS; PE,FS.COR; PE.CAP,FS; PE,2,2,True,True,False,False
+2909,76,IC,IC.OPE; IC.SDE,IC,1,2,True,True,False,False
+2910,76,SE,SE.INT,SE,1,1,True,True,False,False
+2911,76,SE,SE.AUT,SE,1,1,True,True,False,False
+2912,76,RE,RE.REC,RE,1,1,True,True,False,False
+2916,76,SE,SE.CON,SE,1,1,True,True,False,False
+2917,76,SE,SE.CON,SE,1,1,True,True,False,False
+2918,76,IC,IC.OPE,IC,1,1,True,True,False,False
+2919,76,SE,SE.ACC,SE,1,1,True,True,False,False
+2923,76,SE,SE.CON,SE,1,1,True,True,False,False
+2926,76,SE,SE.ACC,SE,1,1,True,True,False,False
+2927,76,PE,PE.RUT,PE,1,1,True,True,False,False
+2928,76,RE,RE.AVA,RE,1,1,True,True,False,False
+2929,76,SE,SE.INT; SE.RES,SE,1,2,True,True,False,False
+2930,76,PE,PE.TBE,PE,1,1,True,True,False,False
+2931,76,C,C.IOP,C,1,1,True,True,False,False
+2932,76,FL,FL.INS,FL,1,1,True,True,False,False
+2933,76,FL,FL.ADA,FL,1,1,True,True,False,False
+2935,76,C,C.IOP,C,1,1,True,True,False,False
+2941,76,SE,SE.ACC,SE,1,1,True,True,False,False
+2942,76,SE,SE.CON,SE,1,1,True,True,False,False
+2943,76,MN,MN.MDF,MN,1,1,True,True,False,False
+2944,76,SE,SE.CON,SE,1,1,True,True,False,False
+2945,76,FS,FS.APP,FS,1,1,True,True,False,False
+2948,76,SE,SE.CON,SE,1,1,True,True,False,False
+2949,76,FS,FS.APP,FS,1,1,True,True,False,False
+2954,76,SE,SE.INT; SE.RES,SE,1,2,True,True,False,False
+2963,76,SE,SE.CON,SE,1,1,True,True,False,False
+2964,76,RE; SE,RE.AVA; SE.AUT,RE; SE,2,2,True,True,False,False
+2965,76,SE,SE.CON,SE,1,1,True,True,False,False
+2967,76,FL,FL.ADA,FL,1,1,True,True,False,False
+2983,77,SE,SE.CON,SE,1,1,True,True,False,False
+2984,77,SE,SE.CON,SE,1,1,True,True,False,False
+2985,77,SE,SE.RES,SE,1,1,True,True,False,False
+2986,77,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+2987,77,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+2991,77,RE,RE.REC,RE,1,1,True,True,False,False
+2992,77,SE,SE.INT,SE,1,1,True,True,False,False
+2993,77,RE,RE.REC,RE,1,1,True,True,False,False
+2994,77,RE,RE.REC,RE,1,1,True,True,False,False
+2995,77,RE,RE.REC,RE,1,1,True,True,False,False
+2996,77,RE,RE.REC,RE,1,1,True,True,False,False
+2997,77,RE,RE.REC,RE,1,1,True,True,False,False
+2998,77,RE,RE.REC,RE,1,1,True,True,False,False
+3014,77,RE,RE.FTO,RE,1,1,True,True,False,False
+3015,77,RE,RE.AVA,RE,1,1,True,True,False,False
+3016,77,RE,RE.AVA,RE,1,1,True,True,False,False
+3017,77,FS,FS.APP,FS,1,1,True,True,False,False
+3026,77,SE,SE.CON,SE,1,1,True,True,False,False
+3027,77,FS,FS.APP,FS,1,1,True,True,False,False
+3044,77,FS,FS.APP,FS,1,1,True,True,False,False
+3049,77,FS,FS.COM,FS,1,1,True,True,False,False
+3053,77,FS,FS.APP,FS,1,1,True,True,False,False
+3057,77,FS,FS.APP,FS,1,1,True,True,False,False
+3076,78,FS,FS.APP,FS,1,1,True,True,False,False
+3077,78,FS,FS.APP,FS,1,1,True,True,False,False
+3079,78,FL,FL.ADA,FL,1,1,True,True,False,False
+3080,78,PE,PE.RUT,PE,1,1,True,True,False,False
+3081,78,FL,FL.ADA,FL,1,1,True,True,False,False
+3090,78,FS,FS.COR,FS,1,1,True,True,False,False
+3105,79,SE,SE.ACC,SE,1,1,True,True,False,False
+3100,79,IC,IC.OPE; IC.UEN; IC.UEP,IC,1,3,True,True,False,False
+3101,79,RE,RE.AVA,RE,1,1,True,True,False,False
+3102,79,RE,RE.AVA,RE,1,1,True,True,False,False
+3103,79,RE,RE.AVA,RE,1,1,True,True,False,False
+3106,79,PE,PE.TBE,PE,1,1,True,True,False,False
+3107,79,FS,FS.APP,FS,1,1,True,True,False,False
+3109,79,SE,SE.CON,SE,1,1,True,True,False,False
+3110,79,FS,FS.APP,FS,1,1,True,True,False,False
+3111,79,RE,RE.AVA,RE,1,1,True,True,False,False
+3113,79,FS,FS.APP,FS,1,1,True,True,False,False
+3119,79,FS,FS.APP,FS,1,1,True,True,False,False
+3123,79,FS,FS.APP,FS,1,1,True,True,False,False
+3124,79,FS,FS.COM,FS,1,1,True,True,False,False
+3175,80,IC,IC.OPE,IC,1,1,True,True,False,False
+3125,80,FS,FS.APP,FS,1,1,True,True,False,False
+3126,80,FS,FS.APP,FS,1,1,True,True,False,False
+3127,80,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+3128,80,FS,FS.APP,FS,1,1,True,True,False,False
+3130,80,FS,FS.APP,FS,1,1,True,True,False,False
+3131,80,FS,FS.APP,FS,1,1,True,True,False,False
+3132,80,FS,FS.APP,FS,1,1,True,True,False,False
+3133,80,FS,FS.APP,FS,1,1,True,True,False,False
+3134,80,FS,FS.APP,FS,1,1,True,True,False,False
+3135,80,FS,FS.APP,FS,1,1,True,True,False,False
+3136,80,FS,FS.APP,FS,1,1,True,True,False,False
+3137,80,FS,FS.APP,FS,1,1,True,True,False,False
+3138,80,FS,FS.APP,FS,1,1,True,True,False,False
+3139,80,FS,FS.APP,FS,1,1,True,True,False,False
+3140,80,FS,FS.APP,FS,1,1,True,True,False,False
+3141,80,FS,FS.APP,FS,1,1,True,True,False,False
+3142,80,FS,FS.APP,FS,1,1,True,True,False,False
+3143,80,FS,FS.APP,FS,1,1,True,True,False,False
+3144,80,FS,FS.APP,FS,1,1,True,True,False,False
+3146,80,FS,FS.APP,FS,1,1,True,True,False,False
+3147,80,FS,FS.APP,FS,1,1,True,True,False,False
+3149,80,FS,FS.APP,FS,1,1,True,True,False,False
+3150,80,FS,FS.APP,FS,1,1,True,True,False,False
+3153,80,PE; RE,PE.CAP; RE.AVA,PE; RE,2,2,True,True,False,False
+3156,80,FL,FL.ADA,FL,1,1,True,True,False,False
+3157,80,IC,IC.INC; IC.UAS,IC,1,2,True,True,False,False
+3161,80,SE,SE.CON,SE,1,1,True,True,False,False
+3165,80,IC,IC.SDE,IC,1,1,True,True,False,False
+3166,80,FS,FS.APP,FS,1,1,True,True,False,False
+3170,80,C,C.IOP,C,1,1,True,True,False,False
+3171,80,C,C.IOP,C,1,1,True,True,False,False
+3172,80,SE,SE.AUT,SE,1,1,True,True,False,False
+3173,80,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+3174,80,SE,SE.CON,SE,1,1,True,True,False,False
+3176,80,FS,FS.APP,FS,1,1,True,True,False,False
+3178,80,FS,FS.APP,FS,1,1,True,True,False,False
+3177,80,SE,SE.CON,SE,1,1,True,True,False,False
+3179,81,IC; RE,IC.UEP; RE.FTO,IC; RE,2,2,True,True,False,False
+3180,81,SE,SE.AUT; SE.CON; SE.INT,SE,1,3,True,True,False,False
+3183,82,FS,FS.APP,FS,1,1,True,True,False,False
+3184,82,FS,FS.APP,FS,1,1,True,True,False,False
+3192,82,FS,FS.APP,FS,1,1,True,True,False,False
+3210,82,FS,FS.APP,FS,1,1,True,True,False,False
+3221,82,FS,FS.APP,FS,1,1,True,True,False,False
+3223,82,FS,FS.COR,FS,1,1,True,True,False,False
+3225,82,SE,SE.NRE,SE,1,1,True,True,False,False
+3226,82,FS,FS.APP,FS,1,1,True,True,False,False
+3234,82,FS,FS.APP,FS,1,1,True,True,False,False
+3239,82,IC,IC.ARE; IC.INC,IC,1,2,True,True,False,False
+3243,82,MN,MN.TST,MN,1,1,True,True,False,False
+3252,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3254,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3256,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3258,82,FS,FS.APP,FS,1,1,True,True,False,False
+3264,82,SE,SE.CON,SE,1,1,True,True,False,False
+3265,82,FS,FS.APP,FS,1,1,True,True,False,False
+3268,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3275,82,C,C.IOP,C,1,1,True,True,False,False
+3276,82,SE,SE.ACC,SE,1,1,True,True,False,False
+3284,82,RE,RE.FTO,RE,1,1,True,True,False,False
+3309,82,FS,FS.APP,FS,1,1,True,True,False,False
+3312,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3313,82,FS,FS.APP,FS,1,1,True,True,False,False
+3327,82,FS,FS.APP,FS,1,1,True,True,False,False
+3328,82,FS,FS.APP,FS,1,1,True,True,False,False
+3330,82,C,C.IOP,C,1,1,True,True,False,False
+3331,82,FS,FS.COR,FS,1,1,True,True,False,False
+3332,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3335,82,FS,FS.APP,FS,1,1,True,True,False,False
+3343,82,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+3346,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3349,82,FS,FS.APP,FS,1,1,True,True,False,False
+3351,82,FS,FS.APP,FS,1,1,True,True,False,False
+3352,82,FS,FS.APP,FS,1,1,True,True,False,False
+3354,82,FS,FS.APP,FS,1,1,True,True,False,False
+3355,82,FS,FS.APP,FS,1,1,True,True,False,False
+3356,82,FS,FS.APP,FS,1,1,True,True,False,False
+3357,82,FS,FS.APP,FS,1,1,True,True,False,False
+3359,82,FS,FS.COR,FS,1,1,True,True,False,False
+3363,82,FS,FS.APP,FS,1,1,True,True,False,False
+3390,82,SE,SE.AUT,SE,1,1,True,True,False,False
+3397,82,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+3401,82,FS,FS.COR,FS,1,1,True,True,False,False
+3402,82,FS,FS.COR,FS,1,1,True,True,False,False
+3404,82,FS,FS.APP,FS,1,1,True,True,False,False
+3407,82,FS,FS.APP,FS,1,1,True,True,False,False
+3408,82,FS,FS.APP,FS,1,1,True,True,False,False
+3411,82,FS,FS.APP,FS,1,1,True,True,False,False
+3413,82,FS,FS.APP,FS,1,1,True,True,False,False
+3416,82,FS,FS.APP,FS,1,1,True,True,False,False
+3417,82,FS,FS.APP,FS,1,1,True,True,False,False
+3418,82,FS,FS.APP,FS,1,1,True,True,False,False
+3420,82,FS,FS.COR,FS,1,1,True,True,False,False
+3422,82,FS,FS.APP,FS,1,1,True,True,False,False
+3423,82,FS,FS.COR,FS,1,1,True,True,False,False
+3426,83,FS,FS.COR,FS,1,1,True,True,False,False
+3427,83,PE,PE.TBE,PE,1,1,True,True,False,False
+3428,83,PE,PE.TBE,PE,1,1,True,True,False,False
+3429,83,FS,FS.COR,FS,1,1,True,True,False,False
+3430,83,PE,PE.TBE,PE,1,1,True,True,False,False
+3431,83,FS,FS.COR,FS,1,1,True,True,False,False
+3433,83,IC,IC.OPE,IC,1,1,True,True,False,False
+3441,83,PE,PE.TBE,PE,1,1,True,True,False,False
+3444,83,IC,IC.OPE,IC,1,1,True,True,False,False
+3447,83,FS,FS.APP,FS,1,1,True,True,False,False
+3458,84,FL,FL.SCA,FL,1,1,True,True,False,False
+3459,84,FS,FS.APP,FS,1,1,True,True,False,False
+3467,84,PE,PE.CAP,PE,1,1,True,True,False,False
+3480,84,FS,FS.APP,FS,1,1,True,True,False,False
+3486,84,C,C.IOP,C,1,1,True,True,False,False
+3488,84,FS,FS.COR,FS,1,1,True,True,False,False
+3490,84,FS,FS.APP,FS,1,1,True,True,False,False
+3493,84,FS,FS.APP,FS,1,1,True,True,False,False
+3494,84,C,C.IOP,C,1,1,True,True,False,False
+3499,84,FS,FS.COR,FS,1,1,True,True,False,False
+3503,84,FS,FS.APP,FS,1,1,True,True,False,False
+3506,84,FS,FS.COR,FS,1,1,True,True,False,False
+3510,84,FS,FS.COR,FS,1,1,True,True,False,False
+3473,84,IC,IC.OPE,IC,1,1,True,True,False,False
+3515,85,IC,IC.OPE,IC,1,1,True,True,False,False
+3521,85,FS,FS.APP,FS,1,1,True,True,False,False
+3532,85,MN,MN.ANA,MN,1,1,True,True,False,False
+3534,85,MN,MN.ANA,MN,1,1,True,True,False,False
+3535,85,FS,FS.APP,FS,1,1,True,True,False,False
+3541,85,FS,FS.APP,FS,1,1,True,True,False,False
+3544,85,FS,FS.APP,FS,1,1,True,True,False,False
+3546,85,FS,FS.APP,FS,1,1,True,True,False,False
+3547,85,FS,FS.APP,FS,1,1,True,True,False,False
+3550,85,FS,FS.APP,FS,1,1,True,True,False,False
+3552,85,FS,FS.APP,FS,1,1,True,True,False,False
+3554,85,FS,FS.COR,FS,1,1,True,True,False,False
+3555,85,FS,FS.COR,FS,1,1,True,True,False,False
+3556,85,FS,FS.COR,FS,1,1,True,True,False,False
+3557,85,FS,FS.COR,FS,1,1,True,True,False,False
+3559,85,FS,FS.APP,FS,1,1,True,True,False,False
+3562,85,IC,IC.UEP,IC,1,1,True,True,False,False
+3563,85,IC,IC.OPE,IC,1,1,True,True,False,False
+3564,85,FS,FS.APP,FS,1,1,True,True,False,False
+3565,85,FS,FS.APP,FS,1,1,True,True,False,False
+3589,86,FS; SE,FS.APP; SE.INT,FS; SE,2,2,True,True,False,False
+3570,86,SE,SE.INT,SE,1,1,True,True,False,False
+3573,86,FS,FS.APP,FS,1,1,True,True,False,False
+3574,86,FS,FS.COR,FS,1,1,True,True,False,False
+3575,86,FS,FS.COR,FS,1,1,True,True,False,False
+3576,86,FS,FS.APP; FS.COM,FS,1,2,True,True,False,False
+3577,86,FS,FS.COR,FS,1,1,True,True,False,False
+3579,86,FS,FS.COR,FS,1,1,True,True,False,False
+3580,86,IC,IC.ARE,IC,1,1,True,True,False,False
+3583,86,FS,FS.COR,FS,1,1,True,True,False,False
+3586,86,IC,IC.ARE,IC,1,1,True,True,False,False
+3587,86,FS,FS.APP,FS,1,1,True,True,False,False
+3590,86,FS,FS.APP,FS,1,1,True,True,False,False
+3591,86,FS,FS.APP,FS,1,1,True,True,False,False
+3593,86,FS,FS.COR,FS,1,1,True,True,False,False
+3594,86,FS,FS.APP,FS,1,1,True,True,False,False
+3595,86,FS,FS.APP,FS,1,1,True,True,False,False
+3597,86,SE,SE.ACC; SE.NRE,SE,1,2,True,True,False,False
+3598,86,SE,SE.ACC,SE,1,1,True,True,False,False
+3599,86,FS,FS.APP,FS,1,1,True,True,False,False
+3601,86,FS,FS.APP,FS,1,1,True,True,False,False
+3602,86,FS,FS.APP,FS,1,1,True,True,False,False
+3603,86,FS,FS.APP,FS,1,1,True,True,False,False
+3609,86,FS,FS.APP,FS,1,1,True,True,False,False
+3620,88,C,C.IOP,C,1,1,True,True,False,False
+3614,88,PE,PE.TBE,PE,1,1,True,True,False,False
+3616,88,SE,SE.AUT,SE,1,1,True,True,False,False
+3617,88,SE,SE.AUT; SE.CON,SE,1,2,True,True,False,False
+3619,88,PE,PE.TBE,PE,1,1,True,True,False,False
+3632,89,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+3633,89,RE,RE.REC,RE,1,1,True,True,False,False
+3634,89,SE,SE.AUT,SE,1,1,True,True,False,False
+3636,89,SE,SE.AUT,SE,1,1,True,True,False,False
+3638,89,SE,SE.INT,SE,1,1,True,True,False,False
+3640,89,FS,FS.APP,FS,1,1,True,True,False,False
+3643,89,SE,SE.ACC; SE.RES,SE,1,2,True,True,False,False
+3647,89,FS,FS.APP,FS,1,1,True,True,False,False
+3651,89,FS,FS.COM,FS,1,1,True,True,False,False
+3654,89,FL,FL.SCA,FL,1,1,True,True,False,False
+3657,89,SE,SE.CON; SE.INT,SE,1,2,True,True,False,False
+3660,89,FS,FS.COR,FS,1,1,True,True,False,False
+3661,89,FS,FS.COR,FS,1,1,True,True,False,False
+3665,90,MN,MN.MDF,MN,1,1,True,True,False,False
+3666,90,PE,PE.RUT; PE.TBE,PE,1,2,True,True,False,False
+3670,90,IC,IC.ARE,IC,1,1,True,True,False,False
+3675,90,SE,SE.INT,SE,1,1,True,True,False,False
+3677,90,IC; RE,IC.UEP; RE.FTO,IC; RE,2,2,True,True,False,False
