@@ -1,0 +1,6 @@
+hypothesis,criterion,proposed_threshold,frozen_specification_approved,final_approval_reconciled
+H1,Minimum adjusted risk difference,0.03,False,False
+H2,Minimum average precision gain,0.03,False,False
+H3,Minimum hierarchical risk reduction,0.02,False,False
+H3,Maximum specificity loss,0.05,False,False
+H3,Maximum correct child recall loss,0.02,False,False

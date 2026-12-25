@@ -1,0 +1,13 @@
+outer_fold,syntheticID,fine_candidate,parent_candidate,fine_eligible,parent_eligible
+1,synthetic_0,FS.APP,FS,True,True
+1,synthetic_1,,FS,False,True
+1,synthetic_2,PE.TBE,PE,True,True
+1,synthetic_3,FS.APP,FS,True,True
+2,synthetic_0,FS.APP,FS,True,True
+2,synthetic_1,,,False,False
+2,synthetic_2,PE.TBE,PE,True,True
+2,synthetic_3,,,False,False
+3,synthetic_0,FS.APP,FS,True,True
+3,synthetic_1,,,False,False
+3,synthetic_2,PE.TBE,PE,True,True
+3,synthetic_3,FS.APP,FS,True,True

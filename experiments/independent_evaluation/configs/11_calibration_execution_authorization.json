@@ -1,0 +1,34 @@
+{
+  "research_name": "DSHC",
+  "mode": "EMPIRICAL",
+  "access_kind": "CALIBRATION_ONLY",
+  "approved_at": "2026-12-17T11:50:40.299491+00:00",
+  "researcher_explicit_approval": true,
+  "approval_method": "EXPLICIT_CLI_APPROVAL",
+  "independent_prediction_authorized": true,
+  "reserved_calibration_access_authorized": true,
+  "permitted_roles": [
+    "calibration"
+  ],
+  "permitted_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "operations": {
+    "operational_inputs": true,
+    "evaluation_targets": true
+  },
+  "additional_model_training_authorized": false,
+  "probability_recalibration_authorized": true,
+  "empirical_threshold_calibration_authorized": true,
+  "primary_model_retraining_authorized": false,
+  "primary_action_risk_recalibration_authorized": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "guard_contract_sha256": "3ec4bbcced32027ec536479dac884858de0051c5f07e24ef1404e041af8c36e7",
+  "calibration_runner_sha256": "4af34d4708bbce5c57a33414836c98f3cd1686905af5fd5d155cb000c22344ad",
+  "primary_runner_sha256": "b8422d772c52518b838cd093902c2ceb9ca0f4b121f3d726f0e27023d2d928c6",
+  "readiness_contract_sha256": "ed4a8ddadce036152c4de7fb5d7331206f9d42595ac4cf7854c545b825967592",
+  "frozen_release_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b"
+}

@@ -1,0 +1,5 @@
+case,status,risk_difference,risk_present,risk_absent,adjusted_odds_ratio,coefficient,design_columns,matrix_rank,separation
+COMPLETE_SEPARATION,COMPLETE_SEPARATION,,,,,,8.0,8.0,COMPLETE_SEPARATION
+CONSTANT_PREDICTOR,CONSTANT_PREDICTOR,,,,,,,,
+RANK_DEFICIENT,RANK_DEFICIENT,,,,,,8.0,7.0,
+SINGLE_CLASS_OUTCOME,SINGLE_CLASS_OUTCOME,,,,,,,,

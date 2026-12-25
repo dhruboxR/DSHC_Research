@@ -1,0 +1,82 @@
+{
+  "research_name": "DSHC",
+  "amendment_id": "DSHC_v1_Calibration_Reconciliation_01",
+  "created_at": "2026-12-16T21:52:27.405081+00:00",
+  "researcher_explicit_approval": true,
+  "approval_status": "APPROVED",
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_error_metric": "average_precision",
+  "primary_error_probability_source": "Original uncalibrated probabilities",
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "coverage_grid": [
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "aurc": {
+    "aggregation": "Retained requirement weighted",
+    "integration": "Unnormalized trapezoidal area",
+    "domain": "Common feasible registered coverage range",
+    "minimum_common_points": 2,
+    "extrapolate_to_zero": false,
+    "undefined_if_insufficient_common_range": true,
+    "approved": true
+  },
+  "empirical_threshold_calibration": {
+    "risk_targets": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "minimum_retained_records": 30,
+    "role": "SECONDARY_EXPLORATORY",
+    "target_source": "Research planning targets",
+    "practitioner_validated": false,
+    "selection_scope": "Current outer reserved calibration",
+    "test_threshold_adjustment": false,
+    "formal_risk_guarantee": false,
+    "approved": true
+  },
+  "probability_recalibration": {
+    "method": "Logistic sigmoid on clipped probability logits",
+    "estimators": [
+      "E03",
+      "E04"
+    ],
+    "fit_separately_per_outer_fold": true,
+    "role": "SECONDARY",
+    "epsilon": 1e-06,
+    "regularization_C": 1.0,
+    "solver": "lbfgs",
+    "minimum_calibration_records": 30,
+    "positive_slope_required": true,
+    "parameter_tuning": false,
+    "single_class_fallback": null,
+    "infeasible_policy": "Report unavailable",
+    "approved": true
+  },
+  "primary_action_risk_recalibration": false,
+  "D02_probability_recalibration": false,
+  "primary_classification_threshold": 0.5,
+  "synthetic_recalibration_validation": true,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "hypotheses_tested": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/configs/05B_aurc_calibration_contract.json": "c3040a2b01bef8f333cce56e6430cad5cdbb5345c3796b51f59e34789615dc81",
+    "experiments/independent_evaluation/outputs/validated/05B_aurc_calibration_integration_manifest.json": "254b5767527877ca679271946c663e69ba055c97565cb4a023efac342bfab0b6",
+    "experiments/independent_evaluation/configs/01B_practical_effect_calibration_contract.json": "b5c7896dcf0aa95697ce4568348b3cadea84f59d0ddbc3e668d0b82ae00e96db"
+  }
+}

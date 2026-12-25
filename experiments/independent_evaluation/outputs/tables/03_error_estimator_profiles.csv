@@ -1,0 +1,7 @@
+estimator,outer_fold,features,training_records,synthetic_records,maximum_repeat_difference,status
+E03,1,155,860,4,0.0,VALIDATED
+E04,1,156,860,4,0.0,VALIDATED
+E03,2,155,934,4,0.0,VALIDATED
+E04,2,156,934,4,0.0,VALIDATED
+E03,3,155,779,4,0.0,VALIDATED
+E04,3,156,779,4,0.0,VALIDATED

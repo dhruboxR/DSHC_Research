@@ -1,0 +1,10 @@
+outer_fold,defect,input_records,selected_records,predictions_preserved,operational_membership_feature,status
+1,non_conformance,6,3,True,False,VALIDATED
+1,non_singularity,6,3,True,False,VALIDATED
+1,ambiguity_cue_present,6,3,True,False,VALIDATED
+2,non_conformance,6,3,True,False,VALIDATED
+2,non_singularity,6,3,True,False,VALIDATED
+2,ambiguity_cue_present,6,3,True,False,VALIDATED
+3,non_conformance,6,3,True,False,VALIDATED
+3,non_singularity,6,3,True,False,VALIDATED
+3,ambiguity_cue_present,6,3,True,False,VALIDATED

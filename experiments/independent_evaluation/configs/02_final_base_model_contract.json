@@ -1,0 +1,151 @@
+{
+  "research_name": "DSHC",
+  "phase": 9,
+  "created_at": "2026-12-16T19:48:23.399190+00:00",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_defect": "non_conformance",
+  "primary_population": "primary",
+  "training_scope": "Current outer development only",
+  "final_tuning_stage": "final_refit_tuning",
+  "final_tuning_roles": [
+    "refit_tuning_fit",
+    "refit_tuning_validation"
+  ],
+  "final_training_records": {
+    "1": 860,
+    "2": 934,
+    "3": 779
+  },
+  "classification_threshold": 0.5,
+  "defect_threshold": 0.5,
+  "C_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "classifier_selection_metric": "Mean validation child micro-F1",
+  "defect_selection_metric": "Mean validation average precision",
+  "tie_break": "First candidate in registered grid",
+  "tfidf": {
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 20000,
+    "sublinear_tf": true,
+    "lowercase": true,
+    "norm": "l2",
+    "stop_words": null
+  },
+  "logistic_regression": {
+    "solver": "lbfgs",
+    "regularization": "L2",
+    "max_iter": 2000,
+    "class_weight": null,
+    "random_state": 42
+  },
+  "expected_final_models": 6,
+  "verified_final_model_artifacts": 3,
+  "reuse_existing_final_models_preferred": true,
+  "model_deserialization_performed": false,
+  "synthetic_inference_validated": false,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "hypotheses_tested": false,
+  "registered_models": [
+    {
+      "model_id": "B02",
+      "outer_fold": 1,
+      "target": "hierarchical_classification",
+      "source_register": "experiments/baselines/outputs/tables/04_B02_final_refit_register.csv",
+      "model_path": "experiments/baselines/models/B02/04_B02_outer_01_final.joblib",
+      "model_exists": true,
+      "model_sha256": "091ab21c5b223ea280c038f7fc9786696d5dc0d9d56f39276f28b5b90067254c",
+      "registered_hash_verified": true,
+      "selected_C": 10.0,
+      "C_verified": true,
+      "training_records": 860,
+      "training_count_verified": true,
+      "model_deserialized": false,
+      "status": "VERIFIED_REFIT_ARTIFACT",
+      "candidate_records": 1
+    },
+    {
+      "model_id": "B02",
+      "outer_fold": 2,
+      "target": "hierarchical_classification",
+      "source_register": "experiments/baselines/outputs/tables/04_B02_final_refit_register.csv",
+      "model_path": "experiments/baselines/models/B02/04_B02_outer_02_final.joblib",
+      "model_exists": true,
+      "model_sha256": "489d9b406de3ed90d0bdb66d79bad77936ec468744da4b9aab5d8f0003f6987a",
+      "registered_hash_verified": true,
+      "selected_C": 10.0,
+      "C_verified": true,
+      "training_records": 934,
+      "training_count_verified": true,
+      "model_deserialized": false,
+      "status": "VERIFIED_REFIT_ARTIFACT",
+      "candidate_records": 1
+    },
+    {
+      "model_id": "B02",
+      "outer_fold": 3,
+      "target": "hierarchical_classification",
+      "source_register": "experiments/baselines/outputs/tables/04_B02_final_refit_register.csv",
+      "model_path": "experiments/baselines/models/B02/04_B02_outer_03_final.joblib",
+      "model_exists": true,
+      "model_sha256": "7f8e5ea9ab617db1af7eca68ddb9795264a6c0e3f54494f9a02e177f91295055",
+      "registered_hash_verified": true,
+      "selected_C": 10.0,
+      "C_verified": true,
+      "training_records": 779,
+      "training_count_verified": true,
+      "model_deserialized": false,
+      "status": "VERIFIED_REFIT_ARTIFACT",
+      "candidate_records": 1
+    },
+    {
+      "model_id": "D02",
+      "outer_fold": 1,
+      "model_path": null,
+      "selected_C": null,
+      "training_records": null,
+      "model_sha256": null,
+      "status": "RECONCILIATION_REQUIRED",
+      "candidate_records": 0
+    },
+    {
+      "model_id": "D02",
+      "outer_fold": 2,
+      "model_path": null,
+      "selected_C": null,
+      "training_records": null,
+      "model_sha256": null,
+      "status": "RECONCILIATION_REQUIRED",
+      "candidate_records": 0
+    },
+    {
+      "model_id": "D02",
+      "outer_fold": 3,
+      "model_path": null,
+      "selected_C": null,
+      "training_records": null,
+      "model_sha256": null,
+      "status": "RECONCILIATION_REQUIRED",
+      "candidate_records": 0
+    }
+  ],
+  "source_artifacts": {
+    "experiments/independent_evaluation/configs/01B_practical_effect_calibration_contract.json": "b5c7896dcf0aa95697ce4568348b3cadea84f59d0ddbc3e668d0b82ae00e96db",
+    "experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py": "2610e6cb6cf268f4dffc97eb3604ecce061547121b2c5c0fd5492fb525c37989",
+    "experiments/baselines/scripts/05_specification_defect_baselines.py": "d54d934b14115be8d62e4c94ed7b4b014a4d6a3085212d50ca2640dca0613fdb",
+    "experiments/baselines/scripts/dshc_training_preprocessing.py": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84",
+    "experiments/baselines/scripts/dshc_dataset_loader.py": "cd96c6dd8ade1435e2972e7b92b477d27b82f2ba1124835c8ded9e72b8ab6712",
+    "experiments/baselines/outputs/tables/04_B02_final_refit_register.csv": "c0cf587a9e0ca7d3532e505a9d699ff99532bee95871b91758260c7f274389e0"
+  }
+}

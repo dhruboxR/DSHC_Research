@@ -1,0 +1,48 @@
+{
+  "access_kind": "OUTER_TEST_ONLY",
+  "additional_model_training_authorized": false,
+  "association_sensitivity_runner_contract_sha256": "41ac897b862349b83465554554f6cde2751555a04b3f2387888721fa6e0d0d12",
+  "association_sensitivity_runner_sha256": "8d224cd8e5ef3582d0f4c59e48103e5049585f61b069797e6ee6b7c976773c3b",
+  "calibration_completion_sha256": "8669410f218aba125d5475984eba9420bd8c96673f667739cc0c522c44860d35",
+  "calibration_runner_sha256": "4af34d4708bbce5c57a33414836c98f3cd1686905af5fd5d155cb000c22344ad",
+  "empirical_threshold_calibration_authorized": false,
+  "exploratory_scope_approval_sha256": "cc2ee9a48bdedc75c87ff208b9ea3af03a2afaf1fec4a14386ee8c351efb6d85",
+  "formal_hypothesis_testing_authorized": true,
+  "frozen_release_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "guard_contract_sha256": "3ec4bbcced32027ec536479dac884858de0051c5f07e24ef1404e041af8c36e7",
+  "independent_prediction_authorized": true,
+  "mode": "EMPIRICAL",
+  "operations": {
+    "evaluation_targets": true,
+    "operational_inputs": true
+  },
+  "outcome_runner_contract_sha256": "0edff614a206bfc3252496cd4004ccb5c006dd789c1bcb66909c92b8a587deeb",
+  "outcome_runner_sha256": "cce8c14ce872108ee7e35b026e060bff6b071027f602932c0cab33582ea036cd",
+  "outer_test_access_authorized": true,
+  "outer_test_readiness_contract_sha256": "46496ec475e7d7562ce625451e946d0991b6dbfe2ceb255e3c2a9fa5979b5ffb",
+  "outer_test_runner_contract_sha256": "c1b209b4ac5227451466a637bd19a4e92cc26d4016a47a68ac3c4318b71b383c",
+  "outer_test_runner_sha256": "f76adda0c8a1fd0dc2c4e2a5bfcab9896321617d0699d56509c56202318d59f2",
+  "permitted_outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "permitted_roles": [
+    "test"
+  ],
+  "prediction_lock_required": true,
+  "primary_action_risk_recalibration_authorized": false,
+  "primary_model_retraining_authorized": false,
+  "primary_runner_sha256": "b8422d772c52518b838cd093902c2ceb9ca0f4b121f3d726f0e27023d2d928c6",
+  "probability_recalibration_authorized": false,
+  "readiness_contract_sha256": "ed4a8ddadce036152c4de7fb5d7331206f9d42595ac4cf7854c545b825967592",
+  "research_name": "DSHC",
+  "researcher_explicit_approval": true,
+  "reserved_calibration_access_authorized": false,
+  "secondary_runner_contract_sha256": "fc591647fca4e28df4a3629a3211ecca52a2e8674f6e4b0dc5b7f03c92d6f286",
+  "secondary_runner_sha256": "5a5720e9e72e11be1a1d807e4aaea0615d4a312616439d35c8e41c4465ece296",
+  "sensitivity_runner_contract_sha256": "a547dfca28e992ea9046b0025a44f309a7b2abb477acca9973c3446d51e8fc48",
+  "sensitivity_runner_sha256": "5d8f0cb99611595b6118d282a4973db3bfe142a740d8cf0df5d8cb97431313da",
+  "statistical_runner_contract_sha256": "ebb624739489b2e28c6f955c7c41e6074fc9e46a1e24c3575abdca6e193eb998",
+  "statistical_runner_sha256": "1c57aa327f6cb80ed21f54c2dac260ea57c9f87980a3733e194b93a97490b15b"
+}

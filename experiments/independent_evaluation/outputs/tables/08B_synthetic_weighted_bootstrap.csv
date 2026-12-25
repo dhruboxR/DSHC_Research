@@ -1,0 +1,3 @@
+hypothesis,weighting,confidence,point_estimate,requested_replicates,valid_replicates,undefined_replicates,valid_fraction,ci_lower,ci_upper,interval_available
+H1,EQUAL_COMPONENT,0.95,0.21092330369021825,100,100,0,1.0,0.1085955537515675,0.31361438338259556,True
+H1,EQUAL_COMPONENT,0.9833333333333333,0.21092330369021825,100,100,0,1.0,0.10097388301689966,0.34627495486586074,True

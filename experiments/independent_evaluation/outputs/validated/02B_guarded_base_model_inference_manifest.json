@@ -1,0 +1,46 @@
+{
+  "status": "COMPLETED",
+  "frozen_artifacts_verified": 422,
+  "models_loaded": 6,
+  "synthetic_model_record_pairs": 24,
+  "prediction_guard_checks": 42,
+  "validation_checks": 1503,
+  "failed_validation_checks": 0,
+  "input_artifacts": {
+    "experiments/independent_evaluation/configs/02A_reconciled_final_base_model_contract.json": "ec7bb3cfc4cfbbaea3962ce439138e8e4d92bf3e8d534a7269ced0361e252049",
+    "experiments/independent_evaluation/outputs/validated/02A_final_base_model_reconciliation_manifest.json": "a2968dc2b3818d7fa3caf00896ade72acb79956bcdfa32707db85c436f0773d6",
+    "experiments/baselines/scripts/dshc_logistic_baseline.py": "8054c2588fedca5913574381a909ead593a850a5a65de411377d52c8a889e74f",
+    "experiments/baselines/scripts/dshc_defect_baselines.py": "fae1f808a9ce0a27aa23d0e31af79bf686a82c7bb72213274e93b3a4088d8200",
+    "experiments/baselines/scripts/dshc_training_preprocessing.py": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84",
+    "experiments/baselines/models/B02/04_B02_outer_01_final.joblib": "091ab21c5b223ea280c038f7fc9786696d5dc0d9d56f39276f28b5b90067254c",
+    "experiments/baselines/models/B02/04_B02_outer_02_final.joblib": "489d9b406de3ed90d0bdb66d79bad77936ec468744da4b9aab5d8f0003f6987a",
+    "experiments/baselines/models/B02/04_B02_outer_03_final.joblib": "7f8e5ea9ab617db1af7eca68ddb9795264a6c0e3f54494f9a02e177f91295055",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib": "6abf58b2093e6c7f80e8877005456ff59c0fe3db1bf3ef645285f0925806999a",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib": "4b13f63f07ad7849933e39b79ac0742548a0deb711ca8357251e7301f84236d9",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib": "8f8361dd77cf31ccb94f3e4b76b891eb0a8b1c2a235c20c96eebeec932ef2625"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/02B_synthetic_inference_profiles.csv",
+      "sha256": "c0209391e175df7a7e1a4de69625ae018e005b8ec206fdb0753513b5e719f381"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/02B_inference_guard_checks.csv",
+      "sha256": "730690a731f1f9de38003fbdfcfb3705a9791f5ae669ff9692d87dd0d58e5055"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/02B_final_training_population_checks.csv",
+      "sha256": "093430fcb39d1a772e4a58941bd6ecda6e2e24222534161c20dc8b2f88bc3703"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/02B_validation_checks.csv",
+      "sha256": "983f4909472fd1c36d85dd49f282fb323470808d2026d7ca9fe11ff19cfb3916"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/02B_base_model_inference_contract.json",
+      "sha256": "91414a8c5609c25e40b0d9e0e9df5dc2aad991667c196fd4b1955ae3bffbf0a3"
+    }
+  ],
+  "model_training_performed": false,
+  "reserved_data_loaded": false
+}

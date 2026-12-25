@@ -1,0 +1,4 @@
+outer_fold,policy,records,forced_classifier_outputs,nonempty_outputs,empty_outputs,valid_automated_coverage,nominal_full_population_reference,risk_evaluated
+1,S00,4,4,3,1,0.75,True,False
+2,S00,4,4,2,2,0.5,True,False
+3,S00,4,4,3,1,0.75,True,False

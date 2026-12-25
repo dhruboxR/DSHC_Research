@@ -1,0 +1,7 @@
+model_id,outer_fold,expected_training_records,status
+B02,1,860,VERIFIED
+B02,2,934,VERIFIED
+B02,3,779,VERIFIED
+D02,1,860,VERIFIED
+D02,2,934,VERIFIED
+D02,3,779,VERIFIED

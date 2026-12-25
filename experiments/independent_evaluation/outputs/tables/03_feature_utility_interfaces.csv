@@ -1,0 +1,7 @@
+source,function,signature
+experiments/baselines/scripts/dshc_operational_features.py,binary_entropy,p
+experiments/baselines/scripts/dshc_operational_features.py,uncertainty_summary,"p, mask"
+experiments/baselines/scripts/dshc_operational_features.py,prediction_structure,"p, prevalence"
+experiments/baselines/scripts/dshc_operational_features.py,build_features,"probabilities, trainable, prevalence, linguistic, defect_probability, target_names, linguistic_names, parent_count=9"
+experiments/baselines/scripts/dshc_canonical_features.py,canonical_name,name
+experiments/baselines/scripts/dshc_canonical_features.py,canonicalize,"frame, expected_columns"

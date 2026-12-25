@@ -1,0 +1,34 @@
+{
+  "research_name": "DSHC",
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "coverage_grid_source": "secondary_coverage_targets",
+  "registered_coverage_grid": [
+    0.6,
+    0.7,
+    0.9,
+    1.0
+  ],
+  "aurc_aggregation": "Pool hierarchical losses using retained requirement counts across outer folds",
+  "proposed_aurc_convention": "Unnormalized trapezoidal area on the common feasible registered coverage grid; no extrapolation to zero coverage",
+  "aurc_convention_approval_pending": true,
+  "synthetic_aurc_validated": true,
+  "synthetic_threshold_transfer_validated": true,
+  "calibration_risk_guarantee": false,
+  "empirical_calibration_target_finalized": false,
+  "probability_recalibration_implemented": false,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "hypotheses_tested": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/configs/05A_secondary_selective_policy_contract.json": "b302801438e49fb49170ac938794dd3eccb905bbfa4e5937417058a28f61b9c9",
+    "experiments/independent_evaluation/outputs/validated/05A_secondary_selective_policy_manifest.json": "8f193488096100a60e9323b9c8afa79362301496ad6ee101179cea62f722987a",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/09_selective_inference_policy.json": "0cc79dbab6a6942829aaf7a3ffe0e01b92b17988d6775c96b7bbb426ed53d9ab",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py": "e5f7d7df631c045a246495b6c879d95fd847d8973292e8f67f7916405ec5feed"
+  }
+}

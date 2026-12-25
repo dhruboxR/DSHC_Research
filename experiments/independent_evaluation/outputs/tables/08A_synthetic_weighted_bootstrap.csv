@@ -1,0 +1,3 @@
+hypothesis,point_estimate,requested_replicates,valid_replicates,undefined_replicates,valid_fraction,ci_lower,ci_upper,interval_available
+H2,0.33698604471887184,1000,1000,0,1.0,0.18617080090718843,0.4703121193505874,True
+H3,0.25,1000,1000,0,1.0,0.25,0.25,True

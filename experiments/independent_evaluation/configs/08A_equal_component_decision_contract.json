@@ -1,0 +1,42 @@
+{
+  "research_name": "DSHC",
+  "phase": 9,
+  "script": "08A",
+  "primary_weighting": "REQUIREMENT",
+  "secondary_weighting": "EQUAL_COMPONENT",
+  "component_weight_definition": "One divided by the original fold-specific component size",
+  "bootstrap_weight_policy": "Preserve unit weight for each sampled component occurrence",
+  "primary_estimands_changed": false,
+  "weighted_H2": {
+    "average_precision": "SYNTHETIC_VALIDATED",
+    "auroc": "SYNTHETIC_VALIDATED",
+    "brier": "SYNTHETIC_VALIDATED"
+  },
+  "weighted_H3": {
+    "status": "SYNTHETIC_VALIDATED",
+    "coverage_budget": "ORIGINAL_REQUIREMENT_COUNT",
+    "risk": "WEIGHTED_MEAN_OF_RETAINED_LOSSES",
+    "weighted_coverage_reported_separately": true,
+    "sensitivity_convention_requires_approval": true
+  },
+  "weighted_H1_association_refitting": "PENDING_IMPLEMENTATION",
+  "decision_policy_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/10_experimental_outcome_policy.json",
+  "decision_policy_sha256": "bf60f62ebafd0d6ae7192ad0d215ed7312955a6fcf87b2814aa7507781e95941",
+  "minimum_effects": {
+    "H1": 0.03,
+    "H2": 0.03,
+    "H3": 0.02
+  },
+  "maximum_specificity_loss": 0.05,
+  "maximum_recall_loss": 0.02,
+  "primary_coverage": 0.8,
+  "ordinary_confidence": 0.95,
+  "adjusted_confidence": 0.9833333333333333,
+  "registered_final_replicates": 10000,
+  "specificity_recall_noninferiority_established": false,
+  "empirical_evaluation_performed": false,
+  "primary_hypotheses_tested": false,
+  "reserved_calibration_access": false,
+  "outer_test_access": false,
+  "frozen_artifacts_modified": false
+}

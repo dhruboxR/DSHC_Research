@@ -1,0 +1,142 @@
+{
+  "research_name": "DSHC",
+  "phase": 9,
+  "amendment_id": "DSHC_v1_Evaluation_Reconciliation_01",
+  "created_at": "2026-12-16T19:45:52.685618+00:00",
+  "researcher_explicit_approval": true,
+  "reconciliation_status": "APPROVED",
+  "approval_discrepancy": {
+    "documentary_AP11_approved": true,
+    "frozen_JSON_thresholds_approved": false,
+    "original_artifacts_modified": false
+  },
+  "approval_timing": "After development diagnostics and before independent outer test evaluation",
+  "independent_preregistration_claim": false,
+  "scientific_criteria": {
+    "H1_minimum_adjusted_risk_difference": 0.03,
+    "H2_minimum_average_precision_gain": 0.03,
+    "H3_minimum_hierarchical_risk_reduction": 0.02,
+    "H3_maximum_specificity_loss": 0.05,
+    "H3_maximum_correct_child_recall_loss": 0.02,
+    "H3_primary_coverage": 0.8,
+    "ordinary_confidence_level": 0.95,
+    "multiplicity_adjusted_confidence_level": 0.9833333333333333,
+    "threshold_units": "ABSOLUTE_DIFFERENCE",
+    "threshold_source": "Proposed research planning criteria; not practitioner-validated thresholds",
+    "thresholds_approved": true,
+    "change_after_test_evaluation_allowed": false
+  },
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "classification_threshold": 0.5,
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "bootstrap_policy": {
+    "method": "Paired fold-stratified cluster bootstrap",
+    "resampling_unit": "leakage_group",
+    "stratification_variable": "outer_fold",
+    "replicates": 10000,
+    "seed": 2026,
+    "confidence_level": 0.95,
+    "interval_method": "Percentile",
+    "minimum_valid_replicate_fraction": 0.95,
+    "resample_components_with_replacement": true,
+    "retain_all_records_within_sampled_component": true,
+    "same_resample_for_both_methods": true,
+    "recompute_nonlinear_metrics_per_replicate": true,
+    "undefined_replicates": "Record and exclude undefined statistics; report their frequency",
+    "primary_weighting": "Requirement weighted",
+    "secondary_weighting": "Equal leakage-component weight",
+    "models_refitted_per_bootstrap": false,
+    "association_regression_refitted_per_bootstrap": true,
+    "interpretation": "Conditional uncertainty for held-out predictions under the observed fold-specific fitted models",
+    "limitations": "Shared cross-validation training data creates dependence across fitted models; prediction-only bootstrap intervals do not capture complete retraining or model-selection variability",
+    "formal_population_coverage_guaranteed": false
+  },
+  "calibration_operation_rules": [
+    {
+      "operation": "Base classifier model selection",
+      "allowed": false,
+      "condition": "Development partitions only"
+    },
+    {
+      "operation": "Defect predictor model selection",
+      "allowed": false,
+      "condition": "Development partitions only"
+    },
+    {
+      "operation": "Error estimator fitting",
+      "allowed": false,
+      "condition": "Development OOF only"
+    },
+    {
+      "operation": "Action-risk model fitting",
+      "allowed": false,
+      "condition": "Eligible development OOF only"
+    },
+    {
+      "operation": "Change primary classification threshold",
+      "allowed": false,
+      "condition": "Preserve 0.5"
+    },
+    {
+      "operation": "Primary action-risk recalibration",
+      "allowed": false,
+      "condition": "Frozen specification"
+    },
+    {
+      "operation": "Matched 80% coverage comparison",
+      "allowed": true,
+      "condition": "Identical coverage budget and action availability; undefined risk when infeasible"
+    },
+    {
+      "operation": "Calibration-derived selective thresholds",
+      "allowed": true,
+      "condition": "Reserved calibration only after separate authorization; report actual held-out coverage"
+    },
+    {
+      "operation": "Probability recalibration",
+      "allowed": false,
+      "condition": "Pending method-specific implementation and authorization"
+    },
+    {
+      "operation": "Outer test model selection",
+      "allowed": false,
+      "condition": "Prohibited"
+    }
+  ],
+  "calibration_method_details_finalized": false,
+  "probability_recalibration_implemented": false,
+  "specificity_metric_reconciliation_pending": true,
+  "correct_child_recall_reconciliation_pending": true,
+  "practitioner_validated_thresholds": false,
+  "formal_noninferiority_guarantee": false,
+  "formal_population_coverage_guarantee": false,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "hypotheses_tested": false,
+  "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+  "source_artifacts": {
+    "dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+    "experiments/independent_evaluation/configs/00_phase9_authorization.json": "9ae82876cdb6b35e66c2ffc35475481207e481257cfa8b56893db10b332a6ba0",
+    "experiments/independent_evaluation/configs/01_independent_inference_architecture.json": "34ffdf1c86c35109b13689bbb6d462f9a6894552b895dabe261ff5f05759cf5f",
+    "experiments/independent_evaluation/configs/01A_final_partition_contract.json": "805de7df8622d8206566a6d851880148b82e54b98e9e7ef958eee75deba7f919",
+    "experiments/independent_evaluation/outputs/validated/01A_final_partition_reconciliation_manifest.json": "94d391f9a728b4fb8acbbc18c569e294310169d76717a11ab9e919dc6c7e2592",
+    "experiments/baselines/configs/10_approved_baseline_amendment.json": "73d93a6ab65eadf575f7cd1e5f791e431101b6c67f3f0b6db751f41621c24c4d",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_final_experimental_specification.json": "5169b36c58c3e36c6c440df8ecf93ab63f24b5fd80d7f85a3ea1073bf5776e1a",
+    "dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md": "3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26",
+    "dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md": "4c66d3984d71f247b0203aa9043fbd3f9ad639e788edee5c37cb28ba2ca48ccb",
+    "dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md": "1f8f08ce0a1b4f9e1b41407e4b1d2d76dcce82c98c620a87584763cb1cd2a0db",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/10_practical_effect_criteria.json": "e2b5445fa879b336d37a857f679e9310ea374852e9cd04d9a8d8ee400bf89b9e"
+  }
+}

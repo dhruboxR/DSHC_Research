@@ -1,0 +1,7 @@
+requirement,status
+S00-S03 policy definitions,RECOVERED_FOR_REVIEW
+FINE-only AR01/AR03 ablations,REGISTERED
+Common-range AURC,IMPLEMENTATION_PENDING
+Calibration threshold target,RECONCILIATION_PENDING
+Probability recalibration,METHOD_SPECIFICATION_PENDING
+Actual held-out calibration evaluation,BLOCKED

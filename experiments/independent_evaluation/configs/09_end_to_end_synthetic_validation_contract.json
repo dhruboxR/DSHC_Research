@@ -1,0 +1,51 @@
+{
+  "research_name": "DSHC",
+  "phase": 9,
+  "script": "09",
+  "synthetic_requirements_per_fold": 8,
+  "outer_folds": 3,
+  "synthetic_prediction_records": 24,
+  "registered_models_loaded": 24,
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_error_comparison": [
+    "E03",
+    "E04"
+  ],
+  "primary_selective_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "end_to_end_primary_pipeline": "SYNTHETIC_VALIDATED",
+  "linguistic_inputs": "SYNTHETIC_FIXTURES",
+  "gold_operational_inputs": false,
+  "synthetic_primary_coverage_feasible": false,
+  "synthetic_undefined_results_preserved": true,
+  "scientific_evidence_rules_integrated": true,
+  "full_H3_secondary_success_constraints": "VALIDATED_SEPARATELY_IN_08A",
+  "secondary_policy_and_recalibration_integration": "VALIDATED_SEPARATELY",
+  "additional_empirical_model_training": false,
+  "empirical_data_loaded": false,
+  "primary_hypotheses_tested": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "source_artifacts": {
+    "experiments/baselines/scripts/dshc_training_preprocessing.py": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84",
+    "experiments/baselines/scripts/dshc_operational_features.py": "64c8197e8f7ece7c2db6944dac588720f0710dbefffb2237916333bb4a8dd116",
+    "experiments/baselines/scripts/dshc_canonical_features.py": "2d3b6af67cafe9540a77534bf2e5f08f443b40c382c75580b28fd376f496f10d",
+    "experiments/selective_classification/scripts/dshc_selective_decision.py": "84d69c999547031a41c53f5a7ab790e3e7678d7dc561404149e868278afc0b46",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference.py": "134545e84bccb948b73afeb9efcbee89fbd4d255a6fc87326ace29a3134295ae",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference_v2.py": "3419b1006eb54416e2da195ba9a5cb2f3e2603f86679ac68c5fdc15d6b255303",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy_v2.py": "3b91efb344f907ce15d900a9ecf47434298d2db631c79659aae9d475d2100b3b",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py": "e5f7d7df631c045a246495b6c879d95fd847d8973292e8f67f7916405ec5feed",
+    "experiments/defect_error_association/scripts/dshc_adjusted_association.py": "59156edaaec7d21cde10d40d41755666bd41e5ccb2e3200edd92e43428ff462f",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_evaluation_metrics.py": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json": "71990dfcc4a1c8330cda7171627a3ccf7f2baef487f1e2c1f095e3463caefec7",
+    "experiments/independent_evaluation/scripts/02C_partition_bound_inference_adapter.py": "5aa03fddb30cdfd0e1ebfe959dbf3feadd39a6fead139a4bdfa791b09a8f6cf7",
+    "experiments/independent_evaluation/scripts/03A_operational_feature_reconstruction.py": "a41090a8b6697ae6e8323f08c6839548028c7e4a4660497cd2a88eaac4d0265e",
+    "experiments/independent_evaluation/scripts/04_independent_action_risk_integration.py": "509060da54b98d7f01f3ead00a4a30061ce38c7f9f740ad2c8be296ba71a11dc"
+  },
+  "frozen_artifacts_modified": false
+}

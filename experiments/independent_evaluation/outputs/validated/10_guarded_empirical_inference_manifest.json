@@ -1,0 +1,22 @@
+{
+  "phase": 9,
+  "script": "10",
+  "validation_checks": 931,
+  "failed_checks": 0,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/configs/10_guarded_empirical_inference_contract.json",
+      "sha256": "3ec4bbcced32027ec536479dac884858de0051c5f07e24ef1404e041af8c36e7"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/10_registered_partition_profiles.csv",
+      "sha256": "c8aeeeaf2fd7608d026a5724b344a796d912af9cea9e53fc071b976e8062e364"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/10_guarded_empirical_validation_checks.csv",
+      "sha256": "3f6c5f21a432daebd5706b4ad15d3d554f8cc3fc384c62d57470635eeba0c6c3"
+    }
+  ],
+  "empirical_content_reads": 0,
+  "empirical_evaluation_performed": false
+}

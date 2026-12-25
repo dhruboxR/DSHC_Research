@@ -1,0 +1,55 @@
+{
+  "research_name": "DSHC",
+  "phase": 9,
+  "script": "08B",
+  "sensitivity_id": "SA06",
+  "primary_weighting": "REQUIREMENT",
+  "secondary_weighting": "EQUAL_COMPONENT",
+  "weighted_H1": {
+    "model": "A02",
+    "exposure": "non_conformance",
+    "outcome": "child_exact_set_error",
+    "controls": [
+      "log_word_count",
+      "gold_child_cardinality",
+      "mean_gold_label_training_prevalence",
+      "any_training_absent_gold_label"
+    ],
+    "fold_indicators": true,
+    "penalized": false,
+    "weighted_model_fitting": true,
+    "weighted_marginal_standardization": true,
+    "refit_each_bootstrap_replicate": true,
+    "automatic_covariate_removal": false,
+    "separation_policy": "UNDEFINED",
+    "synthetic_validation": true
+  },
+  "weighted_H2": {
+    "metrics": [
+      "average_precision",
+      "auroc",
+      "brier"
+    ],
+    "synthetic_validation": true
+  },
+  "weighted_H3": {
+    "coverage_budget": "ORIGINAL_REQUIREMENT_COUNT",
+    "risk": "COMPONENT_WEIGHTED_RETAINED_LOSS",
+    "weighted_coverage_reported_separately": true,
+    "synthetic_validation": true
+  },
+  "bootstrap_component_occurrence_weights": "PRESERVE_ORIGINAL_WEIGHTS",
+  "registered_final_replicates": 10000,
+  "minimum_valid_replicate_fraction": 0.95,
+  "sensitivity_convention_approved": true,
+  "approval_method": "EXPLICIT_CLI_APPROVAL",
+  "original_A02_source_sha256": "59156edaaec7d21cde10d40d41755666bd41e5ccb2e3200edd92e43428ff462f",
+  "primary_specifications_modified": false,
+  "empirical_association_fitted": false,
+  "primary_hypotheses_tested": false,
+  "formal_hypothesis_testing_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "frozen_artifacts_modified": false
+}

@@ -1,0 +1,47 @@
+{
+  "script": "00_workspace_initialization",
+  "all_validation_checks_passed": true,
+  "phase9_workspace_initialized": true,
+  "phase8_closure_verified": true,
+  "phase8_manifests_verified": 20,
+  "inherited_artifacts_verified": 310,
+  "frozen_artifacts_verified": 422,
+  "frozen_utilities_verified": 3,
+  "inherited_requirements": 10,
+  "planned_scripts": 11,
+  "independent_evaluation_performed": false,
+  "additional_model_training_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "frozen_artifacts_modified": false,
+  "validation_checks": 1572,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/configs/00_phase9_authorization.json",
+      "sha256": "9ae82876cdb6b35e66c2ffc35475481207e481257cfa8b56893db10b332a6ba0"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/00_computational_environment.json",
+      "sha256": "1dfd9a9c2171ec7256bb71a98d8b5eb2f7c32cf28f610870d2385b81c4339bfc"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/00_registered_protocol_extracts.json",
+      "sha256": "15bc3b30c74cd09431e5a8b2898814d018f25fffd0f62eebcd6a2a4d76e24a43"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/00_frozen_evaluation_utility_register.csv",
+      "sha256": "3c1df30a9add27075855894d723ec06acdf6e5f1f0f5d7b720469954139d0b67"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/00_inherited_evaluation_requirements.csv",
+      "sha256": "8606eafaa21c2af6becb94281f0151e449ce4e163202d7e7e17333345b517342"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/00_phase9_implementation_plan.csv",
+      "sha256": "557a0ce299f2abcbbef9861b886e3bc29d5bec70561707619d34329dfc6904fa"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/00_workspace_validation_checks.csv",
+      "sha256": "84324d538e645676cd06a6f755fc61dafdeb31c6aa6745fee10ff450d30e3d4b"
+    }
+  ]
+}

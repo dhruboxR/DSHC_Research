@@ -1,0 +1,80 @@
+{
+  "status": "COMPLETED",
+  "frozen_artifacts_verified": 422,
+  "feature_matrices": 6,
+  "matched_fold_profiles": 3,
+  "synthetic_model_record_pairs": 24,
+  "validation_checks": 990,
+  "failed_validation_checks": 0,
+  "input_artifacts": {
+    "experiments/independent_evaluation/configs/02A_reconciled_final_base_model_contract.json": "ec7bb3cfc4cfbbaea3962ce439138e8e4d92bf3e8d534a7269ced0361e252049",
+    "experiments/independent_evaluation/configs/02C_partition_bound_inference_contract.json": "30dcc0779d92b8228da309301835a0e267d5d1bd386cbbee2945aa19eb385006",
+    "experiments/independent_evaluation/configs/03_error_estimator_inference_contract.json": "a35678bf85b88c452959ba300e1a4c0ba4f1eeaea5149d5fe115af07608ec345",
+    "experiments/independent_evaluation/outputs/validated/03_independent_error_estimator_manifest.json": "994af5563ef5dcbac000075cb40deecbb3b96f419a7356e32da616ee22f2a570",
+    "experiments/baselines/scripts/dshc_operational_features.py": "64c8197e8f7ece7c2db6944dac588720f0710dbefffb2237916333bb4a8dd116",
+    "experiments/baselines/scripts/dshc_canonical_features.py": "2d3b6af67cafe9540a77534bf2e5f08f443b40c382c75580b28fd376f496f10d",
+    "experiments/independent_evaluation/scripts/02C_partition_bound_inference_adapter.py": "5aa03fddb30cdfd0e1ebfe959dbf3feadd39a6fead139a4bdfa791b09a8f6cf7",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json": "71990dfcc4a1c8330cda7171627a3ccf7f2baef487f1e2c1f095e3463caefec7",
+    "experiments/baselines/models/B02/04_B02_outer_01_final.joblib": "091ab21c5b223ea280c038f7fc9786696d5dc0d9d56f39276f28b5b90067254c",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib": "6abf58b2093e6c7f80e8877005456ff59c0fe3db1bf3ef645285f0925806999a",
+    "experiments/error_prediction/models/E03/04_E03_outer_01.joblib": "90ae3d4bbf5260bd94d625b610ed21ed17c1f16c7b29579d417c8b6b7c453ad7",
+    "experiments/error_prediction/models/E04/04_E04_outer_01.joblib": "96b0da966b377cb4a0952f2199e486f40a6fc8031f74f5de02f4657d2bfbe2c2",
+    "experiments/baselines/models/B02/04_B02_outer_02_final.joblib": "489d9b406de3ed90d0bdb66d79bad77936ec468744da4b9aab5d8f0003f6987a",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib": "4b13f63f07ad7849933e39b79ac0742548a0deb711ca8357251e7301f84236d9",
+    "experiments/error_prediction/models/E03/04_E03_outer_02.joblib": "098f063b63c076c2b793010eec9e91addef18771ab0dee860f7e074dad407d43",
+    "experiments/error_prediction/models/E04/04_E04_outer_02.joblib": "d43d8e4047cf96162ce8268ad1bbb536675c88e2ed9e1755264c030fb6de4518",
+    "experiments/baselines/models/B02/04_B02_outer_03_final.joblib": "7f8e5ea9ab617db1af7eca68ddb9795264a6c0e3f54494f9a02e177f91295055",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib": "8f8361dd77cf31ccb94f3e4b76b891eb0a8b1c2a235c20c96eebeec932ef2625",
+    "experiments/error_prediction/models/E03/04_E03_outer_03.joblib": "6b93d5c7b531f9d30e826062aaf13d3141001329c2cc52b8a985c9f8a9603b9d",
+    "experiments/error_prediction/models/E04/04_E04_outer_03.joblib": "b05ebbbe407b551309430f67fcd4a4ade2d274a247f09c637dd0bdbd34a8915e"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/03A_E03_fold_1_synthetic_features.csv",
+      "sha256": "96d600c3eb22951dad39f21e2681cecdddb6934052a2f5d7e4df2a5e49e72fdf"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/03A_E04_fold_1_synthetic_features.csv",
+      "sha256": "97f675785e72bcd27e9d7fbd58fb5396c3ffae469d4f78a1e854293082b9e6d1"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/03A_E03_fold_2_synthetic_features.csv",
+      "sha256": "e642bb063f83ebf0c9921bfc96ca1ee37698ac299076af5c8f5141f0bd404d58"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/03A_E04_fold_2_synthetic_features.csv",
+      "sha256": "8bdbbca9d5a7d165eb9cd0c3781ba6531b242d4ba594aacbfa72b1da822ebb39"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/03A_E03_fold_3_synthetic_features.csv",
+      "sha256": "a04baee575f0bdb115e2073e5acf1283e62c16ff744378bad146e275d3f6c682"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/03A_E04_fold_3_synthetic_features.csv",
+      "sha256": "9a3b3f676e03bc50a043dfceb5ad2b856013c83ac7ae60f194f4e8975fc9729a"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/03A_operational_feature_profiles.csv",
+      "sha256": "248089fbe4d57cfe1946723020161b758d6349a0bbd8e0674d17079bc1a5791b"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/03A_feature_component_checks.csv",
+      "sha256": "22e41f20cfd3d1b068f0c55e25d6ee731775a8d4eec36dc814be46feef09f536"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/03A_synthetic_error_predictions.csv",
+      "sha256": "b02d05dd32b6cd6c5c570558496b72771cecdd162a70d53a3b765005ad12f3ba"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/03A_validation_checks.csv",
+      "sha256": "7c521fa7e1c64b5906f23c563cf4e989bd8f601984646fbbbf53d3242ec9b1af"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/03A_operational_feature_contract.json",
+      "sha256": "4f2e442a0de8c8c5507ef31eb9954faebd97b08649c36709cbf730dec2d3a568"
+    }
+  ],
+  "model_training_performed": false,
+  "reserved_data_loaded": false
+}

@@ -1,0 +1,9 @@
+requirement,status
+Empirical calibration execution,PENDING_AUTHORIZATION
+Independent outer-test execution runner,PENDING_IMPLEMENTATION
+H1 empirical association and bootstrap,PENDING_EXECUTION
+H2 independent error detection comparison,PENDING_EXECUTION
+H3 matched selective risk and full success constraints,PENDING_EMPIRICAL_INTEGRATION
+Independent sensitivity analyses SA01-SA12,PARTIALLY_IMPLEMENTED_REQUIRES_RECONCILIATION
+Interrupted-run recovery protocol,PENDING
+Separate outer test authorization,BLOCKED

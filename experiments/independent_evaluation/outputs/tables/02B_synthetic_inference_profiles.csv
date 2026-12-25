@@ -1,0 +1,7 @@
+model_id,outer_fold,selected_C,training_records,synthetic_records,output_dimensions,trainable_estimators,vocabulary_size,maximum_repeat_difference,status
+B02,1,10.0,860,4,49,47,3703,0.0,VALIDATED
+B02,2,10.0,934,4,49,48,4067,0.0,VALIDATED
+B02,3,10.0,779,4,49,43,3480,0.0,VALIDATED
+D02,1,10.0,860,4,1,1,3703,0.0,VALIDATED
+D02,2,10.0,934,4,1,1,4067,0.0,VALIDATED
+D02,3,10.0,779,4,1,1,3480,0.0,VALIDATED

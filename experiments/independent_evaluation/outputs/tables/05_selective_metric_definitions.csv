@@ -1,0 +1,7 @@
+metric,definition
+coverage,Automated nonempty decisions divided by all evaluation requirements.
+specificity,Emitted child labels divided by all nonredundant emitted labels.
+correct_child_recall,"All gold child labels, including those on deferred requirements."
+selective_risk,Mean omission-aware hierarchical loss among retained requirements.
+review_rate,Deferred requirements divided by all evaluation requirements
+overall_decision_cost,"Sum of retained hierarchical losses plus deferred review costs, divided by the evaluation population"

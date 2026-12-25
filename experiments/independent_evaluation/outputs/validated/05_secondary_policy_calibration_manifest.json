@@ -1,0 +1,65 @@
+{
+  "status": "PROTOCOL_RECONCILIATION_COMPLETED",
+  "frozen_artifacts_verified": 422,
+  "registered_comparisons": 6,
+  "metric_definitions": 6,
+  "secondary_strategy_records": 12,
+  "validation_checks": 918,
+  "failed_validation_checks": 0,
+  "input_artifacts": {
+    "experiments/independent_evaluation/configs/04A_integrated_selective_policy_contract.json": "f2e6866add2720d4306260c1250765a9bea096b6089e56ad1f98d443a2164e88",
+    "experiments/independent_evaluation/outputs/validated/04A_integrated_selective_policy_manifest.json": "bc6b837ff1b45ecd404fdfb05acd08aa4a72d33c2ab7610ea7681af4f8c718ef",
+    "experiments/independent_evaluation/configs/01B_practical_effect_calibration_contract.json": "b5c7896dcf0aa95697ce4568348b3cadea84f59d0ddbc3e668d0b82ae00e96db",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/08_selective_comparison_policy.json": "09413f832ef08238e053ad6b47d9cbbba6b87aa632e068fa859306ab8e67e2a4",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/08_selective_prediction_policy.json": "36891b5f9481a0af48ebd46629997119ab1938fb2f0505e978a01ea3946e97d1",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/09_selective_inference_policy.json": "0cc79dbab6a6942829aaf7a3ffe0e01b92b17988d6775c96b7bbb426ed53d9ab",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/10_matched_comparison_policy.json": "810f7c75a9c79c9f711e7a33847e412a72476f07c12da5b2804f9ca4d24688c6",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/10_experimental_outcome_policy.json": "bf60f62ebafd0d6ae7192ad0d215ed7312955a6fcf87b2814aa7507781e95941",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_final_experimental_specification.json": "5169b36c58c3e36c6c440df8ecf93ab63f24b5fd80d7f85a3ea1073bf5776e1a",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_evaluation_metrics.py": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py": "e5f7d7df631c045a246495b6c879d95fd847d8973292e8f67f7916405ec5feed",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/08_selective_comparator_register.csv": "358dbd3eb08bd71f660336bcdb7e9216c4336d0386371f97c4996cd54b1ea00e",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/10_selective_method_register.csv": "bfc9aa6f379888e7386985d5d2a430e270ab84eb59ca6bf537701a119379e23f"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/05_frozen_calibration_threshold_implementation.txt",
+      "sha256": "fe0f0320f932ba4aaefdc7b90b527bbce65bcd67cf2076a5ee48710e88f689ae"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/05_synthetic_calibration_utility_result.txt",
+      "sha256": "5b3d0b52a1e6035076a3925ed3d88256f6ea3cc61e0331731c03c0fb2b76b9ed"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05_registered_selective_comparisons.csv",
+      "sha256": "db1bd9ae63b6c2da8aab2ffcdecad3438fe2246c2b8acfd364304984fd5682ac"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05_selective_metric_definitions.csv",
+      "sha256": "a34f0c976eed6d950cdb9d1d644c5825cdeb2d2e787149a3f798ad62b366d987"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05_synthetic_metric_validation.csv",
+      "sha256": "86d453819fd9fa33bf15fcc1fb4082878b94c317844ac0acfb8cf9e493901fb5"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05_secondary_strategy_evidence.csv",
+      "sha256": "03e4d901c67b7dea9469dece98fa2267dd48194b6567a2b106f8d0f1944c3c2c"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05_remaining_selective_requirements.csv",
+      "sha256": "9f566859d8013f13bdbcaafdb262f5e3ebaf057cfe93488bb5cc5a02158bc3fe"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05_validation_checks.csv",
+      "sha256": "8b0b70b5cd39aa213153939594c331da6030633fdaecefcf21917e4faffc2298"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/05_secondary_policy_calibration_contract.json",
+      "sha256": "dd678d4fb03e09db4b8248400eba6f4afc912a3aec3419657126e7ba6b5eb43d"
+    }
+  ],
+  "model_training_performed": false,
+  "reserved_data_loaded": false
+}

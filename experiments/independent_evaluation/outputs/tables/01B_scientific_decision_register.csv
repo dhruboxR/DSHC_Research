@@ -1,0 +1,4 @@
+hypothesis,estimand,direction,minimum_effect,research_role,evaluation_status
+H1,Adjusted risk difference,Positive,0.03,PRIMARY,UNTESTED
+H2,AP(E04) - AP(E03),Positive,0.03,PRIMARY,UNTESTED
+H3,Risk(S04) - Risk(S05),Positive,0.02,PRIMARY,UNTESTED

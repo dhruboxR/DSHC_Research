@@ -1,0 +1,35 @@
+{
+  "phase": 9,
+  "script": "11",
+  "validation_checks": 1315,
+  "failed_checks": 0,
+  "calibration_execution_approved": true,
+  "outer_test_access_authorized": false,
+  "empirical_evaluation_performed": false,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/configs/11_final_readiness_contract.json",
+      "sha256": "ed4a8ddadce036152c4de7fb5d7331206f9d42595ac4cf7854c545b825967592"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/11_calibration_readiness_gates.csv",
+      "sha256": "a8632b8d413e299e06b8d1e0489927f019439df0ca7b89f8be0546fc832bf9d9"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/11_verified_model_registry.csv",
+      "sha256": "c146856c6429d3991e2e6f47ca3a7702db360a02f9fcfb7a1361cc4ecf1ac78e"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/11_remaining_evaluation_requirements.csv",
+      "sha256": "6cf0f6960acd37525d54818235d94ec346b35d62c5f07138fb8110f1ab86d5f8"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/11_calibration_execution_authorization.json",
+      "sha256": "ba0f3649851c70ac4b79f404ba9d59e22a208f06c1a7791c008efa9e4f70c0f6"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/11_final_readiness_validation_checks.csv",
+      "sha256": "c5d25f511ba6782bcc0ae941d036740c285e1555d852c8cc8c45aabafb013e52"
+    }
+  ]
+}

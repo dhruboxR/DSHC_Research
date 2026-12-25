@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETED",
+  "frozen_artifacts_verified": 422,
+  "synthetic_candidate_slots": 12,
+  "action_risk_slots": 48,
+  "policy_evaluations": 24,
+  "matched_policy_comparisons": 12,
+  "validation_checks": 1111,
+  "failed_validation_checks": 0,
+  "input_artifacts": {
+    "experiments/independent_evaluation/configs/04_action_risk_inference_contract.json": "44ec4d3225a9871bb8bd163523b18ecca8343d4272ac673527d356ba6a1ec017",
+    "experiments/independent_evaluation/outputs/validated/04_independent_action_risk_manifest.json": "a59f63b8e7dc79fbc251e273d0841db9cb0271c1039bc7a136254de7c686fd90",
+    "experiments/independent_evaluation/outputs/validated/03A_operational_feature_reconstruction_manifest.json": "fca61e21f540bf9a427e306f79ecf4fbca7679f3cf0690d97f9a1b89bfdbb59c",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy_v2.py": "3b91efb344f907ce15d900a9ecf47434298d2db631c79659aae9d475d2100b3b",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_evaluation_metrics.py": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45",
+    "experiments/selective_classification/scripts/dshc_selective_decision.py": "84d69c999547031a41c53f5a7ab790e3e7678d7dc561404149e868278afc0b46",
+    "experiments/independent_evaluation/scripts/04_independent_action_risk_integration.py": "509060da54b98d7f01f3ead00a4a30061ce38c7f9f740ad2c8be296ba71a11dc",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "experiments/independent_evaluation/outputs/validated/03A_E03_fold_1_synthetic_features.csv": "96d600c3eb22951dad39f21e2681cecdddb6934052a2f5d7e4df2a5e49e72fdf",
+    "experiments/independent_evaluation/outputs/validated/03A_E04_fold_1_synthetic_features.csv": "97f675785e72bcd27e9d7fbd58fb5396c3ffae469d4f78a1e854293082b9e6d1",
+    "experiments/selective_classification/models/AR01/05_AR01_outer_01.joblib": "82cb08df807e6a613009c8fff069a4d6607b648d7f2ffda0f13efaa48b9468fc",
+    "experiments/selective_classification/models/AR02/05_AR02_outer_01.joblib": "917bab07e34c29d83ab4f773c6cc72fe7751546567507df034af40f911201a89",
+    "experiments/selective_classification/models/AR03/06_AR03_outer_01.joblib": "ba6c3f2988e3412e9a13f6fa25a03f0f24f19869d53dce400973e692a98ef039",
+    "experiments/selective_classification/models/AR04/06_AR04_outer_01.joblib": "b88fd3f986ca401988adaecadb94771db200d54cb7044784d483e4336caa37c6",
+    "experiments/independent_evaluation/outputs/validated/03A_E03_fold_2_synthetic_features.csv": "e642bb063f83ebf0c9921bfc96ca1ee37698ac299076af5c8f5141f0bd404d58",
+    "experiments/independent_evaluation/outputs/validated/03A_E04_fold_2_synthetic_features.csv": "8bdbbca9d5a7d165eb9cd0c3781ba6531b242d4ba594aacbfa72b1da822ebb39",
+    "experiments/selective_classification/models/AR01/05_AR01_outer_02.joblib": "4991feeeb3de737c24e1b98e1a4175f3c01b4bf7eb945d1da842e51fc645e8d9",
+    "experiments/selective_classification/models/AR02/05_AR02_outer_02.joblib": "57a262316ec81b0654e62d855cbb1d5c304ba11d96f01d7d6ed2f6097c9300cb",
+    "experiments/selective_classification/models/AR03/06_AR03_outer_02.joblib": "fba887b8c04ebaaf164d6623c2bd1db28796c08193770016956bc4ad5b11fc03",
+    "experiments/selective_classification/models/AR04/06_AR04_outer_02.joblib": "0f1172b3369343d16c92b1acd37717997ffc6e83a55e323ff953269f9dd7412b",
+    "experiments/independent_evaluation/outputs/validated/03A_E03_fold_3_synthetic_features.csv": "a04baee575f0bdb115e2073e5acf1283e62c16ff744378bad146e275d3f6c682",
+    "experiments/independent_evaluation/outputs/validated/03A_E04_fold_3_synthetic_features.csv": "9a3b3f676e03bc50a043dfceb5ad2b856013c83ac7ae60f194f4e8975fc9729a",
+    "experiments/selective_classification/models/AR01/05_AR01_outer_03.joblib": "affb46354f554382f4d756c723df0f47a7ad707b4165d22efc4d88c0753bdf6f",
+    "experiments/selective_classification/models/AR02/05_AR02_outer_03.joblib": "f6f143a2d5514aead1374773d3de5e06210ccf6191c296dd15a9fc0e99801050",
+    "experiments/selective_classification/models/AR03/06_AR03_outer_03.joblib": "2f0ff11d06626cfc51e9aa0cd1a46896b2d3092baf68bf15a6b5a3869d187a05",
+    "experiments/selective_classification/models/AR04/06_AR04_outer_03.joblib": "f89595b88d5051c4197848afa64f11fbf9d6f79ab8ff5a6f6e13f78818aa7a37"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/04A_synthetic_hierarchical_candidates.csv",
+      "sha256": "e22745b9b21e2f49eac4e5449f44f089f485db1330b4220f7a893024c444c8f2"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/04A_candidate_derived_action_risks.csv",
+      "sha256": "c38e2c4197a73377f0b38d634c0fbb1c764a5bad8a3e28584adfc9fcfa4e01de"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/04A_synthetic_coverage_profiles.csv",
+      "sha256": "10f04f3f16d25286f1d27e7f9c64641e9bdb52a9fc3a6023cd698e3cbc3e6346"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/04A_matched_policy_comparisons.csv",
+      "sha256": "598e3c552216e5a1b4507c5adfba72b09dcc29905f679663d22a37d50401359c"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/04A_synthetic_policy_decisions.csv",
+      "sha256": "98bc6d808a0f4766d18fcd552681b43d2d96d8938e77e8c6a677e764e7d75348"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/04A_validation_checks.csv",
+      "sha256": "01bf40451716bc3267376a7c2e348a92f760a9edfabecc5add52c8160cb5cc6f"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/04A_integrated_selective_policy_contract.json",
+      "sha256": "f2e6866add2720d4306260c1250765a9bea096b6089e56ad1f98d443a2164e88"
+    }
+  ],
+  "model_training_performed": false,
+  "reserved_data_loaded": false
+}

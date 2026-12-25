@@ -1,0 +1,11 @@
+operation,allowed,condition
+Base classifier model selection,False,Development partitions only
+Defect predictor model selection,False,Development partitions only
+Error estimator fitting,False,Development OOF only
+Action-risk model fitting,False,Eligible development OOF only
+Change primary classification threshold,False,Preserve 0.5
+Primary action-risk recalibration,False,Frozen specification
+Matched 80% coverage comparison,True,Identical coverage budget and action availability; undefined risk when infeasible
+Calibration-derived selective thresholds,True,Reserved calibration only after separate authorization; report actual held-out coverage
+Probability recalibration,False,Pending method-specific implementation and authorization
+Outer test model selection,False,Prohibited

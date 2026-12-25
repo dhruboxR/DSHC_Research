@@ -1,0 +1,54 @@
+{
+  "research_name": "DSHC",
+  "phase": 9,
+  "script": "10",
+  "loader_implemented": true,
+  "loader_source_sha256": "e6cb4de378e6178df9b43674d0bc23d00b3ce477daadf7b94f9a46f5361a87e1",
+  "registered_sources": {
+    "text": {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/04_primary_population_retained.csv",
+      "sha256": "8454f5a1b70a4d057f130f54593bc459c1aef88dcde97fbae1d5ff7511601c5e"
+    },
+    "features": {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_primary_text_control_features.csv",
+      "sha256": "a68ca34227a12d21ace2e8762105b0689f4507fb3b6ada50e73242869459314f"
+    },
+    "classification": {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_primary_hierarchical_targets.csv",
+      "sha256": "d602248c180d92167470c1b796f1572dd3ce31e7ea1cbf0d9b405f7189212766"
+    },
+    "defect": {
+      "path": "/home/dhrubo_roy/ACRS_CONFERENCE_RESEARCH/dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_primary_provisional_defect_targets.csv",
+      "sha256": "d7923ad0286e8483ebc6d4d2687bef51a236ac4a467a1b3647e192646e8f243b"
+    }
+  },
+  "registered_primary_records": 1726,
+  "registered_calibration_slots": 879,
+  "registered_outer_test_slots": 1726,
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_population": "primary",
+  "authorization_policy": "SEPARATE_CHECKSUM_BOUND_ROLE_AUTHORIZATION",
+  "calibration_authorization_file": "11_calibration_execution_authorization.json",
+  "outer_test_authorization_file": "11_test_execution_authorization.json",
+  "calibration_completion_manifest": "phase10_calibration_completion_manifest.json",
+  "outer_test_requires_locked_calibration": true,
+  "prediction_lock_required_for_gold_access": true,
+  "operational_gold_inputs_allowed": false,
+  "empirical_content_reads": 0,
+  "metadata_only_partition_validation": true,
+  "source_storage_limitation": "Shared CSV files are scanned and filtered to authorized rows; physical partition isolation is not established.",
+  "synthetic_access_validation": true,
+  "minimum_prediction_lock_schema_validated": true,
+  "complete_empirical_model_runner_implemented": false,
+  "empirical_calibration_execution_implemented": false,
+  "empirical_gold_outcomes_loaded": false,
+  "empirical_requirement_text_loaded": false,
+  "additional_model_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "primary_hypotheses_tested": false,
+  "frozen_artifacts_modified": false
+}

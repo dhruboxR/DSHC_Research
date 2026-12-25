@@ -1,0 +1,1316 @@
+check,passed
+Existing calibration authorization absent,True
+Outer test authorization absent,True
+Empirical calibration completion absent,True
+Frozen release manifest checksum,True
+Frozen inventory count,True
+Frozen artifact: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/05_original_coding_examples.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/07B_ambiguity_annotation_versions.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/07B_recomputed_reliability.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/07_corrected_taxonomy_edges.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/08_requirement_provenance_profile.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/09_duplicate_groups.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/09_duplicate_records.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/09_leakage_group_assignments.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/09_near_duplicate_candidates.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/11_requirement_shortcut_profile.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/12_candidate_partition_assignments.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/12_reference_leakage_groups.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/13_reference_group_compatibility.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/14_dataset_suitability_gates.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/14_final_taxonomy_support.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/14_methodological_risk_register.csv,True
+Frozen artifact: dataset/exploration/outputs/tables/14_quality_annotation_suitability.csv,True
+Frozen artifact: dataset/exploration/outputs/validated/01C_dataset_provenance_manifest.json,True
+Frozen artifact: dataset/exploration/outputs/validated/14_final_dataset_suitability_manifest.json,True
+Frozen artifact: dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv,True
+Frozen artifact: dataset/preparation/outputs/figures/03_hierarchical_taxonomy_incidence.png,True
+Frozen artifact: dataset/preparation/outputs/figures/03_primary_child_target_support.png,True
+Frozen artifact: dataset/preparation/outputs/figures/03_primary_parent_target_support.png,True
+Frozen artifact: dataset/preparation/outputs/figures/03_primary_provisional_defect_support.png,True
+Frozen artifact: dataset/preparation/outputs/figures/05_child_label_test_support.png,True
+Frozen artifact: dataset/preparation/outputs/figures/05_primary_partition_components.png,True
+Frozen artifact: dataset/preparation/outputs/figures/05_primary_partition_sizes.png,True
+Frozen artifact: dataset/preparation/outputs/reports/00_workspace_source_validation_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/01_annotation_semantics_version_resolution_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/02_research_population_construction_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/03_hierarchical_taxonomy_target_encoding_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/04_duplicate_conflict_handling_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/05_leakage_controlled_partition_construction_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/06_nested_validation_cross_fitting_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/07_baseline_control_feature_specification_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/08_evaluation_metrics_hierarchical_loss_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/09_statistical_evaluation_protocol_report.txt,True
+Frozen artifact: dataset/preparation/outputs/reports/10_experimental_hypotheses_decision_gates_report.txt,True
+Frozen artifact: dataset/preparation/outputs/splits/05_outer_group_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/05_outer_partition_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/06_crossfit_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/06_final_refit_tuning_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/06_nested_base_tuning_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/06_primary_oof_prediction_slots.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/alternative_defect/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/alternative_defect/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/alternative_defect/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/full_corpus/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/full_corpus/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/full_corpus/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_01_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_02_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_03_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/primary/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/primary/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_01/primary/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/alternative_defect/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/alternative_defect/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/alternative_defect/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/full_corpus/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/full_corpus/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/full_corpus/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_01_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_02_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_03_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/primary/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/primary/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_02/primary/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/alternative_defect/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/alternative_defect/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/alternative_defect/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/full_corpus/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/full_corpus/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/full_corpus/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_fit_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_holdout_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_01/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_02/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_03/assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_01_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_02_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_03_assignments.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/primary/calibration_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/primary/test_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/splits/fold_03/primary/train_ids.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/00_environment_packages.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/00_inherited_suitability_gates.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/00_pending_requirements.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/00_phase2_report_inventory.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/00_source_artifact_inventory.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/00_workspace_validation.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_ambiguity_reference_comparison.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_ambiguity_reference_conflicts.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_annotation_issue_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_annotation_semantic_definitions.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_annotation_semantic_evidence.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_annotation_source_policy.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_annotation_transition_counts.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_annotation_version_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_codebook_source_checksum_inventory.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_consensus_revision_records.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_original_coding_example_evidence.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_revision_rationale_evidence.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_sensitivity_population_membership.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/01_sensitivity_population_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_additional_sensitivity_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_export_validation.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_field_availability_policy.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_population_exclusion_accounting.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_population_label_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_population_membership.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_population_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_requirement_audit_metadata.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_hierarchy_validation.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_label_index_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_parent_child_incidence_matrix.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_provisional_defect_target_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_target_availability_policy.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_target_encoding_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_target_label_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/03_target_reconstruction_validation.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_duplicate_group_profiles.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_duplicate_handling_policy.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_duplicate_sensitivity_label_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_duplicate_sensitivity_membership.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_duplicate_sensitivity_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_leakage_component_profiles.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_leakage_connection_evidence.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_leakage_population_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_near_duplicate_review_candidates.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_population_conflict_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_requirement_duplicate_conflict_flags.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/04_task_specific_conflict_events.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_classification_coverage_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_cross_population_leakage_checks.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_partition_classification_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_partition_defect_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_partition_leakage_checks.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_partition_population_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_training_only_class_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/05_unseen_test_labels.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_cross_fitting_protocol.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_error_estimator_feature_contract.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_nested_classification_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_nested_defect_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_nested_defect_support_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_nested_leakage_checks.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_nested_partition_profiles.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_oof_coverage_checks.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_training_absent_target_events.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/06_training_only_class_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_classification_baseline_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_computational_budget.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_defect_baseline_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_defect_research_roles.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_error_estimator_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_feature_availability_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_prediction_control_specification.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_prioritized_execution_plan.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_text_feature_export_validation.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_text_feature_reconciliation.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_training_only_target_policy.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_training_support_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/07_uncertainty_feature_specification.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/08_backoff_cost_sensitivity.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/08_classification_error_definitions.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/08_evaluation_metric_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/08_evaluation_metric_sanity_checks.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/08_evaluation_output_contract.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/08_hierarchical_loss_synthetic_tests.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/08_selective_comparator_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_association_model_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_bootstrap_design_profiles.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_defect_exposure_support.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_statistical_estimand_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_statistical_limitation_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_statistical_population_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_statistical_validation_tests.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/09_test_component_profiles.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/10_action_risk_estimator_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/10_experimental_hypotheses.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/10_experimental_policy_validation_tests.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/10_pretraining_approval_requirements.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/10_research_decision_gates.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/10_research_question_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/10_selective_method_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11A_corrective_validation_tests.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11A_synthetic_integration_results.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11A_updated_blocker_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_annotation_approval_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_annotation_evidence_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_annotation_semantic_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_annotation_source_policy.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_annotation_version_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_archive_document_inventory.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_defect_research_policy.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_updated_blocker_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11B_validation_tests.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11C_accepted_annotation_evidence.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11C_annotation_polarity_decisions.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11C_final_blocker_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11C_final_validation_checks.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11C_remaining_implementation_requirements.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11C_scientific_approval_matrix.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11C_target_encoding_reconciliation.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_candidate_freeze_inventory.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_final_defect_encoding_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_final_nested_partition_profile.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_final_outer_partition_profile.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_final_population_summary.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_final_validation_checks.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_historical_artifact_integrity.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_implementation_readiness.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_manifest_inventory.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_methodological_risk_register.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_open_blockers.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_phase3_completion_inventory.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_pretraining_approval_matrix.csv,True
+Frozen artifact: dataset/preparation/outputs/tables/11_validation_test_reconciliation.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/00_phase3_initialization_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/01_annotation_semantics_version_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/02_defect_population_candidate.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/02_pilot_inclusive_population_candidate.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/02_primary_candidate_raw_annotations.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/02_primary_candidate_text_inputs.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/02_research_population_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/03_alternative_defect_provisional_defect_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_hierarchical_target_encoding_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_child_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_hierarchical_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_parent_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_provisional_defect_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_primary_child_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_primary_hierarchical_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_primary_parent_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/03_primary_provisional_defect_targets.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/04_duplicate_conflict_handling_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/04_primary_population_retained.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/04_project_leakage_groups.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/04_requirement_leakage_groups.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/05_leakage_controlled_partition_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/06_error_estimator_tuning_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/06_nested_validation_cross_fitting_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/07_alternative_defect_text_control_features.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/07_base_model_configurations.json,True
+Frozen artifact: dataset/preparation/outputs/validated/07_baseline_control_feature_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/07_error_estimator_configuration.json,True
+Frozen artifact: dataset/preparation/outputs/validated/07_error_estimator_feature_sets.json,True
+Frozen artifact: dataset/preparation/outputs/validated/07_feature_numerical_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/07_full_corpus_text_control_features.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/07_hierarchical_baseline_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/07_pilot_inclusive_text_control_features.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Frozen artifact: dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Frozen artifact: dataset/preparation/outputs/validated/08_evaluation_metrics_hierarchical_loss_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/08_hierarchical_loss_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/08_metric_aggregation_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/08_model_selection_metric_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/08_selective_comparison_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/08_selective_prediction_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/09_association_analysis_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/09_bootstrap_inference_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/09_calibration_evaluation_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/09_multiple_comparison_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/09_selective_inference_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/09_statistical_evaluation_protocol_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_action_risk_estimator_configuration.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_calibration_threshold_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_computational_execution_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_experimental_hypotheses_decision_gates_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_experimental_outcome_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_matched_comparison_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_practical_effect_criteria.json,True
+Frozen artifact: dataset/preparation/outputs/validated/10_selective_action_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11A_corrective_integration_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11A_integration_protocol_amendments.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11B_annotation_evidence_policy_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11B_codebook_manifest_evidence.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11B_proposed_annotation_version_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11C_annotation_version_policy.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11C_final_experimental_specification.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11_candidate_dataset_freeze_manifest.json,True
+Frozen artifact: dataset/preparation/outputs/validated/11_final_protocol_readiness_manifest.json,True
+Frozen artifact: dataset/preparation/scripts/00_workspace_source_validation.py,True
+Frozen artifact: dataset/preparation/scripts/01_annotation_semantics_version_resolution.py,True
+Frozen artifact: dataset/preparation/scripts/02_research_population_construction.py,True
+Frozen artifact: dataset/preparation/scripts/03_hierarchical_taxonomy_target_encoding.py,True
+Frozen artifact: dataset/preparation/scripts/04_duplicate_conflict_handling.py,True
+Frozen artifact: dataset/preparation/scripts/05_leakage_controlled_partitions.py,True
+Frozen artifact: dataset/preparation/scripts/06_nested_validation_cross_fitting.py,True
+Frozen artifact: dataset/preparation/scripts/07_baseline_control_feature_specification.py,True
+Frozen artifact: dataset/preparation/scripts/08_evaluation_metrics_hierarchical_loss.py,True
+Frozen artifact: dataset/preparation/scripts/09_statistical_evaluation_protocol.py,True
+Frozen artifact: dataset/preparation/scripts/10_experimental_hypotheses_decision_gates.py,True
+Frozen artifact: dataset/preparation/scripts/11C_final_scientific_approval_dataset_freeze.py,True
+Frozen artifact: dataset/preparation/scripts/11_final_protocol_validation_dataset_freeze.py,True
+Frozen artifact: dataset/preparation/scripts/dshc_evaluation_metrics.py,True
+Frozen artifact: dataset/preparation/scripts/dshc_selective_policy.py,True
+Frozen artifact: dataset/preparation/scripts/dshc_selective_policy_v2.py,True
+Frozen artifact: dataset/preparation/scripts/dshc_statistical_inference.py,True
+Frozen artifact: dataset/preparation/scripts/dshc_statistical_inference_v2.py,True
+Frozen artifact: dataset/raw/Promise++_full.csv,True
+Frozen artifact: documentation/experimental_protocol/07_baseline_and_control_specification.md,True
+Frozen artifact: documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md,True
+Frozen artifact: documentation/experimental_protocol/09_statistical_evaluation_protocol.md,True
+Frozen artifact: documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md,True
+Frozen artifact: documentation/experimental_protocol/11A_corrective_integration_amendment.md,True
+Frozen artifact: documentation/experimental_protocol/11B_annotation_evidence_and_version_review.md,True
+Frozen artifact: documentation/experimental_protocol/11C_final_scientific_protocol.md,True
+Frozen artifact: documentation/experimental_protocol/11_consolidated_experimental_protocol.md,True
+Frozen artifact: replication/Archive.zip,True
+Frozen artifact: replication/replication_package.zip,True
+Source exists: DSHC_v1_release_manifest.json,True
+G01_Frozen_release_integrity,True
+Source exists: 00_phase9_authorization.json,True
+Source exists: 01A_final_partition_contract.json,True
+Source exists: 01B_practical_effect_calibration_contract.json,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json,True
+Source exists: DSHC_v1_release_manifest.json,True
+Contract provenance: experiments/independent_evaluation/configs/00_phase9_authorization.json,True
+Source exists: 00_phase9_authorization.json,True
+Contract provenance: experiments/independent_evaluation/configs/01_independent_inference_architecture.json,True
+Source exists: 01_independent_inference_architecture.json,True
+Contract provenance: experiments/independent_evaluation/configs/01A_final_partition_contract.json,True
+Source exists: 01A_final_partition_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/01A_final_partition_reconciliation_manifest.json,True
+Source exists: 01A_final_partition_reconciliation_manifest.json,True
+Contract provenance: experiments/baselines/configs/10_approved_baseline_amendment.json,True
+Source exists: 10_approved_baseline_amendment.json,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_final_experimental_specification.json,True
+Source exists: 11C_final_experimental_specification.json,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md,True
+Source exists: 11C_final_scientific_protocol.md,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md,True
+Source exists: 08_evaluation_metrics_and_hierarchical_loss.md,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md,True
+Source exists: 10_experimental_hypotheses_and_decision_gates.md,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/10_practical_effect_criteria.json,True
+Source exists: 10_practical_effect_criteria.json,True
+Source exists: 02A_reconciled_final_base_model_contract.json,True
+Contract provenance: experiments/independent_evaluation/configs/01B_practical_effect_calibration_contract.json,True
+Source exists: 01B_practical_effect_calibration_contract.json,True
+Contract provenance: experiments/baselines/scripts/04_tfidf_logistic_classification_baseline.py,True
+Source exists: 04_tfidf_logistic_classification_baseline.py,True
+Contract provenance: experiments/baselines/scripts/05_specification_defect_baselines.py,True
+Source exists: 05_specification_defect_baselines.py,True
+Contract provenance: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source exists: dshc_training_preprocessing.py,True
+Contract provenance: experiments/baselines/scripts/dshc_dataset_loader.py,True
+Source exists: dshc_dataset_loader.py,True
+Contract provenance: experiments/baselines/outputs/tables/04_B02_final_refit_register.csv,True
+Source exists: 04_B02_final_refit_register.csv,True
+Source exists: 02C_partition_bound_inference_contract.json,True
+Contract provenance: experiments/independent_evaluation/configs/02A_reconciled_final_base_model_contract.json,True
+Source exists: 02A_reconciled_final_base_model_contract.json,True
+Contract provenance: experiments/independent_evaluation/configs/02B_base_model_inference_contract.json,True
+Source exists: 02B_base_model_inference_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/02B_guarded_base_model_inference_manifest.json,True
+Source exists: 02B_guarded_base_model_inference_manifest.json,True
+Contract provenance: experiments/baselines/scripts/dshc_logistic_baseline.py,True
+Source exists: dshc_logistic_baseline.py,True
+Contract provenance: experiments/baselines/scripts/dshc_defect_baselines.py,True
+Source exists: dshc_defect_baselines.py,True
+Contract provenance: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source exists: dshc_training_preprocessing.py,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/splits/05_outer_partition_assignments.csv,True
+Source exists: 05_outer_partition_assignments.csv,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/04_primary_population_retained.csv,True
+Source exists: 04_primary_population_retained.csv,True
+Contract provenance: experiments/baselines/models/B02/04_B02_outer_01_final.joblib,True
+Source exists: 04_B02_outer_01_final.joblib,True
+Contract provenance: experiments/baselines/models/B02/04_B02_outer_02_final.joblib,True
+Source exists: 04_B02_outer_02_final.joblib,True
+Contract provenance: experiments/baselines/models/B02/04_B02_outer_03_final.joblib,True
+Source exists: 04_B02_outer_03_final.joblib,True
+Contract provenance: experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib,True
+Source exists: 05_D02_non_conformance_outer_01_final.joblib,True
+Contract provenance: experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib,True
+Source exists: 05_D02_non_conformance_outer_02_final.joblib,True
+Contract provenance: experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib,True
+Source exists: 05_D02_non_conformance_outer_03_final.joblib,True
+Source exists: 03_error_estimator_inference_contract.json,True
+Contract provenance: experiments/independent_evaluation/configs/02C_partition_bound_inference_contract.json,True
+Source exists: 02C_partition_bound_inference_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/02C_partition_bound_inference_manifest.json,True
+Source exists: 02C_partition_bound_inference_manifest.json,True
+Contract provenance: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Source exists: dshc_error_estimator.py,True
+Contract provenance: experiments/baselines/scripts/dshc_operational_features.py,True
+Source exists: dshc_operational_features.py,True
+Contract provenance: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source exists: dshc_canonical_features.py,True
+Contract provenance: experiments/error_prediction/outputs/validated/00_phase6_workspace_manifest.json,True
+Source exists: 00_phase6_workspace_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/01_error_prediction_dataset_manifest.json,True
+Source exists: 01_error_prediction_dataset_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/02_error_estimator_implementation_manifest.json,True
+Source exists: 02_error_estimator_implementation_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/03_traditional_error_estimators_manifest.json,True
+Source exists: 03_traditional_error_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/04_primary_error_estimators_manifest.json,True
+Source exists: 04_primary_error_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/05_secondary_error_estimators_manifest.json,True
+Source exists: 05_secondary_error_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/06_oracle_standalone_estimators_manifest.json,True
+Source exists: 06_oracle_standalone_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/07_score_diagnostics_manifest.json,True
+Source exists: 07_score_diagnostics_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/08_estimator_integration_manifest.json,True
+Source exists: 08_estimator_integration_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/09_phase6_scientific_closure_manifest.json,True
+Source exists: 09_phase6_scientific_closure_manifest.json,True
+Contract provenance: experiments/error_prediction/models/E03/04_E03_outer_01.joblib,True
+Source exists: 04_E03_outer_01.joblib,True
+Contract provenance: experiments/baselines/outputs/canonical_features/fold_1/13A_E03_features.csv,True
+Source exists: 13A_E03_features.csv,True
+Contract provenance: experiments/error_prediction/models/E04/04_E04_outer_01.joblib,True
+Source exists: 04_E04_outer_01.joblib,True
+Contract provenance: experiments/baselines/outputs/canonical_features/fold_1/13A_E04_features.csv,True
+Source exists: 13A_E04_features.csv,True
+Contract provenance: experiments/error_prediction/models/E03/04_E03_outer_02.joblib,True
+Source exists: 04_E03_outer_02.joblib,True
+Contract provenance: experiments/baselines/outputs/canonical_features/fold_2/13A_E03_features.csv,True
+Source exists: 13A_E03_features.csv,True
+Contract provenance: experiments/error_prediction/models/E04/04_E04_outer_02.joblib,True
+Source exists: 04_E04_outer_02.joblib,True
+Contract provenance: experiments/baselines/outputs/canonical_features/fold_2/13A_E04_features.csv,True
+Source exists: 13A_E04_features.csv,True
+Contract provenance: experiments/error_prediction/models/E03/04_E03_outer_03.joblib,True
+Source exists: 04_E03_outer_03.joblib,True
+Contract provenance: experiments/baselines/outputs/canonical_features/fold_3/13A_E03_features.csv,True
+Source exists: 13A_E03_features.csv,True
+Contract provenance: experiments/error_prediction/models/E04/04_E04_outer_03.joblib,True
+Source exists: 04_E04_outer_03.joblib,True
+Contract provenance: experiments/baselines/outputs/canonical_features/fold_3/13A_E04_features.csv,True
+Source exists: 13A_E04_features.csv,True
+Source exists: 04_action_risk_inference_contract.json,True
+Contract provenance: experiments/independent_evaluation/configs/03A_operational_feature_contract.json,True
+Source exists: 03A_operational_feature_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_operational_feature_reconstruction_manifest.json,True
+Source exists: 03A_operational_feature_reconstruction_manifest.json,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_final_experimental_specification.json,True
+Source exists: 11C_final_experimental_specification.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/00_phase7_workspace_manifest.json,True
+Source exists: 00_phase7_workspace_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/01_candidate_construction_manifest.json,True
+Source exists: 01_candidate_construction_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/02_coverage_feasibility_manifest.json,True
+Source exists: 02_coverage_feasibility_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/03_action_supervision_manifest.json,True
+Source exists: 03_action_supervision_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/04A_frozen_protocol_reconciliation_manifest.json,True
+Source exists: 04A_frozen_protocol_reconciliation_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/04_action_risk_estimator_manifest.json,True
+Source exists: 04_action_risk_estimator_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/05_conventional_action_risk_manifest.json,True
+Source exists: 05_conventional_action_risk_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/06_defect_informed_action_risk_manifest.json,True
+Source exists: 06_defect_informed_action_risk_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/07_selective_policy_manifest.json,True
+Source exists: 07_selective_policy_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/08_action_risk_integration_manifest.json,True
+Source exists: 08_action_risk_integration_manifest.json,True
+Contract provenance: experiments/selective_classification/outputs/validated/09_phase7_scientific_closure_manifest.json,True
+Source exists: 09_phase7_scientific_closure_manifest.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E03_fold_1_synthetic_features.csv,True
+Source exists: 03A_E03_fold_1_synthetic_features.csv,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E04_fold_1_synthetic_features.csv,True
+Source exists: 03A_E04_fold_1_synthetic_features.csv,True
+Contract provenance: experiments/selective_classification/models/AR01/05_AR01_outer_01.joblib,True
+Source exists: 05_AR01_outer_01.joblib,True
+Contract provenance: experiments/selective_classification/models/AR02/05_AR02_outer_01.joblib,True
+Source exists: 05_AR02_outer_01.joblib,True
+Contract provenance: experiments/selective_classification/models/AR03/06_AR03_outer_01.joblib,True
+Source exists: 06_AR03_outer_01.joblib,True
+Contract provenance: experiments/selective_classification/models/AR04/06_AR04_outer_01.joblib,True
+Source exists: 06_AR04_outer_01.joblib,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E03_fold_2_synthetic_features.csv,True
+Source exists: 03A_E03_fold_2_synthetic_features.csv,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E04_fold_2_synthetic_features.csv,True
+Source exists: 03A_E04_fold_2_synthetic_features.csv,True
+Contract provenance: experiments/selective_classification/models/AR01/05_AR01_outer_02.joblib,True
+Source exists: 05_AR01_outer_02.joblib,True
+Contract provenance: experiments/selective_classification/models/AR02/05_AR02_outer_02.joblib,True
+Source exists: 05_AR02_outer_02.joblib,True
+Contract provenance: experiments/selective_classification/models/AR03/06_AR03_outer_02.joblib,True
+Source exists: 06_AR03_outer_02.joblib,True
+Contract provenance: experiments/selective_classification/models/AR04/06_AR04_outer_02.joblib,True
+Source exists: 06_AR04_outer_02.joblib,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E03_fold_3_synthetic_features.csv,True
+Source exists: 03A_E03_fold_3_synthetic_features.csv,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E04_fold_3_synthetic_features.csv,True
+Source exists: 03A_E04_fold_3_synthetic_features.csv,True
+Contract provenance: experiments/selective_classification/models/AR01/05_AR01_outer_03.joblib,True
+Source exists: 05_AR01_outer_03.joblib,True
+Contract provenance: experiments/selective_classification/models/AR02/05_AR02_outer_03.joblib,True
+Source exists: 05_AR02_outer_03.joblib,True
+Contract provenance: experiments/selective_classification/models/AR03/06_AR03_outer_03.joblib,True
+Source exists: 06_AR03_outer_03.joblib,True
+Contract provenance: experiments/selective_classification/models/AR04/06_AR04_outer_03.joblib,True
+Source exists: 06_AR04_outer_03.joblib,True
+Source exists: 05A_secondary_selective_policy_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/05_secondary_policy_calibration_manifest.json,True
+Source exists: 05_secondary_policy_calibration_manifest.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_operational_feature_reconstruction_manifest.json,True
+Source exists: 03A_operational_feature_reconstruction_manifest.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/04A_integrated_selective_policy_manifest.json,True
+Source exists: 04A_integrated_selective_policy_manifest.json,True
+Contract provenance: experiments/independent_evaluation/configs/05_secondary_policy_calibration_contract.json,True
+Source exists: 05_secondary_policy_calibration_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/tables/05_secondary_strategy_evidence.csv,True
+Source exists: 05_secondary_strategy_evidence.csv,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_synthetic_error_predictions.csv,True
+Source exists: 03A_synthetic_error_predictions.csv,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/04A_candidate_derived_action_risks.csv,True
+Source exists: 04A_candidate_derived_action_risks.csv,True
+Contract provenance: experiments/independent_evaluation/outputs/tables/04A_synthetic_hierarchical_candidates.csv,True
+Source exists: 04A_synthetic_hierarchical_candidates.csv,True
+Contract provenance: experiments/independent_evaluation/outputs/tables/04A_synthetic_coverage_profiles.csv,True
+Source exists: 04A_synthetic_coverage_profiles.csv,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source exists: 03_hierarchical_taxonomy.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/00_phase6_workspace_manifest.json,True
+Source exists: 00_phase6_workspace_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/01_error_prediction_dataset_manifest.json,True
+Source exists: 01_error_prediction_dataset_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/02_error_estimator_implementation_manifest.json,True
+Source exists: 02_error_estimator_implementation_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/03_traditional_error_estimators_manifest.json,True
+Source exists: 03_traditional_error_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/04_primary_error_estimators_manifest.json,True
+Source exists: 04_primary_error_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/05_secondary_error_estimators_manifest.json,True
+Source exists: 05_secondary_error_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/06_oracle_standalone_estimators_manifest.json,True
+Source exists: 06_oracle_standalone_estimators_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/07_score_diagnostics_manifest.json,True
+Source exists: 07_score_diagnostics_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/08_estimator_integration_manifest.json,True
+Source exists: 08_estimator_integration_manifest.json,True
+Contract provenance: experiments/error_prediction/outputs/validated/09_phase6_scientific_closure_manifest.json,True
+Source exists: 09_phase6_scientific_closure_manifest.json,True
+Contract provenance: experiments/error_prediction/scripts/dshc_error_estimator.py,True
+Source exists: dshc_error_estimator.py,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E03_fold_1_synthetic_features.csv,True
+Source exists: 03A_E03_fold_1_synthetic_features.csv,True
+Contract provenance: experiments/error_prediction/models/E00/03_E00_outer_01.joblib,True
+Source exists: 03_E00_outer_01.joblib,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E03_fold_2_synthetic_features.csv,True
+Source exists: 03A_E03_fold_2_synthetic_features.csv,True
+Contract provenance: experiments/error_prediction/models/E00/03_E00_outer_02.joblib,True
+Source exists: 03_E00_outer_02.joblib,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/03A_E03_fold_3_synthetic_features.csv,True
+Source exists: 03A_E03_fold_3_synthetic_features.csv,True
+Contract provenance: experiments/error_prediction/models/E00/03_E00_outer_03.joblib,True
+Source exists: 03_E00_outer_03.joblib,True
+Source exists: 05C_final_calibration_protocol.json,True
+Contract provenance: experiments/independent_evaluation/configs/05B_aurc_calibration_contract.json,True
+Source exists: 05B_aurc_calibration_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/05B_aurc_calibration_integration_manifest.json,True
+Source exists: 05B_aurc_calibration_integration_manifest.json,True
+Contract provenance: experiments/independent_evaluation/configs/01B_practical_effect_calibration_contract.json,True
+Source exists: 01B_practical_effect_calibration_contract.json,True
+Source exists: 07_independent_association_contract.json,True
+Contract provenance: experiments/independent_evaluation/configs/06A_annotation_subset_contract.json,True
+Source exists: 06A_annotation_subset_contract.json,True
+Contract provenance: experiments/independent_evaluation/outputs/validated/06A_annotation_sensitivity_integration_manifest.json,True
+Source exists: 06A_annotation_sensitivity_integration_manifest.json,True
+Contract provenance: experiments/defect_error_association/configs/03_adjustment_covariate_contract.json,True
+Source exists: 03_adjustment_covariate_contract.json,True
+Contract provenance: experiments/defect_error_association/configs/05_adjusted_regression_contract.json,True
+Source exists: 05_adjusted_regression_contract.json,True
+Contract provenance: experiments/defect_error_association/configs/07_separation_sensitivity_contract.json,True
+Source exists: 07_separation_sensitivity_contract.json,True
+Contract provenance: experiments/defect_error_association/configs/09_phase5_scientific_closure.json,True
+Source exists: 09_phase5_scientific_closure.json,True
+Contract provenance: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Source exists: dshc_adjusted_association.py,True
+Contract provenance: experiments/defect_error_association/scripts/dshc_unadjusted_association.py,True
+Source exists: dshc_unadjusted_association.py,True
+Contract provenance: experiments/defect_error_association/scripts/dshc_sensitivity_association.py,True
+Source exists: dshc_sensitivity_association.py,True
+Source exists: 08B_weighted_association_sensitivity_contract.json,True
+Source exists: 09_end_to_end_synthetic_validation_contract.json,True
+Contract provenance: experiments/baselines/scripts/dshc_training_preprocessing.py,True
+Source exists: dshc_training_preprocessing.py,True
+Contract provenance: experiments/baselines/scripts/dshc_operational_features.py,True
+Source exists: dshc_operational_features.py,True
+Contract provenance: experiments/baselines/scripts/dshc_canonical_features.py,True
+Source exists: dshc_canonical_features.py,True
+Contract provenance: experiments/selective_classification/scripts/dshc_selective_decision.py,True
+Source exists: dshc_selective_decision.py,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference.py,True
+Source exists: dshc_statistical_inference.py,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_statistical_inference_v2.py,True
+Source exists: dshc_statistical_inference_v2.py,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy_v2.py,True
+Source exists: dshc_selective_policy_v2.py,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_selective_policy.py,True
+Source exists: dshc_selective_policy.py,True
+Contract provenance: experiments/defect_error_association/scripts/dshc_adjusted_association.py,True
+Source exists: dshc_adjusted_association.py,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_evaluation_metrics.py,True
+Source exists: dshc_evaluation_metrics.py,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Source exists: 03_hierarchical_taxonomy.json,True
+Contract provenance: dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Source exists: 07_text_feature_definition.json,True
+Contract provenance: experiments/independent_evaluation/scripts/02C_partition_bound_inference_adapter.py,True
+Source exists: 02C_partition_bound_inference_adapter.py,True
+Contract provenance: experiments/independent_evaluation/scripts/03A_operational_feature_reconstruction.py,True
+Source exists: 03A_operational_feature_reconstruction.py,True
+Contract provenance: experiments/independent_evaluation/scripts/04_independent_action_risk_integration.py,True
+Source exists: 04_independent_action_risk_integration.py,True
+Source exists: 10_guarded_empirical_inference_contract.json,True
+Source exists: 10A_guarded_model_inference_contract.json,True
+Source exists: 10B_secondary_calibration_contract.json,True
+Original authorization unchanged: additional_model_training_authorized,True
+Original authorization unchanged: independent_prediction_authorized,True
+Original authorization unchanged: reserved_calibration_access_authorized,True
+Original authorization unchanged: outer_test_access_authorized,True
+Original authorization unchanged: formal_hypothesis_testing_authorized,True
+G02_Original_partition_protection,True
+Source exists: 08A_equal_component_decision_manifest.json,True
+No inherited validation failures: 08A_equal_component_decision_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/configs/08A_equal_component_decision_contract.json,True
+Source exists: 08A_equal_component_decision_contract.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08A_synthetic_component_weights.csv,True
+Source exists: 08A_synthetic_component_weights.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08A_synthetic_weighted_error_metrics.csv,True
+Source exists: 08A_synthetic_weighted_error_metrics.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08A_synthetic_weighted_selective_metrics.csv,True
+Source exists: 08A_synthetic_weighted_selective_metrics.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08A_synthetic_decision_gates.csv,True
+Source exists: 08A_synthetic_decision_gates.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08A_synthetic_weighted_bootstrap.csv,True
+Source exists: 08A_synthetic_weighted_bootstrap.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/08A_equal_component_validation_checks.csv,True
+Source exists: 08A_equal_component_validation_checks.csv,True
+Source exists: 08B_weighted_association_manifest.json,True
+No inherited validation failures: 08B_weighted_association_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08B_synthetic_weighted_association.csv,True
+Source exists: 08B_synthetic_weighted_association.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08B_synthetic_component_profiles.csv,True
+Source exists: 08B_synthetic_component_profiles.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08B_synthetic_association_infeasibility.csv,True
+Source exists: 08B_synthetic_association_infeasibility.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/08B_synthetic_weighted_bootstrap.csv,True
+Source exists: 08B_synthetic_weighted_bootstrap.csv,True
+Inherited artifact: experiments/independent_evaluation/configs/08B_weighted_association_sensitivity_contract.json,True
+Source exists: 08B_weighted_association_sensitivity_contract.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/08B_weighted_association_validation_checks.csv,True
+Source exists: 08B_weighted_association_validation_checks.csv,True
+Source exists: 09_end_to_end_synthetic_validation_manifest.json,True
+No inherited validation failures: 09_end_to_end_synthetic_validation_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/09_synthetic_model_profiles.csv,True
+Source exists: 09_synthetic_model_profiles.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/09_synthetic_pipeline_predictions.csv,True
+Source exists: 09_synthetic_pipeline_predictions.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/09_synthetic_selective_evaluation.csv,True
+Source exists: 09_synthetic_selective_evaluation.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/09_synthetic_statistical_inference.csv,True
+Source exists: 09_synthetic_statistical_inference.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/09_synthetic_evidence_classifications.csv,True
+Source exists: 09_synthetic_evidence_classifications.csv,True
+Inherited artifact: experiments/independent_evaluation/configs/09_end_to_end_synthetic_validation_contract.json,True
+Source exists: 09_end_to_end_synthetic_validation_contract.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/09_end_to_end_validation_checks.csv,True
+Source exists: 09_end_to_end_validation_checks.csv,True
+Source exists: 10_guarded_empirical_inference_manifest.json,True
+No inherited validation failures: 10_guarded_empirical_inference_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/configs/10_guarded_empirical_inference_contract.json,True
+Source exists: 10_guarded_empirical_inference_contract.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/10_registered_partition_profiles.csv,True
+Source exists: 10_registered_partition_profiles.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/10_guarded_empirical_validation_checks.csv,True
+Source exists: 10_guarded_empirical_validation_checks.csv,True
+Source exists: 10A_guarded_model_inference_manifest.json,True
+No inherited validation failures: 10A_guarded_model_inference_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/10A_guarded_synthetic_inference_profiles.csv,True
+Source exists: 10A_guarded_synthetic_inference_profiles.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/10A_pipeline_reproduction_profiles.csv,True
+Source exists: 10A_pipeline_reproduction_profiles.csv,True
+Inherited artifact: experiments/independent_evaluation/configs/10A_guarded_model_inference_contract.json,True
+Source exists: 10A_guarded_model_inference_contract.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/10A_guarded_model_validation_checks.csv,True
+Source exists: 10A_guarded_model_validation_checks.csv,True
+Source exists: 10B_secondary_calibration_manifest.json,True
+No inherited validation failures: 10B_secondary_calibration_manifest.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/10B_synthetic_calibration_profiles.csv,True
+Source exists: 10B_synthetic_calibration_profiles.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/10B_synthetic_probability_recalibration.csv,True
+Source exists: 10B_synthetic_probability_recalibration.csv,True
+Inherited artifact: experiments/independent_evaluation/outputs/tables/10B_synthetic_calibration_thresholds.csv,True
+Source exists: 10B_synthetic_calibration_thresholds.csv,True
+Inherited artifact: experiments/independent_evaluation/configs/10B_secondary_calibration_contract.json,True
+Source exists: 10B_secondary_calibration_contract.json,True
+Inherited artifact: experiments/independent_evaluation/outputs/validated/10B_secondary_calibration_validation_checks.csv,True
+Source exists: 10B_secondary_calibration_validation_checks.csv,True
+G03_Inherited_integration_integrity,True
+G04_Partition_identity_and_isolation,True
+G05_Scientific_criteria_approved,True
+Primary bootstrap configuration preserved,True
+G06_Primary_comparisons_preserved,True
+Registered model count,True
+Model artifact integrity: experiments/baselines/models/B02/04_B02_outer_01_final.joblib,True
+Source exists: 04_B02_outer_01_final.joblib,True
+Model artifact integrity: experiments/baselines/models/B02/04_B02_outer_02_final.joblib,True
+Source exists: 04_B02_outer_02_final.joblib,True
+Model artifact integrity: experiments/baselines/models/B02/04_B02_outer_03_final.joblib,True
+Source exists: 04_B02_outer_03_final.joblib,True
+Model artifact integrity: experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib,True
+Source exists: 05_D02_non_conformance_outer_01_final.joblib,True
+Model artifact integrity: experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib,True
+Source exists: 05_D02_non_conformance_outer_02_final.joblib,True
+Model artifact integrity: experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib,True
+Source exists: 05_D02_non_conformance_outer_03_final.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E03/04_E03_outer_01.joblib,True
+Source exists: 04_E03_outer_01.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E04/04_E04_outer_01.joblib,True
+Source exists: 04_E04_outer_01.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E03/04_E03_outer_02.joblib,True
+Source exists: 04_E03_outer_02.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E04/04_E04_outer_02.joblib,True
+Source exists: 04_E04_outer_02.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E03/04_E03_outer_03.joblib,True
+Source exists: 04_E03_outer_03.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E04/04_E04_outer_03.joblib,True
+Source exists: 04_E04_outer_03.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR01/05_AR01_outer_01.joblib,True
+Source exists: 05_AR01_outer_01.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR02/05_AR02_outer_01.joblib,True
+Source exists: 05_AR02_outer_01.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR03/06_AR03_outer_01.joblib,True
+Source exists: 06_AR03_outer_01.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR04/06_AR04_outer_01.joblib,True
+Source exists: 06_AR04_outer_01.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR01/05_AR01_outer_02.joblib,True
+Source exists: 05_AR01_outer_02.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR02/05_AR02_outer_02.joblib,True
+Source exists: 05_AR02_outer_02.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR03/06_AR03_outer_02.joblib,True
+Source exists: 06_AR03_outer_02.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR04/06_AR04_outer_02.joblib,True
+Source exists: 06_AR04_outer_02.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR01/05_AR01_outer_03.joblib,True
+Source exists: 05_AR01_outer_03.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR02/05_AR02_outer_03.joblib,True
+Source exists: 05_AR02_outer_03.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR03/06_AR03_outer_03.joblib,True
+Source exists: 06_AR03_outer_03.joblib,True
+Model artifact integrity: experiments/selective_classification/models/AR04/06_AR04_outer_03.joblib,True
+Source exists: 06_AR04_outer_03.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E00/03_E00_outer_01.joblib,True
+Source exists: 03_E00_outer_01.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E00/03_E00_outer_02.joblib,True
+Source exists: 03_E00_outer_02.joblib,True
+Model artifact integrity: experiments/error_prediction/models/E00/03_E00_outer_03.joblib,True
+Source exists: 03_E00_outer_03.joblib,True
+Nine models registered per outer fold,True
+Unique model-fold registrations,True
+G07_All_registered_models_verified,True
+G08_End_to_end_inference_validated,True
+G09_Calibration_protocol_approved,True
+G10_Equal_component_sensitivity_approved,True
+Execution source integrity: 10_guarded_empirical_inference.py,True
+Source exists: 10_guarded_empirical_inference.py,True
+Execution source integrity: 10A_guarded_model_inference.py,True
+Source exists: 10A_guarded_model_inference.py,True
+Execution source integrity: 10B_secondary_calibration_integration.py,True
+Source exists: 10B_secondary_calibration_integration.py,True
+G11_Guarded_access_and_prediction_locking,True
+G12_Calibration_runner_validated,True
+G13_No_prior_empirical_execution,True
+Calibration readiness gates passed,True
+Final frozen artifact: dataset/exploration/outputs/tables/05_original_annotation_codebook.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/05_original_coding_examples.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/07B_ambiguity_annotation_versions.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/07B_recomputed_reliability.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/07_corrected_taxonomy_edges.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/08_requirement_provenance_profile.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/09_duplicate_groups.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/09_duplicate_records.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/09_leakage_group_assignments.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/09_near_duplicate_candidates.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/11_requirement_shortcut_profile.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/12_candidate_partition_assignments.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/12_reference_leakage_groups.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/13_reference_group_compatibility.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/14_dataset_suitability_gates.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/14_final_taxonomy_support.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/14_methodological_risk_register.csv,True
+Final frozen artifact: dataset/exploration/outputs/tables/14_quality_annotation_suitability.csv,True
+Final frozen artifact: dataset/exploration/outputs/validated/01C_dataset_provenance_manifest.json,True
+Final frozen artifact: dataset/exploration/outputs/validated/14_final_dataset_suitability_manifest.json,True
+Final frozen artifact: dataset/exploration/outputs/validated/Promise++_utf8_candidate.csv,True
+Final frozen artifact: dataset/preparation/outputs/figures/03_hierarchical_taxonomy_incidence.png,True
+Final frozen artifact: dataset/preparation/outputs/figures/03_primary_child_target_support.png,True
+Final frozen artifact: dataset/preparation/outputs/figures/03_primary_parent_target_support.png,True
+Final frozen artifact: dataset/preparation/outputs/figures/03_primary_provisional_defect_support.png,True
+Final frozen artifact: dataset/preparation/outputs/figures/05_child_label_test_support.png,True
+Final frozen artifact: dataset/preparation/outputs/figures/05_primary_partition_components.png,True
+Final frozen artifact: dataset/preparation/outputs/figures/05_primary_partition_sizes.png,True
+Final frozen artifact: dataset/preparation/outputs/reports/00_workspace_source_validation_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/01_annotation_semantics_version_resolution_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/02_research_population_construction_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/03_hierarchical_taxonomy_target_encoding_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/04_duplicate_conflict_handling_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/05_leakage_controlled_partition_construction_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/06_nested_validation_cross_fitting_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/07_baseline_control_feature_specification_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/08_evaluation_metrics_hierarchical_loss_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/09_statistical_evaluation_protocol_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/reports/10_experimental_hypotheses_decision_gates_report.txt,True
+Final frozen artifact: dataset/preparation/outputs/splits/05_outer_group_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/05_outer_partition_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/06_crossfit_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/06_final_refit_tuning_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/06_nested_base_tuning_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/06_primary_oof_prediction_slots.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/alternative_defect/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/alternative_defect/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/alternative_defect/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/full_corpus/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/full_corpus/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/full_corpus/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_01/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_02/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/crossfit_03/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_01_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_02_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/nested/final_refit_tuning/tuning_03_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/pilot_inclusive/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/primary/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/primary/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_01/primary/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/alternative_defect/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/alternative_defect/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/alternative_defect/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/full_corpus/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/full_corpus/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/full_corpus/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_01/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_02/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/crossfit_03/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_01_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_02_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/nested/final_refit_tuning/tuning_03_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/pilot_inclusive/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/primary/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/primary/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_02/primary/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/alternative_defect/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/alternative_defect/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/alternative_defect/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/full_corpus/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/full_corpus/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/full_corpus/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_01/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_02/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/alternative_defect/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/full_corpus/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/pilot_inclusive/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_fit_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/primary/crossfit_holdout_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_01/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_02/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/crossfit_03/tuning_03/assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_01_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_02_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/nested/final_refit_tuning/tuning_03_assignments.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/pilot_inclusive/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/primary/calibration_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/primary/test_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/splits/fold_03/primary/train_ids.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/00_environment_packages.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/00_inherited_suitability_gates.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/00_pending_requirements.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/00_phase2_report_inventory.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/00_source_artifact_inventory.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/00_workspace_validation.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_ambiguity_reference_comparison.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_ambiguity_reference_conflicts.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_annotation_issue_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_annotation_semantic_definitions.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_annotation_semantic_evidence.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_annotation_source_policy.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_annotation_transition_counts.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_annotation_version_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_codebook_source_checksum_inventory.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_consensus_revision_records.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_original_coding_example_evidence.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_revision_rationale_evidence.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_sensitivity_population_membership.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/01_sensitivity_population_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_additional_sensitivity_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_export_validation.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_field_availability_policy.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_population_exclusion_accounting.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_population_label_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_population_membership.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_population_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_requirement_audit_metadata.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_hierarchy_validation.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_label_index_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_parent_child_incidence_matrix.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_provisional_defect_target_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_target_availability_policy.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_target_encoding_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_target_label_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/03_target_reconstruction_validation.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_duplicate_group_profiles.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_duplicate_handling_policy.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_duplicate_sensitivity_label_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_duplicate_sensitivity_membership.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_duplicate_sensitivity_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_leakage_component_profiles.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_leakage_connection_evidence.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_leakage_population_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_near_duplicate_review_candidates.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_population_conflict_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_requirement_duplicate_conflict_flags.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/04_task_specific_conflict_events.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_classification_coverage_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_cross_population_leakage_checks.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_partition_classification_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_partition_defect_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_partition_leakage_checks.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_partition_population_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_training_only_class_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/05_unseen_test_labels.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_cross_fitting_protocol.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_error_estimator_feature_contract.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_nested_classification_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_nested_defect_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_nested_defect_support_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_nested_leakage_checks.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_nested_partition_profiles.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_oof_coverage_checks.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_training_absent_target_events.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/06_training_only_class_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_classification_baseline_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_computational_budget.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_defect_baseline_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_defect_research_roles.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_error_estimator_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_feature_availability_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_prediction_control_specification.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_prioritized_execution_plan.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_text_feature_export_validation.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_text_feature_reconciliation.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_training_only_target_policy.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_training_support_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/07_uncertainty_feature_specification.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/08_backoff_cost_sensitivity.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/08_classification_error_definitions.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/08_evaluation_metric_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/08_evaluation_metric_sanity_checks.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/08_evaluation_output_contract.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/08_hierarchical_loss_synthetic_tests.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/08_selective_comparator_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_association_model_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_bootstrap_design_profiles.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_defect_exposure_support.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_statistical_estimand_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_statistical_limitation_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_statistical_population_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_statistical_validation_tests.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/09_test_component_profiles.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/10_action_risk_estimator_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/10_experimental_hypotheses.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/10_experimental_policy_validation_tests.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/10_pretraining_approval_requirements.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/10_research_decision_gates.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/10_research_question_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/10_selective_method_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11A_corrective_validation_tests.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11A_synthetic_integration_results.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11A_updated_blocker_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_annotation_approval_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_annotation_evidence_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_annotation_semantic_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_annotation_source_policy.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_annotation_version_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_archive_document_inventory.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_defect_research_policy.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_updated_blocker_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11B_validation_tests.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11C_accepted_annotation_evidence.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11C_annotation_polarity_decisions.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11C_final_blocker_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11C_final_validation_checks.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11C_remaining_implementation_requirements.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11C_scientific_approval_matrix.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11C_target_encoding_reconciliation.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_candidate_freeze_inventory.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_final_defect_encoding_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_final_nested_partition_profile.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_final_outer_partition_profile.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_final_population_summary.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_final_validation_checks.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_historical_artifact_integrity.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_implementation_readiness.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_manifest_inventory.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_methodological_risk_register.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_open_blockers.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_phase3_completion_inventory.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_pretraining_approval_matrix.csv,True
+Final frozen artifact: dataset/preparation/outputs/tables/11_validation_test_reconciliation.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/00_phase3_initialization_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/01_annotation_semantics_version_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/02_defect_population_candidate.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/02_pilot_inclusive_population_candidate.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/02_primary_candidate_raw_annotations.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/02_primary_candidate_text_inputs.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/02_primary_population_candidate.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/02_research_population_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_alternative_defect_provisional_defect_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_hierarchical_target_encoding_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_child_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_hierarchical_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_parent_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_pilot_inclusive_provisional_defect_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_primary_child_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_primary_hierarchical_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_primary_parent_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/03_primary_provisional_defect_targets.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/04_duplicate_conflict_handling_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/04_primary_population_retained.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/04_project_leakage_groups.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/04_requirement_leakage_groups.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/05_leakage_controlled_partition_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/06_error_estimator_tuning_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/06_nested_validation_cross_fitting_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_alternative_defect_text_control_features.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_base_model_configurations.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_baseline_control_feature_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_error_estimator_configuration.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_error_estimator_feature_sets.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_feature_numerical_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_full_corpus_text_control_features.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_hierarchical_baseline_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_pilot_inclusive_text_control_features.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_primary_text_control_features.csv,True
+Final frozen artifact: dataset/preparation/outputs/validated/07_text_feature_definition.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/08_evaluation_metrics_hierarchical_loss_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/08_hierarchical_loss_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/08_metric_aggregation_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/08_model_selection_metric_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/08_selective_comparison_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/08_selective_prediction_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/09_association_analysis_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/09_bootstrap_inference_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/09_calibration_evaluation_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/09_multiple_comparison_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/09_selective_inference_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/09_statistical_evaluation_protocol_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_action_risk_estimator_configuration.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_calibration_threshold_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_computational_execution_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_experimental_hypotheses_decision_gates_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_experimental_outcome_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_matched_comparison_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_practical_effect_criteria.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/10_selective_action_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11A_corrective_integration_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11A_integration_protocol_amendments.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11B_annotation_evidence_policy_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11B_codebook_manifest_evidence.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11B_proposed_annotation_version_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11C_annotation_version_policy.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11C_final_experimental_specification.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11_candidate_dataset_freeze_manifest.json,True
+Final frozen artifact: dataset/preparation/outputs/validated/11_final_protocol_readiness_manifest.json,True
+Final frozen artifact: dataset/preparation/scripts/00_workspace_source_validation.py,True
+Final frozen artifact: dataset/preparation/scripts/01_annotation_semantics_version_resolution.py,True
+Final frozen artifact: dataset/preparation/scripts/02_research_population_construction.py,True
+Final frozen artifact: dataset/preparation/scripts/03_hierarchical_taxonomy_target_encoding.py,True
+Final frozen artifact: dataset/preparation/scripts/04_duplicate_conflict_handling.py,True
+Final frozen artifact: dataset/preparation/scripts/05_leakage_controlled_partitions.py,True
+Final frozen artifact: dataset/preparation/scripts/06_nested_validation_cross_fitting.py,True
+Final frozen artifact: dataset/preparation/scripts/07_baseline_control_feature_specification.py,True
+Final frozen artifact: dataset/preparation/scripts/08_evaluation_metrics_hierarchical_loss.py,True
+Final frozen artifact: dataset/preparation/scripts/09_statistical_evaluation_protocol.py,True
+Final frozen artifact: dataset/preparation/scripts/10_experimental_hypotheses_decision_gates.py,True
+Final frozen artifact: dataset/preparation/scripts/11C_final_scientific_approval_dataset_freeze.py,True
+Final frozen artifact: dataset/preparation/scripts/11_final_protocol_validation_dataset_freeze.py,True
+Final frozen artifact: dataset/preparation/scripts/dshc_evaluation_metrics.py,True
+Final frozen artifact: dataset/preparation/scripts/dshc_selective_policy.py,True
+Final frozen artifact: dataset/preparation/scripts/dshc_selective_policy_v2.py,True
+Final frozen artifact: dataset/preparation/scripts/dshc_statistical_inference.py,True
+Final frozen artifact: dataset/preparation/scripts/dshc_statistical_inference_v2.py,True
+Final frozen artifact: dataset/raw/Promise++_full.csv,True
+Final frozen artifact: documentation/experimental_protocol/07_baseline_and_control_specification.md,True
+Final frozen artifact: documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md,True
+Final frozen artifact: documentation/experimental_protocol/09_statistical_evaluation_protocol.md,True
+Final frozen artifact: documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md,True
+Final frozen artifact: documentation/experimental_protocol/11A_corrective_integration_amendment.md,True
+Final frozen artifact: documentation/experimental_protocol/11B_annotation_evidence_and_version_review.md,True
+Final frozen artifact: documentation/experimental_protocol/11C_final_scientific_protocol.md,True
+Final frozen artifact: documentation/experimental_protocol/11_consolidated_experimental_protocol.md,True
+Final frozen artifact: replication/Archive.zip,True
+Final frozen artifact: replication/replication_package.zip,True
+Final frozen release checksum,True
+No outer test authorization issued,True
+No empirical calibration execution,True

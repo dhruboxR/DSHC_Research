@@ -1,0 +1,11 @@
+requirement_id,requirement,status,phase9_status,empirical_execution_authorized
+FR01,Complete leakage-controlled independent inference integration.,OPEN,PENDING_RECONCILIATION,False
+FR02,Reconcile registered secondary selective policies.,OPEN,PENDING_RECONCILIATION,False
+FR03,Reconcile mandatory annotation sensitivity populations.,OPEN,PENDING_RECONCILIATION,False
+FR04,Complete hierarchical backoff-cost sensitivity integration.,OPEN,PENDING_RECONCILIATION,False
+FR05,Prepare final defect-error association inference with explicit separation handling.,OPEN,PENDING_RECONCILIATION,False
+FR06,Prepare independent E03/E04 error-prediction comparisons.,OPEN,PENDING_RECONCILIATION,False
+FR07,Prepare independent S04/S05 policy comparisons with explicit infeasible coverage handling.,OPEN,PENDING_RECONCILIATION,False
+FR08,Validate the registered paired cluster bootstrap on synthetic inputs before final execution.,OPEN,PENDING_RECONCILIATION,False
+FR09,Reconcile inherited methodological requirements from earlier phases.,OPEN,PENDING_RECONCILIATION,False
+FR10,Obtain separate authorization before accessing reserved calibration or outer test partitions.,OPEN,PENDING_RECONCILIATION,False

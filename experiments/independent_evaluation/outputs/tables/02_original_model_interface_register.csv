@@ -1,0 +1,11 @@
+source,interface,type,line
+04_tfidf_logistic_classification_baseline.py,fit_model,FUNCTION,461
+04_tfidf_logistic_classification_baseline.py,select_configuration,FUNCTION,503
+05_specification_defect_baselines.py,load_batch,FUNCTION,485
+05_specification_defect_baselines.py,fit_model,FUNCTION,494
+05_specification_defect_baselines.py,save_model,FUNCTION,530
+05_specification_defect_baselines.py,select_C,FUNCTION,566
+dshc_training_preprocessing.py,TrainingOnlyTransformer,CLASS,189
+dshc_training_preprocessing.py,fit,FUNCTION,205
+dshc_dataset_loader.py,DatasetBatch,CLASS,69
+dshc_dataset_loader.py,FrozenDatasetLoader,CLASS,105

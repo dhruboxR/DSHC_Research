@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETED",
+  "protocol_approval": "APPROVED",
+  "frozen_artifacts_verified": 422,
+  "synthetic_recalibrators_fitted": 6,
+  "recalibration_failure_cases": 4,
+  "validation_checks": 930,
+  "failed_validation_checks": 0,
+  "input_artifacts": {
+    "experiments/independent_evaluation/configs/05B_aurc_calibration_contract.json": "c3040a2b01bef8f333cce56e6430cad5cdbb5345c3796b51f59e34789615dc81",
+    "experiments/independent_evaluation/outputs/validated/05B_aurc_calibration_integration_manifest.json": "254b5767527877ca679271946c663e69ba055c97565cb4a023efac342bfab0b6",
+    "experiments/independent_evaluation/configs/01B_practical_effect_calibration_contract.json": "b5c7896dcf0aa95697ce4568348b3cadea84f59d0ddbc3e668d0b82ae00e96db"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05C_synthetic_recalibration_profiles.csv",
+      "sha256": "f2d838400cf577be8a3c1daff927ed80ba197439c2c7c3073c225abe05ce5b92"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05C_recalibration_failure_cases.csv",
+      "sha256": "96610e0219829628037cdb3ed26690aaf15d5b3874a7b1b3d07c58ab3f6807db"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05C_prediction_guard_checks.csv",
+      "sha256": "309de4a6c636bc3a1a8273ddbe7704ba62e310fbe6b42660b0cb5b3e5c7c4379"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/05C_validation_checks.csv",
+      "sha256": "919f31da8a19b6671d17edb8556cfba36ff415b36ecc23927aac694a6665c330"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/05C_final_calibration_protocol.json",
+      "sha256": "f6917c8d55cd32413f15ad1ca465edf73f61752da2ee7c0a8f2e9c1a0471da8c"
+    }
+  ],
+  "empirical_model_training_performed": false,
+  "reserved_data_loaded": false
+}

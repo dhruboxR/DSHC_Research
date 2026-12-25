@@ -1,0 +1,6 @@
+constraint,value,interpretation
+H3 matched coverage,0.8,Fixed primary target
+H3 maximum specificity loss,0.05,Descriptive success criterion
+H3 maximum correct-child recall loss,0.02,Descriptive success criterion
+Ordinary confidence level,0.95,Two-sided confidence intervals
+Multiplicity adjusted confidence level,0.9833333333333333,Bonferroni across H1/H2/H3

@@ -1,0 +1,38 @@
+{
+  "phase": 9,
+  "script": "09",
+  "validation_checks": 1091,
+  "failed_checks": 0,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/09_synthetic_model_profiles.csv",
+      "sha256": "c73e74b27936a440af7b86fc6bb0299762b23ad7f88fc5a4460d5e2704f88d24"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/09_synthetic_pipeline_predictions.csv",
+      "sha256": "e2ab831f4d5f07b9c9a37c06f9b30766ee9cd183a9d7f1585361f645f5f1beae"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/09_synthetic_selective_evaluation.csv",
+      "sha256": "fe97beb9adfd272f66ed750c5fa9a4baf77162b266dc72a1778f830a5b4d6f98"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/09_synthetic_statistical_inference.csv",
+      "sha256": "1b76cc124bd1d553ba931b98fea81d784eafdfa18ac52880ab99dacb0adeffa3"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/09_synthetic_evidence_classifications.csv",
+      "sha256": "e44896c46af8830876dd59ec823334dc45b2fdc7761a5a662ffd26ffe10cbbd7"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/09_end_to_end_synthetic_validation_contract.json",
+      "sha256": "f85023fa8be0133dc351021b17468b305e87cc909b89f1567ca28a1dc36dd6c3"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/09_end_to_end_validation_checks.csv",
+      "sha256": "d277715b3e30fb6c8a5ebc577f47a8258ec56b8ba014f2646b396e4807260869"
+    }
+  ],
+  "empirical_evaluation_performed": false,
+  "hypotheses_tested": false
+}

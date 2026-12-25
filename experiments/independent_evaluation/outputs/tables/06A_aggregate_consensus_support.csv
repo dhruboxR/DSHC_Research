@@ -1,0 +1,4 @@
+defect,scope,records,projects,candidate_pct
+non_conformance,unchanged_consensus_preserved,1468,81,85.0521436848204
+non_singularity,unchanged_consensus_preserved,1043,80,60.428736964078794
+ambiguity_cue_present,unchanged_consensus_preserved,979,77,56.720741599073

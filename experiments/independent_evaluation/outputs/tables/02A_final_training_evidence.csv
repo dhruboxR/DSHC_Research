@@ -1,0 +1,4 @@
+outer_fold,training_records,selected_C,source,count_column
+1,860,10.0,experiments/baselines/outputs/tables/05_defect_fit_diagnostics.csv,training_records
+2,934,10.0,experiments/baselines/outputs/tables/05_defect_fit_diagnostics.csv,training_records
+3,779,10.0,experiments/baselines/outputs/tables/05_defect_fit_diagnostics.csv,training_records

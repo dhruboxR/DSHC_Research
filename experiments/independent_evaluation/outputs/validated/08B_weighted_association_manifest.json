@@ -1,0 +1,35 @@
+{
+  "phase": 9,
+  "script": "08B",
+  "validation_checks": 883,
+  "failed_checks": 0,
+  "frozen_artifacts_verified": 422,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/08B_synthetic_weighted_association.csv",
+      "sha256": "28f89a71c7c01ca8486bea01cb6fbcee8c4945a6ae044f8169a7ba4a5dd7b967"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/08B_synthetic_component_profiles.csv",
+      "sha256": "06919052eeddac5df98c632280055d29b590d1622c47744842a1805a622ff75e"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/08B_synthetic_association_infeasibility.csv",
+      "sha256": "89d9682898839127a4dba65c09cf9888c3657fe98d63db61cab989fc8f62ccf5"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/08B_synthetic_weighted_bootstrap.csv",
+      "sha256": "40b2aa65160c17086adc49fec06ccbc2b52bc59afcc813f8a4828a39715d2978"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/08B_weighted_association_sensitivity_contract.json",
+      "sha256": "a9b19601110ddad347c3cfee58bd4630104adadac64dfacc4dcd0c89a65c9c05"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/08B_weighted_association_validation_checks.csv",
+      "sha256": "9cf602aaff5d7d21b65fb3d78879bd54381afda903bce6e0ceb87d50658efa2b"
+    }
+  ],
+  "empirical_evaluation_performed": false,
+  "sensitivity_convention_approved": true
+}

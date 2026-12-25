@@ -1,0 +1,2 @@
+synthetic_target_risk,calibration_records,calibration_retained,selected_threshold,calibration_risk,calibration_coverage,separate_evaluation_records,separate_evaluation_coverage,separate_evaluation_risk
+0.25,60,38,0.6245762711864407,0.2473684210526316,0.6333333333333333,40,0.45,0.5

@@ -1,0 +1,7 @@
+model_id,outer_fold,training_records,exact_training_identity,exact_project_identity,exact_component_identity,exact_training_order,synthetic_records,output_dimensions,status
+B02,1,860,True,True,True,True,4,49,VALIDATED
+B02,2,934,True,True,True,True,4,49,VALIDATED
+B02,3,779,True,True,True,True,4,49,VALIDATED
+D02,1,860,True,True,True,True,4,1,VALIDATED
+D02,2,934,True,True,True,True,4,1,VALIDATED
+D02,3,779,True,True,True,True,4,1,VALIDATED

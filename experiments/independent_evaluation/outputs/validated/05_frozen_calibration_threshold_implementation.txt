@@ -1,0 +1,105 @@
+def select_empirical_risk_threshold(
+    scores,
+    observed_losses,
+    eligible,
+    target_risk,
+    minimum_retained=30
+):
+
+    scores = np.asarray(scores, dtype=float)
+
+    losses = np.asarray(
+        observed_losses,
+        dtype=float
+    )
+
+    eligible = np.asarray(eligible)
+
+    if not np.isin(eligible, [0, 1]).all():
+
+        raise ValueError("Invalid eligibility.")
+
+    eligible = eligible.astype(bool)
+
+    if not (
+        scores.ndim == losses.ndim == eligible.ndim == 1
+    ):
+
+        raise ValueError("Expected vectors.")
+
+    if not len(scores) or not (
+        len(scores) == len(losses) == len(eligible)
+    ):
+
+        raise ValueError("Invalid input lengths.")
+
+    if not 0 <= target_risk <= 1:
+
+        raise ValueError("Invalid risk target.")
+
+    if minimum_retained < 1:
+
+        raise ValueError("Invalid minimum support.")
+
+    available = np.flatnonzero(eligible)
+
+    if not np.isfinite(scores[available]).all():
+
+        raise ValueError("Invalid calibration scores.")
+
+    if not np.isfinite(losses[available]).all():
+
+        raise ValueError("Invalid calibration losses.")
+
+    if np.any(losses[available] < 0) or np.any(
+        losses[available] > 1
+    ):
+
+        raise ValueError("Loss outside [0, 1].")
+
+    best = None
+
+    # Search unique calibration score thresholds.
+    # All equal scores are retained together.
+
+    for threshold in np.unique(scores[available]):
+
+        retained = eligible & (
+            scores <= threshold
+        )
+
+        count = int(retained.sum())
+
+        if count < minimum_retained:
+
+            continue
+
+        risk = float(
+            losses[retained].mean()
+        )
+
+        if risk <= target_risk:
+
+            if best is None or count > best["records"]:
+
+                best = {
+                    "threshold": float(threshold),
+                    "records": count,
+                    "coverage": count / len(scores),
+                    "empirical_risk": risk
+                }
+
+    if best is None:
+
+        return {
+            "feasible": False,
+            "threshold": None,
+            "records": 0,
+            "coverage": 0.0,
+            "empirical_risk": np.nan
+        }
+
+    return {
+        "feasible": True,
+        **best
+    }

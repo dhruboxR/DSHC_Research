@@ -1,0 +1,171 @@
+{
+  "frozen_specification_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_final_experimental_specification.json",
+  "hierarchical_loss_policy": {
+    "name": "Omission-aware hierarchical decision loss",
+    "status": "PROVISIONAL_CUSTOM_METRIC",
+    "exact_child_match_cost": 0.0,
+    "correct_parent_backoff_cost": 0.5,
+    "unmatched_gold_child_cost": 1.0,
+    "unmatched_prediction_cost": 1.0,
+    "matching_policy": "Match exact child labels first, then assign each nonredundant parent prediction to at most one unmatched gold child under that parent.",
+    "normalization": "Number of gold children plus nonredundant predicted labels minus matched pairs.",
+    "redundant_ancestor_policy": "Remove parent predictions when a predicted child already belongs to that parent.",
+    "empty_prediction_loss": 1.0,
+    "root_prediction_allowed": false,
+    "loss_range": [
+      0.0,
+      1.0
+    ],
+    "backoff_cost_sensitivity": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "formal_metric_properties_established": false,
+    "standard_hierarchical_f1_reported_separately": true
+  },
+  "action_risk_configuration": {
+    "estimator": "Ridge regression",
+    "regularization_alpha": 1.0,
+    "fit_intercept": true,
+    "feature_scaling": "StandardScaler",
+    "scaling_fit_scope": "Eligible development OOF rows for the corresponding action",
+    "training_target": "Observed hierarchical loss of the candidate action on development OOF predictions",
+    "training_scope": "Outer development OOF only",
+    "unavailable_actions_in_training": "Exclude from corresponding action fitting",
+    "prediction_range": [
+      0.0,
+      1.0
+    ],
+    "prediction_clipping": true,
+    "hyperparameter_tuning": false,
+    "constant_loss_target_policy": "Return training-only mean loss; report lack of target variation",
+    "minimum_eligible_training_records": 50,
+    "minimum_eligible_training_components": 10,
+    "insufficient_support_policy": "Mark action estimator unavailable; use the same available action set for both methods",
+    "minimum_support_thresholds_empirically_validated": false,
+    "primary_action_score_recalibration": false,
+    "gold_defects_operational_inputs": false,
+    "calibration_used_for_action_model_fitting": false,
+    "test_used_for_action_model_fitting": false,
+    "estimator_fitted": false
+  },
+  "annotation_policy": {
+    "primary_annotation_reference": "Audited UTF-8 candidate derived from the local current dataset release",
+    "primary_dataset_sha256": "898dff50c9bbf7de1a6a48ba90fdf6d31359bcdf7a111e374d40262a283afb70",
+    "released_annotations_preserved": true,
+    "original_rater_annotations_used_as_primary": false,
+    "original_rater_reliability_transferred_to_release": false,
+    "codebook_release_identity_verified": false,
+    "codebook_checksum_mismatch_accepted_as_limitation": true,
+    "independent_annotation_correctness_established": false,
+    "defect_roles": {
+      "non_conformance": "PRIMARY",
+      "non_singularity": "SECONDARY_CONDITIONAL",
+      "ambiguity_cue_present": "EXPLORATORY"
+    },
+    "mandatory_sensitivity_populations": {
+      "non_conformance": {
+        "unchanged_consensus_preserved_records": 1468
+      },
+      "non_singularity": {
+        "unchanged_consensus_preserved_records": 1043
+      },
+      "ambiguity_cue_present": {
+        "unchanged_consensus_preserved_records": 979
+      }
+    },
+    "ambiguity_reference_policy": "Keep benchmark, expert artifact, sample key and current release reference versions separate.",
+    "sensitivity_interpretation": "Consensus-preserved subsets are selected populations and may differ in classification difficulty.",
+    "annotation_revision_causes_established": false,
+    "annotation_version_policy_approved": true
+  },
+  "bootstrap_policy": {
+    "method": "Paired fold-stratified cluster bootstrap",
+    "resampling_unit": "leakage_group",
+    "stratification_variable": "outer_fold",
+    "replicates": 10000,
+    "seed": 2026,
+    "confidence_level": 0.95,
+    "interval_method": "Percentile",
+    "minimum_valid_replicate_fraction": 0.95,
+    "resample_components_with_replacement": true,
+    "retain_all_records_within_sampled_component": true,
+    "same_resample_for_both_methods": true,
+    "recompute_nonlinear_metrics_per_replicate": true,
+    "undefined_replicates": "Record and exclude undefined statistics; report their frequency",
+    "primary_weighting": "Requirement weighted",
+    "secondary_weighting": "Equal leakage-component weight",
+    "models_refitted_per_bootstrap": false,
+    "association_regression_refitted_per_bootstrap": true,
+    "interpretation": "Conditional uncertainty for held-out predictions under the observed fold-specific fitted models",
+    "limitations": "Shared cross-validation training data creates dependence across fitted models; prediction-only bootstrap intervals do not capture complete retraining or model-selection variability",
+    "formal_population_coverage_guaranteed": false
+  },
+  "approved_baseline_amendment": {
+    "research_name": "DSHC",
+    "amendment_id": "DSHC_v1_Baseline_Amendment_01",
+    "approved_at": "2026-12-12T18:41:55.725680+00:00",
+    "approval_method": "Explicit researcher command-line approval",
+    "researcher_explicit_approval": true,
+    "frozen_release": "DSHC_v1",
+    "frozen_release_manifest_sha256": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+    "frozen_inventory_sha256": "997450fc6371ff41f943bcbb92c83179e4f4b807f105fc480d20169e9e5e38e9",
+    "baseline_proposal_sha256": "373b5464590003eb3cef9c7b2047bfe52b307f76d50e2b19b42cdb770ac2d829",
+    "original_authorization_sha256": "18009984cffd81c177f4aa8a90501d389bfb300bcb59bffefbee196539f00452",
+    "primary_classifier": "B02",
+    "primary_defect_predictor": "D02",
+    "primary_defect": "non_conformance",
+    "classification_comparators": [
+      "B01"
+    ],
+    "defect_comparators": [
+      "D00",
+      "D01"
+    ],
+    "secondary_defect": "non_singularity",
+    "exploratory_defect": "ambiguity_cue_present",
+    "transformer_status": {
+      "B03": "Preserved feasibility evidence",
+      "B03_W1": "Preserved exploratory evidence",
+      "B03_W2": "Deferred optional extension",
+      "B04": "Deferred",
+      "D03": "Deferred"
+    },
+    "decision_evidence": {
+      "B02_mean_child_micro_f1": 0.22631487123469765,
+      "B02_mean_child_macro_f1": 0.030059006496235764,
+      "B02_mean_exact_set_error": 0.8536694263713347,
+      "B02_mean_empty_prediction_rate": 0.7878721185616738,
+      "D02_non_conformance_average_precision": 0.9434045147944164,
+      "D02_non_conformance_auroc": 0.8982288158079282,
+      "D02_non_conformance_f1": 0.8820280490620579,
+      "D02_non_conformance_brier_score": 0.1202555226880667,
+      "W2_minimum_predicted_categories": 2,
+      "W2_maximum_predicted_categories": 3
+    },
+    "classification_threshold": 0.5,
+    "primary_classification_metric": "child_micro_f1",
+    "primary_error_target": "child_exact_set_error",
+    "primary_error_comparison": [
+      "E03",
+      "E04"
+    ],
+    "primary_selective_comparison": [
+      "S04",
+      "S05"
+    ],
+    "research_questions_modified": false,
+    "hypotheses_modified": false,
+    "taxonomy_modified": false,
+    "dataset_modified": false,
+    "partitions_modified": false,
+    "original_protocol_preserved": true,
+    "decision_based_on_development_evidence": true,
+    "development_feature_implementation_allowed": true,
+    "reserved_calibration_access_authorized": false,
+    "outer_test_execution_authorized": false,
+    "full_transformer_budget_authorized": false,
+    "empirical_hypotheses_tested": false
+  }
+}

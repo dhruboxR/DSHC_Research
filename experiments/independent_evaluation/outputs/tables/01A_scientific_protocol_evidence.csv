@@ -1,0 +1,66 @@
+document,sha256,line,context
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md,4c66d3984d71f247b0203aa9043fbd3f9ad639e788edee5c37cb28ba2ca48ccb,57,"Compare methods at matched coverage budgets.
+Report actual held-out coverage when using
+thresholds selected on reserved calibration data.
+
+### Sensitivity analysis"
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md,4c66d3984d71f247b0203aa9043fbd3f9ad639e788edee5c37cb28ba2ca48ccb,77,"No model configuration is selected using outer test outcomes.
+Gold annotations are not operational prediction inputs.
+Calibration and test groups remain protected.
+Formal statistical power and risk guarantees are not established.
+"
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md,1f8f08ce0a1b4f9e1b41407e4b1d2d76dcce82c98c620a87584763cb1cd2a0db,19,"H4 investigates joint learning and remains exploratory.
+
+### Proposed practical effect criteria
+
+- Adjusted risk difference: at least 0.03."
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md,3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26,42,"- Three cross-fitting folds.
+- Three nested tuning folds.
+- Reserved calibration groups.
+- 45 validated nested partition designs.
+"
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md,3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26,84,"- AP10: APPROVED.
+  Use conditional paired component bootstrap inference; association fitting remains an implementation task.
+- AP11: APPROVED.
+  Use proposed practical effect thresholds as planning criteria, not practitioner-validated costs.
+- AP12: APPROVED."
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md,3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26,85,"  Use conditional paired component bootstrap inference; association fitting remains an implementation task.
+- AP11: APPROVED.
+  Use proposed practical effect thresholds as planning criteria, not practitioner-validated costs.
+- AP12: APPROVED.
+  Use action-specific loss models, corrected eligibility utilities and empirical calibration."
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md,3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26,87,"  Use proposed practical effect thresholds as planning criteria, not practitioner-validated costs.
+- AP12: APPROVED.
+  Use action-specific loss models, corrected eligibility utilities and empirical calibration.
+- AP13: APPROVED.
+  Create a versioned checksum-controlled snapshot following explicit approval."
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md,3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26,103,"- IR09: Common-range selective AURC
+- IR10: Nonlinear equal-component weighting
+- IR11: Probability recalibration
+- IR12: Complete transformer resource budget
+- IR13: Near-duplicate semantic review"
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11_consolidated_experimental_protocol.md,2ae013ec32da0100cb1bd7e7387f6f9829804021d0f2758fe427af6425999259,26,"
+- Three leakage-controlled outer folds.
+- Reserved calibration groups in each outer fold.
+- Three development cross-fitting folds.
+- Three nested tuning folds."
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11_consolidated_experimental_protocol.md,2ae013ec32da0100cb1bd7e7387f6f9829804021d0f2758fe427af6425999259,67,"- AP09: Evaluation metric and loss approval (PENDING)
+- AP10: Statistical inference protocol approval (PENDING)
+- AP11: Hypotheses and practical effect approval (PENDING)
+- AP12: Selective action and calibration policy approval (PENDING)
+- AP13: Dataset and protocol freeze (PENDING)"
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11_consolidated_experimental_protocol.md,2ae013ec32da0100cb1bd7e7387f6f9829804021d0f2758fe427af6425999259,68,"- AP10: Statistical inference protocol approval (PENDING)
+- AP11: Hypotheses and practical effect approval (PENDING)
+- AP12: Selective action and calibration policy approval (PENDING)
+- AP13: Dataset and protocol freeze (PENDING)
+"
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11_consolidated_experimental_protocol.md,2ae013ec32da0100cb1bd7e7387f6f9829804021d0f2758fe427af6425999259,105,"## Methodological limitations
+
+- FR01: Calibration reuse. Keep the primary fixed-budget analysis separate. Treat calibration-selected thresholds as empirical policies and evaluate them on held-out test groups.
+- FR02: Cross-fold probability comparability. Report fold-specific AP and pooled AP separately. Do not assume all fold-specific scores have identical calibration.
+- FR03: Identifier-based tie-breaking. Report tie frequency and perform a prespecified seeded tie-breaking sensitivity when extensive score ties occur."
+dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11_consolidated_experimental_protocol.md,2ae013ec32da0100cb1bd7e7387f6f9829804021d0f2758fe427af6425999259,106,"
+- FR01: Calibration reuse. Keep the primary fixed-budget analysis separate. Treat calibration-selected thresholds as empirical policies and evaluate them on held-out test groups.
+- FR02: Cross-fold probability comparability. Report fold-specific AP and pooled AP separately. Do not assume all fold-specific scores have identical calibration.
+- FR03: Identifier-based tie-breaking. Report tie frequency and perform a prespecified seeded tie-breaking sensitivity when extensive score ties occur.
+- FR04: Non-conformance annotation validity. Evaluate the released annotation construct, not independently verified real-world defects."

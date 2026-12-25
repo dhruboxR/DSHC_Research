@@ -1,0 +1,41 @@
+{
+  "script": "01_independent_inference_architecture",
+  "all_validation_checks_passed": true,
+  "architecture_registered": true,
+  "synthetic_validation_completed": true,
+  "inference_stages": 11,
+  "leakage_prevention_rules": 15,
+  "practical_effect_criteria": 5,
+  "actual_partition_isolation_validated": false,
+  "independent_prediction_performed": false,
+  "additional_model_training_performed": false,
+  "formal_hypothesis_testing_performed": false,
+  "frozen_artifacts_verified": 422,
+  "validation_checks": 915,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/configs/01_independent_inference_architecture.json",
+      "sha256": "34ffdf1c86c35109b13689bbb6d462f9a6894552b895dabe261ff5f05759cf5f"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01_inference_stage_register.csv",
+      "sha256": "c4e27ae9a106b5f8fa547db37a972b1a5531cf6a29ebd42bd6a6103e6ad9ab1a"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01_leakage_prevention_register.csv",
+      "sha256": "4c1e2cfd6ccfa02c27ac40115ca6f8dfd829e480bd44443d3f62be1ae0d10b6b"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01_practical_effect_criteria_register.csv",
+      "sha256": "afafc914da96cde5d2be8b75671ff286d40dfbcb9b3e08c5c4572eef6c64aea2"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01_approval_evidence_candidates.csv",
+      "sha256": "a0fe6def15d52d407185aff61717be567e7f9cf52731c11d9049b03d9b96f46d"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01_inference_architecture_validation_checks.csv",
+      "sha256": "0c8c46709f3023aca96bf9672b99830fbbc4f5d96ecc2df015195cedd4d06df8"
+    }
+  ]
+}

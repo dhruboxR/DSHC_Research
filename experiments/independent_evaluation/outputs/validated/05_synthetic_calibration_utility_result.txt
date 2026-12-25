@@ -1,0 +1,1 @@
+{'evaluation_role': 'SYNTHETIC_ONLY', 'synthetic_records': 60, 'synthetic_target_risk': 0.25, 'minimum_retained': 30, 'utility_result': {'feasible': True, 'threshold': 0.6245762711864407, 'records': 38, 'coverage': 0.6333333333333333, 'empirical_risk': 0.2473684210526316}}

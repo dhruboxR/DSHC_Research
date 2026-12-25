@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETED",
+  "frozen_artifacts_verified": 422,
+  "annotation_sources_recovered": 34,
+  "loss_sensitivity_configurations": 9,
+  "validation_checks": 1002,
+  "failed_validation_checks": 0,
+  "input_artifacts": {
+    "experiments/independent_evaluation/configs/05C_final_calibration_protocol.json": "f6917c8d55cd32413f15ad1ca465edf73f61752da2ee7c0a8f2e9c1a0471da8c",
+    "experiments/independent_evaluation/outputs/validated/05C_final_calibration_protocol_manifest.json": "a6b6cfbf5047dd8cb145eb5127fab7d7c7c4810d469bf1abafa239267d415054",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_annotation_version_policy.json": "4a3e8406504f165458ef7080211704e9be479c58a66f88514d3ec8fe2510b877",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_final_experimental_specification.json": "5169b36c58c3e36c6c440df8ecf93ab63f24b5fd80d7f85a3ea1073bf5776e1a",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/exploration/outputs/tables/05_original_annotation_codebook.csv": "8d738cc4dae0e3688ced80bda6729654acfa0117b000d87175aa1902109b19c1",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/exploration/outputs/tables/07B_ambiguity_annotation_versions.csv": "1aa4c34067f19e1f20d27f54bd7d4e74ca5578cc37a7124008681372ef5a6f3b",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/exploration/outputs/tables/14_quality_annotation_suitability.csv": "b179f2364e670878ef3e771528c62112e5f69892ebb370431c4442d0ca37abdc",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_annotation_issue_register.csv": "68010f25b9f7face5d6b3164bcf388bd29f6c8ffeaad36544672df62b5840a6e",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_annotation_semantic_definitions.csv": "747490f8af231868f636ea8597bd64c2d187a10646eb2025a58bfe74e2548f81",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_annotation_semantic_evidence.csv": "fa36e6c96733873b6f36e7eee5972196c0e561190c8cec2017722a491a8d7a62",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_annotation_source_policy.csv": "921e9e7bca4c93ea45a5d7f86db6d6e5bee6194ced91c708f4306ddf58dea912",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_annotation_transition_counts.csv": "0637f2f6b69dac9ff509a5b63782064a6987de1817f833bf02e35d9a663af939",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_annotation_version_summary.csv": "c1742ba8f49df2ce6e45a1511da6841f6a6d09316d17f45aaf37950d047dd234",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_consensus_revision_records.csv": "842b674984dd88adfa5ddbf5af2cd04ad51c8be672964b0f7667f28846ced51e",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_sensitivity_population_membership.csv": "d5bd9cb15b6d03ec24ca945c4ee89a64a03c9a2e306c76231a630ca247955bdb",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/01_sensitivity_population_support.csv": "d8ab1984d38c9eba6f82416afca7180070e7c570bf0a44200a183ae6f573bdf6",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_additional_sensitivity_summary.csv": "5562896bef628a0ad6b81b8c026904113d6593cc44aeeb0a81369b7ba7d60873",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv": "2527a0daa35c73e26c2fb56cc3955e5472a993b90a862bcc0439b9fd86ce1354",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv": "73f399dae0c8d908e7854d549301e49479727553e5de08f3df389c30fa46a249",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/04_duplicate_sensitivity_label_support.csv": "f9e29bed097405ff8799a6473ed7d57e739d94ef58572fdab0cb737bb4ebce84",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/04_duplicate_sensitivity_membership.csv": "5a8c14be440d665c0a8422021585bf117af15c2db35653da692b404403b1d99f",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/04_duplicate_sensitivity_summary.csv": "7f3f99dc835f5798dfb9ca2e8dc24d4abe4eff2644fd0f2615832b716dc73bba",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv": "90d99f8a68ad514eb119b74f35d77c137b8d2686f34b892898eace97b255e9d7",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/08_backoff_cost_sensitivity.csv": "bb3f544e09fd6a9c1934c306d0160ae3ed757926798999e43548e5f4bc9230e1",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv": "99e26d180b68253714a1a8abb4bdf0aeb1e1d86b4773d27ee23f837752d80208",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/11B_annotation_approval_register.csv": "2361fb78416c025e7f7e3d804b852256fe6ba40565b2d6e42ca6f81c831c6605",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/11B_annotation_evidence_register.csv": "ec8099065f0b82b7e9265a8523f442f5a934c9fd2e5037bb4f456a9b67c10ae2",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/11B_annotation_semantic_summary.csv": "092dc86f59a0973335c6a31f42def888645db9215e5bbbe6650fe1655e0c7a68",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/11B_annotation_source_policy.csv": "5ab0250341206bd2426b2fa6995ad1c4d7ecf52b5ecf04aa69fe5f16e453bc64",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/11B_annotation_version_summary.csv": "7377f595c240f7d165e7399298bcb18a5fa0d69cdc18bab7a854267f089dcb0e",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/11C_accepted_annotation_evidence.csv": "a585b502f8473b20c2f04fbfb2485dee9920a8a1ad7b634d92ab44286743b892",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/11C_annotation_polarity_decisions.csv": "3d31e601cb9f816980e73f9d7fcdda6e5f24bc3001a2262e19223f045e7d2f8e",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/01_annotation_semantics_version_manifest.json": "e6afb01231e47be03e8c6f5be54a5b25f8f3276f1698187f63445ef08d99f891",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/02_primary_candidate_raw_annotations.csv": "93492dd95aa63cf2af71e6b4b3789324c147be861c4dd46a80bf157d26582ee2",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11B_annotation_evidence_policy_manifest.json": "c93a8445578129e911e0e382abe7dd1a7f1ab7fd7247f2cbf6695c4c57899e3e",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11B_proposed_annotation_version_policy.json": "c3240a03f65839bd24ede2a80cc321fa2263cabc9f9bb712fcaec925bcd3a5aa",
+    "dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11B_annotation_evidence_and_version_review.md": "6a7b4c2c18ba85dd6c3b2047ea2ec5e75c3d65cbf1e7fc0d3886ecb0a4d2f35c",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/08_hierarchical_loss_policy.json": "1c500a8fb02ed42e28a32a3205f5cc7930d08a8931d695984ad256904b689bb7",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/scripts/dshc_evaluation_metrics.py": "bc43e1d350ad086589879b823cc704e0be6648ee13eba66d0bbb0b04f5ba3a45",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/06_annotation_source_register.csv",
+      "sha256": "2369563f8374e937e5fee4e9a577aaf6d123124eff1666acab9b09984fd541a3"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/06_synthetic_loss_sensitivity.csv",
+      "sha256": "6b4fd641e6242d8b50ecc6e253019fae227f3a5a27ed957755f7b91b154dde52"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/06_validation_checks.csv",
+      "sha256": "7333b2f7218c5dc89a8311f71530ff061e60d170961c1c2576e7850dc3558b3c"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/06_annotation_loss_sensitivity_contract.json",
+      "sha256": "69401185a836a65bef0cbce0d6ffd601d6a74589ad8acc5c0c184e1c6c2aad67"
+    }
+  ],
+  "model_training_performed": false,
+  "reserved_data_loaded": false
+}

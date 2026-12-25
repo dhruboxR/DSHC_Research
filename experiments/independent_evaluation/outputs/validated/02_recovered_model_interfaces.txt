@@ -1,0 +1,966 @@
+
+
+def fit_model(batch, C, purpose):
+
+    global fit_count, binary_model_count
+
+    started = time.perf_counter()
+
+    model = LogisticClassificationBaseline(
+        C=C,
+        threshold=THRESHOLD
+    ).fit(batch)
+
+    elapsed = time.perf_counter() - started
+
+    fit_count += 1
+    binary_model_count += len(model.models)
+
+    fit_records.append({
+        "outer_fold": batch.outer_fold,
+        "crossfit_fold": batch.crossfit_fold,
+        "tuning_fold": batch.tuning_fold,
+        "stage": batch.stage,
+        "purpose": purpose,
+        "C": C,
+        "training_records": batch.size,
+        "vocabulary_size": model.transformer.feature_count,
+        "binary_models_fitted": len(model.models),
+        "convergence_warning_count": len(
+            model.convergence_warnings
+        ),
+        "fit_seconds": elapsed
+    })
+
+    if model.convergence_warnings:
+
+        log(
+            "WARNING: Convergence warnings for "
+            + ", ".join(model.convergence_warnings)
+        )
+
+    return model
+
+def select_configuration(outer_fold, crossfit_fold=None):
+
+    final_refit = crossfit_fold is None
+
+    stage = (
+        "final_refit_tuning"
+        if final_refit
+        else "nested_tuning"
+    )
+
+    fit_role = (
+        "refit_tuning_fit"
+        if final_refit
+        else "tuning_fit"
+    )
+
+    validation_role = (
+        "refit_tuning_validation"
+        if final_refit
+        else "tuning_validation"
+    )
+
+    scores = {
+        C: [] for C in CANDIDATES
+    }
+
+    for tuning_fold in [1, 2, 3]:
+
+        context = {
+            "outer_fold": outer_fold,
+            "stage": stage,
+            "tuning_fold": tuning_fold
+        }
+
+        if not final_refit:
+
+            context["crossfit_fold"] = crossfit_fold
+
+        fit = loader.load(
+            **context,
+            role=fit_role
+        )
+
+        validation = loader.load(
+            **context,
+            role=validation_role
+        )
+
+        for C in CANDIDATES:
+
+            model = fit_model(
+                fit, C, "hyperparameter_tuning"
+            )
+
+            probabilities = model.predict_proba(
+                validation
+            )
+
+            result = evaluate(
+                validation.targets.to_numpy(dtype=int),
+                probabilities
+            )
+
+            score = result["child_micro_f1"]
+
+            scores[C].append(score)
+
+            tuning_records.append({
+                "model_id": "B02",
+                **context,
+                "C": C,
+                "training_records": fit.size,
+                "validation_records": validation.size,
+                **result
+            })
+
+            log(
+                f"Outer={outer_fold} | "
+                f"Crossfit={crossfit_fold} | "
+                f"Tuning={tuning_fold} | "
+                f"C={C} | "
+                f"Child F1={score:.4f}"
+            )
+
+            del model, probabilities
+            gc.collect()
+
+    means = {
+        C: float(np.mean(values))
+        for C, values in scores.items()
+    }
+
+    # First candidate wins an exact tie.
+
+    best_C = max(
+        CANDIDATES,
+        key=lambda C: means[C]
+    )
+
+    for C in CANDIDATES:
+
+        selection_records.append({
+            "outer_fold": outer_fold,
+            "crossfit_fold": crossfit_fold,
+            "selection_scope": stage,
+            "C": C,
+            "mean_child_micro_f1": means[C],
+            "selected": C == best_C
+        })
+
+    log(
+        f"SELECTED | Outer={outer_fold} | "
+        f"Crossfit={crossfit_fold} | "
+        f"C={best_C} | Mean F1={means[best_C]:.4f}"
+    )
+
+    return best_C
+
+def load_batch(**kwargs):
+
+    return loader.load(
+        **kwargs,
+        population="primary",
+        task="defect"
+    )
+
+def fit_model(model_id, target, batch, C, purpose):
+
+    started = time.perf_counter()
+
+    model = DefectBaseline(
+        model_id,
+        target,
+        C
+    ).fit(batch)
+
+    FITS.append({
+        "model_id": model_id,
+        "target": target,
+        "outer_fold": batch.outer_fold,
+        "crossfit_fold": batch.crossfit_fold,
+        "tuning_fold": batch.tuning_fold,
+        "stage": batch.stage,
+        "purpose": purpose,
+        "C": C,
+        "training_records": batch.size,
+        "training_prevalence": model.prevalence,
+        "trainable": model.trainable,
+        "logistic_model_fitted": (
+            model.estimator is not None
+        ),
+        "convergence_warnings": (
+            model.convergence_warnings
+        ),
+        "fit_seconds": (
+            time.perf_counter() - started
+        )
+    })
+
+    return model
+
+def save_model(model, outer_fold, crossfit_fold):
+
+    directory = WORK / "models" / model.model_id
+    directory.mkdir(parents=True, exist_ok=True)
+
+    suffix = (
+        f"crossfit_{crossfit_fold:02d}"
+        if crossfit_fold is not None
+        else "final"
+    )
+
+    path = directory / (
+        f"05_{model.model_id}_{model.target}_"
+        f"outer_{outer_fold:02d}_{suffix}.joblib"
+    )
+
+    joblib.dump(model, path, compress=3)
+
+    SAVED.append(path)
+
+    MODEL_REGISTER.append({
+        "model_id": model.model_id,
+        "target": model.target,
+        "outer_fold": outer_fold,
+        "crossfit_fold": crossfit_fold,
+        "C": model.C,
+        "training_prevalence": model.prevalence,
+        "path": str(path.relative_to(ROOT)),
+        "sha256": sha256(path)
+    })
+
+def select_C(model_id, target, outer_fold, crossfit_fold):
+
+    if model_id == "D00":
+        return None
+
+    final_refit = crossfit_fold is None
+
+    stage = (
+        "final_refit_tuning"
+        if final_refit else "nested_tuning"
+    )
+
+    fit_role = (
+        "refit_tuning_fit"
+        if final_refit else "tuning_fit"
+    )
+
+    validation_role = (
+        "refit_tuning_validation"
+        if final_refit else "tuning_validation"
+    )
+
+    scores = {C: [] for C in C_GRID}
+
+    for tuning_fold in [1, 2, 3]:
+
+        context = {
+            "outer_fold": outer_fold,
+            "stage": stage,
+            "tuning_fold": tuning_fold
+        }
+
+        if not final_refit:
+
+            context["crossfit_fold"] = crossfit_fold
+
+        fit = load_batch(
+            **context, role=fit_role
+        )
+
+        validation = load_batch(
+            **context, role=validation_role
+        )
+
+        y = validation.targets[
+            target
+        ].to_numpy(dtype=int)
+
+        for C in C_GRID:
+
+            model = fit_model(
+                model_id, target, fit, C,
+                "nested_tuning"
+            )
+
+            p = model.predict_proba(validation)
+
+            metrics = evaluate(y, p)
+
+            scores[C].append(
+                metrics["average_precision"]
+            )
+
+            TUNING.append({
+                "model_id": model_id,
+                "target": target,
+                **context,
+                "C": C,
+                "training_records": fit.size,
+                **metrics
+            })
+
+            del model
+
+    means = {}
+
+    for C, values in scores.items():
+
+        means[C] = (
+            float(np.mean(values))
+            if np.isfinite(values).all()
+            else np.nan
+        )
+
+    feasible = [
+        C for C in C_GRID
+        if np.isfinite(means[C])
+    ]
+
+    if not feasible:
+
+        raise RuntimeError(
+            f"No feasible tuning configuration: "
+            f"{model_id}/{target}/{outer_fold}/"
+            f"{crossfit_fold}"
+        )
+
+    best_C = max(
+        feasible,
+        key=lambda C: means[C]
+    )
+
+    for C in C_GRID:
+
+        SELECTION.append({
+            "model_id": model_id,
+            "target": target,
+            "outer_fold": outer_fold,
+            "crossfit_fold": crossfit_fold,
+            "selection_scope": stage,
+            "C": C,
+            "mean_average_precision": means[C],
+            "selected": C == best_C
+        })
+
+    log(
+        f"SELECTED | {model_id} | {target} | "
+        f"Outer={outer_fold} | Crossfit={crossfit_fold} | "
+        f"C={best_C} | AP={means[best_C]:.4f}"
+    )
+
+    return best_C
+
+class TrainingOnlyTransformer:
+
+    def __init__(self, representation):
+
+        if representation not in (
+            "tfidf",
+            "linguistic"
+        ):
+            raise ValueError("Unknown representation.")
+
+        self.representation = representation
+
+        self._fitted = False
+
+        self.estimator = None
+
+    def fit(self, batch):
+
+        batch.require_fit()
+
+        if self._fitted:
+            raise RuntimeError(
+                "Create a new transformer for each fit."
+            )
+
+        self._context = batch_context(batch)
+
+        self._fit_role = batch.role
+
+        self._fit_ids = set(
+            batch.metadata["requirementID"]
+        )
+
+        self._fit_projects = set(
+            batch.metadata["projectID"]
+        )
+
+        self._fit_groups = set(
+            batch.metadata["leakage_group"]
+        )
+
+        self._fit_order = tuple(
+            batch.metadata["requirementID"]
+        )
+
+        if self.representation == "tfidf":
+
+            self.estimator = TfidfVectorizer(
+                **TFIDF_CONFIG
+            )
+
+            self.estimator.fit(
+                batch.text.tolist()
+            )
+
+        else:
+
+            self._feature_columns = list(
+                batch.linguistic_features.columns
+            )
+
+            self.estimator = StandardScaler()
+
+            self.estimator.fit(
+                batch.linguistic_features
+            )
+
+        self._fitted = True
+
+        return self
+
+    def _validate_transform_batch(self, batch):
+
+        if not self._fitted:
+            raise RuntimeError("Transformer not fitted.")
+
+        if batch_context(batch) != self._context:
+            raise PermissionError(
+                "Batch does not match fitted partition."
+            )
+
+        ids = set(batch.metadata["requirementID"])
+
+        if batch.role == self._fit_role:
+
+            if tuple(
+                batch.metadata["requirementID"]
+            ) != self._fit_order:
+                raise PermissionError(
+                    "Training batch identity mismatch."
+                )
+
+            return
+
+        expected_role = EXPECTED_VALIDATION_ROLES.get(
+            self._fit_role
+        )
+
+        if batch.role != expected_role:
+            raise PermissionError(
+                "Unexpected transformation role."
+            )
+
+        projects = set(
+            batch.metadata["projectID"]
+        )
+
+        groups = set(
+            batch.metadata["leakage_group"]
+        )
+
+        if not ids.isdisjoint(self._fit_ids):
+            raise PermissionError("Requirement overlap.")
+
+        if not projects.isdisjoint(self._fit_projects):
+            raise PermissionError("Project overlap.")
+
+        if not groups.isdisjoint(self._fit_groups):
+            raise PermissionError("Component overlap.")
+
+    def transform(self, batch):
+
+        self._validate_transform_batch(batch)
+
+        if self.representation == "tfidf":
+
+            return self.estimator.transform(
+                batch.text.tolist()
+            )
+
+        if list(
+            batch.linguistic_features.columns
+        ) != self._feature_columns:
+            raise ValueError("Feature order mismatch.")
+
+        return self.estimator.transform(
+            batch.linguistic_features
+        )
+
+    def fit_transform(self, batch):
+
+        self.fit(batch)
+
+        return self.transform(batch)
+
+    @property
+    def feature_count(self):
+
+        if not self._fitted:
+            raise RuntimeError("Transformer not fitted.")
+
+        if self.representation == "tfidf":
+
+            return len(self.estimator.vocabulary_)
+
+        return len(self._feature_columns)
+
+def fit(self, batch):
+
+        batch.require_fit()
+
+        if self._fitted:
+            raise RuntimeError(
+                "Create a new transformer for each fit."
+            )
+
+        self._context = batch_context(batch)
+
+        self._fit_role = batch.role
+
+        self._fit_ids = set(
+            batch.metadata["requirementID"]
+        )
+
+        self._fit_projects = set(
+            batch.metadata["projectID"]
+        )
+
+        self._fit_groups = set(
+            batch.metadata["leakage_group"]
+        )
+
+        self._fit_order = tuple(
+            batch.metadata["requirementID"]
+        )
+
+        if self.representation == "tfidf":
+
+            self.estimator = TfidfVectorizer(
+                **TFIDF_CONFIG
+            )
+
+            self.estimator.fit(
+                batch.text.tolist()
+            )
+
+        else:
+
+            self._feature_columns = list(
+                batch.linguistic_features.columns
+            )
+
+            self.estimator = StandardScaler()
+
+            self.estimator.fit(
+                batch.linguistic_features
+            )
+
+        self._fitted = True
+
+        return self
+
+class DatasetBatch:
+
+    metadata: pd.DataFrame
+    text: pd.Series
+    targets: pd.DataFrame
+    linguistic_features: pd.DataFrame
+
+    population: str
+    task: str
+    stage: str
+    role: str
+    outer_fold: int
+    crossfit_fold: int | None
+    tuning_fold: int | None
+
+    @property
+    def size(self):
+        return len(self.metadata)
+
+    @property
+    def fit_allowed(self):
+        return self.role in {
+            "train",
+            "crossfit_fit",
+            "tuning_fit",
+            "refit_tuning_fit"
+        }
+
+    def require_fit(self):
+
+        if not self.fit_allowed:
+            raise PermissionError(
+                "Model fitting prohibited on this batch."
+            )
+
+class FrozenDatasetLoader:
+
+    def __init__(self):
+
+        self._release_path = (
+            FREEZE / "DSHC_v1_release_manifest.json"
+        )
+
+        release = json.loads(
+            self._release_path.read_text()
+        )
+
+        assert release["release_id"] == "DSHC_v1"
+        assert release["dataset_frozen"] is True
+
+        digest = hashlib.sha256(
+            json.dumps(
+                release["artifacts"],
+                sort_keys=True,
+                ensure_ascii=False
+            ).encode("utf-8")
+        ).hexdigest()
+
+        if digest != EXPECTED_INVENTORY_HASH:
+            raise RuntimeError("Frozen inventory changed.")
+
+        self._inventory = {
+            item["path"]: item["sha256"]
+            for item in release["artifacts"]
+        }
+
+        self._authorization_path = (
+            WORK /
+            "configs/00_experimental_authorization.json"
+        )
+
+        initialization = json.loads(
+            (
+                WORK /
+                "outputs/validated/"
+                "00_baseline_workspace_initialization_manifest.json"
+            ).read_text()
+        )
+
+        self._authorization_hash = next(
+            item["sha256"]
+            for item in initialization["exported_artifacts"]
+            if item["path"] ==
+            "experiments/baselines/configs/"
+            "00_experimental_authorization.json"
+        )
+
+        self._assert_authorized()
+
+        self.taxonomy = self._read_json(
+            "03_hierarchical_taxonomy.json"
+        )
+
+        self.classification_columns = (
+            self.taxonomy["parent_target_columns"]
+            + self.taxonomy["child_target_columns"]
+        )
+
+        self.feature_columns = self._read_json(
+            "07_text_feature_definition.json"
+        )["feature_columns"]
+
+        self._outer = self._read_csv(
+            "splits",
+            STAGES["outer"]["file"]
+        )
+
+    def _assert_authorized(self):
+
+        if sha256(self._authorization_path) != (
+            self._authorization_hash
+        ):
+            raise PermissionError(
+                "Authorization configuration changed."
+            )
+
+        authorization = json.loads(
+            self._authorization_path.read_text()
+        )
+
+        if authorization[
+            "development_only_validation_allowed"
+        ] is not True:
+            raise PermissionError(
+                "Development access not authorized."
+            )
+
+        if authorization["outer_test_prediction_allowed"]:
+            raise PermissionError(
+                "Unexpected outer test authorization."
+            )
+
+    def _verified_path(self, relative):
+
+        if relative not in self._inventory:
+            raise RuntimeError(
+                f"Unregistered frozen artifact: {relative}"
+            )
+
+        path = FREEZE / relative
+
+        if sha256(path) != self._inventory[relative]:
+            raise RuntimeError(
+                f"Frozen artifact changed: {relative}"
+            )
+
+        return path
+
+    def _read_json(self, filename):
+
+        path = self._verified_path(
+            f"{PREP}/validated/{filename}"
+        )
+
+        return json.loads(path.read_text())
+
+    def _read_csv(self, directory, filename):
+
+        path = self._verified_path(
+            f"{PREP}/{directory}/{filename}"
+        )
+
+        return pd.read_csv(
+            path,
+            dtype=str,
+            encoding="utf-8",
+            keep_default_na=False,
+            na_filter=False
+        )
+
+    def load(
+        self,
+        outer_fold,
+        stage,
+        role,
+        population="primary",
+        task="classification",
+        crossfit_fold=None,
+        tuning_fold=None
+    ):
+
+        self._assert_authorized()
+
+        if outer_fold not in (1, 2, 3):
+            raise ValueError("Invalid outer fold.")
+
+        if stage not in STAGES:
+            raise ValueError("Unknown experimental stage.")
+
+        if role not in STAGES[stage]["roles"]:
+            raise PermissionError(
+                f"Role not authorized: {stage}/{role}"
+            )
+
+        if population not in POPULATION_FILES:
+            raise ValueError("Unknown population.")
+
+        if task not in ("classification", "defect"):
+            raise ValueError("Unknown prediction task.")
+
+        if (
+            task == "classification"
+            and population == "alternative_defect"
+        ):
+            raise ValueError(
+                "Alternative defect population "
+                "is not a classification population."
+            )
+
+        requires_crossfit = stage in {
+            "crossfit", "nested_tuning"
+        }
+
+        requires_tuning = stage in {
+            "nested_tuning", "final_refit_tuning"
+        }
+
+        if requires_crossfit:
+
+            if crossfit_fold not in (1, 2, 3):
+                raise ValueError("Invalid crossfit fold.")
+
+        elif crossfit_fold is not None:
+            raise ValueError("Unexpected crossfit fold.")
+
+        if requires_tuning:
+
+            if tuning_fold not in (1, 2, 3):
+                raise ValueError("Invalid tuning fold.")
+
+        elif tuning_fold is not None:
+            raise ValueError("Unexpected tuning fold.")
+
+        development = self._outer.loc[
+            self._outer["fold"].eq(str(outer_fold))
+            & self._outer["partition"].eq("train")
+        ].copy()
+
+        if stage == "outer":
+
+            selected = development.copy()
+
+        else:
+
+            assignments = self._read_csv(
+                "splits",
+                STAGES[stage]["file"]
+            )
+
+            mask = (
+                assignments["outer_fold"].eq(
+                    str(outer_fold)
+                )
+                & assignments["role"].eq(role)
+            )
+
+            if requires_crossfit:
+
+                mask &= assignments[
+                    "crossfit_fold"
+                ].eq(str(crossfit_fold))
+
+            if requires_tuning:
+
+                mask &= assignments[
+                    "tuning_fold"
+                ].eq(str(tuning_fold))
+
+            selected = assignments.loc[mask].copy()
+
+        if not selected["requirementID"].is_unique:
+            raise RuntimeError(
+                "Duplicate partition identifiers."
+            )
+
+        allowed_ids = set(development["requirementID"])
+
+        if not set(selected["requirementID"]) <= allowed_ids:
+            raise PermissionError(
+                "Partition crosses development boundary."
+            )
+
+        if stage == "nested_tuning":
+
+            crossfit = self._read_csv(
+                "splits",
+                STAGES["crossfit"]["file"]
+            )
+
+            corresponding_fit = crossfit.loc[
+                crossfit["outer_fold"].eq(str(outer_fold))
+                & crossfit["crossfit_fold"].eq(
+                    str(crossfit_fold)
+                )
+                & crossfit["role"].eq("crossfit_fit")
+            ]
+
+            if not set(selected["requirementID"]) <= set(
+                corresponding_fit["requirementID"]
+            ):
+                raise PermissionError(
+                    "Nested tuning crosses crossfit-fit boundary."
+                )
+
+        # Read source data and immediately restrict it
+        # to the requested population and allowed partition.
+
+        source = self._read_csv(
+            "validated",
+            POPULATION_FILES[population]
+        )
+
+        metadata = selected[
+            ["requirementID", "projectID", "leakage_group"]
+        ].copy()
+
+        metadata = metadata.loc[
+            metadata["requirementID"].isin(
+                source["requirementID"]
+            )
+        ]
+
+        metadata = metadata.sort_values(
+            "requirementID"
+        ).reset_index(drop=True)
+
+        if metadata.empty:
+            raise RuntimeError("Empty requested population.")
+
+        ids = metadata["requirementID"].tolist()
+
+        source = source.set_index(
+            "requirementID"
+        ).loc[ids]
+
+        if source["projectID"].tolist() != (
+            metadata["projectID"].tolist()
+        ):
+            raise RuntimeError("Project alignment failure.")
+
+        text = source["requirementText"].reset_index(
+            drop=True
+        )
+
+        if task == "classification":
+
+            columns = self.classification_columns
+
+            target_file = (
+                f"03_{population}_hierarchical_targets.csv"
+            )
+
+        else:
+
+            columns = DEFECT_TARGETS
+
+            target_file = (
+                f"03_{population}_provisional_defect_targets.csv"
+            )
+
+        target_data = self._read_csv(
+            "validated",
+            target_file
+        ).set_index("requirementID").loc[ids]
+
+        if target_data["projectID"].tolist() != (
+            metadata["projectID"].tolist()
+        ):
+            raise RuntimeError("Target project mismatch.")
+
+        targets = target_data[columns].reset_index(
+            drop=True
+        ).astype(int)
+
+        features = self._read_csv(
+            "validated",
+            f"07_{population}_text_control_features.csv"
+        ).set_index("requirementID").loc[ids]
+
+        features = features[
+            self.feature_columns
+        ].reset_index(drop=True).astype(float)
+
+        return DatasetBatch(
+            metadata=metadata,
+            text=text,
+            targets=targets,
+            linguistic_features=features,
+            population=population,
+            task=task,
+            stage=stage,
+            role=role,
+            outer_fold=outer_fold,
+            crossfit_fold=crossfit_fold,
+            tuning_fold=tuning_fold
+        )

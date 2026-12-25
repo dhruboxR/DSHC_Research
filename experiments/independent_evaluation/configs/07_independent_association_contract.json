@@ -1,0 +1,60 @@
+{
+  "research_name": "DSHC",
+  "primary_hypothesis": "H1",
+  "primary_model": "A02",
+  "primary_exposure": "non_conformance",
+  "primary_outcome": "child_exact_set_error",
+  "core_adjustment_covariates": [
+    "log_word_count",
+    "gold_child_cardinality",
+    "mean_gold_label_training_prevalence",
+    "any_training_absent_gold_label"
+  ],
+  "extended_adjustment_covariates": [
+    "log_word_count",
+    "gold_child_cardinality",
+    "mean_gold_label_training_prevalence",
+    "any_training_absent_gold_label",
+    "contains_mandatory_modal",
+    "contains_weak_modal",
+    "contains_and"
+  ],
+  "supported_population_covariates": [
+    "log_word_count",
+    "gold_child_cardinality",
+    "mean_gold_label_training_prevalence"
+  ],
+  "primary_model_penalized": false,
+  "automatic_covariate_removal": false,
+  "separation_policy": "Report unavailable",
+  "undefined_primary_effect_replaced": false,
+  "A04_C_grid": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "A04_role": "EXPLORATORY",
+  "A05_role": "EXPLORATORY",
+  "A05_population_changed": true,
+  "fold_indicator_compatibility_validated": true,
+  "final_inference_aggregation_reconciliation_pending": true,
+  "synthetic_association_validated": true,
+  "synthetic_separation_validated": true,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false,
+  "hypotheses_tested": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/configs/06A_annotation_subset_contract.json": "e526dcd38288d6e5fdb886eb7b43c983aabfa7a106180f40068abb63dbada411",
+    "experiments/independent_evaluation/outputs/validated/06A_annotation_sensitivity_integration_manifest.json": "e9bbf2dabf0f313a3a44a3e64fdbc555b6818c9023631af1de8d23ad6796f85c",
+    "experiments/defect_error_association/configs/03_adjustment_covariate_contract.json": "8bb1ebfc54a1e3eb8e6da71c0f4fa3d4f19cb83130780da1870d60aecc292f34",
+    "experiments/defect_error_association/configs/05_adjusted_regression_contract.json": "6de4f868b2d9c1e1258d4d3b80481d79efe135423426ae3a3cdd2e28e9e37923",
+    "experiments/defect_error_association/configs/07_separation_sensitivity_contract.json": "e18a506b64c274fe047c4973176a6ee16f247c3c7ad80b48596547b8268c6fa0",
+    "experiments/defect_error_association/configs/09_phase5_scientific_closure.json": "707706bd3d8619ea104acf49f9c864b537e607dbe02222e2746d76c43239ca39",
+    "experiments/defect_error_association/scripts/dshc_adjusted_association.py": "59156edaaec7d21cde10d40d41755666bd41e5ccb2e3200edd92e43428ff462f",
+    "experiments/defect_error_association/scripts/dshc_unadjusted_association.py": "a8b57d520dbb041d453ba70d9af9f9fab12ce26ad2ae03aa077f8444f6dc6ceb",
+    "experiments/defect_error_association/scripts/dshc_sensitivity_association.py": "31a9664efdae823f8dd3fbf9c7603930e4edf1f81dcfe9e549ab494624dbc5d7"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "script": "01B_practical_effect_calibration_reconciliation.py",
+  "status": "COMPLETED",
+  "reconciliation_status": "APPROVED",
+  "frozen_artifacts_verified": 422,
+  "validation_checks": 1329,
+  "failed_validation_checks": 0,
+  "input_artifacts": {
+    "dataset/preparation/outputs/frozen/DSHC_v1/DSHC_v1_release_manifest.json": "a109f60d8e1aec0cf51440acf0724379ab0724a81796bf8dbb37790d8d81511b",
+    "experiments/independent_evaluation/configs/00_phase9_authorization.json": "9ae82876cdb6b35e66c2ffc35475481207e481257cfa8b56893db10b332a6ba0",
+    "experiments/independent_evaluation/configs/01_independent_inference_architecture.json": "34ffdf1c86c35109b13689bbb6d462f9a6894552b895dabe261ff5f05759cf5f",
+    "experiments/independent_evaluation/configs/01A_final_partition_contract.json": "805de7df8622d8206566a6d851880148b82e54b98e9e7ef958eee75deba7f919",
+    "experiments/independent_evaluation/outputs/validated/01A_final_partition_reconciliation_manifest.json": "94d391f9a728b4fb8acbbc18c569e294310169d76717a11ab9e919dc6c7e2592",
+    "experiments/baselines/configs/10_approved_baseline_amendment.json": "73d93a6ab65eadf575f7cd1e5f791e431101b6c67f3f0b6db751f41621c24c4d",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_final_experimental_specification.json": "5169b36c58c3e36c6c440df8ecf93ab63f24b5fd80d7f85a3ea1073bf5776e1a",
+    "dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/11C_final_scientific_protocol.md": "3f59b9180adb8b0c9ef73f7dd36e073beec8749861bfb631fea1df3d8c361a26",
+    "dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/08_evaluation_metrics_and_hierarchical_loss.md": "4c66d3984d71f247b0203aa9043fbd3f9ad639e788edee5c37cb28ba2ca48ccb",
+    "dataset/preparation/outputs/frozen/DSHC_v1/documentation/experimental_protocol/10_experimental_hypotheses_and_decision_gates.md": "1f8f08ce0a1b4f9e1b41407e4b1d2d76dcce82c98c620a87584763cb1cd2a0db",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/10_practical_effect_criteria.json": "e2b5445fa879b336d37a857f679e9310ea374852e9cd04d9a8d8ee400bf89b9e"
+  },
+  "artifacts": [
+    {
+      "path": "experiments/independent_evaluation/configs/01B_practical_effect_calibration_contract.json",
+      "sha256": "b5c7896dcf0aa95697ce4568348b3cadea84f59d0ddbc3e668d0b82ae00e96db"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01B_scientific_decision_register.csv",
+      "sha256": "ab6e5282250b0efc99daf45398ab0977450276498580e48fc624a90ec624ef65"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01B_practical_effect_constraints.csv",
+      "sha256": "f3be0b6f47aa351e789568b86c18e300bf9aacc68ce290ed5e2af3ce89a2f784"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01B_calibration_operation_register.csv",
+      "sha256": "e4b3e7c0e32cf0b87cb3374e2d3957bf34268a6691544ccd4486ce5c9bfc4c3e"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/01B_validation_checks.csv",
+      "sha256": "f8e0005158310bbc6b946ea7695675da7c8cdba8adc786ce0bfdd72f6f26a57c"
+    }
+  ],
+  "model_training_performed": false,
+  "reserved_calibration_access": false,
+  "outer_test_access": false,
+  "hypotheses_tested": false
+}

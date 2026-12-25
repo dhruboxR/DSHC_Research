@@ -1,0 +1,7 @@
+outer_fold,action,conventional_model,defect_informed_model,shared_features,additional_features,shared_scaling,matched_availability
+1,FINE,AR01,AR03,155,1,IDENTICAL,True
+1,PARENT,AR02,AR04,155,1,IDENTICAL,True
+2,FINE,AR01,AR03,155,1,IDENTICAL,True
+2,PARENT,AR02,AR04,155,1,IDENTICAL,True
+3,FINE,AR01,AR03,155,1,IDENTICAL,True
+3,PARENT,AR02,AR04,155,1,IDENTICAL,True

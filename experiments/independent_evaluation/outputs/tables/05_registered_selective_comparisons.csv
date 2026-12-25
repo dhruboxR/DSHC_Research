@@ -1,0 +1,7 @@
+comparison,reference,comparison_policy,role
+defect_effect_without_backoff,S02,S03,SECONDARY
+defect_effect_with_backoff,S04,S05,PRIMARY
+backoff_effect_with_defect_information,S03,S05,SECONDARY
+backoff_effect_without_defect_information,S02,S04,SECONDARY
+conventional_FINE_only_ablation,AR01_FINE_ONLY,S04,SECONDARY
+defect_informed_FINE_only_ablation,AR03_FINE_ONLY,S05,SECONDARY

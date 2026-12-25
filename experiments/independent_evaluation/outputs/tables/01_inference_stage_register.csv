@@ -1,0 +1,12 @@
+stage_id,stage,permitted_population,intended_operation,actual_execution_authorized
+I01,Nested base-model tuning,Current outer development tuning partitions,Training and model selection,False
+I02,Crossfit model fitting,Current development crossfit-fit partition,Fit base estimators,False
+I03,Development OOF prediction,Matching development crossfit holdout,Generate downstream training predictions,False
+I04,Final base-model refit,Authorized current outer development population,Refit base models using development-selected settings,False
+I05,Error estimator fitting,Current outer development OOF features,Fit E03/E04 and registered comparators,False
+I06,Action-risk fitting,Eligible current outer development OOF features,Fit AR01 to AR04,False
+I07,Reserved calibration,Registered calibration partition,Only protocol-approved calibration operations,False
+I08,Independent prediction,Current outer test features,Generate predictions without gold outcomes,False
+I09,Independent policy decisions,Current outer test operational predictions,Apply locked selective policies,False
+I10,Independent scoring,Matching outer test gold supervision,Evaluate locked predictions and decisions,False
+I11,Statistical inference,Independent paired predictions,Registered clustered inference,False

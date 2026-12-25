@@ -1,0 +1,57 @@
+{
+  "research_name": "DSHC",
+  "registered_subsets": [
+    {
+      "defect": "non_conformance",
+      "variable": "isConforming",
+      "column": "isConforming_unchanged_consensus_preserved",
+      "expected_records": 1468,
+      "role": "PRIMARY_DEFECT_SENSITIVITY",
+      "membership_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv",
+      "membership_rows_loaded": false
+    },
+    {
+      "defect": "non_singularity",
+      "variable": "isAtomic",
+      "column": "isAtomic_unchanged_consensus_preserved",
+      "expected_records": 1043,
+      "role": "SECONDARY_CONDITIONAL",
+      "membership_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv",
+      "membership_rows_loaded": false
+    },
+    {
+      "defect": "ambiguity_cue_present",
+      "variable": "isAmbiguous",
+      "column": "isAmbiguous_unchanged_consensus_preserved",
+      "expected_records": 979,
+      "role": "EXPLORATORY",
+      "membership_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv",
+      "membership_rows_loaded": false
+    }
+  ],
+  "aggregate_support_reconciled": true,
+  "synthetic_subset_filtering_validated": true,
+  "original_annotation_reference_preserved": true,
+  "historical_reliability_transferred": false,
+  "independent_annotation_correctness_established": false,
+  "membership_available_to_operational_models": false,
+  "membership_rows_loaded": false,
+  "empirical_subset_alignment_validated": false,
+  "empirical_sensitivity_performed": false,
+  "fixed_prediction_sensitivity": true,
+  "subset_specific_coverage_interpretation": "Report actual conditional coverage; do not interpret unmatched coverage as a matched primary effect.",
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "hypotheses_tested": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/configs/06_annotation_loss_sensitivity_contract.json": "69401185a836a65bef0cbce0d6ffd601d6a74589ad8acc5c0c184e1c6c2aad67",
+    "experiments/independent_evaluation/outputs/validated/06_annotation_loss_sensitivity_manifest.json": "52502e3c21ce215a4fa2f452f5bb4a9f2e837c82d1cb9db9904c8dc9b4a5c759",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/11C_annotation_version_policy.json": "4a3e8406504f165458ef7080211704e9be479c58a66f88514d3ec8fe2510b877",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_sensitivity_population_membership.csv": "73f399dae0c8d908e7854d549301e49479727553e5de08f3df389c30fa46a249",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/02_annotation_sensitivity_summary.csv": "2527a0daa35c73e26c2fb56cc3955e5472a993b90a862bcc0439b9fd86ce1354",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/09_sensitivity_analysis_register.csv": "99e26d180b68253714a1a8abb4bdf0aeb1e1d86b4773d27ee23f837752d80208",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/tables/05_sensitivity_partition_support.csv": "90d99f8a68ad514eb119b74f35d77c137b8d2686f34b892898eace97b255e9d7"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "research_name": "DSHC",
+  "registered_strategies": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "additional_ablations": [
+    "AR01_FINE_ONLY",
+    "AR03_FINE_ONLY"
+  ],
+  "primary_comparison": [
+    "S04",
+    "S05"
+  ],
+  "primary_coverage": 0.8,
+  "E00_model_registry": [
+    {
+      "outer_fold": 1,
+      "model_path": "experiments/error_prediction/models/E00/03_E00_outer_01.joblib",
+      "model_sha256": "3d422c20ee2569d0023e053d28dbf44ec6c2ca91cf1de2fd0033a628850e4802",
+      "feature": "child_mean_binary_entropy",
+      "status": "VERIFIED"
+    },
+    {
+      "outer_fold": 2,
+      "model_path": "experiments/error_prediction/models/E00/03_E00_outer_02.joblib",
+      "model_sha256": "aa1aafcc3876964a8f7e67470cbe522a89c135edf4a1e1c03d9ca4246e8bdd11",
+      "feature": "child_mean_binary_entropy",
+      "status": "VERIFIED"
+    },
+    {
+      "outer_fold": 3,
+      "model_path": "experiments/error_prediction/models/E00/03_E00_outer_03.joblib",
+      "model_sha256": "9b82c29d4368225d4abfcdcacd1210e0220f614919f68d5060f9773b595fe43b",
+      "feature": "child_mean_binary_entropy",
+      "status": "VERIFIED"
+    }
+  ],
+  "child_only_policy_implementation": true,
+  "fine_only_ablation_implementation": true,
+  "synthetic_secondary_policy_validation": true,
+  "empty_nonselective_predictions_unit_loss": true,
+  "empirical_nonselective_loss_evaluated": false,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "hypotheses_tested": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/outputs/validated/05_secondary_policy_calibration_manifest.json": "ded3a69a43e9bd38da1b78efa540e65a193c1b99c60246aa15c82ba9adb244e9",
+    "experiments/independent_evaluation/outputs/validated/03A_operational_feature_reconstruction_manifest.json": "fca61e21f540bf9a427e306f79ecf4fbca7679f3cf0690d97f9a1b89bfdbb59c",
+    "experiments/independent_evaluation/outputs/validated/04A_integrated_selective_policy_manifest.json": "bc6b837ff1b45ecd404fdfb05acd08aa4a72d33c2ab7610ea7681af4f8c718ef",
+    "experiments/independent_evaluation/configs/05_secondary_policy_calibration_contract.json": "dd678d4fb03e09db4b8248400eba6f4afc912a3aec3419657126e7ba6b5eb43d",
+    "experiments/independent_evaluation/outputs/tables/05_secondary_strategy_evidence.csv": "03e4d901c67b7dea9469dece98fa2267dd48194b6567a2b106f8d0f1944c3c2c",
+    "experiments/independent_evaluation/outputs/validated/03A_synthetic_error_predictions.csv": "b02d05dd32b6cd6c5c570558496b72771cecdd162a70d53a3b765005ad12f3ba",
+    "experiments/independent_evaluation/outputs/validated/04A_candidate_derived_action_risks.csv": "c38e2c4197a73377f0b38d634c0fbb1c764a5bad8a3e28584adfc9fcfa4e01de",
+    "experiments/independent_evaluation/outputs/tables/04A_synthetic_hierarchical_candidates.csv": "e22745b9b21e2f49eac4e5449f44f089f485db1330b4220f7a893024c444c8f2",
+    "experiments/independent_evaluation/outputs/tables/04A_synthetic_coverage_profiles.csv": "10f04f3f16d25286f1d27e7f9c64641e9bdb52a9fc3a6023cd698e3cbc3e6346",
+    "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/03_hierarchical_taxonomy.json": "770e9e6836e3d0b19618fd69c92118a6d649882d1b101c11506c06c5cac69fdd",
+    "experiments/error_prediction/outputs/validated/00_phase6_workspace_manifest.json": "c521f13f5f66ac912941015f9fe889348e188f344d9fdab698f548540a971237",
+    "experiments/error_prediction/outputs/validated/01_error_prediction_dataset_manifest.json": "7fa487e4f7b3a65e162cb719be188d1dd51e3a475330576874a03143d270f179",
+    "experiments/error_prediction/outputs/validated/02_error_estimator_implementation_manifest.json": "6c728b4a846df45efc59d21f9f23025754b0b0eb4d4432b94c9ba47bc3837c6d",
+    "experiments/error_prediction/outputs/validated/03_traditional_error_estimators_manifest.json": "b185d373f3ba894ad502fc72d62ae72aa4cddf14a1ab99a56919fd227a6b42c5",
+    "experiments/error_prediction/outputs/validated/04_primary_error_estimators_manifest.json": "105ad8bf6f9b3b5a6cdbbb23181cccdcf83ea511380d1c316dfee9b05149c9df",
+    "experiments/error_prediction/outputs/validated/05_secondary_error_estimators_manifest.json": "dd17921bb841880593be968bf465f0b84a6f1951855be63420de7adbc2c71ba8",
+    "experiments/error_prediction/outputs/validated/06_oracle_standalone_estimators_manifest.json": "ab0378b804beadf2b2965aa9cc098f0c347de2b8941ad9cee53c1b3f7854d25f",
+    "experiments/error_prediction/outputs/validated/07_score_diagnostics_manifest.json": "88c54a5d227e362f158ddde3adc982d72032a895632fb366b45009bda969f195",
+    "experiments/error_prediction/outputs/validated/08_estimator_integration_manifest.json": "ee991684dc4ffb2981937423d12c669f5299192a30c018e0ba1109908619bccd",
+    "experiments/error_prediction/outputs/validated/09_phase6_scientific_closure_manifest.json": "10e2f05fb0161124081e1f91f2fb95b4d4c4206abc4ab2edaa7a610502780549",
+    "experiments/error_prediction/scripts/dshc_error_estimator.py": "aae193a91d3b2dcaa3be79b2a9865fec758e57af7a288d76139cb9b2dc70fd4d",
+    "experiments/independent_evaluation/outputs/validated/03A_E03_fold_1_synthetic_features.csv": "96d600c3eb22951dad39f21e2681cecdddb6934052a2f5d7e4df2a5e49e72fdf",
+    "experiments/error_prediction/models/E00/03_E00_outer_01.joblib": "3d422c20ee2569d0023e053d28dbf44ec6c2ca91cf1de2fd0033a628850e4802",
+    "experiments/independent_evaluation/outputs/validated/03A_E03_fold_2_synthetic_features.csv": "e642bb063f83ebf0c9921bfc96ca1ee37698ac299076af5c8f5141f0bd404d58",
+    "experiments/error_prediction/models/E00/03_E00_outer_02.joblib": "aa1aafcc3876964a8f7e67470cbe522a89c135edf4a1e1c03d9ca4246e8bdd11",
+    "experiments/independent_evaluation/outputs/validated/03A_E03_fold_3_synthetic_features.csv": "a04baee575f0bdb115e2073e5acf1283e62c16ff744378bad146e275d3f6c682",
+    "experiments/error_prediction/models/E00/03_E00_outer_03.joblib": "9b82c29d4368225d4abfcdcacd1210e0220f614919f68d5060f9773b595fe43b"
+  }
+}

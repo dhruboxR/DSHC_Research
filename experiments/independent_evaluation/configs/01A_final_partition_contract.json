@@ -1,0 +1,37 @@
+{
+  "research_name": "DSHC",
+  "partition_mapping_reconciled": true,
+  "partition_metadata_isolation_validated": true,
+  "outer_partition_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/splits/05_outer_partition_assignments.csv",
+  "outer_partition_sha256": "ee9ed1bed146a1335dbecf62c9d91a687d7a2a4f6f55a7c16a52daef64a28532",
+  "group_partition_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/splits/05_outer_group_assignments.csv",
+  "group_partition_sha256": "3f600d7c84ca42faf02d2ab7483a941f792dc9755f0266db050ed438a4235e5a",
+  "primary_population_source": "dataset/preparation/outputs/frozen/DSHC_v1/dataset/preparation/outputs/validated/04_primary_population_retained.csv",
+  "primary_population_sha256": "8454f5a1b70a4d057f130f54593bc459c1aef88dcde97fbae1d5ff7511601c5e",
+  "primary_population": 1726,
+  "primary_development_slots": 2573,
+  "primary_calibration_slots": 879,
+  "primary_outer_test_slots": 1726,
+  "outer_folds": [
+    1,
+    2,
+    3
+  ],
+  "partition_roles": {
+    "train": "DEVELOPMENT",
+    "calibration": "RESERVED_CALIBRATION",
+    "test": "RESERVED_OUTER_TEST"
+  },
+  "project_isolation_validated": true,
+  "component_isolation_validated": true,
+  "practical_effect_thresholds_approved_in_source": false,
+  "practical_effect_final_approval_reconciled": false,
+  "calibration_operations_reconciled": false,
+  "requirement_text_loaded": false,
+  "gold_outcomes_loaded": false,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "formal_hypothesis_testing_authorized": false
+}

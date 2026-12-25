@@ -1,0 +1,25 @@
+{
+  "phase": 9,
+  "script": "10A",
+  "validation_checks": 534,
+  "failed_checks": 0,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/10A_guarded_synthetic_inference_profiles.csv",
+      "sha256": "0b5c61a647b09badc32d00aa2ff73c5295dadcac1a6ff8b1f398ee37ac9702e6"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/10A_pipeline_reproduction_profiles.csv",
+      "sha256": "6451c721e8569e5d10b6564d18aa34414e3bec4d62274a8b43d2da50fb386c6e"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/10A_guarded_model_inference_contract.json",
+      "sha256": "eabdf6412e568a3af09304ccf2c7fb8d9af5fe8365e1e3afb793b5c4e7ef58aa"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/10A_guarded_model_validation_checks.csv",
+      "sha256": "4c7c2d494fa83d65ae4ecaf293b7af8a44b1c99051ac18b7204be50cae32981d"
+    }
+  ],
+  "empirical_evaluation_performed": false
+}

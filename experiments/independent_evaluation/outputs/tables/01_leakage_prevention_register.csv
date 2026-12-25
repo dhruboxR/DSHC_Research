@@ -1,0 +1,16 @@
+rule_id,rule
+LP01,Preserve frozen dataset and partition assignments.
+LP02,Prevent project and leakage-component overlap within each outer-fold partition boundary.
+LP03,Fit base-model preprocessing on authorized training partitions only.
+LP04,Restrict model selection to registered nested partitions.
+LP05,Generate downstream supervision from development OOF predictions rather than fitted base-model predictions.
+LP06,Fit error estimators only on matching outer development OOF populations.
+LP07,Fit action-risk estimators only on eligible development OOF rows.
+LP08,Exclude gold defect annotations and realized outcomes from operational features.
+LP09,Preserve separate diagnostic oracle estimators.
+LP10,Require separately approved calibration operations.
+LP11,Keep outer test features and evaluation targets separate until predictions and decisions are locked.
+LP12,Preserve matched S04/S05 action availability and coverage budgets.
+LP13,Do not tune models or select configurations using outer test results.
+LP14,Preserve all infeasible comparisons and negative findings.
+LP15,Require explicit authorization before empirical execution.

@@ -1,0 +1,29 @@
+{
+  "phase": 9,
+  "script": "10B",
+  "validation_checks": 489,
+  "failed_checks": 0,
+  "exported_artifacts": [
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/10B_synthetic_calibration_profiles.csv",
+      "sha256": "fee8a25e4713a0553653985a34bf3f865fcf3a828bc289f2433f46ef24f0e1b9"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/10B_synthetic_probability_recalibration.csv",
+      "sha256": "b9d886bdc6718c6c812c96bc4cb0f2e6637edce2bd70967fadac9a8867f848f7"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/tables/10B_synthetic_calibration_thresholds.csv",
+      "sha256": "d54b1251c6b1162ee9df509445eec62bce1d0f4d41346bc51e842784d049a58e"
+    },
+    {
+      "path": "experiments/independent_evaluation/configs/10B_secondary_calibration_contract.json",
+      "sha256": "83b6cc0094457c1196b737364af4bd64a47e5d92723f92a37761d064fcb1037a"
+    },
+    {
+      "path": "experiments/independent_evaluation/outputs/validated/10B_secondary_calibration_validation_checks.csv",
+      "sha256": "a581a56c5bd93e93cdd28edb4c46057860d40213c7a0b58b6e4462deac3a3228"
+    }
+  ],
+  "empirical_evaluation_performed": false
+}

@@ -1,0 +1,33 @@
+{
+  "research_name": "DSHC",
+  "primary_classifier": "B02",
+  "primary_defect_predictor": "D02",
+  "primary_defect": "non_conformance",
+  "verified_models": 6,
+  "synthetic_records_per_model": 4,
+  "classification_dimensions": 49,
+  "classification_threshold": 0.5,
+  "model_deserialization_validated": true,
+  "synthetic_component_inference_validated": true,
+  "original_prediction_guards_preserved": true,
+  "arbitrary_text_inference_authorized": false,
+  "independent_inference_adapter_finalized": false,
+  "additional_training_authorized": false,
+  "independent_prediction_authorized": false,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "hypotheses_tested": false,
+  "source_artifacts": {
+    "experiments/independent_evaluation/configs/02A_reconciled_final_base_model_contract.json": "ec7bb3cfc4cfbbaea3962ce439138e8e4d92bf3e8d534a7269ced0361e252049",
+    "experiments/independent_evaluation/outputs/validated/02A_final_base_model_reconciliation_manifest.json": "a2968dc2b3818d7fa3caf00896ade72acb79956bcdfa32707db85c436f0773d6",
+    "experiments/baselines/scripts/dshc_logistic_baseline.py": "8054c2588fedca5913574381a909ead593a850a5a65de411377d52c8a889e74f",
+    "experiments/baselines/scripts/dshc_defect_baselines.py": "fae1f808a9ce0a27aa23d0e31af79bf686a82c7bb72213274e93b3a4088d8200",
+    "experiments/baselines/scripts/dshc_training_preprocessing.py": "e441a16b75738267e5c8447fc793d86a3fb94e9da602560485000b93c2bdee84",
+    "experiments/baselines/models/B02/04_B02_outer_01_final.joblib": "091ab21c5b223ea280c038f7fc9786696d5dc0d9d56f39276f28b5b90067254c",
+    "experiments/baselines/models/B02/04_B02_outer_02_final.joblib": "489d9b406de3ed90d0bdb66d79bad77936ec468744da4b9aab5d8f0003f6987a",
+    "experiments/baselines/models/B02/04_B02_outer_03_final.joblib": "7f8e5ea9ab617db1af7eca68ddb9795264a6c0e3f54494f9a02e177f91295055",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_01_final.joblib": "6abf58b2093e6c7f80e8877005456ff59c0fe3db1bf3ef645285f0925806999a",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_02_final.joblib": "4b13f63f07ad7849933e39b79ac0742548a0deb711ca8357251e7301f84236d9",
+    "experiments/baselines/models/D02/05_D02_non_conformance_outer_03_final.joblib": "8f8361dd77cf31ccb94f3e4b76b891eb0a8b1c2a235c20c96eebeec932ef2625"
+  }
+}

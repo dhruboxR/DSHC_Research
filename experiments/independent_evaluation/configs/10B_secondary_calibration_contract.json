@@ -1,0 +1,43 @@
+{
+  "research_name": "DSHC",
+  "phase": 9,
+  "script": "10B",
+  "calibration_runner_sha256": "4af34d4708bbce5c57a33414836c98f3cd1686905af5fd5d155cb000c22344ad",
+  "registered_models_validated": 27,
+  "secondary_E00_inference": "SYNTHETIC_VALIDATED",
+  "registered_strategies": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "additional_ablations": [
+    "AR01_FINE_ONLY",
+    "AR03_FINE_ONLY"
+  ],
+  "secondary_prediction_lock": "SYNTHETIC_VALIDATED",
+  "secondary_probability_recalibration": "SYNTHETIC_VALIDATED",
+  "threshold_calibration_policies": [
+    "S04",
+    "S05"
+  ],
+  "calibration_thresholds_role": "SECONDARY_EXPLORATORY",
+  "calibration_risk_targets": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "minimum_calibration_records": 30,
+  "calibration_execution_implemented": true,
+  "calibration_completion_lock_validated": true,
+  "primary_H2_probabilities_modified": false,
+  "primary_action_risks_modified": false,
+  "empirical_calibration_performed": false,
+  "empirical_content_reads": 0,
+  "reserved_calibration_access_authorized": false,
+  "outer_test_access_authorized": false,
+  "formal_risk_guarantee": false,
+  "primary_hypotheses_tested": false
+}
